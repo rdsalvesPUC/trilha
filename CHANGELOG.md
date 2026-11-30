@@ -13,5 +13,7 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 - `docs/handoff-inicial.md` com a origem da ideia.
 - `docs/decisoes.md` com o registro de decisões e do processo.
 - Este `CHANGELOG.md`.
+- `.github/CODEOWNERS`: toda mudança exige review do mantenedor.
+- `docs/distribuicao.md` com o levantamento inicial de distribuição multiplataforma.
 
 [Não lançado]: https://github.com/rdsalvesPUC/trilha/commits/main

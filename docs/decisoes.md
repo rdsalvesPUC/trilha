@@ -23,6 +23,8 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 | Regras para sessões futuras | `CLAUDE.md` na raiz | O Claude lê automaticamente ao abrir uma sessão no projeto. |
 | Versionamento | SemVer + `CHANGELOG.md` no formato Keep a Changelog (pt) | A skill/plugin será versionada e distribuída; quem instala precisa saber o que mudou entre versões. |
 | Uso e créditos | Projeto aberto (MIT); README pede créditos com exemplo de citação | Qualquer pessoa ou instituição pode usar e adaptar, desde que cite a origem. |
+| Proteção da `main` | Ruleset do GitHub: PR obrigatório com 1 aprovação do code owner (`.github/CODEOWNERS` → `@rdsalvesPUC`), aprovação anulada se houver novo push, sem force push nem exclusão da branch. O admin pode furar a regra **só via PR** (merge sem aprovação), nunca com push direto. | Ninguém entra na `main` sem review do mantenedor. O GitHub não deixa o autor aprovar o próprio PR; o bypass do admin resolve isso para o mantenedor sem abrir push direto. |
+| CI/CD | Não por enquanto | Ainda não há código. Revisitar quando existirem manifestos e scripts de captura (ver [distribuicao.md](distribuicao.md)). |
 | Plataformas | Skill/plugin multiplataforma: Claude Code, Codex, Gemini, Antigravity, Cursor e outras | A trajetória com IA não é exclusiva de uma ferramenta; alunos e professores usam ferramentas diferentes. Núcleo independente + adaptador fino por plataforma. |
 
 **Observação para o desenvolvimento.** O Claude Code já guarda transcrições locais das sessões (`~/.claude/projects/...`), e o hook `UserPromptSubmit` recebe `session_id` e `transcript_path`. Isso pode reduzir o que a captura precisa gravar. Atenção: essas transcrições são apagadas por padrão depois de um tempo (`cleanupPeriodDays`), então não servem como armazenamento permanente.
@@ -37,7 +39,8 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [ ] Definir onde o log é guardado (local/gitignored vs. comitado) — prompts podem conter dados sensíveis.
 - [ ] Criar o hook `UserPromptSubmit` e o script de gravação (protótipo de captura).
 - [x] Decidir se o projeto vira uma skill, um plugin ou só hooks + scripts → skill/plugin multiplataforma.
-- [ ] Pesquisar, para cada plataforma (Claude Code, Codex, Gemini, Antigravity, Cursor), como se instala uma skill/plugin e que gatilhos de captura de prompt existem.
+- [ ] Confirmar nas docs oficiais o levantamento de [distribuicao.md](distribuicao.md) (instalação, marketplace e gatilhos de captura por plataforma).
+- [ ] Decidir quando tornar o repositório público (necessário para distribuir).
 - [ ] Definir o formato de empacotamento comum e o primeiro lançamento (`0.1.0`).
 - [ ] Desenhar a camada de leitura: busca, linha do tempo, pontos de virada, exportação.
 - [ ] Pensar como incorporar o ciclo abrir/assentar/reabrir de threads.

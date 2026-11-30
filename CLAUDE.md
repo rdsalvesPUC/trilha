@@ -19,6 +19,7 @@ O trilha é uma skill/plugin para **qualquer** ferramenta de IA comercial de uso
 
 - O núcleo (gravar e ler a trilha) não pode depender de nenhuma plataforma específica.
 - O que é específico de cada ferramenta (hooks, manifestos de plugin, formatos de configuração) fica isolado num adaptador fino por plataforma.
+- Levantamento de distribuição por plataforma em [docs/distribuicao.md](docs/distribuicao.md).
 - Antes de implementar um adaptador, verifique na documentação oficial atual da plataforma como ela instala skills/plugins e que gatilhos de captura oferece. Não presuma que funciona igual ao Claude Code.
 
 ## Versionamento e changelog
@@ -30,7 +31,7 @@ O trilha é uma skill/plugin para **qualquer** ferramenta de IA comercial de uso
 
 ## Workflow com o repositório
 
-- Nunca commitar direto em `main`.
+- Nunca commitar direto em `main` (a branch é protegida por ruleset; todo PR exige review do code owner).
 - Uma tarefa/sessão = uma branch = um PR para `main`. Nome da branch: `<tipo>/<descricao-curta>` em inglês (ex.: `feat/prompt-capture-hook`).
 - O PR é a "unidade de problema resolvido": a descrição diz o que foi feito, por quê e o que ficou em aberto.
 - Decisões de projeto relevantes vão para [docs/decisoes.md](docs/decisoes.md) no mesmo PR em que foram tomadas.

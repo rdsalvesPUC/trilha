@@ -46,6 +46,7 @@ Nothing to install yet. Instructions will land here once capture exists.
 
 - [docs/handoff-inicial.md](docs/handoff-inicial.md) — where the idea came from.
 - [docs/decisoes.md](docs/decisoes.md) — decisions, process and next steps.
+- [docs/distribuicao.md](docs/distribuicao.md) — how trilha will be distributed on each platform.
 - [CHANGELOG.md](CHANGELOG.md) — version history.
 - [CLAUDE.md](CLAUDE.md) — working rules for Claude sessions in this repository.
 
