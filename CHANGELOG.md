@@ -1,0 +1,17 @@
+# Changelog
+
+Todas as mudanças relevantes do trilha são registradas neste arquivo.
+
+O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e o projeto adota o [Versionamento Semântico](https://semver.org/lang/pt-BR/).
+
+## [Não lançado]
+
+### Adicionado
+
+- `CLAUDE.md` com as regras de trabalho: idiomas, workflow de branch + PR, changelog e requisito multiplataforma.
+- `README.md` (pt) e `README.en.md` (en), incluindo a seção de uso aberto com créditos.
+- `docs/handoff-inicial.md` com a origem da ideia.
+- `docs/decisoes.md` com o registro de decisões e do processo.
+- Este `CHANGELOG.md`.
+
+[Não lançado]: https://github.com/rdsalvesPUC/trilha/commits/main

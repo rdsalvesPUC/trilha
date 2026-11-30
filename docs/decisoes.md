@@ -21,6 +21,9 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 | Workflow git | Branch + PR para `main` | Cada PR é uma "unidade de problema resolvido", alinhado à ideia de thread que se abre e assenta (*settle*). |
 | README | `README.md` (pt) + `README.en.md` (en), sincronizados no mesmo commit | Decisão do handoff. |
 | Regras para sessões futuras | `CLAUDE.md` na raiz | O Claude lê automaticamente ao abrir uma sessão no projeto. |
+| Versionamento | SemVer + `CHANGELOG.md` no formato Keep a Changelog (pt) | A skill/plugin será versionada e distribuída; quem instala precisa saber o que mudou entre versões. |
+| Uso e créditos | Projeto aberto (MIT); README pede créditos com exemplo de citação | Qualquer pessoa ou instituição pode usar e adaptar, desde que cite a origem. |
+| Plataformas | Skill/plugin multiplataforma: Claude Code, Codex, Gemini, Antigravity, Cursor e outras | A trajetória com IA não é exclusiva de uma ferramenta; alunos e professores usam ferramentas diferentes. Núcleo independente + adaptador fino por plataforma. |
 
 **Observação para o desenvolvimento.** O Claude Code já guarda transcrições locais das sessões (`~/.claude/projects/...`), e o hook `UserPromptSubmit` recebe `session_id` e `transcript_path`. Isso pode reduzir o que a captura precisa gravar. Atenção: essas transcrições são apagadas por padrão depois de um tempo (`cleanupPeriodDays`), então não servem como armazenamento permanente.
 
@@ -33,7 +36,9 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [ ] Definir o formato do registro do log: o que cada entrada guarda além do texto do prompt.
 - [ ] Definir onde o log é guardado (local/gitignored vs. comitado) — prompts podem conter dados sensíveis.
 - [ ] Criar o hook `UserPromptSubmit` e o script de gravação (protótipo de captura).
-- [ ] Decidir se o projeto vira uma skill, um plugin ou só hooks + scripts.
+- [x] Decidir se o projeto vira uma skill, um plugin ou só hooks + scripts → skill/plugin multiplataforma.
+- [ ] Pesquisar, para cada plataforma (Claude Code, Codex, Gemini, Antigravity, Cursor), como se instala uma skill/plugin e que gatilhos de captura de prompt existem.
+- [ ] Definir o formato de empacotamento comum e o primeiro lançamento (`0.1.0`).
 - [ ] Desenhar a camada de leitura: busca, linha do tempo, pontos de virada, exportação.
 - [ ] Pensar como incorporar o ciclo abrir/assentar/reabrir de threads.
 - [ ] Transformar a sincronização `README.md` → `README.en.md` em skill.

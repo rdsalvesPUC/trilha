@@ -13,6 +13,21 @@ Trilha registra a trajetória de prompts de um projeto feito com IA — como a p
 - **Commits, branches e títulos de PR em inglês**, no padrão Conventional Commits (`feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`).
 - **README bilíngue**: `README.md` (pt) é a fonte; `README.en.md` (en) é tradução. Sempre que `README.md` mudar, atualize `README.en.md` **no mesmo commit**. Se a documentação crescer, separar em `docs/pt/` e `docs/en/` com a mesma estrutura.
 
+## Multiplataforma
+
+O trilha é uma skill/plugin para **qualquer** ferramenta de IA comercial de uso comum (Claude Code, Codex, Gemini, Antigravity, Cursor…), não só para o Claude Code.
+
+- O núcleo (gravar e ler a trilha) não pode depender de nenhuma plataforma específica.
+- O que é específico de cada ferramenta (hooks, manifestos de plugin, formatos de configuração) fica isolado num adaptador fino por plataforma.
+- Antes de implementar um adaptador, verifique na documentação oficial atual da plataforma como ela instala skills/plugins e que gatilhos de captura oferece. Não presuma que funciona igual ao Claude Code.
+
+## Versionamento e changelog
+
+- [Versionamento Semântico](https://semver.org/lang/pt-BR/) (`MAJOR.MINOR.PATCH`) para a skill/plugin.
+- [CHANGELOG.md](CHANGELOG.md) no formato [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/), em português.
+- Todo PR com mudança relevante adiciona sua entrada em `## [Não lançado]`, na categoria certa (Adicionado, Modificado, Obsoleto, Removido, Corrigido, Segurança).
+- No lançamento de uma versão, `[Não lançado]` vira `[X.Y.Z] - AAAA-MM-DD`, cria-se a tag git `vX.Y.Z` e atualizam-se os links de comparação no fim do arquivo.
+
 ## Workflow com o repositório
 
 - Nunca commitar direto em `main`.

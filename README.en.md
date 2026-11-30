@@ -22,6 +22,18 @@ Today almost nobody writes code by hand: we delegate to AI. The work has moved �
 
 Build order: first for personal use (the author as benchmark), then as an assessment tool for teachers.
 
+## Cross-platform
+
+Trilha is not just for Claude Code. It will ship as a skill/plugin installable in any common commercial AI tool, for example:
+
+- Claude Code
+- Codex
+- Gemini
+- Antigravity
+- Cursor
+
+The core (recording and reading the trail) is platform-independent; each tool gets only a thin adapter that wires capture into its own mechanisms (hooks, extensions, etc.).
+
 ## Status
 
 Early stage: repository setup done; capture not implemented yet. See [docs/decisoes.md](docs/decisoes.md) (Portuguese).
@@ -34,8 +46,17 @@ Nothing to install yet. Instructions will land here once capture exists.
 
 - [docs/handoff-inicial.md](docs/handoff-inicial.md) — where the idea came from.
 - [docs/decisoes.md](docs/decisoes.md) — decisions, process and next steps.
+- [CHANGELOG.md](CHANGELOG.md) — version history.
 - [CLAUDE.md](CLAUDE.md) — working rules for Claude sessions in this repository.
+
+## Open use and credit
+
+Trilha is an open project. You may use, copy, modify, adapt it for your institution, redistribute it and build it into other projects, including commercial ones.
+
+The only ask is that you **give proper credit**: keep the license notice and cite the original project. For example:
+
+> Based on [trilha](https://github.com/rdsalvesPUC/trilha), by Rodrigo Alves.
 
 ## License
 
-[MIT](LICENSE)
+Released under the [MIT License](LICENSE), which requires keeping the copyright and license notice in copies and derivatives.
