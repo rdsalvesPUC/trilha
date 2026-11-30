@@ -1,54 +1,146 @@
+<div align="center">
+
 🇧🇷 Português | [🇺🇸 English](README.en.md)
 
-# trilha
+# 👣 trilha
 
-> Avaliar a trajetória — como a pessoa formulou, corrigiu e refinou —, e não só o resultado.
+**O `git log` do seu raciocínio com IA.**
+Registra, prompt a prompt, como você formulou, corrigiu e refinou um projeto feito com IA, para auditar, compartilhar e avaliar a trajetória, e não só o resultado.
 
-## Para que serve
+![versão](https://img.shields.io/badge/versão-não%20lançado-c02c24)
+![estado](https://img.shields.io/badge/estado-em%20concepção-f2c08c)
+![plataformas](https://img.shields.io/badge/plataformas-Claude%20·%20Codex%20·%20Gemini%20·%20Cursor%20·%20Antigravity-3c6f6c)
+![licença](https://img.shields.io/badge/licença-MIT-141a24)
 
-Hoje quase ninguém escreve código à mão: a gente delega para a IA. O trabalho mudou de lugar — de implementar para orientar. Mas sessões com IA acumulam centenas de prompts sem nenhuma forma de buscar, auditar ou compartilhar esse caminho.
+[O problema](#o-problema) · [O que o trilha faz](#o-que-o-trilha-faz) · [Como vai funcionar](#como-vai-funcionar) · [Multiplataforma](#multiplataforma) · [Estado](#estado-e-próximos-passos) · [Repositório](#o-que-tem-neste-repositório) · [Créditos](#uso-aberto-e-créditos) · [Versões](CHANGELOG.md)
 
-O **trilha** registra a trajetória de prompts de um projeto, prompt a prompt, para:
+</div>
 
-- **auditar** a própria trajetória;
-- **responder** "como você fez isso, quais prompts usou?";
-- **compartilhar** a experiência para outras pessoas replicarem, analisarem ou aprenderem;
-- no futuro, permitir que **professores avaliem alunos** pela trajetória, não só pelo resultado.
+---
 
-## Como funciona (planejado)
+## O problema
 
-1. **Captura:** cada prompt é registrado com contexto (horário, sessão, projeto, o que a IA fez em seguida), usando hooks do Claude Code.
-2. **Leitura:** busca, linha do tempo, marcação de pontos de virada e exportação como uma trilha que outra pessoa consiga seguir.
+Quase ninguém escreve código à mão hoje: a gente delega para a IA. O trabalho não acabou, mudou de lugar. Antes, pensar e implementar dividiam o tempo; hoje, a maior parte é **estratégia para orientar a IA** até o resultado.
 
-Ordem de construção: primeiro para uso próprio (o autor como benchmark), depois como ferramenta de avaliação para professores.
+Só que essa estratégia some. Uma sessão longa acumula centenas de prompts, e não há como:
+
+| | |
+|---|---|
+| 🔎 **Buscar** | Achar "a última vez que pedi para gerar o grafo" exige rolar a conversa mensagem por mensagem. |
+| 🧾 **Auditar** | Rever a própria trajetória: onde errei o rumo, onde corrigi, o que funcionou. |
+| 💬 **Responder** | "Como você fez isso? Quais prompts usou?" |
+| 🤝 **Compartilhar** | Passar o caminho para alguém replicar, analisar ou aprender. |
+| 🎓 **Avaliar** | Na faculdade, o código feito com IA perdeu valor como evidência. O que revela o aluno é **como ele orientou a IA**. |
+
+> **Norte do projeto.** Avaliar a trajetória (como a pessoa formulou, corrigiu e refinou), e não só o resultado.
+
+A origem da ideia está em [docs/handoff-inicial.md](docs/handoff-inicial.md).
+
+---
+
+## O que o trilha faz
+
+Duas camadas, construídas nesta ordem: primeiro para uso próprio (o autor como benchmark), depois como ferramenta para professores avaliarem alunos.
+
+| Camada | O que faz |
+|---|---|
+| **Captura** | Registra cada prompt automaticamente, com contexto: horário, sessão, projeto e o que a IA fez em seguida. Sem depender das empresas de IA. |
+| **Leitura** | Busca, linha do tempo, marcação dos **pontos de virada** (onde houve correção de rumo) e exportação como uma trilha que outra pessoa consiga seguir. |
+
+---
+
+## Como vai funcionar
+
+> Desenho planejado. Nada disso está implementado ainda; os detalhes de cada plataforma serão confirmados antes de construir.
+
+```mermaid
+flowchart LR
+    U(["🧑‍💻 Você"]) -- prompt --> IA["🤖 Ferramenta de IA<br/>Claude Code, Codex, Gemini…"]
+    IA -- gatilho a cada prompt --> AD["🔌 Adaptador da plataforma<br/>hook, extensão"]
+    AD --> CORE["👣 Núcleo do trilha<br/>grava a entrada"]
+    CORE --> LOG[("📜 Log da trajetória")]
+    LOG --> LER["🔎 Leitura<br/>busca · linha do tempo · pontos de virada"]
+    LER --> EXP["📤 Trilha exportada"]
+    EXP --> P(["👥 Quem vai ler<br/>você, colegas, professor"])
+```
+
+### Threads que se abrem e se assentam
+
+Inspirado no inbox de threads do T3 Code: cada problema é uma thread que se abre e, quando resolvido, se **assenta** (*settle*). O momento do settle é o gatilho natural para consolidar a trajetória daquela thread.
+
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> Aberta: novo problema
+    Aberta --> Assentada: resolvido → consolida a trajetória
+    Assentada --> Aberta: reaberta → registra o retorno
+    Assentada --> [*]
+```
+
+Reabrir uma thread também é dado: voltar a um problema que parecia resolvido é sinal de correção de rumo. Assim, a trajetória do projeto vira a soma de **unidades de problema resolvido**, e o professor avalia cada uma em vez de uma conversa de semanas.
+
+---
 
 ## Multiplataforma
 
-O trilha não é só para o Claude Code. Ele será distribuído como skill/plugin instalável em qualquer ferramenta de IA comercial de uso comum, por exemplo:
+O trilha não é só para o Claude Code. Ele será uma skill/plugin instalável em qualquer ferramenta de IA comercial de uso comum.
 
-- Claude Code
-- Codex
-- Gemini
-- Antigravity
-- Cursor
+```mermaid
+flowchart TB
+    CORE["👣 Núcleo do trilha<br/>independente de plataforma"]
+    SK["📘 SKILL.md<br/>padrão aberto Agent Skills"]
+    CORE --- SK
+    SK --> CC["Claude Code"] & CX["Codex"] & GM["Gemini"] & CU["Cursor"] & AG["Antigravity"]
+```
 
-O núcleo (gravação e leitura da trilha) é independente de plataforma; cada ferramenta ganha só um adaptador fino que conecta a captura aos seus mecanismos (hooks, extensões etc.).
+| Peça | O que é |
+|---|---|
+| **Núcleo** | Grava e lê a trilha. Não depende de nenhuma plataforma. |
+| **Skill** | Um `SKILL.md` no padrão aberto Agent Skills, lido pelas principais ferramentas. |
+| **Adaptador por plataforma** | Um manifesto e o gatilho de captura de cada ferramenta (hooks, extensões). É a única parte que muda entre plataformas. |
+| **Distribuição** | Um único repositório no GitHub; cada versão é uma tag `vX.Y.Z` com entrada no [CHANGELOG](CHANGELOG.md). |
 
-## Estado
+O levantamento de como cada plataforma instala e distribui está em [docs/distribuicao.md](docs/distribuicao.md).
 
-Em fase inicial: setup do repositório concluído; captura ainda não implementada. Veja [docs/decisoes.md](docs/decisoes.md).
+---
 
-## Como usar
+## Estado e próximos passos
 
-Ainda não há nada para instalar. As instruções entram aqui quando a captura existir.
+**Em concepção.** O repositório, o workflow e as decisões iniciais estão prontos; a captura ainda não existe, então **ainda não há nada para instalar**. As instruções de instalação entram aqui junto com a primeira versão (`0.1.0`).
 
-## Documentação
+Próximos passos (lista completa em [docs/decisoes.md](docs/decisoes.md#em-aberto)):
 
-- [docs/handoff-inicial.md](docs/handoff-inicial.md) — a origem da ideia.
-- [docs/decisoes.md](docs/decisoes.md) — decisões, processo e próximos passos.
-- [docs/distribuicao.md](docs/distribuicao.md) — como o trilha será distribuído em cada plataforma.
-- [CHANGELOG.md](CHANGELOG.md) — histórico de versões.
-- [CLAUDE.md](CLAUDE.md) — regras de trabalho para sessões do Claude neste repositório.
+- [ ] Formato do registro: o que cada entrada guarda além do prompt.
+- [ ] Onde o log é guardado (prompts podem conter dados sensíveis).
+- [ ] Protótipo de captura no Claude Code.
+- [ ] Confirmar a distribuição em cada plataforma nas docs oficiais.
+- [ ] Camada de leitura.
+- [ ] Ciclo abrir, assentar e reabrir de threads.
+
+---
+
+## O que tem neste repositório
+
+```
+trilha/
+├── docs/
+│   ├── handoff-inicial.md   # Origem da ideia
+│   ├── decisoes.md          # Decisões, processo e o que está em aberto
+│   └── distribuicao.md      # Como distribuir em cada plataforma
+├── .github/CODEOWNERS       # Toda mudança passa por review do mantenedor
+├── CHANGELOG.md             # O que mudou em cada versão
+├── CLAUDE.md                # Regras para quem desenvolve com o Claude
+├── README.md                # Este arquivo (pt)
+└── README.en.md             # Versão em inglês
+```
+
+### Regras do projeto
+
+- Documentação em português; código, commits e branches em inglês.
+- Nada entra na `main` sem PR e review do mantenedor.
+- Toda decisão relevante vai para [docs/decisoes.md](docs/decisoes.md), e toda mudança relevante, para o [CHANGELOG](CHANGELOG.md).
+
+---
 
 ## Uso aberto e créditos
 
@@ -58,6 +150,12 @@ O único pedido é que **dê os devidos créditos**: mantenha o aviso de licenç
 
 > Baseado no [trilha](https://github.com/rdsalvesPUC/trilha), de Rodrigo Alves.
 
-## Licença
-
 Distribuído sob a [licença MIT](LICENSE), que exige manter o aviso de copyright e de licença em cópias e derivados.
+
+---
+
+<div align="center">
+
+Feito na PUCPR, com IA. Histórico completo no [CHANGELOG](CHANGELOG.md).
+
+</div>
