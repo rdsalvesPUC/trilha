@@ -42,3 +42,4 @@ O trilha é uma skill/plugin para **qualquer** ferramenta de IA comercial de uso
 - O usuário trabalha **somente pelo app desktop do Claude** (aba Code), nunca pelo terminal/CLI. Hooks, scripts e configurações são criados pelo próprio Claude dentro da sessão.
 - Windows 11. Python disponível como `python` (3.13); **não** usar `python3` (resolve para o alias da Microsoft Store).
 - Arquivos de texto em UTF-8.
+- Repositório público: commits só com o e-mail noreply do GitHub (`145166403+rdsalvesPUC@users.noreply.github.com`, já configurado no `git config` local). Nunca usar e-mail pessoal ou institucional.
