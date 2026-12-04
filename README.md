@@ -126,7 +126,9 @@ trilha/
 ├── docs/
 │   ├── handoff-inicial.md   # Origem da ideia
 │   ├── decisoes.md          # Decisões, processo e o que está em aberto
-│   └── distribuicao.md      # Como distribuir em cada plataforma
+│   ├── escopo.md            # O que o trilha é, faz e entrega
+│   ├── distribuicao.md      # Como distribuir em cada plataforma
+│   └── referencias/         # Índice do PPC e planos de ensino do BSI (PUCPR)
 ├── .github/CODEOWNERS       # Toda mudança passa por review do mantenedor
 ├── CHANGELOG.md             # O que mudou em cada versão
 ├── CLAUDE.md                # Regras para quem desenvolve com o Claude

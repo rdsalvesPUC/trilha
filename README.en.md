@@ -126,7 +126,9 @@ trilha/
 ├── docs/
 │   ├── handoff-inicial.md   # Where the idea came from
 │   ├── decisoes.md          # Decisions, process and open items
-│   └── distribuicao.md      # How to distribute on each platform
+│   ├── escopo.md            # What trilha is, does and delivers
+│   ├── distribuicao.md      # How to distribute on each platform
+│   └── referencias/         # Index of BSI (PUCPR) curriculum and syllabi
 ├── .github/CODEOWNERS       # Every change goes through maintainer review
 ├── CHANGELOG.md             # What changed in each version
 ├── CLAUDE.md                # Rules for developing with Claude
