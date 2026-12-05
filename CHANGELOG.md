@@ -17,5 +17,11 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 - `docs/distribuicao.md` com o levantamento inicial de distribuição multiplataforma.
 - `docs/escopo.md` com o escopo do projeto: objetivo, features do MVP, critérios de sucesso, uso, setup, entrega e fontes.
 - `docs/referencias/bsi-pucpr/README.md` com o índice do PPC e dos planos de ensino do BSI (PUCPR), base da futura análise de código por período. Os originais ficam fora do repositório.
+- `docs/arquitetura.md` com a arquitetura do trilha: runtime em Python, captura por hook com núcleo e adaptador por plataforma, registro em JSON Lines na pasta `trilha/`, ocultação programática de dados sensíveis, entrega por hook `pre-commit` do Git, comandos, relatórios em Markdown e HTML e o caminho até o `0.1.0`.
+
+### Modificado
+
+- `docs/distribuicao.md`: Claude Code e Codex conferidos na documentação oficial, com fontes e limitações.
+- `docs/escopo.md`: observação de que a instalação no Codex exige aprovar o hook, e instruções da página de apresentação separadas por plataforma.
 
 [Não lançado]: https://github.com/rdsalvesPUC/trilha/commits/main

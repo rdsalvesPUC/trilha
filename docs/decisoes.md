@@ -4,6 +4,31 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 
 ---
 
+## 2026-12-04 a 2026-12-05 — Sessão 3: arquitetura
+
+**Como chegamos aqui.** Sessão aberta pela sessão principal para definir **como** o trilha funciona por dentro, sem reabrir o escopo. Primeiro, as documentações oficiais do Claude Code e do Codex foram conferidas ([distribuicao.md](distribuicao.md)); três limites técnicos apareceram (runtime, aprovação de hook no Codex, nenhum gatilho de PR) e foram tratados um a um. Depois, conversa aberta, um tema por vez. Resultado completo em [arquitetura.md](arquitetura.md).
+
+**Decisões**
+
+| Decisão | Escolha | Por quê |
+|---|---|---|
+| Runtime | Python 3, só biblioteca padrão; Git e Python como pré-requisitos | Um núcleo só e robusto. Shell duplica o código e é frágil com JSON; compilado dispara antivírus sem assinatura; Java ninguém tem. |
+| Hook no Codex | Aceitar a aprovação exigida pelo Codex; hook mínimo e estável; asterisco no escopo | Regra de segurança da plataforma; a aprovação mostra ao aluno o que é gravado. |
+| Página de apresentação | Instruções em abas, uma por plataforma (referência: Tailwind CSS) | Cada plataforma tem seu passo a passo. |
+| Entrada no PR | Hook `pre-commit` do Git, instalado ao ligar o trilha | Nenhuma plataforma dispara algo no PR; o commit sempre acontece e cobre PR, push e entrega final. |
+| Onde o log fica | Direto em `trilha/` no projeto, já ocultado; um JSON Lines por sessão, por aluno | O dado sensível nunca chega ao disco; o aluno vê no diff; sem conflito em grupo. |
+| Entrada do registro | `v`, `ts` (por prompt), `platform`, `session`, `author`, `branch`, `mode`, `prompt`, `files` (nome, tipo, caminho relativo), `prev`, `hash`; sem `cwd` nem resposta da IA | Linha do tempo, autoria, corte por branch, indícios de método e integridade, sem dado pessoal. |
+| Dados sensíveis | Detecção programática (regex), sem modelo: regras do gitleaks + lista brasileira (LGPD); matrícula não é ocultada; ocultação manual registrada | Previsível, offline, sem consumir tokens do aluno. |
+| Ligar por projeto | Plugin no escopo do usuário + marcador em `trilha/`; colega que clona com o trilha instalado também grava | Funciona igual nas duas plataformas. |
+| Falhas | O hook nunca bloqueia o prompt; erro vai para um log local | Travar o aluno acaba com a adoção. |
+| Comandos | `ligar`, `desligar`, `ocultar`, `buscar`, `relatorio`, `verificar`; atalhos em português, código em inglês; nenhum depende de modelo | Público brasileiro; regra de idioma do código. |
+| Relatório | Markdown + HTML, os dois commitados pelo pre-commit, por aluno e por branch | O GitHub não renderiza HTML; ler nunca depende de IA nem do trilha. A branch faz o papel do PR. |
+| GitHub Pages | Descartado | Site público mesmo com repositório privado; aluno sem permissão no Classroom; tomaria o único Pages do repositório. |
+| Empacotamento | Um repositório com manifestos das duas plataformas, skills e núcleo compartilhados; versão única | Codex e Claude Code compartilham boa parte do formato. |
+| Caminho até o `0.1.0` | Protótipo → núcleo → adaptadores → leitura → uso real → lançamento | Tirar primeiro as dúvidas que a documentação não respondeu. |
+
+---
+
 ## 2026-11-30 a 2026-12-03 — Sessão 2: escopo
 
 **Como chegamos aqui.** Sessão aberta pela sessão principal para definir o escopo com o mantenedor. Começou como entrevista de múltipla escolha e virou conversa aberta: o formato de perguntas fechadas limitava demais, e várias perguntas eram de solução (formato do log, onde guardar), não de escopo. Resultado completo em [escopo.md](escopo.md).
@@ -66,17 +91,26 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [x] Definir o nome do repositório.
 - [x] Definir o idioma das mensagens de commit.
 - [x] Definir o escopo do projeto → [escopo.md](escopo.md).
-- [ ] Definir o formato do registro do log: o que cada entrada guarda além do texto do prompt.
-- [ ] Definir onde o log fica antes do PR (a entrega no PR já está decidida) e como os dados sensíveis são detectados.
-- [ ] Criar o hook `UserPromptSubmit` e o script de gravação (protótipo de captura).
+- [x] Definir o formato do registro do log: o que cada entrada guarda além do texto do prompt → [arquitetura.md](arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda).
+- [x] Definir onde o log fica antes do PR (a entrega no PR já está decidida) e como os dados sensíveis são detectados → [arquitetura.md](arquitetura.md).
+- [ ] Criar o hook `UserPromptSubmit` e o script de gravação (protótipo de captura). Responder também:
+  - um único `hooks.json` serve ao Claude Code e ao Codex?
+  - o hook enxerga arquivos anexados ao prompt?
+  - o Codex pede nova aprovação quando o núcleo muda, ou só quando muda o script do hook? Hooks de plugin funcionam na CLI do Codex ou só no app?
+  - qual comando chama o Python no Windows em cada plataforma?
+  - como se instala um plugin pelo app desktop do Claude?
+- [ ] Implementar o núcleo: registro, ocultação (regras do gitleaks com crédito MIT + lista brasileira) e hash encadeado.
+- [ ] Implementar adaptadores, manifestos, `ligar`/`desligar` e o pre-commit.
+- [ ] Implementar os relatórios (Markdown e HTML), `buscar`, `verificar` e `ocultar`.
+- [ ] Lançar o `0.1.0`.
 - [x] Decidir se o projeto vira uma skill, um plugin ou só hooks + scripts → skill/plugin multiplataforma.
-- [ ] Confirmar nas docs oficiais o levantamento de [distribuicao.md](distribuicao.md) (instalação, marketplace e gatilhos de captura por plataforma).
+- [x] Confirmar nas docs oficiais o levantamento de [distribuicao.md](distribuicao.md) (instalação, marketplace e gatilhos de captura por plataforma) → Claude Code e Codex confirmados; demais plataformas ficam para quando entrarem.
 - [x] Tornar o repositório público (necessário para distribuir).
-- [ ] Definir o formato de empacotamento comum e o primeiro lançamento (`0.1.0`).
-- [ ] Desenhar a camada de leitura: busca, linha do tempo, pontos de virada, exportação.
+- [x] Definir o formato de empacotamento comum e o primeiro lançamento (`0.1.0`) → [arquitetura.md](arquitetura.md#9-empacotamento-e-caminho-até-o-010).
+- [x] Desenhar a camada de leitura: busca, linha do tempo, exportação → [arquitetura.md](arquitetura.md#8-relatório-por-pr-e-camada-de-leitura). Pontos de virada ficam para a sessão dedicada.
 - [ ] Pensar como incorporar o ciclo abrir/assentar/reabrir de threads (como dado opcional; a unidade é o PR).
 - [ ] Testar a hipótese de que só os prompts bastam para entender a trajetória, sem as respostas da IA.
-- [ ] Desenhar o relatório por PR (legível por humanos, na linha dos relatórios de cobertura de testes).
+- [x] Desenhar o relatório por PR (legível por humanos, na linha dos relatórios de cobertura de testes) → Markdown + HTML commitados.
 - [ ] Construir os critérios de avaliação do nível 1 (trajetória), partindo das práticas do mantenedor.
 - [ ] Estudar o PPC e os planos de ensino e derivar o patamar de conhecimento por período (nível 2). Conseguir os planos do 7º e 8º período.
 - [ ] Criar o resumo estruturado por período (texto do próprio projeto) que o nível 2 vai usar.

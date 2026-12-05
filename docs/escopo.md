@@ -185,6 +185,7 @@ O mantenedor considera todos estes válidos, mas quer decidir **se e quando** en
 ### Instalação: tão simples quanto um gerenciador de pacotes
 
 - Um comando, como `npm install`, `pip install` ou `brew install`, pelo mecanismo de plugins/skills da própria ferramenta (o Claude Code tem marketplace com instalação por comando; as outras plataformas, a confirmar).
+  - \* **No Codex não é só um comando.** Ele exige que a pessoa revise e aprove o hook uma vez, e de novo quando uma atualização mudar o script. É regra de segurança da plataforma; o trilha se adapta (ver [arquitetura.md](arquitetura.md#2-confiança-no-hook-do-codex)).
 - Ou pedir à própria IA no chat: "instala o trilha", e ela encontra o repositório e instala.
 - **Nada de** baixar arquivo do GitHub, abrir, arrastar para uma pasta.
 
@@ -210,7 +211,7 @@ O trilha **não grava tudo** o que o aluno faz no computador, nem sobe trajetór
 
 ### Adoção: apresentação e incentivo
 
-**Página de apresentação** (landing page, possivelmente hospedada no próprio GitHub). Não é técnica como este documento: é **comunicação de marketing**, que vende a ideia e quebra resistências. Traz as instruções de instalação. Não é *must have* do MVP; terá uma **sessão dedicada** para conteúdo, layout e comunicação.
+**Página de apresentação** (landing page, possivelmente hospedada no próprio GitHub). Não é técnica como este documento: é **comunicação de marketing**, que vende a ideia e quebra resistências. Traz as instruções de instalação, separadas por cenário em abas (uma por plataforma: Claude Code, Codex, Gemini, Antigravity…), cada uma com seu passo a passo, como na página de instalação do Tailwind CSS; os pré-requisitos (Git, Python) aparecem ali. Não é *must have* do MVP; terá uma **sessão dedicada** para conteúdo, layout e comunicação.
 
 Dois públicos, duas conquistas:
 
@@ -281,4 +282,4 @@ Ideias que surgiram na conversa e **não são escopo**. Ficam aqui só para não
 - Dados sensíveis: entre criptografar, eliminar e ocultar, o mantenedor prefere **ocultar com marcação visível**.
 - Registro: JSON (uma linha por mensagem) foi a direção sugerida; a confirmar.
 - Relatório: **HTML** é a direção indicada pelo mantenedor, como nos relatórios de cobertura. É mais barato de gerar que PDF (não precisa de motor de renderização), abre em qualquer navegador e permite navegação e filtros; se alguém precisar de PDF, o próprio navegador imprime.
-- Ainda não decididos (são solução): onde o registro fica guardado antes do PR e o mecanismo de detecção de dados sensíveis.
+- Estas notas foram decididas na Sessão 3: ver [arquitetura.md](arquitetura.md).
