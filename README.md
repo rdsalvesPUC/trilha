@@ -110,11 +110,10 @@ O levantamento de como cada plataforma instala e distribui está em [docs/distri
 
 Próximos passos (lista completa em [docs/decisoes.md](docs/decisoes.md#em-aberto)):
 
-- [ ] Formato do registro: o que cada entrada guarda além do prompt.
-- [ ] Onde o log é guardado (prompts podem conter dados sensíveis).
-- [ ] Protótipo de captura no Claude Code.
-- [ ] Confirmar a distribuição em cada plataforma nas docs oficiais.
-- [ ] Camada de leitura.
+- [x] Arquitetura: registro, dados sensíveis, captura, relatório e empacotamento ([docs/arquitetura.md](docs/arquitetura.md)).
+- [x] Confirmar a distribuição no Claude Code e no Codex nas docs oficiais.
+- [ ] Protótipo de captura no Claude Code e no Codex.
+- [ ] Núcleo, adaptadores, relatórios e comandos, até o `0.1.0`.
 - [ ] Ciclo abrir, assentar e reabrir de threads.
 
 ---
@@ -128,6 +127,7 @@ trilha/
 │   ├── decisoes.md          # Decisões, processo e o que está em aberto
 │   ├── escopo.md            # O que o trilha é, faz e entrega
 │   ├── distribuicao.md      # Como distribuir em cada plataforma
+│   ├── arquitetura.md       # Como o trilha funciona por dentro
 │   └── referencias/         # Índice do PPC e planos de ensino do BSI (PUCPR)
 ├── .github/CODEOWNERS       # Toda mudança passa por review do mantenedor
 ├── CHANGELOG.md             # O que mudou em cada versão

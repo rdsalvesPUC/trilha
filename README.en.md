@@ -110,11 +110,10 @@ The survey of how each platform installs and distributes is in [docs/distribuica
 
 Next steps (full list in [docs/decisoes.md](docs/decisoes.md#em-aberto), Portuguese):
 
-- [ ] Entry format: what each entry stores besides the prompt.
-- [ ] Where the log is stored (prompts may contain sensitive data).
-- [ ] Capture prototype in Claude Code.
-- [ ] Confirm distribution on each platform against official docs.
-- [ ] Reading layer.
+- [x] Architecture: record, sensitive data, capture, report and packaging ([docs/arquitetura.md](docs/arquitetura.md), Portuguese).
+- [x] Confirm distribution on Claude Code and Codex against official docs.
+- [ ] Capture prototype on Claude Code and Codex.
+- [ ] Core, adapters, reports and commands, up to `0.1.0`.
 - [ ] Open, settle and reopen thread cycle.
 
 ---
@@ -128,6 +127,7 @@ trilha/
 │   ├── decisoes.md          # Decisions, process and open items
 │   ├── escopo.md            # What trilha is, does and delivers
 │   ├── distribuicao.md      # How to distribute on each platform
+│   ├── arquitetura.md       # How trilha works inside
 │   └── referencias/         # Index of BSI (PUCPR) curriculum and syllabi
 ├── .github/CODEOWNERS       # Every change goes through maintainer review
 ├── CHANGELOG.md             # What changed in each version
