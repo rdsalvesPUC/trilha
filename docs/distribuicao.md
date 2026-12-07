@@ -60,7 +60,7 @@ A documentação oficial do Codex mudou de `developers.openai.com/codex` para `l
 | Skills | `SKILL.md` em `.agents/skills/` (da pasta atual até a raiz do repositório) e `~/.agents/skills/`. |
 | Plugin | `plugin.json` na raiz (esquema `agent-plugins.org`), com `name`, `version`, `description`; `skills/`, `hooks/hooks.json`. O formato antigo `.codex-plugin/plugin.json` ainda é aceito. Os scripts recebem `PLUGIN_ROOT` e `PLUGIN_DATA`, e também `CLAUDE_PLUGIN_ROOT` e `CLAUDE_PLUGIN_DATA` por compatibilidade. |
 | Marketplace | `.agents/plugins/marketplace.json` no repositório. O app desktop também lê `.claude-plugin/marketplace.json`. Instalação: `codex plugin marketplace add owner/repo`, depois `/plugins` na CLI ou a aba Plugins no app. Atualização: `codex plugin marketplace upgrade`. |
-| Restrições | Plugins com hooks **não podem entrar no diretório público**. A página de empacotamento diz que hooks de plugin são suportados "for plugins installed manually in Codex desktop"; se vale também para a CLI: **a confirmar**. A extensão de IDE do Codex não suporta plugins. |
+| Restrições | Plugins com hooks **não podem entrar no diretório público**. A página de empacotamento diz que hooks de plugin são suportados "for plugins installed manually in Codex desktop"; no protótipo, rodaram também na CLI. A extensão de IDE do Codex não suporta plugins. |
 
 ## O que isso muda para o trilha
 
@@ -119,6 +119,8 @@ Testados os passos 3 e 4 com um marketplace local registrado pela CLI; o passo 2
 - **O app do Claude acrescenta texto ao prompt:** a primeira mensagem de uma sessão sem pasta chega com um `<system-reminder>` que lista pastas de projetos recentes.
 - **`CLAUDE_PROJECT_DIR` não é o `cwd`** numa sessão em *worktree*: aponta para o repositório principal.
 - **Código de saída 2 bloqueia o prompt** no Claude Code (confirmado com um hook que sai com 2). Um script inexistente também faz o Python sair com 2, mas nesse caso específico o Claude Code 2.1.335 não bloqueou. No Codex: não testado.
+- **`codex features list` mostra `plugin_hooks removed false`**, mas hooks de plugin rodam: o que saiu foi a *flag*, não o recurso.
+- **Os payloads também diferem** (reserva para detectar a plataforma): o Codex manda `turn_id` e `model`; o Claude Code, `prompt_id`.
 - **A transcrição ainda não existe** quando o hook roda no primeiro prompt de uma sessão do Claude Code.
 
 ## Demais plataformas (levantamento inicial, a confirmar)
