@@ -57,7 +57,7 @@ Python dá um núcleo só, robusto, sem dependências externas.
 - **A aprovação vira argumento.** Ao aprovar, o aluno vê exatamente o que o hook faz: só grava o prompt dele. Isso ajuda a "não dar medo".
 - **Toda atualização pede nova aprovação.** A ideia anterior de um "hook mínimo e estável", para que atualizações raramente pedissem aprovação, **caiu**: a CLI 0.160 só olhava o comando do hook, mas o app já olha o plugin inteiro. A instrução de atualização precisa dizer "aprove o hook de novo".
 - **Nada se grava dentro da pasta do plugin:** um arquivo novo ali também invalida a aprovação (o `__pycache__` do Python é ignorado). Estado e log vão na pasta de dados.
-- **Em aberto:** como o aluno percebe que a gravação parou (ver "Em aberto" em [decisoes.md](decisoes.md#em-aberto)).
+- **Como o aluno percebe que a gravação parou (decidido):** a instrução de atualização traz o passo de aprovar o hook de novo, e `ligar` e `relatorio` mostram a data e a hora do último prompt gravado. Entra nas etapas 3 e 4; a etapa 5 confere se basta.
 - **Distribuição pelo próprio repositório.** Plugins com hooks não entram no diretório público do Codex; o trilha já ia ser instalado a partir do GitHub dele.
 - **Instruções por cenário.** A página de apresentação terá uma aba por plataforma, cada uma com seu passo a passo (referência: página de instalação do Tailwind CSS). A aba do Codex inclui o passo de aprovação.
 
@@ -138,7 +138,7 @@ Exemplo (três prompts de uma sessão):
 - **Citados no texto** (`@docs/enunciado.pdf`): a citação vem no texto do prompt; o hook vê.
 - **Anexados** (arrastar PDF ou imagem para o chat), conforme o [protótipo](distribuicao.md#o-que-o-protótipo-mostrou):
   - **Codex:** o prompt chega com um bloco `# Files mentioned by the user:` (nome e caminho de cada arquivo, imagens incluídas) antes de `## My request:`. O adaptador separa o bloco: os arquivos vão para `files` e só o pedido vai para `prompt`.
-  - **Claude Code:** o PDF chega como `@"caminho absoluto"` no texto. A **imagem não chega**. A transcrição a registra depois, sem o nome original; ler a transcrição para isso fica em aberto.
+  - **Claude Code:** o PDF chega como `@"caminho absoluto"` no texto. A **imagem não chega**. A transcrição a registra depois, sem o nome original. **Decidido:** no MVP, a imagem fica sem registro; ler a transcrição para acrescentar uma linha só volta à mesa depois do `0.1.0`, se o uso real (etapa 5) mostrar que faz falta.
 - O conteúdo do arquivo nunca é gravado. O nome passa pela mesma ocultação do texto (`RG_joao_silva.pdf` também é dado sensível).
 - **Caminhos absolutos nunca são gravados**, nem em `files` nem dentro do texto: contêm o nome de usuário do aluno. Arquivo do projeto vira caminho relativo; de fora, só o nome.
 - **O app pode acrescentar texto ao prompt.** No Claude Code, a primeira mensagem de uma sessão sem pasta chega precedida de um `<system-reminder>` com pastas de projetos recentes. O adaptador remove esses blocos antes de gravar.

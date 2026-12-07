@@ -17,6 +17,11 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 | Gravar o texto do prompt como chega | O adaptador separa anexos, remove blocos do app e tira caminhos absolutos | Os apps colocam no prompt o nome de usuário e, num caso, pastas de outros projetos. |
 | Anexos que o hook não visse sairiam da transcrição | Imagem no Claude Code fica sem registro por enquanto | A transcrição é escrita depois do hook e não guarda o nome do arquivo. |
 
+**Decidido depois do teste (mantenedor, 2026-12-07)**
+
+- **Gravação parada no Codex:** a instrução de atualização traz o passo de aprovar o hook de novo, e `ligar` e `relatorio` mostram a hora do último prompt gravado. Implementação nas etapas 3 e 4; a etapa 5 confere se basta.
+- **Imagem anexada no Claude Code:** aceitar a falta no MVP. Ler a transcrição para registrar a imagem fica para depois do `0.1.0`, se o uso real mostrar que faz falta.
+
 ---
 
 ## 2026-12-04 a 2026-12-05 — Sessão 3: arquitetura
@@ -109,8 +114,8 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [x] Definir o formato do registro do log: o que cada entrada guarda além do texto do prompt → [arquitetura.md](arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda).
 - [x] Definir onde o log fica antes do PR (a entrega no PR já está decidida) e como os dados sensíveis são detectados → [arquitetura.md](arquitetura.md).
 - [x] Criar o hook `UserPromptSubmit` e o script de gravação (protótipo de captura) e responder as dúvidas da documentação → [distribuicao.md](distribuicao.md#o-que-o-protótipo-mostrou).
-- [ ] **Decidir:** como o aluno percebe que a gravação no Codex parou depois de uma atualização. Sugestão: instrução de atualização com o passo de aprovar, e `ligar`/`relatorio` mostrando a hora do último prompt gravado.
-- [ ] **Decidir:** imagens anexadas no Claude Code. Sugestão: aceitar a falta no MVP; a alternativa é ler a transcrição depois e acrescentar uma linha.
+- [x] **Decidir:** como o aluno percebe que a gravação no Codex parou depois de uma atualização → instrução de atualização com o passo de aprovar, e `ligar`/`relatorio` mostrando a hora do último prompt gravado.
+- [x] **Decidir:** imagens anexadas no Claude Code → aceitar a falta no MVP; ler a transcrição fica para depois do `0.1.0`, se fizer falta.
 - [ ] Verificar se mensagens que o aluno não digitou (outras sessões, tarefas agendadas) disparam o hook, e como marcá-las ou ignorá-las.
 - [ ] Testar o que o protótipo não cobriu: Mac e Linux; Python só como `py`; Windows sem PowerShell 7; instalar o trilha de um repositório do GitHub nos dois apps; se o app do Codex atualiza o marketplace sozinho (a gravação pararia sem o aluno fazer nada).
 - [ ] Implementar o núcleo: registro, ocultação (regras do gitleaks com crédito MIT + lista brasileira) e hash encadeado.
