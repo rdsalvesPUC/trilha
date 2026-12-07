@@ -112,7 +112,7 @@ Next steps (full list in [docs/decisoes.md](docs/decisoes.md#em-aberto), Portugu
 
 - [x] Architecture: record, sensitive data, capture, report and packaging ([docs/arquitetura.md](docs/arquitetura.md), Portuguese).
 - [x] Confirm distribution on Claude Code and Codex against official docs.
-- [ ] Capture prototype on Claude Code and Codex.
+- [x] Capture prototype on Claude Code and Codex.
 - [ ] Core, adapters, reports and commands, up to `0.1.0`.
 - [ ] Open, settle and reopen thread cycle.
 
@@ -128,6 +128,7 @@ trilha/
 │   ├── escopo.md            # What trilha is, does and delivers
 │   ├── distribuicao.md      # How to distribute on each platform
 │   ├── arquitetura.md       # How trilha works inside
+│   ├── anexo-payloads.md    # What the capture hook actually receives
 │   └── referencias/         # Index of BSI (PUCPR) curriculum and syllabi
 ├── .github/CODEOWNERS       # Every change goes through maintainer review
 ├── CHANGELOG.md             # What changed in each version

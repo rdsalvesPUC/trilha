@@ -112,7 +112,7 @@ Próximos passos (lista completa em [docs/decisoes.md](docs/decisoes.md#em-abert
 
 - [x] Arquitetura: registro, dados sensíveis, captura, relatório e empacotamento ([docs/arquitetura.md](docs/arquitetura.md)).
 - [x] Confirmar a distribuição no Claude Code e no Codex nas docs oficiais.
-- [ ] Protótipo de captura no Claude Code e no Codex.
+- [x] Protótipo de captura no Claude Code e no Codex.
 - [ ] Núcleo, adaptadores, relatórios e comandos, até o `0.1.0`.
 - [ ] Ciclo abrir, assentar e reabrir de threads.
 
@@ -128,6 +128,7 @@ trilha/
 │   ├── escopo.md            # O que o trilha é, faz e entrega
 │   ├── distribuicao.md      # Como distribuir em cada plataforma
 │   ├── arquitetura.md       # Como o trilha funciona por dentro
+│   ├── anexo-payloads.md    # O que o hook de captura recebe, na prática
 │   └── referencias/         # Índice do PPC e planos de ensino do BSI (PUCPR)
 ├── .github/CODEOWNERS       # Toda mudança passa por review do mantenedor
 ├── CHANGELOG.md             # O que mudou em cada versão
