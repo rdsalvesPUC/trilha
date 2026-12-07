@@ -45,17 +45,19 @@ Python dá um núcleo só, robusto, sem dependências externas.
 **Consequências.**
 
 - O setup verifica se o Python está presente e avisa se não estiver.
-- O nome do comando varia (`python` no Windows, `python3` no Mac/Linux); o adaptador de cada plataforma resolve isso (o Codex tem `commandWindows`; o Claude Code roda hooks no Git Bash ou no PowerShell).
+- O nome do comando varia (`python` no Windows, `python3` no Mac/Linux), e no Windows `python3` cai no atalho da Microsoft Store, que falha com código 49. O `hooks.json` resolve ([seção 6](#6-captura-núcleo-adaptador-e-ligar-por-projeto)).
 - Muitos alunos do 1º período veem Python só no Google Colab e não têm Python instalado. **Git e Python como pré-requisitos entram nas instruções da página de apresentação.**
 
 ## 2. Confiança no hook do Codex
 
-**Limite da plataforma.** O Codex só roda um hook trazido por plugin depois que a pessoa o revisa e aprova (`/hooks` na CLI; Settings › Hooks no app), e pede nova aprovação quando uma atualização muda o script. Não há como contornar sem desligar a segurança, o que não se recomenda a ninguém. O Claude Code não tem esse passo.
+**Limite da plataforma.** O Codex só roda um hook trazido por plugin depois que a pessoa o revisa e aprova (`/hooks` na CLI; Settings › Hooks no app). O [protótipo](distribuicao.md#o-que-o-protótipo-mostrou) mostrou que, no app, a aprovação vale para o **conteúdo inteiro do plugin**: mudar qualquer arquivo dele, até só o número da versão, exige aprovar de novo. Até lá o hook não roda, **o prompt não é gravado e não vimos aviso nenhum na tela**. Não há como contornar sem desligar a segurança, o que não se recomenda a ninguém. O Claude Code não tem esse passo.
 
 **Decisão.** Aceitar a regra do Codex. O "instala uma vez e esquece" do escopo é o ideal; no Codex vale com um asterisco ([escopo.md](escopo.md#instalação-tão-simples-quanto-um-gerenciador-de-pacotes)).
 
 - **A aprovação vira argumento.** Ao aprovar, o aluno vê exatamente o que o hook faz: só grava o prompt dele. Isso ajuda a "não dar medo".
-- **Hook mínimo e estável.** O script chamado pelo hook só repassa o prompt ao núcleo, para que atualizações do trilha raramente peçam nova aprovação. *A verificar no protótipo:* se o Codex reavalia só o script do hook ou também o que ele chama.
+- **Toda atualização pede nova aprovação.** A ideia anterior de um "hook mínimo e estável", para que atualizações raramente pedissem aprovação, **caiu**: a CLI 0.160 só olhava o comando do hook, mas o app já olha o plugin inteiro. A instrução de atualização precisa dizer "aprove o hook de novo".
+- **Nada se grava dentro da pasta do plugin:** um arquivo novo ali também invalida a aprovação (o `__pycache__` do Python é ignorado). Estado e log vão na pasta de dados.
+- **Em aberto:** como o aluno percebe que a gravação parou (ver "Em aberto" em [decisoes.md](decisoes.md#em-aberto)).
 - **Distribuição pelo próprio repositório.** Plugins com hooks não entram no diretório público do Codex; o trilha já ia ser instalado a partir do GitHub dele.
 - **Instruções por cenário.** A página de apresentação terá uma aba por plataforma, cada uma com seu passo a passo (referência: página de instalação do Tailwind CSS). A aba do Codex inclui o passo de aprovação.
 
@@ -134,8 +136,12 @@ Exemplo (três prompts de uma sessão):
 ### Arquivos enviados
 
 - **Citados no texto** (`@docs/enunciado.pdf`): a citação vem no texto do prompt; o hook vê.
-- **Anexados** (arrastar PDF ou imagem para o chat): *a verificar no protótipo* se o hook recebe essa informação. Se não receber, ler só os metadados (nome e tipo) na transcrição da plataforma, sem depender dela para mais nada.
+- **Anexados** (arrastar PDF ou imagem para o chat), conforme o [protótipo](distribuicao.md#o-que-o-protótipo-mostrou):
+  - **Codex:** o prompt chega com um bloco `# Files mentioned by the user:` (nome e caminho de cada arquivo, imagens incluídas) antes de `## My request:`. O adaptador separa o bloco: os arquivos vão para `files` e só o pedido vai para `prompt`.
+  - **Claude Code:** o PDF chega como `@"caminho absoluto"` no texto. A **imagem não chega**. A transcrição a registra depois, sem o nome original; ler a transcrição para isso fica em aberto.
 - O conteúdo do arquivo nunca é gravado. O nome passa pela mesma ocultação do texto (`RG_joao_silva.pdf` também é dado sensível).
+- **Caminhos absolutos nunca são gravados**, nem em `files` nem dentro do texto: contêm o nome de usuário do aluno. Arquivo do projeto vira caminho relativo; de fora, só o nome.
+- **O app pode acrescentar texto ao prompt.** No Claude Code, a primeira mensagem de uma sessão sem pasta chega precedida de um `<system-reminder>` com pastas de projetos recentes. O adaptador remove esses blocos antes de gravar.
 
 ### Fora de propósito
 
@@ -179,7 +185,21 @@ Exemplo (três prompts de uma sessão):
 **Núcleo e adaptador.**
 
 - **Núcleo** (único): recebe a entrada no formato comum, oculta dados sensíveis, encadeia o hash e acrescenta a linha no arquivo da sessão. Também implementa os comandos (ligar, ocultação manual, relatório…).
-- **Adaptador** (um por plataforma): o `hooks.json` da plataforma e um script de poucas linhas que traduz o JSON da plataforma para o formato comum. Claude Code e Codex mandam quase o mesmo JSON, então os dois são mínimos.
+- **Adaptador** (um por plataforma): um script de poucas linhas que traduz o JSON da plataforma para o formato comum (arquivos anexados, blocos acrescentados pelo app). O `hooks.json` é **um só** para as duas.
+
+**O comando do hook.** O mesmo `hooks.json` roda nas duas plataformas: o Claude Code usa `command` e ignora `commandWindows`; o Codex no Windows usa `commandWindows`. Forma prevista, a validar na etapa 3:
+
+```json
+{
+  "type": "command",
+  "command": "if python3 -c \"\" 2>/dev/null; then P=python3; else P=python; fi; \"$P\" \"${CLAUDE_PLUGIN_ROOT}/src/hook.py\"; exit 0",
+  "commandWindows": "python \"${CLAUDE_PLUGIN_ROOT}/src/hook.py\"; exit 0"
+}
+```
+
+- **Plataforma:** como o arquivo é um só, não há `--platform`. O script reconhece o Codex pela variável `PLUGIN_ROOT`, que o Claude Code não define.
+- **`exit 0` no fim:** código de saída 2 bloqueia o prompt no Claude Code, e o próprio Python sai com 2 em alguns erros (argumento inválido, script não encontrado).
+- **Pasta do projeto:** usar o `cwd` do JSON, não `CLAUDE_PROJECT_DIR`, que numa sessão em *worktree* aponta para o repositório principal.
 
 **Autor.** O comando de ligar pergunta ao GitHub uma vez (`gh`) quem é o usuário e guarda o login na pasta de dados do plugin (por máquina: `CLAUDE_PLUGIN_DATA` / `PLUGIN_DATA`). Não vai no marcador, que é compartilhado com o grupo; nem é consultado a cada prompt, o que dependeria da internet.
 
@@ -274,23 +294,18 @@ trilha/  (este repositório)
 ├── .codex-plugin/plugin.json          ← manifesto do Codex
 ├── .agents/plugins/marketplace.json   ← marketplace para a CLI do Codex
 ├── skills/                            ← ligar/, desligar/, ocultar/, buscar/, relatorio/, verificar/
-├── hooks/hooks.json                   ← adaptador: chama o núcleo com --platform
+├── hooks/hooks.json                   ← um só para as duas plataformas
 └── src/trilha/                        ← núcleo em Python
 ```
 
 - **Skills iguais nas duas plataformas:** cada uma é um `SKILL.md` curto que manda a IA rodar o subcomando.
-- **Adaptador mínimo:** o `hooks.json` chama o núcleo com `--platform claude-code` ou `--platform codex`. Se um único `hooks.json` não servir às duas, cada manifesto aponta para o seu.
+- **Adaptador mínimo:** um `hooks.json` único, confirmado nas duas plataformas ([seção 6](#6-captura-núcleo-adaptador-e-ligar-por-projeto)).
 - **Versão:** a mesma nos dois manifestos, no `CHANGELOG.md` e na tag `vX.Y.Z` (no `plugin.json`, nunca repetida no `marketplace.json`). No Claude Code a atualização só chega se a versão mudar: mudou o código, sobe a versão.
 - **Testes:** `unittest`, da biblioteca padrão.
 
 ### Etapas (um PR por etapa)
 
-1. **Protótipo de captura (descartável)**, para responder o que a documentação não respondeu:
-   - um único `hooks.json` serve às duas plataformas?
-   - o hook enxerga arquivos anexados?
-   - o Codex pede nova aprovação quando o núcleo muda, ou só quando muda o script do hook?
-   - qual comando chama o Python no Windows em cada plataforma (`python3` cai no atalho da Microsoft Store)?
-   - como se instala um plugin pelo app desktop do Claude?
+1. **Protótipo de captura (descartável)** — feito em 2026-12-07. As cinco perguntas estão respondidas em [distribuicao.md](distribuicao.md#o-que-o-protótipo-mostrou), com payloads em [anexo-payloads.md](anexo-payloads.md).
 2. **Núcleo:** registro, ocultação (gitleaks + lista brasileira), hash encadeado, com testes.
 3. **Adaptadores e empacotamento:** manifestos, `hooks.json`, `ligar`/`desligar`, pre-commit.
 4. **Leitura:** relatórios Markdown e HTML, `buscar`, `verificar`, `ocultar`.

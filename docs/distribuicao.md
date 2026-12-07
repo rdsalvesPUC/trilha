@@ -5,6 +5,8 @@ Como o trilha chega às ferramentas de IA e como as atualizações chegam a quem
 - **2026-11-30:** levantamento inicial com fontes secundárias (blogs e repositórios da comunidade), para todas as plataformas.
 - **2026-12-04 (Sessão 3):** Claude Code e Codex, as duas plataformas do MVP, **conferidos na documentação oficial** (ver [Claude Code](#claude-code-confirmado) e [Codex](#codex-confirmado)). Gemini, Cursor e Antigravity continuam só com o levantamento inicial.
 
+- **2026-12-07 (Sessão 4):** protótipo de captura nas duas plataformas; ver [O que o protótipo mostrou](#o-que-o-protótipo-mostrou), que prevalece sobre as tabelas onde divergirem.
+
 Onde a fonte oficial foi lida só em resumo (página longa demais) ou não diz nada, o item está marcado como **a confirmar**.
 
 ## Ideia central
@@ -41,7 +43,7 @@ Uma skill é instrução para o modelo; ela não roda sozinha a cada prompt. A *
 | Atualizações | Auto-atualização vem **desligada** por padrão; a pessoa liga em `/plugin` → Marketplaces, ou roda `/plugin marketplace update`. Só chega versão nova se o `version` do `plugin.json` mudar ("If you set `"version": "1.0.0"` and push new commits without changing it, users don't receive them"). Não repetir `version` no `plugin.json` e no `marketplace.json`. |
 | Validação | `claude plugin validate <pasta>`. |
 
-**A confirmar no app desktop:** o usuário (e boa parte dos alunos) usa só o app desktop. Os comandos acima são de terminal ou do `/plugin`; falta verificar como a instalação de um marketplace do GitHub aparece na aba Code do app.
+**No app desktop** (testado): ver a pergunta 5 em [O que o protótipo mostrou](#o-que-o-protótipo-mostrou).
 
 ## Codex (confirmado)
 
@@ -52,8 +54,8 @@ A documentação oficial do Codex mudou de `developers.openai.com/codex` para `l
 | Gatilho de captura | Hook `UserPromptSubmit`, ligado por padrão (desliga com `[features] hooks = false`). Recebe `session_id`, `transcript_path`, `cwd`, `hook_event_name`, `model`, mais `turn_id` e `prompt`. |
 | Formato | `hooks.json` ou `[hooks]` no `config.toml`. Locais: usuário `~/.codex/hooks.json` (no Windows, `%USERPROFILE%\.codex\hooks.json`), projeto `.codex/hooks.json` (só em projeto confiável), sistema. |
 | Tempo limite | 600 s por padrão (1 s no `SessionEnd`). Os comandos rodam com o `cwd` da sessão. |
-| **Confiança (trust)** | "Non-managed hooks must be reviewed and trusted before they run." Hooks de plugin também: o Codex os ignora até a pessoa revisar e confiar (`/hooks` na CLI; "Review hooks" / Settings › Hooks no app). **Uma atualização que muda o script exige nova revisão.** |
-| Windows | Existe `commandWindows` (`command_windows` no TOML) para sobrescrever o comando no Windows. Qual shell roda o `command`: **a confirmar** (a doc não diz). |
+| **Confiança (trust)** | "Non-managed hooks must be reviewed and trusted before they run." Hooks de plugin também: o Codex os ignora até a pessoa revisar e confiar (`/hooks` na CLI; "Review hooks" / Settings › Hooks no app). A documentação fala em nova revisão quando o script muda; o app testado exige nova revisão quando **qualquer arquivo do plugin** muda. |
+| Windows | Existe `commandWindows` (`command_windows` no TOML) para sobrescrever o comando no Windows. Shell observado: PowerShell 7 (`pwsh`). |
 | Transcrição | `transcript_path` existe, mas "the transcript format isn't a stable interface for hooks". |
 | Skills | `SKILL.md` em `.agents/skills/` (da pasta atual até a raiz do repositório) e `~/.agents/skills/`. |
 | Plugin | `plugin.json` na raiz (esquema `agent-plugins.org`), com `name`, `version`, `description`; `skills/`, `hooks/hooks.json`. O formato antigo `.codex-plugin/plugin.json` ainda é aceito. Os scripts recebem `PLUGIN_ROOT` e `PLUGIN_DATA`, e também `CLAUDE_PLUGIN_ROOT` e `CLAUDE_PLUGIN_DATA` por compatibilidade. |
@@ -63,11 +65,61 @@ A documentação oficial do Codex mudou de `developers.openai.com/codex` para `l
 ## O que isso muda para o trilha
 
 1. **Um só gatilho, o mesmo nas duas plataformas.** `UserPromptSubmit` com `prompt`, `session_id` e `cwd` no stdin. O núcleo pode receber o mesmo JSON das duas; o adaptador só diz de qual plataforma veio.
-2. **Talvez um só pacote para as duas.** O Codex lê `.claude-plugin/marketplace.json` no app, aceita `hooks/hooks.json` e exporta `CLAUDE_PLUGIN_ROOT`. É promissor, mas **a verificar num protótipo**: o formato interno do `hooks.json` e o comando no Windows diferem.
+2. **Um só pacote para as duas.** Confirmado no protótipo com um `hooks.json` único e `commandWindows`. Cada plataforma teve seu manifesto no teste; se o Codex dispensa o dele: não testado.
 3. **Não depender da transcrição da plataforma.** O Codex diz que o formato não é estável, e o Claude Code apaga as transcrições depois de `cleanupPeriodDays`. O trilha guarda o próprio registro.
-4. **Instalação no Codex não é "um comando só".** Além de adicionar o marketplace, a pessoa precisa confiar no hook uma vez, e de novo a cada atualização que mude o script. Conflito com "instala uma vez" do [escopo](escopo.md); tratado em [arquitetura.md](arquitetura.md).
+4. **Instalação no Codex não é "um comando só".** Além de adicionar o marketplace, a pessoa precisa confiar no hook uma vez, e de novo **a cada atualização**. Conflito com "instala uma vez" do [escopo](escopo.md); tratado em [arquitetura.md](arquitetura.md#2-confiança-no-hook-do-codex).
 5. **Hooks são scripts e precisam de um runtime na máquina do aluno.** Nenhuma das duas plataformas garante Python (ou outro interpretador). Tratado em [arquitetura.md](arquitetura.md).
 6. **Nenhuma das duas dispara nada quando um PR é aberto.** Levar a trilha para dentro do PR é um mecanismo do próprio trilha. Tratado em [arquitetura.md](arquitetura.md).
+
+## O que o protótipo mostrou
+
+Testado em 2026-12-07 em Windows 11 (só Windows), com um plugin local descartável que anexava num arquivo tudo o que o hook recebia. Claude Code 2.1.335 (app desktop) e 2.1.296 (CLI); app do Codex 26.1201 (binário 0.167.0-alpha.3.2) e Codex CLI 0.160.0. Payloads em [anexo-payloads.md](anexo-payloads.md).
+
+### 1. Um único `hooks.json` serve às duas? Sim
+
+O mesmo arquivo, em `hooks/hooks.json`, rodou nas duas. O Claude Code executou `command` no Git Bash; o Codex executou `commandWindows` no PowerShell. As duas trocaram `${CLAUDE_PLUGIN_ROOT}` pelo caminho do plugin, e `claude plugin validate` aceitou o arquivo com `commandWindows`.
+
+### 2. O hook enxerga arquivos anexados? Codex sim; Claude Code só em parte
+
+| Anexado pelo app | Claude Code | Codex |
+|---|---|---|
+| PDF | `@"caminho absoluto"` no texto | nome e caminho num bloco antes do pedido |
+| Imagem | **nada** | nome, caminho e `Image attachment: true` |
+| Conteúdo do arquivo | não | não |
+
+O caso do Claude Code foi observado numa sessão real do app (o formato do envio) e reproduzido contra o hook com a mesma versão do binário. Imagem colada da área de transferência: não testada no Codex.
+
+### 3. Quando o Codex pede nova aprovação?
+
+| Mudança no plugin instalado | CLI 0.160.0 | Binário do app (0.167.0-alpha) |
+|---|---|---|
+| Só o núcleo (arquivo importado pelo hook) | continua rodando | **nova aprovação** |
+| O script chamado pelo hook | continua rodando | **nova aprovação** |
+| O comando no `hooks.json` | para de rodar | **nova aprovação** |
+| Só o número da versão, ou um arquivo sem relação | não testado | **nova aprovação** |
+| `__pycache__` criado pelo Python | não testado | continua aprovado |
+
+O app guarda dois hashes: o da definição do hook e o do conteúdo do plugin (`trusted_content_hash`, que a CLI 0.160 ignora). A mensagem, vista pela interface de programação do Codex, é "plugin contents changed; hook approval required". No teste de uso, o prompt enviado antes da nova aprovação **não foi gravado e o mantenedor não viu aviso**; aprovado o hook, o prompt seguinte da mesma conversa foi gravado. Os hooks de plugin rodaram na CLI e no app.
+
+### 4. Qual comando chama o Python no Windows?
+
+`python`, nas duas. `python3` resolve para o atalho da Microsoft Store e sai com código 49 sem rodar nada. Não testado: máquina em que o Python só responde por `py`, máquina sem PowerShell 7, Mac e Linux.
+
+### 5. Como instalar um plugin pelo app desktop do Claude?
+
+1. Botão **+** ao lado da caixa de mensagem → **Plugins** → **Manage plugins**.
+2. Na tela Plugins: **Add** → **Add marketplace** → **Add from a repository**. Aceita um repositório do GitHub (escolhido numa lista ou digitado) ou uma URL Git. **Não aceita pasta local.** A janela avisa para só adicionar marketplaces de confiança.
+3. Buscar o plugin na própria tela e clicar em **Add to this computer** (instala no escopo do usuário).
+4. O hook passa a rodar sem nenhuma aprovação, em sessões novas e também numa que já estava aberta.
+
+Testados os passos 3 e 4 com um marketplace local registrado pela CLI; o passo 2 foi só visto na tela. Instalar a partir de um repositório de verdade fica para a etapa 3.
+
+### Outros achados
+
+- **O app do Claude acrescenta texto ao prompt:** a primeira mensagem de uma sessão sem pasta chega com um `<system-reminder>` que lista pastas de projetos recentes.
+- **`CLAUDE_PROJECT_DIR` não é o `cwd`** numa sessão em *worktree*: aponta para o repositório principal.
+- **Código de saída 2 bloqueia o prompt** no Claude Code (confirmado com um hook que sai com 2). Um script inexistente também faz o Python sair com 2, mas nesse caso específico o Claude Code 2.1.335 não bloqueou. No Codex: não testado.
+- **A transcrição ainda não existe** quando o hook roda no primeiro prompt de uma sessão do Claude Code.
 
 ## Demais plataformas (levantamento inicial, a confirmar)
 

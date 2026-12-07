@@ -4,6 +4,21 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 
 ---
 
+## 2026-12-07 — Sessão 4: protótipo de captura
+
+**Como chegamos aqui.** Etapa 1 do caminho até o `0.1.0`: responder com testes reais o que a documentação não respondeu. Um plugin descartável (não commitado) anotava tudo o que o hook recebia; o mantenedor aprovou hooks, anexou arquivos e instalou o plugin pelos apps. Resultado em [distribuicao.md](distribuicao.md#o-que-o-protótipo-mostrou). Só Windows.
+
+**O que o teste mudou na arquitetura**
+
+| Antes | Agora | Por quê |
+|---|---|---|
+| Hook mínimo e estável faria o Codex raramente pedir aprovação | Toda atualização pede aprovação; sem ela a gravação para sem aviso visível | O app do Codex confere o conteúdo inteiro do plugin. |
+| Talvez um `hooks.json` por plataforma, com `--platform` | Um só `hooks.json`; plataforma detectada por `PLUGIN_ROOT` | O mesmo arquivo rodou nas duas. |
+| Gravar o texto do prompt como chega | O adaptador separa anexos, remove blocos do app e tira caminhos absolutos | Os apps colocam no prompt o nome de usuário e, num caso, pastas de outros projetos. |
+| Anexos que o hook não visse sairiam da transcrição | Imagem no Claude Code fica sem registro por enquanto | A transcrição é escrita depois do hook e não guarda o nome do arquivo. |
+
+---
+
 ## 2026-12-04 a 2026-12-05 — Sessão 3: arquitetura
 
 **Como chegamos aqui.** Sessão aberta pela sessão principal para definir **como** o trilha funciona por dentro, sem reabrir o escopo. Primeiro, as documentações oficiais do Claude Code e do Codex foram conferidas ([distribuicao.md](distribuicao.md)); três limites técnicos apareceram (runtime, aprovação de hook no Codex, nenhum gatilho de PR) e foram tratados um a um. Depois, conversa aberta, um tema por vez. Resultado completo em [arquitetura.md](arquitetura.md).
@@ -93,12 +108,11 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [x] Definir o escopo do projeto → [escopo.md](escopo.md).
 - [x] Definir o formato do registro do log: o que cada entrada guarda além do texto do prompt → [arquitetura.md](arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda).
 - [x] Definir onde o log fica antes do PR (a entrega no PR já está decidida) e como os dados sensíveis são detectados → [arquitetura.md](arquitetura.md).
-- [ ] Criar o hook `UserPromptSubmit` e o script de gravação (protótipo de captura). Responder também:
-  - um único `hooks.json` serve ao Claude Code e ao Codex?
-  - o hook enxerga arquivos anexados ao prompt?
-  - o Codex pede nova aprovação quando o núcleo muda, ou só quando muda o script do hook? Hooks de plugin funcionam na CLI do Codex ou só no app?
-  - qual comando chama o Python no Windows em cada plataforma?
-  - como se instala um plugin pelo app desktop do Claude?
+- [x] Criar o hook `UserPromptSubmit` e o script de gravação (protótipo de captura) e responder as dúvidas da documentação → [distribuicao.md](distribuicao.md#o-que-o-protótipo-mostrou).
+- [ ] **Decidir:** como o aluno percebe que a gravação no Codex parou depois de uma atualização. Sugestão: instrução de atualização com o passo de aprovar, e `ligar`/`relatorio` mostrando a hora do último prompt gravado.
+- [ ] **Decidir:** imagens anexadas no Claude Code. Sugestão: aceitar a falta no MVP; a alternativa é ler a transcrição depois e acrescentar uma linha.
+- [ ] Verificar se mensagens que o aluno não digitou (outras sessões, tarefas agendadas) disparam o hook, e como marcá-las ou ignorá-las.
+- [ ] Testar o que o protótipo não cobriu: Mac e Linux; Python só como `py`; Windows sem PowerShell 7; instalar o trilha de um repositório do GitHub nos dois apps; se o app do Codex atualiza o marketplace sozinho (a gravação pararia sem o aluno fazer nada).
 - [ ] Implementar o núcleo: registro, ocultação (regras do gitleaks com crédito MIT + lista brasileira) e hash encadeado.
 - [ ] Implementar adaptadores, manifestos, `ligar`/`desligar` e o pre-commit.
 - [ ] Implementar os relatórios (Markdown e HTML), `buscar`, `verificar` e `ocultar`.
