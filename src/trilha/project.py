@@ -11,6 +11,9 @@ AUTHOR_FILE = "author"  # in the plugin data folder: one login per machine
 SIGNATURE = "# trilha pre-commit"
 PRE_COMMIT = f"""#!/bin/sh
 {SIGNATURE}
+# `git commit <paths>` uses a temporary index: adding there would show the log
+# as deleted in the real one. The next full commit takes it.
+case "$GIT_INDEX_FILE" in *next-index*) exit 0 ;; esac
 if [ -d {LOG_DIR} ]; then
   # Report generation (stage 4) goes here, before the add.
   git add -- {LOG_DIR} || true
@@ -57,11 +60,15 @@ def store_author(data_dir, login):
 
 
 def install_pre_commit(root):
-    """Installs the git hook once. False if another pre-commit is in the way."""
+    """Installs the git hook once. False if another tool owns the hooks."""
     folder = run("git", "rev-parse", "--git-path", "hooks", cwd=root)
-    if folder is None:
+    git_dir = run("git", "rev-parse", "--git-common-dir", cwd=root)
+    if folder is None or git_dir is None:
         raise RuntimeError("git did not say where the hooks are")
-    path = Path(root) / folder / "pre-commit"
+    path = (Path(root) / folder / "pre-commit").resolve()
+    # core.hooksPath may point into the project or to every repository of the machine.
+    if not path.is_relative_to((Path(root) / git_dir).resolve()):
+        return False
     if path.exists():
         return SIGNATURE in path.read_text(encoding="utf-8", errors="replace")
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -112,8 +119,9 @@ def enable(folder, data_dir=None):
             pass
     try:
         if not install_pre_commit(root):
-            messages.append("Atenção: este repositório já tem um pre-commit de outra ferramenta. "
-                            "Acrescente nele a linha `git add -- trilha`.")
+            messages.append("Atenção: os hooks do Git deste repositório são de outra ferramenta "
+                            "(um pre-commit próprio ou o `core.hooksPath`). Acrescente no "
+                            "pre-commit dela a linha `git add -- trilha`.")
     except (OSError, RuntimeError):
         messages.append("O pre-commit do Git não pôde ser criado agora; ele será criado no "
                         "próximo prompt.")

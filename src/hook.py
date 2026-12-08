@@ -49,7 +49,10 @@ def capture(payload, platform, data_dir):
     if not author:
         author = project.github_login()
         if author and data_dir:
-            project.store_author(data_dir, author)
+            try:
+                project.store_author(data_dir, author)
+            except OSError:
+                pass  # only a cache: the prompt still gets recorded
     record(root, platform=platform, session=payload["session_id"],
            author=author or "unknown", prompt=prompt, files=files,
            branch=project.run("git", "branch", "--show-current", cwd=root) or None,

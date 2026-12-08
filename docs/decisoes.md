@@ -20,9 +20,9 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 | Prompt vazio | Se só havia texto do app e nenhum anexo, nada é gravado | A pessoa não escreveu nada. |
 | Menções `@"caminho"` | Entram em `files` e continuam no texto (sem o caminho absoluto) | Não dá para separar o anexo de uma citação digitada. |
 | Pre-commit | `git add -- trilha` quando a pasta existe, mesmo depois de desligado; nunca barra o commit. Criado onde o Git mandar (`rev-parse --git-path hooks`) | O que foi gravado antes de desligar ainda precisa subir. |
-| Pre-commit de outra ferramenta | Não é alterado; o `ligar` avisa | Editar o hook alheio pode quebrá-lo. |
+| Pre-commit de outra ferramenta | Não é alterado; o `ligar` avisa. O mesmo vale quando o `core.hooksPath` aponta para fora do `.git` | Editar o hook alheio pode quebrá-lo; fora do `.git`, o arquivo iria para o repositório do grupo ou para todos os repositórios da máquina. |
 
-**Limites conhecidos.** `git commit <arquivos>` (commit parcial) não é o caso previsto para o pre-commit. Um bloco `<system-reminder>` escrito pelo próprio aluno no Claude Code também é removido. No Codex, a *sandbox* impede o `ligar` de criar o pre-commit; o hook o cria no prompt seguinte. A pasta de dados do plugin é separada por plataforma. O plugin instalado é o repositório inteiro (o Codex copia até `docs/` e `.git`): qualquer commit, mesmo só de documentação, muda o conteúdo e pede nova aprovação no Codex depois de atualizar.
+**Limites conhecidos.** Num `git commit <arquivos>` (commit parcial) o pre-commit não acrescenta a trilha, que vai no commit seguinte: o Git usa um índice temporário, e acrescentar ali faria a trilha aparecer como apagada no índice real. Um bloco `<system-reminder>` escrito pelo próprio aluno no Claude Code também é removido. No Codex, a *sandbox* impede o `ligar` de criar o pre-commit; o hook o cria no prompt seguinte. A pasta de dados do plugin é separada por plataforma. O plugin instalado é o repositório inteiro (o Codex copia até `docs/` e `.git`): qualquer commit, mesmo só de documentação, muda o conteúdo e pede nova aprovação no Codex depois de atualizar.
 
 ---
 

@@ -149,6 +149,32 @@ class Repository(unittest.TestCase):
         self.assertEqual(project.stored_author(self.data), "aluno123")
         self.assertTrue(self.pre_commit().is_file())
 
+    def test_unwritable_data_folder_still_records(self):
+        (self.repo / "trilha").mkdir()
+        (self.repo / "trilha" / "config.json").write_text('{"v": 1}', encoding="utf-8")
+        self.data.write_text("a file, not a folder", encoding="utf-8")
+        self.data = self.data / "dados"
+        self.send("oi", codex=True)
+        self.assertEqual([e["author"] for e in self.entries()], ["aluno123"])
+
+    def test_partial_commit_leaves_the_log_for_the_next_one(self):
+        self.cli("enable")
+        self.send("oi")
+        (self.repo / "app.py").write_text("x = 1\n", encoding="utf-8")
+        self.git("add", "app.py")
+        self.git("commit", "-q", "-m", "first", "--", "app.py")
+        self.assertEqual(self.git("show", "--name-only", "--format=", "HEAD").split(), ["app.py"])
+        self.assertNotIn("D ", self.git("status", "--porcelain"))
+        self.git("commit", "-q", "--allow-empty", "-m", "second")
+        self.assertIn("trilha/config.json", self.git("show", "--name-only", "--format=", "HEAD"))
+
+    def test_hooks_path_outside_git_folder_is_not_touched(self):
+        self.git("config", "core.hooksPath", ".githooks")
+        code, out = self.cli("enable")
+        self.assertEqual(code, 0, out)
+        self.assertIn("core.hooksPath", out)
+        self.assertFalse((self.repo / ".githooks").exists())
+
     def test_not_enabled_records_and_installs_nothing(self):
         self.send("oi")
         self.assertFalse((self.repo / "trilha").exists())
