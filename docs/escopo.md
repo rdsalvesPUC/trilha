@@ -185,7 +185,7 @@ O mantenedor considera todos estes válidos, mas quer decidir **se e quando** en
 ### Instalação: tão simples quanto um gerenciador de pacotes
 
 - Um comando, como `npm install`, `pip install` ou `brew install`, pelo mecanismo de plugins/skills da própria ferramenta (o Claude Code tem marketplace com instalação por comando; as outras plataformas, a confirmar).
-  - \* **No Codex não é só um comando.** Ele exige que a pessoa revise e aprove o hook uma vez, e de novo quando uma atualização mudar o script. É regra de segurança da plataforma; o trilha se adapta (ver [arquitetura.md](arquitetura.md#2-confiança-no-hook-do-codex)).
+  - \* **No Codex não é só um comando.** Ele exige que a pessoa revise e aprove o hook uma vez, e de novo a cada atualização do trilha. É regra de segurança da plataforma; o trilha se adapta (ver [arquitetura.md](arquitetura.md#2-confiança-no-hook-do-codex)).
 - Ou pedir à própria IA no chat: "instala o trilha", e ela encontra o repositório e instala.
 - **Nada de** baixar arquivo do GitHub, abrir, arrastar para uma pasta.
 
