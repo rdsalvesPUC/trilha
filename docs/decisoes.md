@@ -22,7 +22,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 | Pre-commit | `git add -- trilha` quando a pasta existe, mesmo depois de desligado; nunca barra o commit. Criado onde o Git mandar (`rev-parse --git-path hooks`) | O que foi gravado antes de desligar ainda precisa subir. |
 | Pre-commit de outra ferramenta | Não é alterado; o `ligar` avisa | Editar o hook alheio pode quebrá-lo. |
 
-**Limites conhecidos.** `git commit <arquivos>` (commit parcial) não é o caso previsto para o pre-commit. Um bloco `<system-reminder>` escrito pelo próprio aluno no Claude Code também é removido. No Codex, a *sandbox* impede o `ligar` de criar o pre-commit; o hook o cria no prompt seguinte. A pasta de dados do plugin é separada por plataforma.
+**Limites conhecidos.** `git commit <arquivos>` (commit parcial) não é o caso previsto para o pre-commit. Um bloco `<system-reminder>` escrito pelo próprio aluno no Claude Code também é removido. No Codex, a *sandbox* impede o `ligar` de criar o pre-commit; o hook o cria no prompt seguinte. A pasta de dados do plugin é separada por plataforma. O plugin instalado é o repositório inteiro (o Codex copia até `docs/` e `.git`): qualquer commit, mesmo só de documentação, muda o conteúdo e pede nova aprovação no Codex depois de atualizar.
 
 ---
 
@@ -169,7 +169,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [x] **Decidir:** como o aluno percebe que a gravação no Codex parou depois de uma atualização → instrução de atualização com o passo de aprovar, e `ligar`/`relatorio` mostrando a hora do último prompt gravado.
 - [x] **Decidir:** imagens anexadas no Claude Code → aceitar a falta no MVP; ler a transcrição fica para depois do `0.1.0`, se fizer falta.
 - [ ] Verificar se mensagens que o aluno não digitou (outras sessões, tarefas agendadas) disparam o hook, e como marcá-las ou ignorá-las.
-- [ ] Testar o que o protótipo não cobriu: Mac e Linux; Python só como `py`; Windows sem PowerShell 7; adicionar o marketplace pela interface dos dois apps (a instalação a partir do GitHub foi testada pela linha de comando); se o app do Codex atualiza o marketplace sozinho (a gravação pararia sem o aluno fazer nada).
+- [ ] Testar o que o protótipo não cobriu: Mac e Linux; Python só como `py`; Windows sem PowerShell 7; adicionar o marketplace e atualizar o plugin, pela interface dos dois apps e pelos comandos de atualização do README (só a instalação a partir do GitHub foi testada, pela linha de comando); se o app do Codex atualiza o marketplace sozinho (a gravação pararia sem o aluno fazer nada).
 - [x] Implementar o núcleo: registro, ocultação (regras do gitleaks com crédito MIT + lista brasileira) e hash encadeado.
 - [x] Implementar adaptadores, manifestos, `ligar`/`desligar` e o pre-commit.
 - [ ] Etapa 4: como o pre-commit encontra o código do trilha para gerar os relatórios (a pasta do plugin muda a cada versão).
