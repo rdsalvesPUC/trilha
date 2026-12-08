@@ -54,6 +54,8 @@ class Hidden(unittest.TestCase):
         ("escreve para fulano.silva@example.com.br", "fulano.silva@example.com.br", "e-mail"),
         ("senha: abacaxi123", "abacaxi123", "senha ou token"),
         ('DB_PASSWORD="um segredo longo"', "um segredo longo", "senha ou token"),
+        ('DB_PASSWORD="correct.horse.battery.staple"', "correct.horse", "senha ou token"),
+        ("senha: 'abre(te)sesamo'", "sesamo", "senha ou token"),
         (f"TOKEN={SHA}", SHA, None),
         (f"Authorization: Bearer {RANDOM}", RANDOM, None),
         ("minha senha é girassol", "girassol", "senha ou token"),

@@ -72,6 +72,10 @@ _SECRET_NAME = (
     r"(?:senha|password|passwd|pwd|(?<![a-z])pass(?![a-z])|secret|segredo|token(?!s)|api[_-]?key|"
     r"chave[_ -](?:de[_ -]api|secreta|privada|de[_ -]acesso))"
 )
+_ASSIGN = (
+    rf"""{_SECRET_NAME}[\w-]{{0,30}}(?:[ \t]+\w{{1,15}}){{0,3}}["']?[ \t]*"""
+    r"""(?:=>|:=|=(?!=)|:)[ \t]*"""
+)
 _DATE = (
     r"(?:\d{1,2}[/.\-]\d{1,2}[/.\-]\d{2,4}|\d{4}-\d{2}-\d{2}|"
     r"\d{1,2}º?\s+de\s+[a-zç]+\s+de\s+\d{4})"
@@ -87,9 +91,10 @@ PATTERNS = [
     ("e-mail",
      r"(?<![\w.+-])(?!git@)[\w.+-]{1,64}@(?:[A-Za-z0-9-]+\.)+"
      r"(?!(?:png|jpe?g|gif|svg|webp)\b)[A-Za-z]{2,}", None),
+    # A quoted value is always hidden: "correct.horse.battery" looks like code.
     ("senha ou token",
-     rf"""(?i){_SECRET_NAME}[\w-]{{0,30}}(?:[ \t]+\w{{1,15}}){{0,3}}["']?[ \t]*(?:=>|:=|=(?!=)|:)[ \t]*"""
-     r"""(?:"([^"\n]{3,})"|'([^'\n]{3,})'|([^\s"',;]+))""", not_code),
+     rf"""(?i){_ASSIGN}(?:"([^"\n]{{3,}})"|'([^'\n]{{3,}})')""", None),
+    ("senha ou token", rf"""(?i){_ASSIGN}([^\s"',;]+)""", not_code),
     # HTTP header pasted from Postman or a raw request (gitleaks needs "curl").
     ("senha ou token", r"(?i)\bbearer\s+([A-Za-z0-9._~+/=-]{16,})", None),
     ("senha ou token",
