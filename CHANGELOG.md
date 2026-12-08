@@ -8,7 +8,11 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 ### Adicionado
 
-- Núcleo em `src/trilha/` (Python 3.11+, só biblioteca padrão): grava cada prompt em JSON Lines com hash encadeado, oculta credenciais (regras do [gitleaks](https://github.com/gitleaks/gitleaks), MIT) e dados pessoais brasileiros antes de escrever no disco, e remove caminhos absolutos. Ainda não é instalável: faltam os adaptadores.
+- Núcleo em `src/trilha/` (Python 3.11+, só biblioteca padrão): grava cada prompt em JSON Lines com hash encadeado, oculta credenciais (regras do [gitleaks](https://github.com/gitleaks/gitleaks), MIT) e dados pessoais brasileiros antes de escrever no disco, e remove caminhos absolutos.
+- Plugin para Claude Code e Codex, na versão de desenvolvimento `0.0.1`: um `hooks.json` único grava cada prompt dos projetos em que o trilha foi ligado, e nunca bloqueia o prompt (erros vão para um log na pasta de dados do plugin).
+- Skills `ligar` e `desligar`. `ligar` cria o marcador, instala o pre-commit do Git, confere Git, `gh` e Python e mostra o último prompt gravado. `desligar` vale só para quem o rodou: os colegas do grupo continuam gravando.
+- Pre-commit do Git que inclui a pasta `trilha/` em cada commit.
+- Instruções de instalação e atualização no README.
 - `CLAUDE.md` com as regras de trabalho: idiomas, workflow de branch + PR, changelog e requisito multiplataforma.
 - `README.md` (pt) e `README.en.md` (en), incluindo a seção de uso aberto com créditos.
 - `docs/handoff-inicial.md` com a origem da ideia.
@@ -23,6 +27,8 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 ### Modificado
 
+- `docs/distribuicao.md`: resultado do teste do plugin real nos apps do Claude e do Codex, instalado a partir do GitHub.
+- `docs/arquitetura.md`: o usuário do GitHub vem da configuração do `gh`, sem internet; no Codex e no clone de um colega quem o guarda é o hook, no primeiro prompt.
 - `docs/arquitetura.md`: a versão mínima do Python é a 3.11.
 - `docs/escopo.md`: no Codex o hook precisa ser aprovado de novo a cada atualização do trilha.
 - `docs/arquitetura.md` e `docs/distribuicao.md`: resultados do protótipo de captura. Um só `hooks.json` serve às duas plataformas; o app do Codex pede nova aprovação a cada atualização; o adaptador precisa tratar anexos, texto acrescentado pelo app e caminhos absolutos.

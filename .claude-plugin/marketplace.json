@@ -1,0 +1,12 @@
+{
+  "name": "trilha",
+  "owner": { "name": "Rodrigo Alves" },
+  "description": "O trilha: a trajetória de prompts de projetos feitos com IA.",
+  "plugins": [
+    {
+      "name": "trilha",
+      "source": "./",
+      "description": "Registra a trajetória de prompts de um projeto feito com IA, na pasta trilha/ do repositório."
+    }
+  ]
+}

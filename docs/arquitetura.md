@@ -187,13 +187,14 @@ Exemplo (três prompts de uma sessão):
 - **Núcleo** (único): recebe a entrada no formato comum, oculta dados sensíveis, encadeia o hash e acrescenta a linha no arquivo da sessão. Também implementa os comandos (ligar, ocultação manual, relatório…).
 - **Adaptador** (um por plataforma): um script de poucas linhas que traduz o JSON da plataforma para o formato comum (arquivos anexados, blocos acrescentados pelo app). O `hooks.json` é **um só** para as duas.
 
-**O comando do hook.** O mesmo `hooks.json` roda nas duas plataformas: o Claude Code usa `command` e ignora `commandWindows`; o Codex no Windows usa `commandWindows`. Forma prevista, a validar na etapa 3:
+**O comando do hook.** O mesmo `hooks.json` roda nas duas plataformas: o Claude Code usa `command` e ignora `commandWindows`; o Codex no Windows usa `commandWindows`. Forma testada nas duas plataformas (etapa 3):
 
 ```json
 {
   "type": "command",
   "command": "if python3 -c \"\" 2>/dev/null; then P=python3; else P=python; fi; \"$P\" \"${CLAUDE_PLUGIN_ROOT}/src/hook.py\"; exit 0",
-  "commandWindows": "python \"${CLAUDE_PLUGIN_ROOT}/src/hook.py\"; exit 0"
+  "commandWindows": "python \"${CLAUDE_PLUGIN_ROOT}/src/hook.py\"; exit 0",
+  "timeout": 30
 }
 ```
 
@@ -201,7 +202,7 @@ Exemplo (três prompts de uma sessão):
 - **`exit 0` no fim:** código de saída 2 bloqueia o prompt no Claude Code, e o próprio Python sai com 2 em alguns erros (argumento inválido, script não encontrado).
 - **Pasta do projeto:** usar o `cwd` do JSON, não `CLAUDE_PROJECT_DIR`, que numa sessão em *worktree* aponta para o repositório principal.
 
-**Autor.** O comando de ligar pergunta ao GitHub uma vez (`gh`) quem é o usuário e guarda o login na pasta de dados do plugin (por máquina: `CLAUDE_PLUGIN_DATA` / `PLUGIN_DATA`). Não vai no marcador, que é compartilhado com o grupo; nem é consultado a cada prompt, o que dependeria da internet.
+**Autor.** O usuário do GitHub é lido da configuração do `gh` (sem internet) e guardado na pasta de dados do plugin (por máquina: `CLAUDE_PLUGIN_DATA` / `PLUGIN_DATA`). Não vai no marcador, que é compartilhado com o grupo. Quem guarda é o `ligar` no Claude Code, que informa a pasta de dados à skill; no Codex, onde só o hook a conhece, e no clone de um colega, é o hook, no primeiro prompt.
 
 **Regra de ouro: o hook nunca atrapalha.** Qualquer falha (Python ausente, disco cheio, erro no código) faz o hook sair em silêncio e deixar o prompt seguir; o erro vai para um log na pasta de dados do plugin. Perder um registro é ruim; travar o aluno acaba com a adoção.
 
@@ -216,7 +217,7 @@ O aluno não precisa decorar nada: pode pedir em linguagem natural ("liga o tril
 | Atalho | Subcomando | O que faz |
 |---|---|---|
 | `/trilha:ligar` | `enable` | Cria o marcador, instala o pre-commit, guarda o usuário do GitHub e confere Git, `gh` e Python. Avisa se o projeto já está ligado. |
-| `/trilha:desligar` | `disable` | Para de gravar neste projeto (remove o marcador). O que já foi gravado fica. Ajuda a "não dar medo". |
+| `/trilha:desligar` | `disable` | Para de gravar **só para quem rodou**, neste projeto: grava um arquivo na pasta do Git do clone, que nunca é commitado; o marcador e os colegas não são afetados. O que já foi gravado fica. Ajuda a "não dar medo". |
 | `/trilha:ocultar` | `redact` | Ocultação manual de um trecho, registrada (seção 5). |
 | `/trilha:buscar` | `search` | Acha prompts passados por palavra e mostra data, sessão e texto. A IA lê só o resultado: poucos tokens, só quando o aluno pede. |
 | `/trilha:relatorio` | `report` | Gera o relatório agora e abre, para o aluno ver antes de commitar (o pre-commit também gera). |
@@ -293,8 +294,10 @@ trilha/  (este repositório)
 │   └── marketplace.json               ← marketplace (o app do Codex também lê)
 ├── .codex-plugin/plugin.json          ← manifesto do Codex
 ├── .agents/plugins/marketplace.json   ← marketplace para a CLI do Codex
-├── skills/                            ← ligar/, desligar/, ocultar/, buscar/, relatorio/, verificar/
+├── skills/                            ← ligar/, desligar/ (ocultar/, buscar/, relatorio/, verificar/ na etapa 4)
 ├── hooks/hooks.json                   ← um só para as duas plataformas
+├── src/hook.py                        ← adaptador de captura
+├── src/cli.py                         ← subcomandos que as skills rodam
 └── src/trilha/                        ← núcleo em Python
 ```
 
