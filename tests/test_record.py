@@ -137,7 +137,9 @@ class Log(unittest.TestCase):
         self.assertEqual(path.parent, self.project / "trilha" / "unknown")
 
     def test_broken_unicode_does_not_lose_the_prompt(self):
-        path = self.send("emoji cortado \ud83d")
+        path = self.send("emoji cortado \ud83d", branch="feat/\ud83d", mode="\ud83d")
+        self.assertIsNone(verify(path))
+        self.send("sem modo", mode=None)
         self.assertIsNone(verify(path))
 
     def test_intact_chain(self):
