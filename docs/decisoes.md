@@ -19,6 +19,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 | Raiz do projeto | A primeira pasta acima do `cwd` com `trilha/config.json`, sem passar de um repositório Git | Sem marcador, o hook sai sem rodar nenhum comando. |
 | Prompt vazio | Se só havia texto do app e nenhum anexo, nada é gravado | A pessoa não escreveu nada. |
 | Menções `@"caminho"` | Entram em `files` e continuam no texto (sem o caminho absoluto) | Não dá para separar o anexo de uma citação digitada. |
+| `desligar` | Vale só para quem rodou: cria `trilha-off` na pasta do Git (`rev-parse --git-common-dir`), que não vai para o repositório; o marcador commitado fica. `ligar` religa removendo o arquivo | Decisão do mantenedor: desligar não pode parar a gravação dos colegas sem eles saberem. |
 | Pre-commit | `git add -- trilha` quando a pasta existe, mesmo depois de desligado; nunca barra o commit. Criado onde o Git mandar (`rev-parse --git-path hooks`) | O que foi gravado antes de desligar ainda precisa subir. |
 | Pre-commit de outra ferramenta | Não é alterado; o `ligar` avisa. O mesmo vale quando o `core.hooksPath` aponta para fora do `.git` | Editar o hook alheio pode quebrá-lo; fora do `.git`, o arquivo iria para o repositório do grupo ou para todos os repositórios da máquina. |
 
@@ -173,7 +174,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [x] Implementar o núcleo: registro, ocultação (regras do gitleaks com crédito MIT + lista brasileira) e hash encadeado.
 - [x] Implementar adaptadores, manifestos, `ligar`/`desligar` e o pre-commit.
 - [ ] Etapa 4: como o pre-commit encontra o código do trilha para gerar os relatórios (a pasta do plugin muda a cada versão).
-- [ ] **Decidir:** `desligar` vale por pessoa ou para o grupo? Hoje ele apaga `trilha/config.json`, o commit seguinte leva a remoção, e os colegas param de gravar depois do pull, sem aviso.
+- [x] **Decidir:** `desligar` vale por pessoa ou para o grupo? → **por pessoa** (mantenedor, 2026-12-08): o `desligar` grava `trilha-off` na pasta do Git do clone, que nunca é commitada; o marcador fica e os colegas continuam gravando. O `ligar` remove o `trilha-off`.
 - [ ] Etapa 5: no Codex o login guardado na pasta de dados nunca se atualiza (o `ligar` não sabe qual é a pasta). Troca de conta no `gh` ou máquina compartilhada gravam o autor errado até reinstalar o plugin.
 - [ ] Implementar os relatórios (Markdown e HTML), `buscar`, `verificar` e `ocultar`.
 - [ ] Lançar o `0.1.0`.

@@ -1,6 +1,6 @@
 ---
 name: desligar
-description: Desliga a gravação do trilha no projeto atual, mantendo o que já foi gravado. Use só quando a pessoa pedir para desligar, desativar ou parar o trilha.
+description: Desliga a gravação do trilha no projeto atual só para esta pessoa, mantendo o que já foi gravado e sem afetar os colegas do grupo. Use só quando a pessoa pedir para desligar, desativar ou parar o trilha.
 ---
 
 Desligue o trilha no projeto atual rodando o comando abaixo, com a pasta do projeto como pasta de trabalho.

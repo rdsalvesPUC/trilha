@@ -39,7 +39,7 @@ def capture(payload, platform, data_dir):
     from trilha.record import record
 
     root = project.enabled_root(payload["cwd"])
-    if root is None:
+    if root is None or project.switched_off(root):
         return
     prompt, files = normalize(platform, payload["prompt"])
     if not (prompt or files):

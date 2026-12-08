@@ -128,7 +128,7 @@ Dentro do projeto (um repositório Git), peça "liga o trilha neste projeto" ou 
 
 - A partir daí, cada prompt vira uma linha em `trilha/<seu-usuário>/`, já com os dados sensíveis ocultados.
 - Cada commit leva a pasta `trilha/` junto. Você vê tudo no diff antes de entregar.
-- Para parar: "desliga o trilha" (`/trilha:desligar`). O que já foi gravado continua no projeto.
+- Para parar: "desliga o trilha" (`/trilha:desligar`). Vale só para você: os colegas do grupo continuam gravando, e o que já foi gravado continua no projeto.
 - Colega que clona um projeto com o trilha ligado, e tem o trilha instalado, também grava, na própria pasta.
 
 ---

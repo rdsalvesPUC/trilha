@@ -10,7 +10,7 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 - Núcleo em `src/trilha/` (Python 3.11+, só biblioteca padrão): grava cada prompt em JSON Lines com hash encadeado, oculta credenciais (regras do [gitleaks](https://github.com/gitleaks/gitleaks), MIT) e dados pessoais brasileiros antes de escrever no disco, e remove caminhos absolutos.
 - Plugin para Claude Code e Codex, na versão de desenvolvimento `0.0.1`: um `hooks.json` único grava cada prompt dos projetos em que o trilha foi ligado, e nunca bloqueia o prompt (erros vão para um log na pasta de dados do plugin).
-- Skills `ligar` e `desligar`. `ligar` cria o marcador, instala o pre-commit do Git, confere Git, `gh` e Python e mostra o último prompt gravado.
+- Skills `ligar` e `desligar`. `ligar` cria o marcador, instala o pre-commit do Git, confere Git, `gh` e Python e mostra o último prompt gravado. `desligar` vale só para quem o rodou: os colegas do grupo continuam gravando.
 - Pre-commit do Git que inclui a pasta `trilha/` em cada commit.
 - Instruções de instalação e atualização no README.
 - `CLAUDE.md` com as regras de trabalho: idiomas, workflow de branch + PR, changelog e requisito multiplataforma.

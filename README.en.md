@@ -128,7 +128,7 @@ Inside the project (a Git repository), ask "liga o trilha neste projeto" ("turn 
 
 - From then on, each prompt becomes a line in `trilha/<your-username>/`, with sensitive data already redacted.
 - Every commit takes the `trilha/` folder with it. You see everything in the diff before handing in.
-- To stop: "desliga o trilha" (`/trilha:desligar`). What was already recorded stays in the project.
+- To stop: "desliga o trilha" (`/trilha:desligar`). It applies only to you: your teammates keep recording, and what was already recorded stays in the project.
 - A teammate who clones a project with trilha enabled, and has trilha installed, records too, in their own folder.
 
 ---

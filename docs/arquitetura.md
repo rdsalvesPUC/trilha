@@ -217,7 +217,7 @@ O aluno não precisa decorar nada: pode pedir em linguagem natural ("liga o tril
 | Atalho | Subcomando | O que faz |
 |---|---|---|
 | `/trilha:ligar` | `enable` | Cria o marcador, instala o pre-commit, guarda o usuário do GitHub e confere Git, `gh` e Python. Avisa se o projeto já está ligado. |
-| `/trilha:desligar` | `disable` | Para de gravar neste projeto (remove o marcador). O que já foi gravado fica. Ajuda a "não dar medo". |
+| `/trilha:desligar` | `disable` | Para de gravar **só para quem rodou**, neste projeto: grava um arquivo na pasta do Git do clone, que nunca é commitado; o marcador e os colegas não são afetados. O que já foi gravado fica. Ajuda a "não dar medo". |
 | `/trilha:ocultar` | `redact` | Ocultação manual de um trecho, registrada (seção 5). |
 | `/trilha:buscar` | `search` | Acha prompts passados por palavra e mostra data, sessão e texto. A IA lê só o resultado: poucos tokens, só quando o aluno pede. |
 | `/trilha:relatorio` | `report` | Gera o relatório agora e abre, para o aluno ver antes de commitar (o pre-commit também gera). |

@@ -136,6 +136,14 @@ class Repository(unittest.TestCase):
         self.send("não grave")
         self.assertEqual(len(self.entries()), 1)
         self.assertIn("não está ligado", self.cli("disable")[1])
+        # Only this clone stops: the committed marker stays for the colleagues.
+        self.assertTrue((self.repo / "trilha" / "config.json").is_file())
+        self.assertEqual(self.git("status", "--porcelain", "--", "trilha"), "")
+
+        code, out = self.cli("enable")
+        self.assertIn("religado", out)
+        self.send("grave de novo")
+        self.assertEqual(len(self.entries()), 2)
 
     def test_colleague_clone(self):
         # Marker committed by someone else: no pre-commit, no stored login.

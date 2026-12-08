@@ -8,6 +8,7 @@ from pathlib import Path
 from .record import FORMAT_VERSION, LOG_DIR, MARKER_FILE
 
 AUTHOR_FILE = "author"  # in the plugin data folder: one login per machine
+OFF_FILE = "trilha-off"  # in the Git folder: `desligar` for this clone only
 SIGNATURE = "# trilha pre-commit"
 PRE_COMMIT = f"""#!/bin/sh
 {SIGNATURE}
@@ -103,7 +104,12 @@ def enable(folder, data_dir=None):
                        "rode `gh auth login` e tente de novo."]
     messages = []
     marker = root / LOG_DIR / MARKER_FILE
-    if marker.is_file():
+    off = off_file(root)
+    if marker.is_file() and off and off.is_file():
+        off.unlink()
+        messages.append("Trilha religado para você neste projeto: os próximos prompts serão "
+                        "gravados em trilha/.")
+    elif marker.is_file():
         messages.append("O trilha já estava ligado neste projeto.")
     else:
         marker.parent.mkdir(parents=True, exist_ok=True)
@@ -131,10 +137,29 @@ def enable(folder, data_dir=None):
     return True, messages
 
 
+def off_file(root):
+    """The switch that turns trilha off for this clone only.
+
+    It lives in the Git folder, so it is never committed: disabling stops the
+    person who ran it, never the colleagues who share the committed marker.
+    """
+    git_dir = run("git", "rev-parse", "--git-common-dir", cwd=root)
+    return None if git_dir is None else Path(root) / git_dir / OFF_FILE
+
+
+def switched_off(root):
+    off = off_file(root)
+    return off is not None and off.is_file()
+
+
 def disable(folder):
     root = enabled_root(folder)
-    if root is None:
-        return True, ["O trilha não está ligado neste projeto."]
-    (root / LOG_DIR / MARKER_FILE).unlink()
-    return True, ["Trilha desligado: nada novo será gravado. O que já foi gravado continua "
-                  "em trilha/."]
+    if root is None or switched_off(root):
+        return True, ["O trilha não está ligado para você neste projeto."]
+    off = off_file(root)
+    if off is None:
+        return False, ["Não foi possível desligar: o Git não respondeu. Tente de novo."]
+    off.write_text("", encoding="utf-8")
+    return True, ["Trilha desligado para você neste projeto: nada novo seu será gravado. "
+                  "Os colegas do grupo continuam gravando, e o que já foi gravado continua "
+                  "em trilha/. Para voltar, ligue de novo."]
