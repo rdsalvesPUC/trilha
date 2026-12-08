@@ -52,6 +52,15 @@ class Paths(unittest.TestCase):
         text = r"veja C:\Users\Fulana de Tal\Desktop\a.pdf e C:\Users\Fulana de Tal"
         out = strip_paths(text, r"C:\Users\Fulana de Tal\proj", r"C:\Users\Fulana de Tal")
         self.assertEqual(out, "veja a.pdf e ~")
+        cases = {
+            r"C:\Users\Fulana de Tal\OneDrive - PUCPR\x.txt": "x.txt",
+            r"C:\Users\Ana Carolina de Souza e Silva\Desktop\a.pdf": "a.pdf",
+            r"\\servidor\turma\Meus Trabalhos\a.pdf": "a.pdf",
+        }
+        for text, expected in cases.items():
+            with self.subTest(text=text):
+                self.assertEqual(strip_paths(text, WIN_PROJECT, r"C:\Users\Fulana de Tal"),
+                                 expected)
 
     def test_files(self):
         cases = [

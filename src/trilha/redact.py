@@ -163,9 +163,10 @@ _ROOT = (
     r")"
 )
 _SEGMENT = r"""[^\\/\s"'`<>|*?:]+"""
-# A folder name, which may contain spaces if the same kind of slash follows it.
+# A folder name, which may contain spaces if the same kind of slash follows it
+# (any slash after ~ or a network share). Long names: "Ana Carolina de Souza e Silva".
 _FOLDERS = (
-    rf"(?:{_SEGMENT}(?:(?: {_SEGMENT}){{0,4}}(?=(?(sep)(?P=sep)|/)))?[\\/]+)*"
+    rf"(?:{_SEGMENT}(?:(?: {_SEGMENT}){{0,7}}(?=(?(sep)(?P=sep)|[\\/])))?[\\/]+)*"
 )
 _ABSOLUTE = re.compile(_ROOT + _FOLDERS)
 
