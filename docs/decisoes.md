@@ -173,6 +173,8 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [x] Implementar o núcleo: registro, ocultação (regras do gitleaks com crédito MIT + lista brasileira) e hash encadeado.
 - [x] Implementar adaptadores, manifestos, `ligar`/`desligar` e o pre-commit.
 - [ ] Etapa 4: como o pre-commit encontra o código do trilha para gerar os relatórios (a pasta do plugin muda a cada versão).
+- [ ] **Decidir:** `desligar` vale por pessoa ou para o grupo? Hoje ele apaga `trilha/config.json`, o commit seguinte leva a remoção, e os colegas param de gravar depois do pull, sem aviso.
+- [ ] Etapa 5: no Codex o login guardado na pasta de dados nunca se atualiza (o `ligar` não sabe qual é a pasta). Troca de conta no `gh` ou máquina compartilhada gravam o autor errado até reinstalar o plugin.
 - [ ] Implementar os relatórios (Markdown e HTML), `buscar`, `verificar` e `ocultar`.
 - [ ] Lançar o `0.1.0`.
 - [x] Decidir se o projeto vira uma skill, um plugin ou só hooks + scripts → skill/plugin multiplataforma.
