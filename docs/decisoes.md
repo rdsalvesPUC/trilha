@@ -19,7 +19,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 | Regra descartada | `pkcs12-file` | Só olha o nome do arquivo, não o conteúdo. |
 | Regras alteradas | `sourcegraph-access-token` sem a opção "40 caracteres hexadecimais"; `curl-auth-*` limitadas a 500 caracteres por trecho | A primeira ocultaria hashes de commit; as outras levavam um minuto numa linha longa. |
 | Documento no nome do arquivo | `RG_…`, `CPF_…` ou `CNH_…` seguidos de PDF, imagem ou Word são ocultados | O exemplo `RG_joao_silva.pdf` da arquitetura não seria pego pelos números; `cpf_validator.py` continua visível. |
-| Matrícula | Número logo depois da palavra "matrícula" nunca é ocultado pela lista própria | Um número de 11 dígitos passaria por telefone ou CPF. |
+| Matrícula | Número logo depois da palavra "matrícula" nunca é ocultado pela lista própria; entre os dois só cabem pontuação e "é", "nº", "número", "do aluno" (em "matrícula e CPF …" o CPF é ocultado) | Um número de 11 dígitos passaria por telefone ou CPF. |
 | CNPJ | Aceita o formato com letras (vigente desde julho de 2026) | Mesma verificação de dígito. |
 | CNH, título, PIS/NIS | Ocultados quando vêm perto do nome do documento, sem conferir dígito | Na dúvida, oculta. |
 | Caminhos fora do Windows | No texto, só são reconhecidos os que começam em pastas do sistema (`/home`, `/Users`, `/var`…) ou na pasta do projeto ou do usuário | `/api/users/1` é uma rota, não um arquivo. |

@@ -100,7 +100,12 @@ def _gitleaks_spans(text):
 
 
 # Student numbers are never hidden, even when they look like a phone or a CPF.
-_STUDENT_NUMBER = re.compile(r"(?i)matr[ií]cula[^\d\n]{0,25}$")
+# Only punctuation and a few words may sit between: "matrícula e CPF 529..."
+# is a CPF.
+_STUDENT_NUMBER = re.compile(
+    r"(?i)matr[ií]cula(?:\s+d[oa]\s+alun[oa])?"
+    r"(?:[\s:=.,-]|\b(?:é|eh|n[º°o]|n[uú]mero|num)\b)*$"
+)
 
 
 def _own_spans(text):
