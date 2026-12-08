@@ -135,6 +135,8 @@ Testado em 2026-12-08, Windows 11, com o plugin real instalado a partir de uma b
 | `ligar` cria o pre-commit | sim | **não**: a *sandbox* protege `.git`; o hook cria no prompt seguinte |
 | `ligar` sabe qual é a pasta de dados | sim (`${CLAUDE_PLUGIN_DATA}` é trocado no `SKILL.md`) | não (a variável chega vazia) |
 
+**No app do Codex**, visto na tela (sem completar a instalação): **Plugins** → **Add** → **Add a marketplace** abre os campos **Source** (repositório do GitHub, URL Git ou pasta local), **Git ref** e **Sparse paths**.
+
 Não testado: adicionar o marketplace e atualizar pela interface dos apps, `desligar` pelos apps (só nos testes automáticos), Mac e Linux.
 
 ## Demais plataformas (levantamento inicial, a confirmar)

@@ -104,17 +104,21 @@ claude plugin install trilha@trilha
 
 **Atualizar:** atualize o marketplace `trilha` na mesma tela de plugins, ou rode `claude plugin marketplace update trilha` e `claude plugin update trilha@trilha`.
 
-### Codex
+### Codex (app desktop)
 
-1. Adicione o marketplace e instale pela linha de comando do Codex (o caminho só pelo app ainda não foi conferido):
-   ```
-   codex plugin marketplace add rdsalvesPUC/trilha
-   codex plugin add trilha@trilha
-   ```
-2. Feche e abra o app.
-3. **Aprove o hook** em **Settings › Hooks** (na linha de comando, `/hooks`). Sem isso nada é gravado.
+1. Tela **Plugins** → **Add** → **Add a marketplace**.
+2. Em **Source**, digite `rdsalvesPUC/trilha` (deixe os outros campos vazios) e clique em **Add marketplace**.
+3. Instale o plugin **trilha**.
+4. **Aprove o hook** em **Settings › Hooks**. Sem isso nada é gravado.
 
-**Atualizar:** `codex plugin marketplace upgrade`, depois **aprove o hook de novo**.
+Pela linha de comando:
+
+```
+codex plugin marketplace add rdsalvesPUC/trilha
+codex plugin add trilha@trilha
+```
+
+**Atualizar:** atualize o marketplace `trilha` na tela Plugins, ou rode `codex plugin marketplace upgrade`; depois **aprove o hook de novo**.
 
 > ⚠️ **No Codex, toda atualização do trilha exige aprovar o hook de novo.** Até você aprovar, a gravação fica parada **sem aviso nenhum**. Para conferir, peça para ligar o trilha: ele mostra a data e a hora do último prompt gravado.
 
