@@ -8,6 +8,7 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 ### Adicionado
 
+- Núcleo em `src/trilha/` (Python 3.11+, só biblioteca padrão): grava cada prompt em JSON Lines com hash encadeado, oculta credenciais (regras do [gitleaks](https://github.com/gitleaks/gitleaks), MIT) e dados pessoais brasileiros antes de escrever no disco, e remove caminhos absolutos. Ainda não é instalável: faltam os adaptadores.
 - `CLAUDE.md` com as regras de trabalho: idiomas, workflow de branch + PR, changelog e requisito multiplataforma.
 - `README.md` (pt) e `README.en.md` (en), incluindo a seção de uso aberto com créditos.
 - `docs/handoff-inicial.md` com a origem da ideia.

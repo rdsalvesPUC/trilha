@@ -4,6 +4,35 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 
 ---
 
+## 2026-12-07 — Sessão 5: núcleo
+
+**Como chegamos aqui.** Etapa 2 do caminho até o `0.1.0`: registro, ocultação e hash encadeado em [`src/trilha/`](../src/trilha/), com testes (`python -m unittest`). A porta de entrada dos adaptadores é `record()`, em `src/trilha/record.py`; `verify()` confere a cadeia.
+
+**Detalhes que a arquitetura não definia**
+
+| Detalhe | Escolha | Por quê |
+|---|---|---|
+| Versão mínima do Python | **3.11** | As regras do gitleaks são lidas como vêm, com `tomllib`; as versões anteriores já saíram de suporte. O Python que vem no macOS é mais antigo: o `ligar` (etapa 3) precisa conferir a versão. |
+| Regras do gitleaks | `gitleaks.toml` da v8.30.1 copiado sem alteração, com a licença em `gitleaks.LICENSE`; adaptado ao carregar | Atualizar é trocar o arquivo; um teste falha se uma regra nova não compilar. |
+| O que vale de cada regra | Palavras-chave, entropia, listas de exceção e o grupo do segredo, como no gitleaks. O filtro por tipo de arquivo (`path`) é ignorado | Sem esses filtros, texto comum seria ocultado. O prompt não tem tipo de arquivo, e na dúvida se oculta. |
+| Adaptações RE2 → Python | `(?i)` no meio passa a valer para a regra toda; `\z` vira `\Z`; classe POSIX reescrita; classes só ASCII | O `re` do Python não aceita, ou interpreta diferente. |
+| Regra descartada | `pkcs12-file` | Só olha o nome do arquivo, não o conteúdo. |
+| Regras alteradas | `sourcegraph-access-token` sem a opção "40 caracteres hexadecimais"; `curl-auth-*` limitadas a 500 caracteres por trecho | A primeira ocultaria hashes de commit; as outras levavam um minuto numa linha longa. |
+| Documento no nome do arquivo | `RG_…`, `CPF_…` ou `CNH_…` seguidos de PDF, imagem ou Word são ocultados | O exemplo `RG_joao_silva.pdf` da arquitetura não seria pego pelos números; `cpf_validator.py` continua visível. |
+| CNPJ | Aceita o formato com letras (vigente desde julho de 2026) | Mesma verificação de dígito. |
+| CNH, título, PIS/NIS | Ocultados quando vêm perto do nome do documento, sem conferir dígito | Na dúvida, oculta. |
+| Caminhos fora do Windows | No texto, só são reconhecidos os que começam em pastas do sistema (`/home`, `/Users`, `/var`…) ou na pasta do projeto ou do usuário | `/api/users/1` é uma rota, não um arquivo. |
+| Marcador | `record()` não grava nada se não houver `trilha/config.json` | A arquitetura põe a verificação no núcleo. |
+| Hash | SHA-256 do JSON canônico da linha sem o campo `hash`; a primeira linha tem `prev` vazio | Não muda se o Git trocar o fim de linha. |
+| Arquivo da sessão | Continua o mesmo se a sessão passar da meia-noite | Uma sessão, um arquivo, uma cadeia. |
+| Última linha danificada | A gravação continua numa linha nova, e a verificação aponta o problema | Perder o próximo prompt seria pior. |
+
+**O que o adaptador (etapa 3) precisa fazer:** passar a raiz do repositório (não o `cwd`, que pode ser uma subpasta), o texto já sem os blocos acrescentados pelo app, os caminhos dos anexos, a branch e o autor; e capturar qualquer exceção, para o prompt nunca ser bloqueado.
+
+**Limites conhecidos.** Cortar linhas do fim do arquivo não quebra a cadeia (o histórico do Git cobre o que já foi commitado). Os padrões erram para os dois lados: nomes e endereços livres não são detectados, e uma frase como `senha: obrigatória` é ocultada à toa.
+
+---
+
 ## 2026-12-07 — Sessão 4: protótipo de captura
 
 **Como chegamos aqui.** Etapa 1 do caminho até o `0.1.0`: responder com testes reais o que a documentação não respondeu. Um plugin descartável (não commitado) anotava tudo o que o hook recebia; o mantenedor aprovou hooks, anexou arquivos e instalou o plugin pelos apps. Resultado em [distribuicao.md](distribuicao.md#o-que-o-protótipo-mostrou). Só Windows.
@@ -118,7 +147,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [x] **Decidir:** imagens anexadas no Claude Code → aceitar a falta no MVP; ler a transcrição fica para depois do `0.1.0`, se fizer falta.
 - [ ] Verificar se mensagens que o aluno não digitou (outras sessões, tarefas agendadas) disparam o hook, e como marcá-las ou ignorá-las.
 - [ ] Testar o que o protótipo não cobriu: Mac e Linux; Python só como `py`; Windows sem PowerShell 7; instalar o trilha de um repositório do GitHub nos dois apps; se o app do Codex atualiza o marketplace sozinho (a gravação pararia sem o aluno fazer nada).
-- [ ] Implementar o núcleo: registro, ocultação (regras do gitleaks com crédito MIT + lista brasileira) e hash encadeado.
+- [x] Implementar o núcleo: registro, ocultação (regras do gitleaks com crédito MIT + lista brasileira) e hash encadeado.
 - [ ] Implementar adaptadores, manifestos, `ligar`/`desligar` e o pre-commit.
 - [ ] Implementar os relatórios (Markdown e HTML), `buscar`, `verificar` e `ocultar`.
 - [ ] Lançar o `0.1.0`.

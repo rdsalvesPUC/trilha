@@ -8,7 +8,7 @@
 Records, prompt by prompt, how you formulated, corrected and refined a project built with AI, so the trajectory can be audited, shared and assessed, not just the result.
 
 ![version](https://img.shields.io/badge/version-unreleased-c02c24)
-![status](https://img.shields.io/badge/status-concept-f2c08c)
+![status](https://img.shields.io/badge/status-in%20development-f2c08c)
 ![platforms](https://img.shields.io/badge/platforms-Claude%20·%20Codex%20·%20Gemini%20·%20Cursor%20·%20Antigravity-3c6f6c)
 ![license](https://img.shields.io/badge/license-MIT-141a24)
 
@@ -51,7 +51,7 @@ Two layers, built in this order: first for personal use (the author as benchmark
 
 ## How it will work
 
-> Planned design. None of this is implemented yet; each platform's details will be confirmed before building.
+> Planned design. Only the recording core is implemented; each platform's details will be confirmed before building.
 
 ```mermaid
 flowchart LR
@@ -106,14 +106,15 @@ The survey of how each platform installs and distributes is in [docs/distribuica
 
 ## Status and next steps
 
-**Concept stage.** The repository, workflow and initial decisions are in place; capture doesn't exist yet, so **there is nothing to install yet**. Install instructions will land here with the first version (`0.1.0`).
+**In development.** The core (record, redact sensitive data and chain hashes) is ready; it is not yet wired to the AI tools, so **there is nothing to install yet**. Install instructions will land here with the first version (`0.1.0`).
 
 Next steps (full list in [docs/decisoes.md](docs/decisoes.md#em-aberto), Portuguese):
 
 - [x] Architecture: record, sensitive data, capture, report and packaging ([docs/arquitetura.md](docs/arquitetura.md), Portuguese).
 - [x] Confirm distribution on Claude Code and Codex against official docs.
 - [x] Capture prototype on Claude Code and Codex.
-- [ ] Core, adapters, reports and commands, up to `0.1.0`.
+- [x] Core: record, redaction and hash chain ([src/trilha/](src/trilha/)).
+- [ ] Adapters, reports and commands, up to `0.1.0`.
 - [ ] Open, settle and reopen thread cycle.
 
 ---
@@ -130,6 +131,8 @@ trilha/
 │   ├── arquitetura.md       # How trilha works inside
 │   ├── anexo-payloads.md    # What the capture hook actually receives
 │   └── referencias/         # Index of BSI (PUCPR) curriculum and syllabi
+├── src/trilha/              # Python core (3.11+, standard library only)
+├── tests/                   # Tests: python -m unittest
 ├── .github/CODEOWNERS       # Every change goes through maintainer review
 ├── CHANGELOG.md             # What changed in each version
 ├── CLAUDE.md                # Rules for developing with Claude
@@ -154,6 +157,8 @@ The only ask is that you **give proper credit**: keep the license notice and cit
 > Based on [trilha](https://github.com/rdsalvesPUC/trilha), by Rodrigo Alves.
 
 Released under the [MIT License](LICENSE), which requires keeping the copyright and license notice in copies and derivatives.
+
+The credential detection rules come from [gitleaks](https://github.com/gitleaks/gitleaks), by Zachary Rice, also under the [MIT License](src/trilha/gitleaks.LICENSE).
 
 ---
 
