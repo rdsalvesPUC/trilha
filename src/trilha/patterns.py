@@ -90,6 +90,8 @@ PATTERNS = [
     ("senha ou token",
      rf"""(?i){_SECRET_NAME}[\w-]{{0,30}}["']?[ \t]*(?:=>|:=|=(?!=)|:)[ \t]*"""
      r"""(?:"([^"\n]{3,})"|'([^'\n]{3,})'|([^\s"',;]+))""", not_code),
+    # HTTP header pasted from Postman or a raw request (gitleaks needs "curl").
+    ("senha ou token", r"(?i)\bbearer\s+([A-Za-z0-9._~+/=-]{16,})", None),
     ("senha ou token",
      r"(?i)\b(?:minha\s+senha|my\s+password)\s*(?:é|eh|is|:)\s*([^\s,;]+)", not_code),
     ("senha ou token",

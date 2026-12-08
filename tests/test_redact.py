@@ -55,6 +55,7 @@ class Hidden(unittest.TestCase):
         ("senha: abacaxi123", "abacaxi123", "senha ou token"),
         ('DB_PASSWORD="um segredo longo"', "um segredo longo", "senha ou token"),
         (f"TOKEN={SHA}", SHA, None),
+        (f"Authorization: Bearer {RANDOM}", RANDOM, None),
         ("minha senha é girassol", "girassol", "senha ou token"),
         ("postgres://admin:s3nh@forte@db.local:5432/app", "s3nh@forte", "credencial em conexão"),
         ("veja RG_joao_silva.pdf", "joao_silva", "documento pessoal"),
