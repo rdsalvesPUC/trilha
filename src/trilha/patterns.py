@@ -69,14 +69,14 @@ def _near(keywords, value=r"\d[\d.\-/ ]{3,}[\dXx]"):
 
 
 _SECRET_NAME = (
-    r"(?:senha|password|passwd|pwd|secret|segredo|token(?!s)|api[_-]?key|"
+    r"(?:senha|password|passwd|pwd|(?<![a-z])pass(?![a-z])|secret|segredo|token(?!s)|api[_-]?key|"
     r"chave[_ -](?:de[_ -]api|secreta|privada|de[_ -]acesso))"
 )
 _DATE = (
     r"(?:\d{1,2}[/.\-]\d{1,2}[/.\-]\d{2,4}|\d{4}-\d{2}-\d{2}|"
     r"\d{1,2}º?\s+de\s+[a-zç]+\s+de\s+\d{4})"
 )
-_BIRTH = r"(?:nascimento|nasci(?:d[oa])?\s+(?:em|no\s+dia|dia))"
+_BIRTH = r"(?:nascimento|anivers[aá]rio|nasci(?:d[oa])?(?:\s+(?:em|no\s+dia|dia))?)"
 _DOC_FILE = r"\.(?:pdf|jpe?g|png|heic|webp|docx?)(?![A-Za-z0-9])"
 
 PATTERNS = [
@@ -88,7 +88,7 @@ PATTERNS = [
      r"(?<![\w.+-])(?!git@)[\w.+-]{1,64}@(?:[A-Za-z0-9-]+\.)+"
      r"(?!(?:png|jpe?g|gif|svg|webp)\b)[A-Za-z]{2,}", None),
     ("senha ou token",
-     rf"""(?i){_SECRET_NAME}[\w-]{{0,30}}["']?[ \t]*(?:=>|:=|=(?!=)|:)[ \t]*"""
+     rf"""(?i){_SECRET_NAME}[\w-]{{0,30}}(?:[ \t]+\w{{1,15}}){{0,3}}["']?[ \t]*(?:=>|:=|=(?!=)|:)[ \t]*"""
      r"""(?:"([^"\n]{3,})"|'([^'\n]{3,})'|([^\s"',;]+))""", not_code),
     # HTTP header pasted from Postman or a raw request (gitleaks needs "curl").
     ("senha ou token", r"(?i)\bbearer\s+([A-Za-z0-9._~+/=-]{16,})", None),
@@ -111,11 +111,11 @@ PATTERNS = [
     ("PIS/NIS", _near("PIS|NIS|PASEP|NIT"), None),
     ("telefone", rf"\+55[ .-]?\(?\d{{2}}\)?[ .-]?9?\d{{4}}[ .-]?\d{{4}}{_Z}", None),
     ("telefone", rf"\(\d{{2}}\) ?9?\d{{4}}[ .-]?\d{{4}}{_Z}", None),
-    ("telefone", rf"{_A}(?:\d{{2}}[ -])?9\d{{4}}-\d{{4}}{_Z}", None),
+    ("telefone", rf"{_A}(?:\d{{2}}[ -]?)?9\d{{4}}-\d{{4}}{_Z}", None),
     ("telefone", rf"{_A}\d{{2}}[ -]\d{{4}}-\d{{4}}{_Z}", None),
     ("telefone", rf"{_A}[1-9]{{2}} ?9\d{{8}}{_Z}", None),
     ("telefone",
-     _near("telefone|fone|celular|whats(?:app)?|zap", r"\d[\d .-]{6,}\d"), None),
+     _near("telefone|fone|celular|cel|whats(?:app)?|zap", r"\d[\d .-]{6,}\d"), None),
     ("CEP", rf"{_A}(?:\d{{5}}|\d{{2}}\.\d{{3}})-\d{{3}}{_Z}", None),
     ("CEP", _near("CEP", r"\d{8}"), None),
     ("dados bancários",

@@ -57,6 +57,12 @@ class Hidden(unittest.TestCase):
         (f"TOKEN={SHA}", SHA, None),
         (f"Authorization: Bearer {RANDOM}", RANDOM, None),
         ("minha senha é girassol", "girassol", "senha ou token"),
+        ("senha do wifi: casa2024", "casa2024", "senha ou token"),
+        ("pass=hunter22", "hunter22", "senha ou token"),
+        ("ligue 4199999-8888", "99999-8888", "telefone"),
+        ("cel: 99999 8888", "99999 8888", "telefone"),
+        ("nasci 12/03/2005", "12/03/2005", "data de nascimento"),
+        ("aniversário 12/03/2005", "12/03/2005", "data de nascimento"),
         ("postgres://admin:s3nh@forte@db.local:5432/app", "s3nh@forte", "credencial em conexão"),
         ("veja RG_joao_silva.pdf", "joao_silva", "documento pessoal"),
     ]
@@ -102,6 +108,8 @@ class Kept(unittest.TestCase):
         "o título da página tem 120 caracteres",
         "a API key deve vir do ambiente",
         "upgrade para a versão 10.2.3.4567",
+        "o teste passou: true e o bypass: false",
+        "abra o Excel 2024",
     ]
 
     def test_text_is_untouched(self):
