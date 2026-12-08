@@ -27,6 +27,7 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 ### Modificado
 
+- `docs/distribuicao.md`: resultado do teste do plugin real nos apps do Claude e do Codex, instalado a partir do GitHub.
 - `docs/arquitetura.md`: o usuário do GitHub vem da configuração do `gh`, sem internet; no Codex e no clone de um colega quem o guarda é o hook, no primeiro prompt.
 - `docs/arquitetura.md`: a versão mínima do Python é a 3.11.
 - `docs/escopo.md`: no Codex o hook precisa ser aprovado de novo a cada atualização do trilha.
