@@ -65,7 +65,9 @@ Python dá um núcleo só, robusto, sem dependências externas.
 
 **Limite das plataformas.** Nem o Claude Code nem o Codex disparam algo quando um PR é aberto, e um PR aberto pelo site do GitHub não roda nada na máquina do aluno.
 
-**Decisão.** O trilha pega carona no **commit**, que sempre acontece antes de o código chegar ao GitHub. O comando que liga a gravação no projeto instala um hook `pre-commit` do Git naquele repositório; a cada commit, o hook atualiza a pasta `trilha/` e a inclui no commit.
+**Decisão.** O trilha pega carona no **commit**, que sempre acontece antes de o código chegar ao GitHub. O comando que liga a gravação no projeto instala um hook `pre-commit` do Git naquele repositório; a cada commit, o hook atualiza os relatórios na pasta `trilha/` e a inclui no commit.
+
+**Como o pre-commit acha o trilha.** Ele roda fora da plataforma, e a pasta do plugin muda a cada versão. O hook de captura grava dentro do próprio pre-commit o Python que o rodou, o caminho do `cli.py` e o autor, e o reescreve quando mudam. Se o código não estiver lá, o pre-commit só inclui a pasta; falha no relatório vai para `trilha-errors.log` na pasta do Git. O commit nunca é barrado.
 
 **Por quê.**
 
@@ -122,6 +124,7 @@ trilha/
 | `prompt` | Texto enviado, já ocultado | A trajetória em si. |
 | `files` | Arquivos enviados naquele prompt: nome, tipo e, se for do projeto, caminho relativo | Saber o que foi dado à IA (ex.: o PDF do enunciado). Quantidade = tamanho da lista. |
 | `prev`, `hash` | Hash da linha anterior e desta | Integridade encadeada. |
+| `manual_redactions` | Data e hora de cada ocultação manual feita na linha (só quando houve) | O professor vê que houve ocultação, não o quê. |
 
 A data de abertura da sessão aparece só no nome do arquivo, para navegar na pasta.
 
@@ -257,7 +260,8 @@ trilha/
 
 - Segue o fallback do escopo sozinho: quem usa branch tem um relatório por branch (= por PR); quem trabalha direto na `main` tem um relatório só, fatiado por dia, e o próprio relatório mostra ao professor que não houve branch.
 - Em grupo, cada aluno gera só os próprios arquivos: sem conflito de merge num relatório compartilhado.
-- O nome da branch vira nome de arquivo trocando `/` por `-`.
+- O nome da branch vira nome de arquivo trocando `/` (e outros caracteres especiais) por `-`.
+- O corte usa o campo `branch` de cada linha. Cada commit regenera todos os relatórios do autor, para que sempre correspondam ao registro do mesmo commit; sem prompt novo, o arquivo não muda.
 
 ### O que o relatório mostra (MVP: organização, sem análise)
 
@@ -294,7 +298,7 @@ trilha/  (este repositório)
 │   └── marketplace.json               ← marketplace (o app do Codex também lê)
 ├── .codex-plugin/plugin.json          ← manifesto do Codex
 ├── .agents/plugins/marketplace.json   ← marketplace para a CLI do Codex
-├── skills/                            ← ligar/, desligar/ (ocultar/, buscar/, relatorio/, verificar/ na etapa 4)
+├── skills/                            ← ligar/, desligar/, relatorio/, buscar/, verificar/, ocultar/
 ├── hooks/hooks.json                   ← um só para as duas plataformas
 ├── src/hook.py                        ← adaptador de captura
 ├── src/cli.py                         ← subcomandos que as skills rodam
@@ -311,6 +315,6 @@ trilha/  (este repositório)
 1. **Protótipo de captura (descartável)** — feito em 2026-12-07. As cinco perguntas estão respondidas em [distribuicao.md](distribuicao.md#o-que-o-protótipo-mostrou), com payloads em [anexo-payloads.md](anexo-payloads.md).
 2. **Núcleo:** registro, ocultação (gitleaks + lista brasileira), hash encadeado, com testes.
 3. **Adaptadores e empacotamento:** manifestos, `hooks.json`, `ligar`/`desligar`, pre-commit.
-4. **Leitura:** relatórios Markdown e HTML, `buscar`, `verificar`, `ocultar`.
+4. **Leitura:** relatórios Markdown e HTML, `buscar`, `verificar`, `ocultar` — feito em 2026-12-08.
 5. **Uso real:** o mantenedor usa o trilha no próprio repositório como benchmark; testa a hipótese "só os prompts bastam".
 6. **Lançamento do `0.1.0`:** `CHANGELOG`, tag e instruções de instalação.
