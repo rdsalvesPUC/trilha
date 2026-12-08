@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if python3 -c \"\" 2>/dev/null; then P=python3; else P=python; fi; \"$P\" \"${CLAUDE_PLUGIN_ROOT}/src/hook.py\"; exit 0",
+            "commandWindows": "python \"${CLAUDE_PLUGIN_ROOT}/src/hook.py\"; exit 0",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

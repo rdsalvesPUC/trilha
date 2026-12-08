@@ -1,0 +1,9 @@
+{
+  "name": "trilha",
+  "version": "0.0.1",
+  "description": "Registra a trajetória de prompts de um projeto feito com IA, na pasta trilha/ do repositório.",
+  "author": { "name": "Rodrigo Alves" },
+  "repository": "https://github.com/rdsalvesPUC/trilha",
+  "license": "MIT",
+  "skills": "./skills/"
+}

@@ -1,0 +1,132 @@
+"""What trilha needs around the log: git, the GitHub login, enable and disable."""
+
+import json
+import subprocess
+from datetime import datetime
+from pathlib import Path
+
+from .record import FORMAT_VERSION, LOG_DIR, MARKER_FILE
+
+AUTHOR_FILE = "author"  # in the plugin data folder: one login per machine
+SIGNATURE = "# trilha pre-commit"
+PRE_COMMIT = f"""#!/bin/sh
+{SIGNATURE}
+if [ -d {LOG_DIR} ]; then
+  # Report generation (stage 4) goes here, before the add.
+  git add -- {LOG_DIR} || true
+fi
+"""
+
+
+def run(*command, cwd=None):
+    """Output of a command, or None if it is missing, fails or hangs."""
+    try:
+        done = subprocess.run(command, cwd=cwd, capture_output=True, encoding="utf-8",
+                              errors="replace", timeout=10, check=True)
+    except (OSError, subprocess.SubprocessError):
+        return None
+    return done.stdout.strip()
+
+
+def enabled_root(folder):
+    """The repository holding `folder`, if trilha is enabled in it."""
+    folder = Path(folder).resolve()
+    for candidate in (folder, *folder.parents):
+        if (candidate / LOG_DIR / MARKER_FILE).is_file():
+            return candidate
+        if (candidate / ".git").exists():  # never reach into an outer repository
+            return None
+    return None
+
+
+def github_login():
+    # Read from gh's own configuration: works offline and inside a sandbox.
+    return run("gh", "config", "get", "-h", "github.com", "user") or None
+
+
+def stored_author(data_dir):
+    try:
+        return (Path(data_dir) / AUTHOR_FILE).read_text(encoding="utf-8").strip() or None
+    except (OSError, TypeError):
+        return None
+
+
+def store_author(data_dir, login):
+    Path(data_dir).mkdir(parents=True, exist_ok=True)
+    (Path(data_dir) / AUTHOR_FILE).write_text(login + "\n", encoding="utf-8")
+
+
+def install_pre_commit(root):
+    """Installs the git hook once. False if another pre-commit is in the way."""
+    folder = run("git", "rev-parse", "--git-path", "hooks", cwd=root)
+    if folder is None:
+        raise RuntimeError("git did not say where the hooks are")
+    path = Path(root) / folder / "pre-commit"
+    if path.exists():
+        return SIGNATURE in path.read_text(encoding="utf-8", errors="replace")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(PRE_COMMIT, encoding="utf-8", newline="\n")
+    path.chmod(0o755)
+    return True
+
+
+def last_prompt(root, author=None):
+    """When the last prompt was recorded (of `author`, or of anyone)."""
+    times = []
+    for path in (Path(root) / LOG_DIR).glob(f"{author or '*'}/*.jsonl"):
+        for line in path.read_text(encoding="utf-8", errors="replace").split("\n"):
+            try:
+                times.append(datetime.fromisoformat(json.loads(line)["ts"]).astimezone())
+            except (ValueError, KeyError, TypeError):
+                pass
+    return max(times, default=None)
+
+
+def enable(folder, data_dir=None):
+    """Returns (success, messages for the person)."""
+    root = run("git", "rev-parse", "--show-toplevel", cwd=folder)
+    if root is None:
+        if run("git", "--version") is None:
+            return False, ["Git não encontrado. Instale o Git e tente de novo."]
+        return False, ["Esta pasta não é um repositório Git. Rode `git init` e tente de novo."]
+    root = Path(root)
+    login = github_login()
+    if not login:
+        return False, ["Usuário do GitHub não encontrado. Instale o GitHub CLI (`gh`), "
+                       "rode `gh auth login` e tente de novo."]
+    messages = []
+    marker = root / LOG_DIR / MARKER_FILE
+    if marker.is_file():
+        messages.append("O trilha já estava ligado neste projeto.")
+    else:
+        marker.parent.mkdir(parents=True, exist_ok=True)
+        marker.write_text(json.dumps({"v": FORMAT_VERSION}) + "\n", encoding="utf-8")
+        messages.append("Trilha ligado: os próximos prompts deste projeto serão gravados "
+                        "em trilha/.")
+    messages.append(f"Autor: {login}")
+    # A sandbox may forbid these two writes; the capture hook does both later.
+    if data_dir:
+        try:
+            store_author(data_dir, login)
+        except OSError:
+            pass
+    try:
+        if not install_pre_commit(root):
+            messages.append("Atenção: este repositório já tem um pre-commit de outra ferramenta. "
+                            "Acrescente nele a linha `git add -- trilha`.")
+    except (OSError, RuntimeError):
+        messages.append("O pre-commit do Git não pôde ser criado agora; ele será criado no "
+                        "próximo prompt.")
+    when = last_prompt(root, login)
+    messages.append(f"Último prompt gravado: {when:%d/%m/%Y %H:%M}" if when
+                    else "Último prompt gravado: nenhum ainda.")
+    return True, messages
+
+
+def disable(folder):
+    root = enabled_root(folder)
+    if root is None:
+        return True, ["O trilha não está ligado neste projeto."]
+    (root / LOG_DIR / MARKER_FILE).unlink()
+    return True, ["Trilha desligado: nada novo será gravado. O que já foi gravado continua "
+                  "em trilha/."]
