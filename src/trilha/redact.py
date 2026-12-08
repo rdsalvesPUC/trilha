@@ -99,11 +99,17 @@ def _gitleaks_spans(text):
                 yield (*m.span(group), label)
 
 
+# Student numbers are never hidden, even when they look like a phone or a CPF.
+_STUDENT_NUMBER = re.compile(r"(?i)matr[ií]cula[^\d\n]{0,25}$")
+
+
 def _own_spans(text):
     for label, pattern, valid in PATTERNS:
         for m in re.finditer(pattern, text):
             groups = [i for i in range(1, m.re.groups + 1) if m.group(i)]
             for i in groups or [0]:
+                if _STUDENT_NUMBER.search(text, max(0, m.start(i) - 40), m.start(i)):
+                    continue
                 if valid is None or valid(m.group(i)):
                     yield (*m.span(i), label)
 

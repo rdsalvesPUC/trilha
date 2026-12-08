@@ -23,6 +23,7 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 ### Modificado
 
+- `docs/arquitetura.md`: a versão mínima do Python é a 3.11.
 - `docs/escopo.md`: no Codex o hook precisa ser aprovado de novo a cada atualização do trilha.
 - `docs/arquitetura.md` e `docs/distribuicao.md`: resultados do protótipo de captura. Um só `hooks.json` serve às duas plataformas; o app do Codex pede nova aprovação a cada atualização; o adaptador precisa tratar anexos, texto acrescentado pelo app e caminhos absolutos.
 - `docs/distribuicao.md`: Claude Code e Codex conferidos na documentação oficial, com fontes e limitações.

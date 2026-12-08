@@ -123,8 +123,8 @@ PATTERNS = [
     ("chave Pix",
      r"(?i)\bpix\b[^\n]{0,30}?\b([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\b",
      None),
-    # Uppercase only; ISO-8601 and RFC-2616 look like old plates.
-    ("placa", rf"{_A}(?!ISO|RFC)[A-Z]{{3}}-?\d[A-Z0-9]\d{{2}}{_Z}", None),
+    # Uppercase only; ISO-8601, RFC-2616 and CVE-2024 look like old plates.
+    ("placa", rf"{_A}(?!ISO|RFC|CVE)[A-Z]{{3}}-?\d[A-Z0-9]\d{{2}}{_Z}", None),
     ("placa", _near("placa", r"[A-Za-z]{3}-?\d[A-Za-z0-9]\d{2}"), None),
     ("data de nascimento", rf"(?i){_BIRTH}\D{{0,20}}?({_DATE})", None),
     ("data de nascimento",
