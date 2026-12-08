@@ -82,7 +82,8 @@ _DOC_FILE = r"\.(?:pdf|jpe?g|png|heic|webp|docx?)(?![A-Za-z0-9])"
 PATTERNS = [
     # --- generic ---------------------------------------------------------
     ("credencial em conexão",
-     r"""\b[A-Za-z][A-Za-z0-9+.-]{0,30}://([^\s/"'`]*:[^\s/"'`]+)@""", None),
+     # No ":" in the user name, or a long line of "x:x:x" takes a minute.
+     r"""\b[A-Za-z][A-Za-z0-9+.-]{0,30}://([^\s/"'`:]*:[^\s/"'`]+)@""", None),
     ("e-mail",
      r"(?<![\w.+-])(?!git@)[\w.+-]{1,64}@(?:[A-Za-z0-9-]+\.)+"
      r"(?!(?:png|jpe?g|gif|svg|webp)\b)[A-Za-z]{2,}", None),

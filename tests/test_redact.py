@@ -138,7 +138,8 @@ class Rules(unittest.TestCase):
         log = ("2026-12-07 INFO curl -H x api key token secret password em "
                "/usr/lib/app.py linha 42 " + SHA + "\n") * 1000
         minified = "a.b_c-d=" * 5000
-        text = keywords + "\n" + log + minified + "\n" + "curl " * 20000
+        text = (keywords + "\n" + log + minified + "\n" + "curl " * 20000 + "\n" +
+                "ab://" + "x:" * 50000)
         started = time.perf_counter()
         R.redact(text)
         self.assertLess(time.perf_counter() - started, 10)  # Claude Code gives 30 s
