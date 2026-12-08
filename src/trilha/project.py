@@ -1,7 +1,9 @@
 """What trilha needs around the log: git, the GitHub login, enable and disable."""
 
 import json
+import shlex
 import subprocess
+import sys
 from datetime import datetime
 from pathlib import Path
 
@@ -10,16 +12,34 @@ from .record import FORMAT_VERSION, LOG_DIR, MARKER_FILE
 AUTHOR_FILE = "author"  # in the plugin data folder: one login per machine
 OFF_FILE = "trilha-off"  # in the Git folder: `desligar` for this clone only
 SIGNATURE = "# trilha pre-commit"
-PRE_COMMIT = f"""#!/bin/sh
+ERROR_LOG = "trilha-errors.log"  # in the Git folder: failures of the pre-commit
+CLI = Path(__file__).resolve().parent.parent / "cli.py"
+
+
+def pre_commit_script(author):
+    """The git hook, with where trilha is now baked in.
+
+    A git hook runs outside the platforms and the plugin folder changes with each
+    version, so the capture hook rewrites this script when anything here changes.
+    """
+    python, cli, name = (shlex.quote(x) for x in
+                         (Path(sys.executable).as_posix(), CLI.as_posix(), author))
+    return f"""#!/bin/sh
 {SIGNATURE}
+# Written by trilha and rewritten when the plugin moves: edits here are lost.
 # `git commit <paths>` uses a temporary index: adding there would show the log
 # as deleted in the real one. The next full commit takes it.
 case "$GIT_INDEX_FILE" in *next-index*) exit 0 ;; esac
 if [ -d {LOG_DIR} ]; then
-  # Report generation (stage 4) goes here, before the add.
+  cli={cli}
+  if [ -f "$cli" ]; then
+    log="$(git rev-parse --git-common-dir)/{ERROR_LOG}"
+    {python} "$cli" report --quiet --author {name} >/dev/null 2>>"$log" || date >>"$log" || true
+  fi
   git add -- {LOG_DIR} || true
 fi
 """
+
 
 
 def run(*command, cwd=None):
@@ -60,8 +80,8 @@ def store_author(data_dir, login):
     (Path(data_dir) / AUTHOR_FILE).write_text(login + "\n", encoding="utf-8")
 
 
-def install_pre_commit(root):
-    """Installs the git hook once. False if another tool owns the hooks."""
+def install_pre_commit(root, author):
+    """Installs or updates the git hook. False if another tool owns the hooks."""
     folder = run("git", "rev-parse", "--git-path", "hooks", cwd=root)
     git_dir = run("git", "rev-parse", "--git-common-dir", cwd=root)
     if folder is None or git_dir is None:
@@ -70,10 +90,15 @@ def install_pre_commit(root):
     # core.hooksPath may point into the project or to every repository of the machine.
     if not path.is_relative_to((Path(root) / git_dir).resolve()):
         return False
+    script = pre_commit_script(author)
     if path.exists():
-        return SIGNATURE in path.read_text(encoding="utf-8", errors="replace")
+        current = path.read_text(encoding="utf-8", errors="replace")
+        if SIGNATURE not in current:
+            return False
+        if current == script:
+            return True
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(PRE_COMMIT, encoding="utf-8", newline="\n")
+    path.write_text(script, encoding="utf-8", newline="\n")
     path.chmod(0o755)
     return True
 
@@ -124,10 +149,11 @@ def enable(folder, data_dir=None):
         except OSError:
             pass
     try:
-        if not install_pre_commit(root):
+        if not install_pre_commit(root, login):
             messages.append("Atenção: os hooks do Git deste repositório são de outra ferramenta "
                             "(um pre-commit próprio ou o `core.hooksPath`). Acrescente no "
-                            "pre-commit dela a linha `git add -- trilha`.")
+                            "pre-commit dela a linha `git add -- trilha` e, antes de commitar, "
+                            "peça o relatório do trilha.")
     except (OSError, RuntimeError):
         messages.append("O pre-commit do Git não pôde ser criado agora; ele será criado no "
                         "próximo prompt.")
