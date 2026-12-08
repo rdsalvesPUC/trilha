@@ -29,7 +29,7 @@ flowchart LR
 
 ## 1. Runtime: Python 3, só a biblioteca padrão
 
-**Decisão.** O núcleo e os scripts dos adaptadores são escritos em **Python 3, só com a biblioteca padrão**. Python vira pré-requisito do setup, ao lado do Git.
+**Decisão.** O núcleo e os scripts dos adaptadores são escritos em **Python 3, só com a biblioteca padrão**. Python vira pré-requisito do setup, ao lado do Git. A versão mínima é a **3.11** ([decisões](decisoes.md), Sessão 5).
 
 **Por quê.** Os hooks das plataformas são scripts, e nenhuma delas garante um interpretador na máquina do aluno. Alternativas consideradas:
 

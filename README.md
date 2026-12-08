@@ -8,7 +8,7 @@
 Registra, prompt a prompt, como você formulou, corrigiu e refinou um projeto feito com IA, para auditar, compartilhar e avaliar a trajetória, e não só o resultado.
 
 ![versão](https://img.shields.io/badge/versão-não%20lançado-c02c24)
-![estado](https://img.shields.io/badge/estado-em%20concepção-f2c08c)
+![estado](https://img.shields.io/badge/estado-em%20construção-f2c08c)
 ![plataformas](https://img.shields.io/badge/plataformas-Claude%20·%20Codex%20·%20Gemini%20·%20Cursor%20·%20Antigravity-3c6f6c)
 ![licença](https://img.shields.io/badge/licença-MIT-141a24)
 
@@ -51,7 +51,7 @@ Duas camadas, construídas nesta ordem: primeiro para uso próprio (o autor como
 
 ## Como vai funcionar
 
-> Desenho planejado. Nada disso está implementado ainda; os detalhes de cada plataforma serão confirmados antes de construir.
+> Desenho planejado. Só o núcleo de gravação está implementado; os detalhes de cada plataforma serão confirmados antes de construir.
 
 ```mermaid
 flowchart LR
@@ -106,14 +106,15 @@ O levantamento de como cada plataforma instala e distribui está em [docs/distri
 
 ## Estado e próximos passos
 
-**Em concepção.** O repositório, o workflow e as decisões iniciais estão prontos; a captura ainda não existe, então **ainda não há nada para instalar**. As instruções de instalação entram aqui junto com a primeira versão (`0.1.0`).
+**Em construção.** O núcleo (gravar, ocultar dados sensíveis e encadear o hash) está pronto; falta ligá-lo às ferramentas de IA, então **ainda não há nada para instalar**. As instruções de instalação entram aqui junto com a primeira versão (`0.1.0`).
 
 Próximos passos (lista completa em [docs/decisoes.md](docs/decisoes.md#em-aberto)):
 
 - [x] Arquitetura: registro, dados sensíveis, captura, relatório e empacotamento ([docs/arquitetura.md](docs/arquitetura.md)).
 - [x] Confirmar a distribuição no Claude Code e no Codex nas docs oficiais.
 - [x] Protótipo de captura no Claude Code e no Codex.
-- [ ] Núcleo, adaptadores, relatórios e comandos, até o `0.1.0`.
+- [x] Núcleo: registro, ocultação e hash encadeado ([src/trilha/](src/trilha/)).
+- [ ] Adaptadores, relatórios e comandos, até o `0.1.0`.
 - [ ] Ciclo abrir, assentar e reabrir de threads.
 
 ---
@@ -130,6 +131,8 @@ trilha/
 │   ├── arquitetura.md       # Como o trilha funciona por dentro
 │   ├── anexo-payloads.md    # O que o hook de captura recebe, na prática
 │   └── referencias/         # Índice do PPC e planos de ensino do BSI (PUCPR)
+├── src/trilha/              # Núcleo em Python (3.11+, só biblioteca padrão)
+├── tests/                   # Testes: python -m unittest
 ├── .github/CODEOWNERS       # Toda mudança passa por review do mantenedor
 ├── CHANGELOG.md             # O que mudou em cada versão
 ├── CLAUDE.md                # Regras para quem desenvolve com o Claude
@@ -154,6 +157,8 @@ O único pedido é que **dê os devidos créditos**: mantenha o aviso de licenç
 > Baseado no [trilha](https://github.com/rdsalvesPUC/trilha), de Rodrigo Alves.
 
 Distribuído sob a [licença MIT](LICENSE), que exige manter o aviso de copyright e de licença em cópias e derivados.
+
+As regras de detecção de credenciais vêm do [gitleaks](https://github.com/gitleaks/gitleaks), de Zachary Rice, também sob [licença MIT](src/trilha/gitleaks.LICENSE).
 
 ---
 
