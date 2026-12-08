@@ -12,7 +12,7 @@ Records, prompt by prompt, how you formulated, corrected and refined a project b
 ![platforms](https://img.shields.io/badge/platforms-Claude%20·%20Codex%20·%20Gemini%20·%20Cursor%20·%20Antigravity-3c6f6c)
 ![license](https://img.shields.io/badge/license-MIT-141a24)
 
-[The problem](#the-problem) · [What trilha does](#what-trilha-does) · [How it will work](#how-it-will-work) · [Cross-platform](#cross-platform) · [Status](#status-and-next-steps) · [Repository](#whats-in-this-repository) · [Credit](#open-use-and-credit) · [Versions](CHANGELOG.md)
+[The problem](#the-problem) · [What trilha does](#what-trilha-does) · [How it will work](#how-it-will-work) · [Install](#install) · [Cross-platform](#cross-platform) · [Status](#status-and-next-steps) · [Repository](#whats-in-this-repository) · [Credit](#open-use-and-credit) · [Versions](CHANGELOG.md)
 
 </div>
 
@@ -51,7 +51,7 @@ Two layers, built in this order: first for personal use (the author as benchmark
 
 ## How it will work
 
-> Planned design. Only the recording core is implemented; each platform's details will be confirmed before building.
+> Planned design. Recording already works on Claude Code and Codex; reading (reports, search) does not yet.
 
 ```mermaid
 flowchart LR
@@ -81,6 +81,54 @@ Reopening a thread is data too: returning to a problem that seemed solved signal
 
 ---
 
+## Install
+
+> Development version (`0.0.1`): **it only records**. Reports arrive before `0.1.0`. Tested on Windows 11; not yet on Mac or Linux.
+
+**First:** install [Git](https://git-scm.com/downloads), [Python](https://www.python.org/downloads/) **3.11 or newer** and the [GitHub CLI](https://cli.github.com/) (`gh`), then sign in with `gh auth login`.
+
+Trilha is installed once per machine and **enabled in each project**. A project without trilha enabled records nothing. The commands and their messages are in Portuguese.
+
+### Claude Code (desktop app, Code tab)
+
+1. **+** button next to the message box → **Plugins** → **Manage plugins**.
+2. **Add** → **Add marketplace** → **Add from a repository** → type `rdsalvesPUC/trilha`.
+3. Find **trilha** and click **Add to this computer**.
+
+From the command line:
+
+```
+claude plugin marketplace add rdsalvesPUC/trilha
+claude plugin install trilha@trilha
+```
+
+**Update:** update the `trilha` marketplace on the same plugins screen, or run `claude plugin marketplace update trilha` and `claude plugin update trilha@trilha`.
+
+### Codex
+
+1. Add the marketplace and install from the Codex command line (an app-only path has not been checked yet):
+   ```
+   codex plugin marketplace add rdsalvesPUC/trilha
+   codex plugin add trilha@trilha
+   ```
+2. Quit and reopen the app.
+3. **Approve the hook** in **Settings › Hooks** (on the command line, `/hooks`). Without this nothing is recorded.
+
+**Update:** `codex plugin marketplace upgrade`, then **approve the hook again**.
+
+> ⚠️ **On Codex, every trilha update requires approving the hook again.** Until you do, recording stays stopped **with no warning at all**. To check, ask to enable trilha: it shows the date and time of the last recorded prompt.
+
+### Enable in a project
+
+Inside the project (a Git repository), ask "liga o trilha neste projeto" ("turn trilha on in this project") or use the shortcut: `/trilha:ligar` on Claude Code, `$` → **ligar** on Codex.
+
+- From then on, each prompt becomes a line in `trilha/<your-username>/`, with sensitive data already redacted.
+- Every commit takes the `trilha/` folder with it. You see everything in the diff before handing in.
+- To stop: "desliga o trilha" (`/trilha:desligar`). What was already recorded stays in the project.
+- A teammate who clones a project with trilha enabled, and has trilha installed, records too, in their own folder.
+
+---
+
 ## Cross-platform
 
 Trilha is not just for Claude Code. It will ship as a skill/plugin installable in any common commercial AI tool.
@@ -106,7 +154,7 @@ The survey of how each platform installs and distributes is in [docs/distribuica
 
 ## Status and next steps
 
-**In development.** The core (record, redact sensitive data and chain hashes) is ready; it is not yet wired to the AI tools, so **there is nothing to install yet**. Install instructions will land here with the first version (`0.1.0`).
+**In development.** Recording (with sensitive data redaction and a hash chain) already works on Claude Code and Codex ([install](#install)); reports and reading commands are still missing. The first released version will be `0.1.0`.
 
 Next steps (full list in [docs/decisoes.md](docs/decisoes.md#em-aberto), Portuguese):
 
@@ -114,7 +162,8 @@ Next steps (full list in [docs/decisoes.md](docs/decisoes.md#em-aberto), Portugu
 - [x] Confirm distribution on Claude Code and Codex against official docs.
 - [x] Capture prototype on Claude Code and Codex.
 - [x] Core: record, redaction and hash chain ([src/trilha/](src/trilha/)).
-- [ ] Adapters, reports and commands, up to `0.1.0`.
+- [x] Adapters, plugin on both platforms, enable/disable and the Git pre-commit.
+- [ ] Reports and reading commands, up to `0.1.0`.
 - [ ] Open, settle and reopen thread cycle.
 
 ---
@@ -131,6 +180,13 @@ trilha/
 │   ├── arquitetura.md       # How trilha works inside
 │   ├── anexo-payloads.md    # What the capture hook actually receives
 │   └── referencias/         # Index of BSI (PUCPR) curriculum and syllabi
+├── .claude-plugin/          # Claude Code plugin and marketplace
+├── .codex-plugin/           # Codex plugin
+├── .agents/plugins/         # Codex marketplace
+├── hooks/hooks.json         # Capture trigger, the same on both platforms
+├── skills/                  # Shortcuts: ligar (enable) and desligar (disable)
+├── src/hook.py              # Adapter: what the hook runs
+├── src/cli.py               # What the shortcuts run
 ├── src/trilha/              # Python core (3.11+, standard library only)
 ├── tests/                   # Tests: python -m unittest
 ├── .github/CODEOWNERS       # Every change goes through maintainer review

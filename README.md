@@ -12,7 +12,7 @@ Registra, prompt a prompt, como você formulou, corrigiu e refinou um projeto fe
 ![plataformas](https://img.shields.io/badge/plataformas-Claude%20·%20Codex%20·%20Gemini%20·%20Cursor%20·%20Antigravity-3c6f6c)
 ![licença](https://img.shields.io/badge/licença-MIT-141a24)
 
-[O problema](#o-problema) · [O que o trilha faz](#o-que-o-trilha-faz) · [Como vai funcionar](#como-vai-funcionar) · [Multiplataforma](#multiplataforma) · [Estado](#estado-e-próximos-passos) · [Repositório](#o-que-tem-neste-repositório) · [Créditos](#uso-aberto-e-créditos) · [Versões](CHANGELOG.md)
+[O problema](#o-problema) · [O que o trilha faz](#o-que-o-trilha-faz) · [Como vai funcionar](#como-vai-funcionar) · [Instalação](#instalação) · [Multiplataforma](#multiplataforma) · [Estado](#estado-e-próximos-passos) · [Repositório](#o-que-tem-neste-repositório) · [Créditos](#uso-aberto-e-créditos) · [Versões](CHANGELOG.md)
 
 </div>
 
@@ -51,7 +51,7 @@ Duas camadas, construídas nesta ordem: primeiro para uso próprio (o autor como
 
 ## Como vai funcionar
 
-> Desenho planejado. Só o núcleo de gravação está implementado; os detalhes de cada plataforma serão confirmados antes de construir.
+> Desenho planejado. A gravação no Claude Code e no Codex já funciona; a leitura (relatórios, busca) ainda não.
 
 ```mermaid
 flowchart LR
@@ -81,6 +81,54 @@ Reabrir uma thread também é dado: voltar a um problema que parecia resolvido �
 
 ---
 
+## Instalação
+
+> Versão de desenvolvimento (`0.0.1`): **só grava**. Os relatórios chegam antes do `0.1.0`. Testada no Windows 11; Mac e Linux ainda não.
+
+**Antes:** instale o [Git](https://git-scm.com/downloads), o [Python](https://www.python.org/downloads/) **3.11 ou mais novo** e o [GitHub CLI](https://cli.github.com/) (`gh`), e entre na sua conta com `gh auth login`.
+
+O trilha é instalado uma vez por máquina e **ligado em cada projeto**. Projeto sem o trilha ligado não grava nada.
+
+### Claude Code (app desktop, aba Code)
+
+1. Botão **+** ao lado da caixa de mensagem → **Plugins** → **Manage plugins**.
+2. **Add** → **Add marketplace** → **Add from a repository** → digite `rdsalvesPUC/trilha`.
+3. Procure **trilha** e clique em **Add to this computer**.
+
+Pela linha de comando:
+
+```
+claude plugin marketplace add rdsalvesPUC/trilha
+claude plugin install trilha@trilha
+```
+
+**Atualizar:** atualize o marketplace `trilha` na mesma tela de plugins, ou rode `claude plugin marketplace update trilha` e `claude plugin update trilha@trilha`.
+
+### Codex
+
+1. Adicione o marketplace e instale pela linha de comando do Codex (o caminho só pelo app ainda não foi conferido):
+   ```
+   codex plugin marketplace add rdsalvesPUC/trilha
+   codex plugin add trilha@trilha
+   ```
+2. Feche e abra o app.
+3. **Aprove o hook** em **Settings › Hooks** (na linha de comando, `/hooks`). Sem isso nada é gravado.
+
+**Atualizar:** `codex plugin marketplace upgrade`, depois **aprove o hook de novo**.
+
+> ⚠️ **No Codex, toda atualização do trilha exige aprovar o hook de novo.** Até você aprovar, a gravação fica parada **sem aviso nenhum**. Para conferir, peça para ligar o trilha: ele mostra a data e a hora do último prompt gravado.
+
+### Ligar num projeto
+
+Dentro do projeto (um repositório Git), peça "liga o trilha neste projeto" ou use o atalho: `/trilha:ligar` no Claude Code, `$` → **ligar** no Codex.
+
+- A partir daí, cada prompt vira uma linha em `trilha/<seu-usuário>/`, já com os dados sensíveis ocultados.
+- Cada commit leva a pasta `trilha/` junto. Você vê tudo no diff antes de entregar.
+- Para parar: "desliga o trilha" (`/trilha:desligar`). O que já foi gravado continua no projeto.
+- Colega que clona um projeto com o trilha ligado, e tem o trilha instalado, também grava, na própria pasta.
+
+---
+
 ## Multiplataforma
 
 O trilha não é só para o Claude Code. Ele será uma skill/plugin instalável em qualquer ferramenta de IA comercial de uso comum.
@@ -106,7 +154,7 @@ O levantamento de como cada plataforma instala e distribui está em [docs/distri
 
 ## Estado e próximos passos
 
-**Em construção.** O núcleo (gravar, ocultar dados sensíveis e encadear o hash) está pronto; falta ligá-lo às ferramentas de IA, então **ainda não há nada para instalar**. As instruções de instalação entram aqui junto com a primeira versão (`0.1.0`).
+**Em construção.** A gravação (com ocultação de dados sensíveis e hash encadeado) já funciona no Claude Code e no Codex ([instalação](#instalação)); faltam os relatórios e os comandos de leitura. A primeira versão lançada será a `0.1.0`.
 
 Próximos passos (lista completa em [docs/decisoes.md](docs/decisoes.md#em-aberto)):
 
@@ -114,7 +162,8 @@ Próximos passos (lista completa em [docs/decisoes.md](docs/decisoes.md#em-abert
 - [x] Confirmar a distribuição no Claude Code e no Codex nas docs oficiais.
 - [x] Protótipo de captura no Claude Code e no Codex.
 - [x] Núcleo: registro, ocultação e hash encadeado ([src/trilha/](src/trilha/)).
-- [ ] Adaptadores, relatórios e comandos, até o `0.1.0`.
+- [x] Adaptadores, plugin nas duas plataformas, `ligar`/`desligar` e pre-commit do Git.
+- [ ] Relatórios e comandos de leitura, até o `0.1.0`.
 - [ ] Ciclo abrir, assentar e reabrir de threads.
 
 ---
@@ -131,6 +180,13 @@ trilha/
 │   ├── arquitetura.md       # Como o trilha funciona por dentro
 │   ├── anexo-payloads.md    # O que o hook de captura recebe, na prática
 │   └── referencias/         # Índice do PPC e planos de ensino do BSI (PUCPR)
+├── .claude-plugin/          # Plugin e marketplace do Claude Code
+├── .codex-plugin/           # Plugin do Codex
+├── .agents/plugins/         # Marketplace do Codex
+├── hooks/hooks.json         # Gatilho de captura, o mesmo nas duas plataformas
+├── skills/                  # Atalhos: ligar e desligar
+├── src/hook.py              # Adaptador: o que o hook roda
+├── src/cli.py               # O que os atalhos rodam
 ├── src/trilha/              # Núcleo em Python (3.11+, só biblioteca padrão)
 ├── tests/                   # Testes: python -m unittest
 ├── .github/CODEOWNERS       # Toda mudança passa por review do mantenedor

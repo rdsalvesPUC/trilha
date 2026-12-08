@@ -123,6 +123,21 @@ Testados os passos 3 e 4 com um marketplace local registrado pela CLI; o passo 2
 - **Os payloads também diferem** (reserva para detectar a plataforma): o Codex manda `turn_id` e `model`; o Claude Code, `prompt_id`.
 - **A transcrição ainda não existe** quando o hook roda no primeiro prompt de uma sessão do Claude Code.
 
+## O que o teste do plugin mostrou
+
+Testado em 2026-12-08, Windows 11, com o plugin real instalado a partir de uma branch no GitHub (pela linha de comando) e usado nos apps desktop do Claude e do Codex.
+
+| Pergunta | Claude Code | Codex |
+|---|---|---|
+| Marketplace com o plugin na raiz do repositório | `"source": "./"` funciona | `{"source": "local", "path": "./"}` funciona |
+| Prompt vira uma linha em `trilha/`, com acentos e sem nome de usuário | sim | sim, com o anexo em `files` e só o pedido no texto |
+| O commit leva `trilha/` | sim | sim |
+| `ligar` cria o pre-commit | sim | **não**: a *sandbox* protege `.git`; o hook cria no prompt seguinte |
+| `ligar` sabe qual é a pasta de dados | sim (`${CLAUDE_PLUGIN_DATA}` é trocado no `SKILL.md`) | não (a variável chega vazia) |
+
+
+Não testado: adicionar o marketplace e atualizar pela interface dos apps, `desligar` pelos apps (só nos testes automáticos), Mac e Linux.
+
 ## Demais plataformas (levantamento inicial, a confirmar)
 
 | Plataforma | Skill (`SKILL.md`) | Empacotamento / distribuição |
@@ -144,6 +159,11 @@ Oficiais (consultadas em 2026-12-04):
 - Claude Code — [Plugins](https://code.claude.com/docs/en/plugins), [Plugins reference](https://code.claude.com/docs/en/plugins-reference), [Plugin marketplaces](https://code.claude.com/docs/en/plugin-marketplaces), [Host a marketplace](https://code.claude.com/docs/en/plugins/host-marketplace), [Skills](https://code.claude.com/docs/en/skills)
 - Codex — [Hooks](https://learn.chatgpt.com/docs/hooks.md), [Config reference](https://learn.chatgpt.com/codex/config-file/config-reference), [Build skills](https://learn.chatgpt.com/codex/build-skills), [Plugins](https://learn.chatgpt.com/codex/plugins)
 - OpenAI — [Build plugins](https://developers.openai.com/plugins/build/plugins)
+
+Oficiais (consultadas em 2026-12-08):
+
+- Claude Code — [Manifest reference](https://code.claude.com/docs/en/plugins/manifest-reference), [Marketplace reference](https://code.claude.com/docs/en/plugins/marketplace-reference)
+- Codex — [Package your plugin](https://developers.openai.com/codex/plugins/build)
 
 Secundárias (levantamento de 2026-11-30):
 

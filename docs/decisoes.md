@@ -4,6 +4,28 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 
 ---
 
+## 2026-12-08 — Sessão 6: adaptadores e empacotamento
+
+**Como chegamos aqui.** Etapa 3 do caminho até o `0.1.0`: o adaptador ([`src/hook.py`](../src/hook.py)), os manifestos, `ligar`/`desligar` ([`src/cli.py`](../src/cli.py)) e o pre-commit. Testado de verdade nos apps do Claude e do Codex, instalando a partir da branch no GitHub ([resultado](distribuicao.md#o-que-o-teste-do-plugin-mostrou)).
+
+**Detalhes que a arquitetura não definia**
+
+| Detalhe | Escolha | Por quê |
+|---|---|---|
+| Versão | `0.0.1` nos dois `plugin.json`, fora dos marketplaces; um teste confere que são iguais | Pré-`0.1.0`. No Claude Code a atualização só chega se o número mudar. |
+| Manifesto do Codex | `.codex-plugin/plugin.json` | A documentação atual prefere um `plugin.json` na raiz e chama este de compatibilidade; é o formato que testamos. |
+| Autor | `gh config get -h github.com user`, sem consultar a internet. O hook pergunta e guarda quando não há login guardado | Funciona offline e na *sandbox*. Quem só clonou o projeto nunca rodou o `ligar`; no Codex o `ligar` não sabe qual é a pasta de dados (só o hook sabe). |
+| Sem usuário do GitHub | `ligar` se recusa a ligar; o hook grava como `unknown` | É pré-requisito, mas perder o prompt de quem só clonou seria pior. |
+| Raiz do projeto | A primeira pasta acima do `cwd` com `trilha/config.json`, sem passar de um repositório Git | Sem marcador, o hook sai sem rodar nenhum comando. |
+| Prompt vazio | Se só havia texto do app e nenhum anexo, nada é gravado | A pessoa não escreveu nada. |
+| Menções `@"caminho"` | Entram em `files` e continuam no texto (sem o caminho absoluto) | Não dá para separar o anexo de uma citação digitada. |
+| Pre-commit | `git add -- trilha` quando a pasta existe, mesmo depois de desligado; nunca barra o commit. Criado onde o Git mandar (`rev-parse --git-path hooks`) | O que foi gravado antes de desligar ainda precisa subir. |
+| Pre-commit de outra ferramenta | Não é alterado; o `ligar` avisa | Editar o hook alheio pode quebrá-lo. |
+
+**Limites conhecidos.** `git commit <arquivos>` (commit parcial) não é o caso previsto para o pre-commit. Um bloco `<system-reminder>` escrito pelo próprio aluno no Claude Code também é removido. No Codex, a *sandbox* impede o `ligar` de criar o pre-commit; o hook o cria no prompt seguinte. A pasta de dados do plugin é separada por plataforma.
+
+---
+
 ## 2026-12-07 — Sessão 5: núcleo
 
 **Como chegamos aqui.** Etapa 2 do caminho até o `0.1.0`: registro, ocultação e hash encadeado em [`src/trilha/`](../src/trilha/), com testes (`python -m unittest`). A porta de entrada dos adaptadores é `record()`, em `src/trilha/record.py`; `verify()` confere a cadeia.
@@ -147,9 +169,10 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [x] **Decidir:** como o aluno percebe que a gravação no Codex parou depois de uma atualização → instrução de atualização com o passo de aprovar, e `ligar`/`relatorio` mostrando a hora do último prompt gravado.
 - [x] **Decidir:** imagens anexadas no Claude Code → aceitar a falta no MVP; ler a transcrição fica para depois do `0.1.0`, se fizer falta.
 - [ ] Verificar se mensagens que o aluno não digitou (outras sessões, tarefas agendadas) disparam o hook, e como marcá-las ou ignorá-las.
-- [ ] Testar o que o protótipo não cobriu: Mac e Linux; Python só como `py`; Windows sem PowerShell 7; instalar o trilha de um repositório do GitHub nos dois apps; se o app do Codex atualiza o marketplace sozinho (a gravação pararia sem o aluno fazer nada).
+- [ ] Testar o que o protótipo não cobriu: Mac e Linux; Python só como `py`; Windows sem PowerShell 7; adicionar o marketplace pela interface dos dois apps (a instalação a partir do GitHub foi testada pela linha de comando); se o app do Codex atualiza o marketplace sozinho (a gravação pararia sem o aluno fazer nada).
 - [x] Implementar o núcleo: registro, ocultação (regras do gitleaks com crédito MIT + lista brasileira) e hash encadeado.
-- [ ] Implementar adaptadores, manifestos, `ligar`/`desligar` e o pre-commit.
+- [x] Implementar adaptadores, manifestos, `ligar`/`desligar` e o pre-commit.
+- [ ] Etapa 4: como o pre-commit encontra o código do trilha para gerar os relatórios (a pasta do plugin muda a cada versão).
 - [ ] Implementar os relatórios (Markdown e HTML), `buscar`, `verificar` e `ocultar`.
 - [ ] Lançar o `0.1.0`.
 - [x] Decidir se o projeto vira uma skill, um plugin ou só hooks + scripts → skill/plugin multiplataforma.
