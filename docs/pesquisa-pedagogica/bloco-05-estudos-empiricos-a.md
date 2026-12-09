@@ -1,0 +1,126 @@
+# Bloco 05: estudos empíricos (a): revisões, estudos com chat e Copilot, categorias
+
+- **Pergunta:** P4, subperguntas 1 a 4 e 8.
+- **Data:** 09/12/2026.
+- **Situação:** completo, leitura enxuta. As páginas HTML do arXiv foram lidas verbatim até cerca de metade; o resto, por resumo da ferramenta de leitura. Cada item diz o que foi lido verbatim e o que veio de resumo.
+- **Atenção:** os estudos do B03 (Shakiba e Chaffey, 2026) e do B04 (Ma et al., 2026; Prather et al., 2024) também são da P4. Entram na tabela da seção 3 sem repetir os detalhes.
+
+## 1. Revisões (checkpoint 1)
+
+- **Elnaffar, S., Rashidi, F. e Abualkishik, A. Z. (2025).** Teaching with AI: a systematic review of chatbots, generative tools, and tutoring systems in programming education. arXiv 2510.03884. <https://arxiv.org/abs/2510.03884>. **Preprint (D)**; segundo a busca, saiu depois no *IJLTER*, 25(1), 2026 (versão publicada não conferida). Lidos verbatim: resumo e seções 1 a 4.2.
+  - PRISMA 2020; cinco bases; artigos revisados de 2022 a 2025; última busca em 3 de agosto de 2025; **58 estudos** incluídos de 514 (seções 3 e 3.3). A avaliação de qualidade fala em 52 estudos (seção 3.5), uma inconsistência do próprio texto.
+  - Benefícios relatados: feedback personalizado, melhora de resultados, economia de tempo. Riscos: **dependência excessiva com aprendizagem superficial em 65,5%** dos estudos, erros da IA e integridade acadêmica (resumo). **Revisão (B), mas a porcentagem conta estudos que mencionam o risco, não estudos que o mediram.**
+  - A revisão **não informa** quantos estudos são experimentais ou controlados, nem a proporção de iniciantes e avançados; não menciona ferramentas agênticas (pelo que foi lido).
+- **Prather, J. et al. (2023).** The robots are here: navigating the generative AI revolution in computing education. *ITiCSE Working Group Reports*. arXiv 2310.00658. **Não lido** neste bloco (só o registro da calibração).
+
+**Leitura:** as revisões confirmam que o campo é grande e recente, mas que a evidência é sobretudo descritiva. "Dependência excessiva" aparece como preocupação na maioria dos estudos, sem medida comum.
+
+## 2. Estudos com chat e Copilot (checkpoint 2)
+
+### 2.1 Kazemitabaar et al. (2023): quatro jeitos de usar o gerador de código
+
+- **Kazemitabaar, M. et al. (2023).** How novices use LLM-based code generators to solve CS1 coding tasks in a self-paced learning environment. *Koli Calling 2023*. arXiv 2309.14049. <https://arxiv.org/abs/2309.14049>. **Revisado (A)**; lido verbatim até a seção 4.4; o resto por resumo da ferramenta.
+  - 33 alunos de **10 a 17 anos** (não universitários), 45 tarefas de Python com o Codex num ambiente autoguiado; cada tarefa tinha uma parte de modificação feita **sem IA** (seções 3.1 e 3.2). **Empírico.**
+  - Quatro abordagens (resumo): **um único prompt** (a IA gera a solução inteira), **passo a passo** (o aluno divide o problema e pede cada parte), **híbrida** (o aluno escreve parte e a IA o resto) e **manual**. Pelo resumo da ferramenta, o prompt único foi a mais frequente (cerca de 46% das tarefas).
+  - O **prompt único** deu a maior taxa de acerto na tarefa feita com IA e a **menor** na modificação seguinte, feita sem IA (resumo). **Empírico.** Pelo resumo da ferramenta, nenhuma abordagem se associou de forma significativa ao pós-teste; os autores tratam as tendências (híbrida positiva, prompt único negativo) como provisórias.
+  - Sinais codificados verbatim: pedir à IA código parecido com o que já estava no editor (135 usos), "o que pode indicar dependência excessiva" (seção 4.2); tentar manualmente antes de pedir, lido como **autorregulação** (seção 4.1.3); comparar a própria solução com a da IA e editar a própria (seção 4.1.5).
+
+### 2.2 Scholl, Schiffner e Kiesler (2024): protocolos de conversa entregues pelos alunos
+
+- **Scholl, A., Schiffner, D. e Kiesler, N. (2024).** Analyzing chat protocols of novice programmers solving introductory programming tasks with ChatGPT. *DELFI 2024*, 63–79. <https://doi.org/10.18420/delfi2024_05>. **Revisado (A)**; lido verbatim até parte da seção 6.
+  - Disciplina introdutória da Universidade Goethe de Frankfurt, inverno de 2023/24; uso do ChatGPT-3.5 **voluntário**, com dois pontos extras de incentivo; 213 alunos com dados válidos e 2.335 prompts (mediana de 7 por aluno) (seções 3.1 e 4). Os alunos entregaram **prompts e respostas** (seção 3.1). **Empírico.**
+  - Análise qualitativa (Mayring), por dois autores, com contagens (seção 3.3). Pedidos de solução foram **1.232 de 2.335 prompts** (cerca de 53%).
+  - Os alunos foram divididos pelo número de prompts: entre os que fizeram poucos (0 a 5), cerca de **81%** dos prompts eram pedidos de solução; entre os que fizeram muitos (12 ou mais), **41%**, e a parcela de correções subiu de cerca de 3% para 22% (seções 4 e 5). Os autores leem o grupo de muitos prompts como quem usa a IA como **parceira de aprendizagem**. **Empírico.**
+  - Limitação (seção 6, verbatim): uma turma, uma universidade. Pelo resumo da ferramenta, os autores citam também o **paradoxo do observador**: os alunos sabiam que os protocolos seriam estudados.
+  - **Leitura para o trilha:** é o caso mais próximo do uso pretendido do trilha (o aluno entrega o registro). O achado contradiz em parte a intuição de que "muitos prompts = dependência": quem fez mais prompts pediu **menos** soluções prontas e corrigiu mais. **Número de prompts não indica, sozinho, nem dependência nem autonomia.**
+
+### 2.3 Rahe e Maalej (2025)
+
+- **Rahe, C. e Maalej, W. (2025).** How do programming students use generative AI? *Proceedings of the ACM on Software Engineering*, 2(FSE), FSE045. arXiv 2501.10091. **Só resumo.**
+  - Experimento exploratório com 37 alunos, com acesso monitorado ao ChatGPT numa tarefa de escrever código. Quem dizia usar IA com frequência pediu mais a **solução inteira**; quem dependia da IA tendia a seguir a sugestão dela **mesmo quando era uma abordagem completamente diferente** da sua. Os autores concluem que a preocupação com perda de **agência** é justificada. **Empírico.**
+
+### 2.4 Perfis de interação e efeito de intervenções
+
+- **AI in the classroom: exploring students' interaction with ChatGPT in programming learning.** *Education and Information Technologies* (2025). <https://doi.org/10.1007/s10639-025-13337-7>. **Só resumo** (autores não conferidos).
+  - Cinco perfis pelo comportamento de prompt, do mais ao menos dependente: geradores de código dependentes da IA; geradores e refinadores dependentes; programadores colaborativos; refinadores assistidos pela IA; programadores independentes. A distribuição dos perfis **mudou com as intervenções** do professor, e houve diferença de pós-teste entre perfis (resumo). **Empírico.**
+  - **Leitura para o trilha:** o perfil não é traço fixo do aluno; muda com o desenho da atividade. Combina com o achado da HADT de que a agência depende da fase (B03).
+
+## 3. Catálogo de métodos e categorias (checkpoint 3)
+
+### 3.1 Tabela comparativa
+
+| Estudo | Amostra e contexto | Ferramenta | Dados | Método | Categorias |
+|---|---|---|---|---|---|
+| Kazemitabaar et al. (2023) | 33 alunos de 10 a 17 anos, Python | Codex | Logs do ambiente | Análise temática | Prompt único, passo a passo, híbrida, manual |
+| Scholl et al. (2024) | 213 alunos de CS1, Alemanha | ChatGPT-3.5 | Prompts e respostas entregues | Codificação qualitativa (Mayring) e contagem | Tipos de pedido (solução, correção…); grupos por volume |
+| Prather et al. (2024) | 21 alunos de CS1, C++ | Copilot e ChatGPT | Observação, entrevista, tela, olhar | Qualitativo | Dificuldades metacognitivas (5 antigas, 3 novas) |
+| Rahe e Maalej (2025) | 37 alunos | ChatGPT monitorado | Conversas | Exploratório | Grau de delegação |
+| EIT (2025) | Não conferido | ChatGPT | Prompts | Perfis | Cinco perfis de dependência |
+| Ma et al. (2026), B04 | 71 alunos, Python, Japão | GPT-4o | Prompts e submissões | Codificação indutiva, kappa 0,88; sequências | 10 códigos em 4 categorias (conceitual, implementação, depuração, reflexiva) |
+| Shakiba e Chaffey (2026), B03 | 105 alunos, eng. de software, Austrália | Várias | Prompts dos diários de IA | Codificação dedutiva, kappa ponderado 0,88; modelos mistos | HADT, T0 a T5 |
+
+### 3.2 Categorias que se repetem
+
+1. **Delegação total** aparece em todos: prompt único (Kazemitabaar), pedido de solução (Scholl), gerador dependente (EIT), T0 (HADT). É o "colou o enunciado e mandou resolver".
+2. **Divisão do problema pelo aluno**: passo a passo, híbrida (Kazemitabaar); pedir componente, especificar restrições (HADT T2, T3).
+3. **Correção e depuração**: correções (Scholl), depuração (Ma), análise do sistema com evidência (HADT T4).
+4. **Pedidos de conceito ou explicação**: conceitual (Ma), consultar conhecimento (HADT T1).
+5. **Reflexão** é rara onde é medida (1,6% em Ma et al.).
+
+### 3.3 Métodos
+
+- Quase todos usam **codificação qualitativa feita por pessoas**, com concordância entre dois codificadores quando é relatada (kappa de cerca de 0,88 em Ma et al. e na HADT). Nenhum dos estudos lidos usou LLM para codificar.
+- Os estudos de trajetória (Ma et al.) acrescentam **análise de sequência** e agrupamento.
+- A maioria analisa **prompts**; Scholl et al. tinham também as respostas, e Prather et al. tinham tela e entrevista.
+
+## 4. Relação entre padrão de uso e aprendizagem
+
+- **Delegar tudo ajuda na tarefa e pode atrapalhar a seguinte, feita sem IA** (Kazemitabaar et al., 2023). **Empírico, mas com adolescentes e sem efeito significativo no pós-teste.**
+- **O padrão não se associou à nota da tarefa** em Ma et al. (2026), só ao número de submissões (resumo da ferramenta).
+- **Ilusão de competência** em quem já tinha dificuldade (Prather et al., 2024). **Qualitativo, n = 21.**
+- **Evidência forte de dano à aprendizagem**, com experimento controlado, só foi vista fora da programação universitária (Fan et al., 2025, escrita; Bastani et al., 2025, ensino médio de matemática, semente do B06 não lida).
+
+**Conclusão:** a evidência de que padrões de uso **predizem** aprendizagem em programação universitária é **fraca e preliminar**. A evidência de que delegar tudo é um padrão comum e reconhecível é **forte** (aparece em todos os estudos).
+
+## 5. Estudos brasileiros (subpergunta 8)
+
+A busca achou, só por trechos de busca (nenhum foi lido):
+- um estudo exploratório de 2026 com 88 alunos de ensino **técnico** em lógica de programação, com IA mediada pelo professor;
+- um estudo com 37 alunos de Programação e Estrutura de Dados II comparando duplas aluno+IA com aluno+aluno (RENOTE);
+- um levantamento nacional de 2023 sobre a percepção dos alunos (produtividade, mas medo de dependência);
+- um mapeamento sistemático na REIC (2025) sobre IA generativa no ensino de programação.
+
+Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirmada:** não há, no que foi achado, estudo brasileiro do tipo que o trilha faria.
+
+## Decisões provisórias (a confirmar com o usuário)
+
+1. Os estudos brasileiros ficaram **só no trecho de busca**, sem leitura e sem referência completa; entram como sinal de lacuna, não como fonte.
+2. Prather et al. (2023, *The robots are here*), Becker et al. (2023), Denny et al. (2024), CodeHelp e CodeAid **não foram lidos**: o bloco priorizou estudos com dados de interação dos alunos.
+
+## Lacunas
+
+- Nenhuma revisão separa estudos com iniciantes e com alunos avançados.
+- Nenhum estudo lido avalia **ferramentas agênticas**; fica para o B06.
+- O artigo da EIT (2025) não teve autores nem números conferidos.
+
+## Paywall a recuperar
+
+| Trabalho | Por que importa | Prioridade |
+|---|---|---|
+| EIT (2025), <https://doi.org/10.1007/s10639-025-13337-7> | Perfis que mudam com a intervenção do professor | Média |
+
+## Fontes lidas
+
+| Referência | Nível | Acesso | O que serviu |
+|---|---|---|---|
+| Elnaffar, Rashidi e Abualkishik (2025), arXiv 2510.03884 | D (revisão) | Parcial | Mapa do campo; dependência como preocupação dominante |
+| Kazemitabaar et al. (2023), Koli Calling | A | Parcial | Quatro abordagens; prompt único e tarefa seguinte |
+| Scholl, Schiffner e Kiesler (2024), DELFI | A | Parcial | Protocolos entregues; volume de prompts × pedidos de solução |
+| Rahe e Maalej (2025), FSE | A | Só resumo | Perda de agência; seguir a IA |
+| EIT (2025), s10639-025-13337-7 | A | Só resumo | Perfis mudam com intervenção |
+
+## Perguntas para o pedagogo
+
+1. O professor da PUCPR já pediu aos alunos que entregassem a conversa com a IA? O que ele leu nela?
+2. "Muitos prompts" é visto como bom ou ruim? Os dados de Scholl et al. sugerem que depende do tipo de prompt, não do número.
+3. O que pesaria mais numa conversa com o aluno: o padrão de uso (delegar tudo) ou o resultado numa tarefa sem IA?
