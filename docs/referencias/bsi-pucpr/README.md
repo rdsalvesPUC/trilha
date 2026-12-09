@@ -70,7 +70,7 @@ Todos **sem link público**.
 ### 6º período
 
 - Design Patterns (2026/2)
-- AI-Assisted Python for Business Problem Solving (2026/2; 5 versões, em português e inglês)
+- AI-Assisted Python for Business Problem Solving, eletiva guardada na pasta do 6º período por engano; não é do 6º período (2026/2; 5 versões, em português e inglês)
 - Especificação de Software (2026/2; 2 versões)
 - Data Analytics (2026/2)
 - LGPD: Proteção de Dados e Privacidade na Era Digital, eletiva (2 planos: 2025/2 e 2026/2)
