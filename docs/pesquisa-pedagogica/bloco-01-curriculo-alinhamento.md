@@ -183,7 +183,32 @@ Os planos de 2026 (5º e 6º período) trazem uma seção padrão, "Orientaçõe
 
 - O uso de IA generativa segue orientações explícitas do professor, que diz **quando, se e de que forma** ela pode ser usada.
 - O estudante que usar IA deve **declarar o uso** nos materiais, com uma declaração padrão: tipo de conteúdo, ferramenta e versão, motivos, e que revisou o conteúdo e assume a responsabilidade (por exemplo, `PE_Analise e Design de Sistemas de Informacao_2026_1_v4.pdf`, seção 7.1).
-- Há um link para "Diretrizes para uso de IA na PUCPR", que não foi seguido (o link está no PDF, não no texto extraído).
+- Há um link para "Diretrizes para uso de IA na PUCPR". O documento foi lido depois (abaixo).
+
+**O que a resolução diz.** Fonte: PUCPR, Conselho Universitário. **Resolução nº 274/2024 – CONSUN**: aprova, *ad referendum*, as Diretrizes para uso da Inteligência Artificial – IA na PUCPR, a partir do 2º semestre de 2024. Curitiba, 21 ago. 2024. 8 p. <https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf> Lido o texto completo, extraído do PDF público.
+
+- **Que documento é.** É a própria Resolução 274/2024, não um texto que a acompanha. A p. 1 traz a resolução assinada pelo presidente do Conselho Universitário, que aprova as diretrizes *ad referendum* do CONSUN e as põe em vigor na data. As p. 2 a 8 são o anexo, "Diretrizes para uso da Inteligência Artificial – IA na PUCPR", de agosto de 2024, preparado pelo Observatório de Inteligência Artificial no Ensino Superior da PUCPR (OIAES). As páginas citadas abaixo são as do rodapé. **Institucional.**
+- **O próprio texto se diz preliminar.** Ele oferece "orientações preliminares", com possibilidade de mudança pelo diálogo com a comunidade acadêmica (Apresentação, p. 5).
+- **Sete critérios para escolher e usar ferramentas de IA** (seção 1, p. 6): transparência, rastreabilidade, inclusão, responsabilidade, não discriminação, segurança e privacidade, e centralidade do ser humano. "Rastreabilidade", aqui, quer dizer que **a ferramenta informa as fontes** do conteúdo que gera. Não trata de registrar o uso que a pessoa faz da ferramenta e não serve de apoio direto ao trilha.
+- **Quem produz conteúdo com IA** assume a responsabilidade, revisa o que a IA gerou, não lista a IA como coautora e declara o uso com uma declaração padrão: tipo de conteúdo, ferramenta e versão, motivos, e que revisou e assume a responsabilidade (seção 2, itens I, IV, V e IX, p. 6–7). A seção 3.1 estende isso a professores e alunos e cita **códigos computacionais** entre os produtos (p. 7).
+- **Cabe ao professor** (seção 3.2, p. 7), em paráfrase:
+  - decidir em que circunstâncias a IA pode ou deve ser usada, considerando os resultados de aprendizagem, as atividades e a avaliação, com autonomia docente (I);
+  - orientar os alunos sobre critérios e motivos (II);
+  - **repensar as avaliações para que o desempenho do aluno não seja mascarado pelo uso de IA** (III);
+  - fixar as consequências do uso inadequado, como anular ou reduzir a nota, e **declará-las no plano de ensino** (V).
+- **Cabe ao aluno** (seção 3.3, p. 7–8), em paráfrase:
+  - seguir a orientação do professor, inclusive nas avaliações formativas e somativas (I);
+  - sem orientação explícita, perguntar ao professor antes de usar (II);
+  - usar com ética e honestidade e declarar o uso (III);
+  - revisar o resultado com senso crítico (IV);
+  - zelar pelo próprio desenvolvimento intelectual e não usar a IA em lugar dos "esforços imprescindíveis ao processo de aprendizagem" (V).
+  - O uso indevido "se caracteriza como utilização de meio ilícito, passível de sanção disciplinar" (VI).
+- **O que a resolução não trata:** registrar, monitorar ou ler o uso de IA dos alunos, detectores de IA, e o que conta como evidência de uso indevido. A LGPD aparece entre os marcos a respeitar (seção 1, p. 5) e, na pesquisa, ao inserir dados em ferramentas de IA (seção 4, III, p. 8).
+
+**Para o trilha:**
+- A seção 3.2, III, pede ao professor exatamente o problema que o trilha quer ajudar a resolver: uma avaliação em que o desempenho não fique mascarado pela IA. **Institucional** (o pedido); o trilha ser uma resposta é **opinião**.
+- A declaração padrão é feita à mão e diz ferramenta, versão e motivo. A trilha registra a ferramenta e o que foi pedido, mas não o motivo declarado. Na melhor hipótese, ela acompanha a declaração; não a substitui. **Opinião.**
+- Numa disciplina que proíbe IA, uma trilha que mostre uso é evidência de "meio ilícito, passível de sanção disciplinar". O peso ético do uso como prova de infração (B07, seção 5) fica maior: passa a ser processo disciplinar, não só nota. **Institucional** (a sanção); a consequência para o trilha é **opinião**.
 
 Cada professor completa a política. Nos planos lidos:
 
@@ -238,7 +263,7 @@ O que Biggs (2014) diz, em paráfrase:
 
 ## Lacunas
 
-- **A Resolução CONSUN 274/2024 e as "Diretrizes para uso de IA na PUCPR"** não foram lidas: os planos só trazem o link. São a fonte primária da política institucional e devem entrar no B02 (avaliação na era da IA) ou no B07 (ética).
+- **A Resolução CONSUN 274/2024**, com as Diretrizes de IA da PUCPR em anexo, foi lida depois, no PDF público (seção 3.3). Falta o **Código Humanitas** (agosto de 2026), citado no B02, que pode ter mudado a política.
 - **Planos do 7º e 8º período:** continuam faltando. O Anexo A do PPC traz as ementas, mas sem RA nem indicadores. Os Projetos Finais (Desenvolvimento Ágil de Produto I e II), que são certificadores e o caso mais provável de uso do trilha, ficaram sem análise de RA.
 - **Figuras do PPC em imagem** (mapa de competências, matriz por competência, contínuo da aprendizagem ativa, relação de eletivas): não lidas. O mapa de competências diria **onde cada EC é internalizado e onde é mobilizado**, o que é essencial para a régua. Pedir o mapa ao pedagogo ou à coordenação.
 - **Fink (2003) e Krathwohl (2002):** só citados pelo PPC; a leitura fica para o B03. A referência de Krathwohl foi conferida: *Theory Into Practice*, 41(4), 212–218, <https://doi.org/10.1207/s15430421tip4104_2>.
@@ -257,6 +282,7 @@ O que Biggs (2014) diz, em paráfrase:
 |---|---|---|---|
 | PUCPR. Projeto Pedagógico do Curso de Bacharelado em Sistemas de Informação, matriz 2023 (versão de 02/08/2024). Arquivo local | E | Completo (texto; figuras não) | Modelo de competências, RA, alinhamento construtivo, avaliação formativa e somativa, matriz curricular |
 | PUCPR. Planos de ensino das pastas do 1º ao 6º período (2024 a 2026), sem as versões antigas e sem as eletivas. Arquivos locais; lidas as seções de RA, indicadores e avaliação | E | Completo (texto extraído) | RA e indicadores por período; autonomia, decisão, autoria, uso de IA |
+| PUCPR, Conselho Universitário. **Resolução nº 274/2024 – CONSUN**: aprova, *ad referendum*, as Diretrizes para uso da Inteligência Artificial – IA na PUCPR, a partir do 2º semestre de 2024. Curitiba, 21 ago. 2024. 8 p. <https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf> | E | Completo | Política de uso de IA: deveres do professor e do aluno, declaração padrão, sanção |
 | Biggs, J. (2014). Constructive alignment in university teaching. *HERDSA Review of Higher Education*, 1, 5–22 | C (revisão do autor, com resumo de estudos empíricos) | Completo | Definição, papel do verbo, avaliação holística, portfólio |
 | Krathwohl, D. R. (2002). A revision of Bloom's taxonomy: an overview. *Theory Into Practice*, 41(4), 212–218 | C | Só a referência conferida | Citada pelo PPC; leitura no B03 |
 

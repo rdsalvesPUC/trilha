@@ -74,12 +74,12 @@ Sete cuidados, cada um com a fonte e o grau de certeza (B07, tabela final):
 
 Os dois achados com mais peso:
 - **Os estudos mais próximos do trilha separaram o registro da nota.** O diário da HADT nunca reduzia nota. Güner e Er tornaram os registros inacessíveis ao professor. Shao et al. só leram depois das notas finais. **Fraca** (é prática de pesquisa, não teste), mas unânime.
-- **Onde a IA é proibida, a trilha vira prova de infração.** Isso destrói o uso formativo, e o aluno passa a ter todo incentivo para desligar a gravação (B01, seção 3.3; B07, seção 5). **Opinião**, apoiada na lei de Campbell e na evidência de *gaming* (Baker et al., 2004).
+- **Onde a IA é proibida, a trilha vira prova de infração.** Isso destrói o uso formativo, e o aluno passa a ter todo incentivo para desligar a gravação (B01, seção 3.3; B07, seção 5). Pela Resolução CONSUN 274/2024, o uso indevido de IA é "meio ilícito, passível de sanção disciplinar" (seção 3.3, VI, p. 8). Nessas disciplinas, portanto, a trilha pode virar prova num processo disciplinar (B07, seção 3.4). **Opinião**, apoiada na lei de Campbell e na evidência de *gaming* (Baker et al., 2004); a sanção é **institucional**.
 
 ### Ponto A. Alinhamento construtivo
 
 - **O PPC já avalia processo e já pede alinhamento** entre RA, indicadores e avaliação (B01, seção 1). **Institucional.**
-- **Nenhum RA obrigatório até o 6º período ensina a trabalhar com IA.** O que existe é uma política de uso (Resolução CONSUN 274/2024), e várias disciplinas proíbem a IA (B01, seção 3.3). **Institucional.**
+- **Nenhum RA obrigatório até o 6º período ensina a trabalhar com IA.** O que existe é uma política de uso, a Resolução CONSUN 274/2024, lida no PDF público. Ela deixa o professor decidir quando a IA vale, pede declaração do aluno e pede ao professor que repense a avaliação para que o desempenho "não seja mascarado" pela IA (seção 3.2, III, p. 7). Várias disciplinas proíbem a IA (B01, seção 3.3). **Institucional.**
 - **Resposta à subpergunta 3:** a trilha só pode cobrar o que os RA da disciplina pedem, lido no registro. Exemplos: delimitar escopo, verificar, selecionar a alternativa adequada, justificar decisões (B01, seção 5). Cobrar "saber usar IA" fere o alinhamento enquanto nenhuma disciplina ensina isso. **Teoria** (Biggs).
 - **Autonomia e autorregulação aparecem nos RA desde o 1º período, mas sem indicador** que diga como observá-las (B01, seção 5). É a lacuna que a régua ocuparia, e também um risco de cobrar o que não é ensinado. **Institucional.**
 
@@ -217,7 +217,6 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 2. **Nenhum estudo usa a trilha de prompts como instrumento de avaliação com nota**, nem estuda a percepção dos alunos de terem os prompts registrados (B02, B07).
 3. **Produção brasileira:** só trechos de busca, nada lido (B05).
 4. **Documentos institucionais não lidos:**
-   - Resolução CONSUN 274/2024 e Diretrizes de IA da PUCPR;
    - Código Humanitas;
    - Resolução CNE/CP nº 1/2026;
    - guia da ANPD;
@@ -275,4 +274,3 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 | TEQSA (Lodge et al., 2023) | Site não respondeu (aberto) | Baixo |
 | Nicol e Macfarlane-Dick (2006), Bodily e Verbert (2017) | Sites das cópias abertas não responderam | Baixo |
 | Gonsalves (2024), <https://doi.org/10.1080/02602938.2024.2415654> | Não buscado | Médio: 74% de declarações falhas |
-| Resolução CONSUN 274/2024 | Não está em busca aberta | **Alto:** política institucional de IA |

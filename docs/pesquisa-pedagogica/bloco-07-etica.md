@@ -60,6 +60,17 @@ Os estudos lidos dizem isso sobre os próprios dados:
 - O que o bloco consegue dizer com segurança: os alunos de graduação são em geral **maiores de idade**, e a instituição é quem define a finalidade e a base legal do tratamento. O trilha já oculta dados sensíveis antes de gravar ([arquitetura.md](../arquitetura.md)).
 - **Lacuna:** a base legal do uso da trilha em avaliação precisa de parecer jurídico da PUCPR; não é algo que esta pesquisa resolve.
 
+### 3.4 A política de IA da PUCPR
+
+Fonte: PUCPR, Conselho Universitário. **Resolução nº 274/2024 – CONSUN**: aprova, *ad referendum*, as Diretrizes para uso da Inteligência Artificial – IA na PUCPR, a partir do 2º semestre de 2024. Curitiba, 21 ago. 2024. 8 p. <https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf> Texto completo lido; resumo no B01, seção 3.3. **Institucional.**
+
+O que pesa para a ética do trilha:
+- **O uso indevido de IA é infração disciplinar.** Ele "se caracteriza como utilização de meio ilícito, passível de sanção disciplinar" (seção 3.3, VI, p. 8). Numa disciplina que proíbe IA, a trilha deixa de ser só dado de avaliação e pode virar prova num processo disciplinar.
+- **As consequências já têm de estar no plano de ensino.** O professor fixa as consequências do uso inadequado e as declara no plano (seção 3.2, V, p. 7). É apoio institucional ao cuidado 5: o uso da trilha também deveria estar declarado ali, antes do semestre.
+- **O aluno já tem de declarar o uso.** A declaração é feita à mão (seção 2, IX, p. 6–7; seção 3.3, III, p. 8). A trilha registra sem o aluno escrever nada, o que muda o que o aluno sabe sobre o que fica registrado. Por isso o cuidado 1 pesa mais.
+- **Privacidade e centralidade do ser humano** estão entre os critérios para escolher e usar ferramentas de IA (seção 1, VI e VII, p. 6). O trilha não é ferramenta de IA, mas grava o uso de uma. Ler esses critérios como aplicáveis ao trilha é **opinião**.
+- **A resolução não trata de registrar ou monitorar o uso de IA dos alunos.** Ela não autoriza nem proíbe o trilha. A base legal continua com a instituição (seção 3.3).
+
 ## 4. A tensão com o escopo: "o aluno não deveria nem sentir que está sendo avaliado"
 
 O [escopo](../escopo.md#4-uso-no-dia-a-dia) quer que o registro seja invisível no dia a dia. A literatura separa duas coisas:
@@ -73,7 +84,7 @@ O [escopo](../escopo.md#4-uso-no-dia-a-dia) quer que o registro seja invisível 
 Sim, pelo que os estudos mais próximos fizeram:
 - **registro só formativo, sem nota** (o diário da HADT) foi o desenho escolhido para ter dados honestos;
 - **registro que vale nota** convida ao *gaming* (Baker et al., 2004; Campbell, 1979) e muda a relação do aluno com o registro;
-- **registro que prova infração**, nas disciplinas que proíbem IA (B01, seção 3.3), é o caso mais grave: o aluno teria todo incentivo a desligar a gravação ou usar outra conta, e a trilha deixa de servir para qualquer outra coisa.
+- **registro que prova infração**, nas disciplinas que proíbem IA (B01, seção 3.3), é o caso mais grave, porque o uso indevido é passível de sanção disciplinar pela Resolução CONSUN 274/2024 (seção 3.4): o aluno teria todo incentivo a desligar a gravação ou usar outra conta, e a trilha deixa de servir para qualquer outra coisa.
 
 **Cuidado 5:** decidir e dizer ao aluno, **antes** do semestre, qual dos três usos vale na disciplina: formativo, parte da avaliação, ou prova de uso proibido. Misturar os três destrói o primeiro.
 
@@ -85,7 +96,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 | 2 | Não transformar o indício em meta (nota por contagem ou por estilo de prompt) | Campbell (1979); Baker et al. (2004); Corbin et al. (2025) | Teoria clássica; empírico indireto |
 | 3 | Ausência de prompt não é ausência de raciocínio; o relatório diz o que não vê | Ma et al. (2026); Shao et al. (2026); B06 | Limitação declarada pelos autores |
 | 4 | "Invisível" é sem atrito, nunca sem conhecimento | Fox et al. (2011); Slade e Prinsloo (2013) | Meta-análise (reatividade) + teoria |
-| 5 | Uso declarado antes do semestre: formativo, avaliativo ou prova de infração | Shakiba e Chaffey (2026); B01 | Prática de pesquisa; sem estudo direto |
+| 5 | Uso declarado antes do semestre: formativo, avaliativo ou prova de infração | Shakiba e Chaffey (2026); B01; Resolução CONSUN 274/2024, seção 3.2, V | Prática de pesquisa; sem estudo direto; a resolução já exige que as consequências estejam no plano |
 | 6 | Grupos que a leitura pode prejudicar ficam como pergunta ao pedagogo | Nenhuma | Hipótese |
 | 7 | Base legal (LGPD) definida pela instituição, com parecer jurídico | Lei 13.709/2018 | Não lida |
 
@@ -122,6 +133,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 | Baker et al. (2004), CHI | A | Só resumo | *Gaming* associado a aprender menos |
 | Campbell (1979) | C | Registro | Lei de Campbell |
 | Lei 13.709/2018 (LGPD) | E | Não lida | Marco legal |
+| PUCPR, Resolução nº 274/2024 – CONSUN (Diretrizes para uso da IA na PUCPR), <https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf> | E | Completo | Uso indevido como infração disciplinar; consequências no plano; declaração de uso |
 
 ## Perguntas para o pedagogo
 

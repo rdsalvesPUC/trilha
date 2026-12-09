@@ -91,7 +91,7 @@ Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do regist
 
 ### 3.4 Normas brasileiras encontradas de passagem
 
-- A busca achou uma resolução nacional do CNE, **CNE/CP nº 1, de 11 de novembro de 2026**, com diretrizes para o uso de IA na educação, e o **Código Humanitas** da PUCPR (agosto de 2026), um código de uso responsável de IA com 12 artigos, que pelo que noticia a imprensa não trata de avaliação de alunos. **Nenhum dos dois foi lido.** A Resolução CONSUN 274/2024, citada nos planos de ensino, **não foi achada** em busca aberta: deve estar na intranet da PUCPR.
+- A busca achou uma resolução nacional do CNE, **CNE/CP nº 1, de 11 de novembro de 2026**, com diretrizes para o uso de IA na educação, e o **Código Humanitas** da PUCPR (agosto de 2026), um código de uso responsável de IA com 12 artigos, que pelo que noticia a imprensa não trata de avaliação de alunos. **Nenhum dos dois foi lido.** A Resolução CONSUN 274/2024, citada nos planos de ensino, não foi achada na busca deste bloco. Depois o usuário achou o PDF público, lido no B01 (seção 3.3).
 
 ## Síntese do bloco
 
@@ -109,7 +109,7 @@ Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do regist
 ## Lacunas
 
 - O documento da TEQSA (Lodge et al., 2023) é aberto, mas o site não respondeu. Reler numa próxima sessão.
-- Resolução CONSUN 274/2024 e Diretrizes para uso de IA da PUCPR: não estão em busca aberta. Pedir ao usuário.
+- Resolução CONSUN 274/2024 e Diretrizes para uso de IA da PUCPR: lidas depois, no B01 (seção 3.3).
 - Resolução CNE/CP nº 1/2026: achada, não lida.
 - Nenhum estudo encontrado usa o registro de prompts como **instrumento de avaliação com nota**; os estudos usam o registro para pesquisa.
 - Produção brasileira: a busca na SBC achou relatos sobre ensinar engenharia de prompt e um estudo do SBES sobre como alunos com e sem experiência escrevem prompts, mas nada sobre avaliar pelo registro de prompts.
