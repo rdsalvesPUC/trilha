@@ -73,7 +73,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 
 ## Decisões provisórias (a confirmar com o usuário)
 
-1. A distinção **instrumental × executiva** é usada como enquadramento do nível 1, atribuída a Nelson-Le Gall (1981) pela literatura secundária, **sem conferência no original**. Se o pedagogo preferir, usar "abuso de ajuda" (Aleven et al., 2003), também só pelo resumo.
+1. A distinção **instrumental × executiva** é usada como enquadramento do nível 1, atribuída a Nelson-Le Gall (1981) pela literatura secundária, **sem conferência no original**. **Atualização do B06:** Rinja et al. (2026) usam a mesma distinção com as mesmas definições, citando Karabenick e Berger (2013), e a aplicam a conversas de alunos com IA ([bloco 06, seção 1.2](bloco-06-estudos-empiricos-b.md#12-rinja-et-al-2026-busca-de-ajuda-instrumental-e-executiva-com-ia)). Se o pedagogo preferir, usar "abuso de ajuda" (Aleven et al., 2003), também só pelo resumo.
 2. O esquema de Ma et al. (2026) entra como vocabulário candidato ao lado da HADT, embora seja um preprint.
 
 ## Lacunas
