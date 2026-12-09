@@ -2,7 +2,7 @@
 
 - **Cobre:** Ponto A do [plano](plano.md#ponto-a-alinhamento-construtivo-cobrar-na-trilha-só-o-que-a-disciplina-ensina) (alinhamento construtivo) e o vocabulário de avaliação do PPC, que serve de base para a P1 e a P2.
 - **Datas:** 09/12/2026.
-- **Situação:** parcial. Checkpoint 1 (PPC) concluído. **Parou em:** checkpoint 2, RA dos planos de ensino do 1º ao 3º período.
+- **Situação:** parcial. Checkpoints 1 (PPC) e 2 (planos do 1º ao 3º) concluídos. **Parou em:** checkpoint 3, planos do 4º ao 6º período e Biggs (1996).
 
 ## Fontes locais e como são citadas
 
@@ -102,6 +102,51 @@ Seção 1.19, "Procedimentos de acompanhamento e de avaliação dos processos de
 - **DevOps está no 7º período na matriz 2023** (Quadro 8 e seção 1.4, "Relação entre teoria e prática"), mas o plano "Plano de Ensino DevOps 2026.2T8B.pdf" está na pasta do 6º período. Pode ser outra eletiva fora do lugar, uma turma de outro curso ou uma mudança de matriz. **A confirmar com o usuário.**
 - A pasta do 6º período tem ainda "PLANO DE ENSINO - 2026-2.pdf", sem disciplina no nome; o checkpoint 3 identifica qual é.
 
+## 2. Os planos de ensino do 1º ao 3º período
+
+Leitura dos RA, dos indicadores de desempenho e dos processos de avaliação. O texto dos PDFs foi extraído com `pdftotext` (instalado com o Git para Windows), só em arquivos temporários fora do repositório. Todos os achados são **institucionais** (nível E). Os planos são de 2024 a 2025; o arquivo citado é o da pasta do período.
+
+### 2.1 "Autonomia" e "autorregulação" já aparecem nos RA desde o 1º período
+
+| Período | Disciplina (arquivo) | Como aparece |
+|---|---|---|
+| 1º | Raciocínio Algorítmico (`EP-planoEnsino-RaciocinioAlgoritmico.pdf`, `PlanoEnsinoRA 2024-1_Divisão_P2-2.pdf`) | RA1: projetar solução algorítmica com pensamento computacional "de forma autônoma"; outro RA cita resolver problemas de baixa complexidade "com autorregulação" |
+| 1º | Resolução de Problemas com Lógica Matemática (`PE_RPLM-CC v2.pdf`) | RA1 e RA2 terminam em "com autorregulação, ética e atitude cooperativa" |
+| 2º | Matemática Discreta (`MatematicaDiscretaAplicações2024-2.pdf`) | Os três RA terminam em "com autorregulação, ética e atitude cooperativa" |
+| 2º | Programação Web (`Plano de Ensino - Programacão web_turma_b.pdf`; o PPC chama a disciplina web do 2º de Web Development: Front-End, e este plano inclui servidor e banco, então pode ser de outra turma ou curso) | Os três RA terminam em "com autonomia"; a ementa diz que ao final o aluno constrói websites "com autonomia e de modo colaborativo" |
+| 3º | Experiência Criativa: Implementação (`Plano de Ensino - Experiência Criativa.pdf`) | RA1: implementar sistema para problema real "de forma colaborativa e autônoma"; RA2: projetar soluções "com autorregulação" |
+| 3º | Web Development: HTML5 Canvas & Games (`Plano de Ensino - HTML 5.pdf`) | RA: implementar sistema "de forma colaborativa e autônoma"; ementa: construir aplicações "com autonomia e segurança" |
+| 3º | Web Development: Framework (`Plano de Ensino - Web Framework.pdf`) | Ementa: construir aplicações web completas "com autonomia e de modo colaborativo" |
+
+**O que os indicadores medem.** Nos planos lidos, "com autonomia" e "com autorregulação" são **qualificadores do RA**, não indicadores. Os indicadores de desempenho medem o ato técnico (analisa, elabora, codifica, formata, persiste). Exemplos:
+
+- Raciocínio Algorítmico, RA1 "de forma autônoma": os indicadores são analisar o problema com pensamento computacional, elaborar a solução e **verificar se a solução está aderente ao problema** (ID1.1 a ID1.3). No RA2, um indicador é verificar se o programa atende aos requisitos (ID2.3).
+- Programação Web (2º): um único indicador repete o qualificador, "elabora requisições síncronas e assíncronas para servidores web com autorregulação" (ID2.1), sem dizer como a autorregulação é observada.
+- Experiência Criativa (3º), RA1 "colaborativa e autônoma": os indicadores são implementar a partir da especificação, usar boas práticas e **monitorar a execução do projeto** de forma ética e colaborativa (ID1.1 a ID1.3).
+
+**Leitura deste bloco:**
+1. **A autonomia é declarada desde o 1º período, mas não é operacionalizada.** Nenhum indicador lido descreve o que seria fazer "com autonomia" ou "com autorregulação", nem como isso muda entre o 1º e o 3º período. É uma lacuna que a régua "quem decide" poderia ocupar, mas também um alerta de alinhamento construtivo: se nenhuma disciplina ensina ou mede autonomia de forma explícita, a trilha não pode cobrá-la como se fosse um RA. Pode, no máximo, oferecer ao professor evidência para um qualificador que ele já escreveu.
+2. **Verificar e monitorar já são indicadores desde o 1º período.** "Verifica se a solução está aderente ao problema" (1º), "verifica se o programa atende aos requisitos" (1º) e "monitora a execução do projeto" (3º) são indicadores de processo que um registro de prompts pode, em parte, evidenciar. Por exemplo: o aluno pede para conferir a solução contra o enunciado, ou corrige o rumo depois de testar. Esses indicadores são o ponto de partida mais seguro para critérios do nível 1, porque já existem e já são cobrados.
+
+### 2.2 Avaliação de processo e de autoria já existe nos projetos
+
+- **Experiência Criativa: Navegando (1º):** a avaliação formativa acontece no desenvolvimento do projeto (aprendizagem baseada em projetos), com feedback coletivo, por equipe e individual **a cada iteração**. Há **acompanhamento semanal da equipe**, que vale 20% de cada RA, e uma **avaliação somativa individual de comprovação de autoria** do projeto e dos artefatos técnicos (`Plano de Ensino - Experiência Criativa Navegando pelos Sistemas de Informação.pdf`, p. 4, quadro de alinhamento e Tabela 1).
+- **Experiência Criativa: Implementação (3º):** nota por sprints (20%, 30% e 40%) mais defesa final (10%), com feedback formativo durante as aulas de implementação (`Plano de Ensino - Experiência Criativa.pdf`, quadro de alinhamento).
+- **Planos de modelo comum (Raciocínio Algorítmico, Programação Web):** definem quatro tipos de avaliação: **diagnóstica**, **formativa** (feedback imediato do professor ou dos colegas), **somativa** (com avaliação por pares) e **devolutiva** (correção comentada uma ou duas semanas depois).
+- **Resolução de Problemas com Lógica Matemática (1º):** usa avaliação por pares e um **protocolo de autocorreção** com gabarito como avaliação formativa (`PE_RPLM-CC v2.pdf`, quadro de alinhamento).
+
+**Para o trilha:** "acompanhamento semanal da equipe" e "comprovação de autoria" são exatamente os dois usos que o usuário descreveu para o trilha: ver o processo e ver quem participou. Já existem como instrumentos nos projetos integradores do 1º período. O trilha não cria uma forma nova de avaliar: dá evidência a instrumentos que os professores já usam, hoje feitos por observação em sala e defesa oral.
+
+### 2.3 Nenhum plano obrigatório do 1º ao 3º trata de trabalhar com IA
+
+- A busca por "inteligência artificial", "IA", "ChatGPT", "Copilot", "LLM" e "generativa" nos planos do 1º ao 3º só encontrou IA como **tema** (o impacto da IA num texto de Filosofia, 2º; um livro sobre aplicações de IA na bibliografia de HTML5, 3º). Nenhum RA, indicador ou atividade menciona usar IA para programar.
+- **Leitura deste bloco:** pelo alinhamento construtivo, até o 3º período nenhuma disciplina ensina a trabalhar com IA. O que a trilha pode olhar nesses períodos são os indicadores que já existem (analisar, verificar, monitorar, delimitar escopo), não "usar bem a IA".
+
+### 2.4 Arquivos que não são do BSI ou estão fora do lugar
+
+- `periodo-3/2025-1S-PUCPR-DFE-PlanoEnsino-v1.0.pdf` é de **Forense Computacional** (competências de cibersegurança), que não está no 3º período da matriz 2023 do BSI. Provavelmente outra eletiva ou disciplina de outro curso. **A confirmar com o usuário.**
+- Alguns planos são compartilhados entre cursos e citam competências de outros cursos: Clínica de TIC lista competências de Ciência da Computação, Engenharia de Software e Sistemas de Informação; Segurança da Informação usa a redação da Engenharia de Software. A redação das competências também varia entre planos e não é idêntica à do PPC (por exemplo, "Construir produtos de software…" em vez de "Implementar sistemas de informação…"). A análise usa a ideia de cada competência, não a redação.
+
 ## Perguntas para o pedagogo (até aqui)
 
 1. O contínuo da aprendizagem ativa (Figura 10 do PPC) é usado para planejar a progressão de autonomia entre os períodos? De onde ele vem?
@@ -109,3 +154,5 @@ Seção 1.19, "Procedimentos de acompanhamento e de avaliação dos processos de
 3. Uma trilha de prompts poderia ser lida contra os indicadores de desempenho que o professor já tem, em vez de contra critérios novos? Em que disciplinas isso faria mais sentido?
 4. Pedir que o aluno leia a própria trilha com a rubrica da disciplina (autoavaliação, como o NDE já recomenda) seria um uso formativo aceitável?
 5. Em quais disciplinas o elemento "testar de forma autorregulada" (A3) é internalizado e em quais é só mobilizado?
+6. "Com autonomia" e "com autorregulação" aparecem em RA desde o 1º período, mas nenhum indicador lido diz como observá-los. Existe uma orientação do NDE ou do CrEAre sobre como avaliar esses qualificadores?
+7. O "acompanhamento semanal da equipe" e a "comprovação de autoria" das Experiências Criativas são feitos como? Que evidência o professor usa hoje?
