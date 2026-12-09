@@ -41,7 +41,7 @@
 
 ### 2.4 Perfis de interação e efeito de intervenções
 
-- **AI in the classroom: exploring students' interaction with ChatGPT in programming learning.** *Education and Information Technologies* (2025). <https://doi.org/10.1007/s10639-025-13337-7>. **Só resumo** (autores não conferidos).
+- **AI in the classroom: exploring students' interaction with ChatGPT in programming learning.** *Education and Information Technologies* (2025). <https://doi.org/10.1007/s10639-025-13337-7>. **Só resumo** (autores não conferidos). *Lido completo no [B08](bloco-08-repescagem.md#4-güner-e-er-2025-os-perfis-do-b05-agora-conferidos): Güner e Er (2025), 158 alunos; ver lá os números.*
   - Cinco perfis pelo comportamento de prompt, do mais ao menos dependente: geradores de código dependentes da IA; geradores e refinadores dependentes; programadores colaborativos; refinadores assistidos pela IA; programadores independentes. A distribuição dos perfis **mudou com as intervenções** do professor, e houve diferença de pós-teste entre perfis (resumo). **Empírico.**
   - **Leitura para o trilha:** o perfil não é traço fixo do aluno; muda com o desenho da atividade. Combina com o achado da HADT de que a agência depende da fase (B03).
 
