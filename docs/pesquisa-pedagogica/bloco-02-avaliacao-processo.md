@@ -1,0 +1,143 @@
+# Bloco 02: avaliação de processo e uso formativo
+
+- **Perguntas:** P1 (formas de avaliar o processo e as evidências que aceitam) e Ponto B (uso formativo).
+- **Data:** 09/12/2026.
+- **Situação:** completo, com leitura enxuta. Os três checkpoints estão no arquivo. Boa parte das fontes foi lida **só pelo resumo ou pelo registro bibliográfico**, porque vários sites recusaram a leitura automática (TEQSA, Strathclyde e Glasgow não responderam). Cada afirmação diz qual foi o acesso.
+
+## Como ler este bloco
+
+- **Acesso:** "texto completo" quer dizer que o texto foi lido; "só resumo" quer dizer que só o resumo ou a página do editor foram vistos; "registro" quer dizer que só a referência foi conferida.
+- **Tipo:** empírico, teórico, opinião do autor ou institucional, como no [plano](plano.md#4-como-cada-bloco-registra-o-que-achou).
+
+## 1. Formativa, somativa, diagnóstica e feedback (checkpoint 1)
+
+### 1.1 Avaliação formativa: a definição de trabalho
+
+- **Black, P. e Wiliam, D. (1998).** Assessment and classroom learning. *Assessment in Education: Principles, Policy & Practice*, 5(1), 7–74. <https://doi.org/10.1080/0969595980050102>. Revisão de literatura; **texto completo** (cópia da Universidade de Glasgow, com extração de texto ruim em parte das páginas).
+  - Definem avaliação formativa de modo amplo: todas as atividades, feitas pelo professor e/ou pelos próprios alunos, que produzem informação usada como **feedback para modificar o ensino e a aprendizagem** (p. 7–8). **Teórico** (definição de trabalho dos autores).
+  - O resumo afirma que a revisão encontrou ganhos de aprendizagem substanciais quando a prática formativa é fortalecida, e trata a **autoavaliação** do aluno como parte do processo (p. 7). **Empírico de segunda mão** (é uma revisão; os estudos originais não foram conferidos).
+  - Ligam o feedback a uma lacuna entre o nível atual e o nível desejado; a ação para fechar a lacuna pode ser do próprio aluno, em autoavaliação, ou do professor (p. 20, retomando Sadler, 1989). **Teórico.**
+- **Leitura para o trilha:** a definição não exige nota nem instrumento formal. Qualquer registro que vire **informação devolvida e usada** para mudar a aprendizagem é formativo. A trilha só é formativa se alguém (o aluno ou o professor) **usar** a leitura dela durante o semestre; gravar não basta.
+
+### 1.2 Feedback e autorregulação
+
+- **Nicol, D. J. e Macfarlane-Dick, D. (2006).** Formative assessment and self-regulated learning: a model and seven principles of good feedback practice. *Studies in Higher Education*, 31(2), 199–218. <https://doi.org/10.1080/03075070600572090>. **Só resumo** (os repositórios da Strathclyde e de Glasgow não responderam).
+  - Releem a pesquisa sobre avaliação formativa para mostrar como o feedback pode ajudar o aluno a se tornar **autorregulado**, e propõem sete princípios de boa prática de feedback. **Teórico** (modelo conceitual), pelo resumo.
+  - É a ponte entre a P1 e a P3: a avaliação formativa não é só o professor dizer o que está errado, é dar ao aluno meios de monitorar o próprio trabalho.
+- **Sementes não lidas neste bloco:** Scriven (1967), Sadler (1989), Wiliam (2011), Hattie e Timperley (2007), Boud (2000), Carless e Boud (2018). Ficaram fora por orçamento; a definição de Black e Wiliam e o modelo de Nicol e Macfarlane-Dick cobrem o que a síntese precisa. Sadler entra só pela retomada que Black e Wiliam fazem dele.
+
+### 1.3 O que a PUCPR já pede (retomada do B01)
+
+O PPC declara avaliação formativa, somativa e diagnóstica, com feedback ao longo do semestre e rubricas também usadas em autoavaliação ([bloco 01, seção 1.4](bloco-01-curriculo-alinhamento.md#14-avaliação-formativa-somativa-e-diagnóstica)). **Institucional.** O vocabulário de Black e Wiliam é o mesmo que o pedagogo da PUCPR vai usar.
+
+## 2. Instrumentos de processo: portfólio, diário e dados de processo em programação (checkpoint 2)
+
+### 2.1 Portfólio e diário de bordo
+
+- **Biggs (2014)**, lido no B01, conta que o alinhamento construtivo nasceu de uma disciplina avaliada por **portfólio**, com diário reflexivo, e defende tarefas em que o aluno apresenta a própria evidência de que atingiu os critérios ([bloco 01, seção 4](bloco-01-curriculo-alinhamento.md#4-alinhamento-construtivo-segundo-biggs)). **Relato e opinião do autor.**
+- **Sementes não lidas:** Paulson, Paulson e Meyer (1991), Moon (2006), Villas Boas, Hoffmann, Luckesi, Perrenoud. A literatura de portfólio tem um traço comum, que aparece até no relato de Biggs: no portfólio **o aluno escolhe** o que entra e escreve uma reflexão sobre a escolha. **Decisão provisória (a confirmar com o usuário):** este bloco não leu os clássicos de portfólio; a diferença abaixo entre trilha e portfólio parte desse traço, conhecido, e de Biggs (2014).
+
+**Leitura para o trilha:** a trilha **não é um portfólio**. O portfólio é uma seleção feita pelo aluno, com reflexão; a trilha é um registro completo e involuntário. A trilha se parece mais com o **dado de processo** da seção 2.2. Ela pode, porém, **alimentar** um portfólio: o aluno escolhe trechos da própria trilha que mostram um RA e comenta por quê (a ideia levantada no B01 a partir de Biggs).
+
+### 2.2 Dados de processo em programação
+
+- **Blikstein, P. (2011).** Using learning analytics to assess students' behavior in open-ended programming tasks. *LAK '11*, 110–116. <https://doi.org/10.1145/2090116.2090132>. **Só resumo.**
+  - Gravou centenas de *snapshots* do código de alunos durante uma tarefa aberta e usou técnicas quantitativas para agrupar comportamentos por experiência em programação. **Empírico, amostra pequena** (um relato fala em 158 arquivos de log de 9 alunos de engenharia; número não conferido no texto).
+  - A continuação, com 154 mil *snapshots* de cerca de 370 alunos, é Blikstein et al. (2014), *Programming pluralism*, *Journal of the Learning Sciences* (só o registro foi visto).
+- **Ihantola, P. et al. (2015).** Educational data mining and learning analytics in programming: literature review and case studies. *ITiCSE Working Group Reports*, 41–63. <https://doi.org/10.1145/2858796.2858798>. **Só resumo.**
+  - Revisão do campo: a maioria dos estudos usa **métricas simples** e é feita numa única instituição e numa única disciplina; os estudos de caso mostram dificuldades de **replicação**. **Revisão (B).**
+- **Leitura para o trilha:** existe uma tradição de quase 15 anos de avaliar programação pelo processo gravado, não só pelo produto. Ela avisa duas coisas que valem para a trilha: métricas simples (contagens) dizem pouco, e um achado de uma turma não se generaliza sem replicação. Isso reforça a regra do usuário de que contagem de prompts não mede debate.
+
+### 2.3 Alunos que entregam o registro da conversa com a IA
+
+Já há estudos em que o aluno entrega o **registro da conversa com a IA** como parte do trabalho. Eles são do B05; aqui só se registra que o instrumento existe:
+
+- Scholl, Schiffner e Kiesler (2024), arXiv 2405.19132: 213 alunos de uma disciplina introdutória na Alemanha resolveram exercícios semanais com o ChatGPT-3.5 e **entregaram os protocolos de conversa**. **Só resumo; preprint (D)** neste bloco; o B05 confere se há versão publicada.
+- "*Give me the code*", arXiv 2411.17855: análise de logs entregues por 69 alunos de primeiro ano, num exercício de projeto. **Só resumo; preprint (D).**
+
+Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do registro como instrumento de avaliação, e não de pesquisa, segue sem evidência neste bloco.
+
+## 3. Avaliação na era da IA generativa e uso formativo (checkpoint 3)
+
+### 3.1 Escalas de uso permitido
+
+- **Perkins, M., Furze, L., Roe, J. e MacVaugh, J. (2024).** The Artificial Intelligence Assessment Scale (AIAS): a framework for ethical integration of generative AI in educational assessment. *Journal of University Teaching and Learning Practice*, 21(6). <https://doi.org/10.53761/q3azde36>. **Texto completo** (versão do arXiv 2312.07086v2, que remete à publicada). As páginas são as do PDF do arXiv.
+  - Cinco níveis cumulativos: (1) sem IA; (2) IA para gerar e estruturar ideias; (3) IA para editar; (4) IA completa partes da tarefa, com avaliação humana; (5) IA em toda a tarefa (p. 7–10). **Teórico** (proposta de *framework*).
+  - O professor escolhe o nível **conforme os resultados de aprendizagem** que quer avaliar (resumo, p. 1). **Opinião dos autores**, e é o mesmo raciocínio do alinhamento construtivo.
+  - No nível 3, o aluno entrega o trabalho original **sem IA em apêndice**, para comparação (p. 7 e 9); no nível 4, o que define o nível é a **avaliação crítica do que a IA gerou** pelo aluno (p. 9–10). **Proposta dos autores.**
+  - Os autores reconhecem que a escala **não impede** quem quiser esconder o uso de IA, e que a ferramenta tinha acabado de ser posta em prática, sem avaliação (p. 12). **Opinião dos autores.** Não há dados empíricos no artigo.
+- **Leitura para o trilha:**
+  1. A política da PUCPR (professor decide "quando, se e de que forma", [bloco 01, seção 3.3](bloco-01-curriculo-alinhamento.md#33-a-política-de-uso-de-ia-generativa-nos-planos-de-2026)) é, na prática, uma escala de uso permitido sem níveis nomeados. A AIAS dá nome aos níveis.
+  2. O trilha faz mais sentido nos níveis 4 e 5, em que a IA trabalha e o aluno **avalia e decide**. No nível 1 (proibido), a trilha só serve como prova de infração, com o problema ético anotado no B01.
+  3. A AIAS pede ao aluno, no nível 3, uma evidência do processo (o original sem IA). A trilha é uma evidência de processo do mesmo tipo, só que automática.
+
+### 3.2 Mudança estrutural, não só discurso
+
+- **Corbin, T., Dawson, P. e Liu, D. (2025).** Talk is cheap: why structural assessment changes are needed for a time of GenAI. *Assessment & Evaluation in Higher Education*, 50(7), 1087–1097. <https://doi.org/10.1080/02602938.2025.2503964>. **Só resumo** (dados conferidos no Crossref).
+  - Distinguem mudanças **discursivas** (instruções que o aluno pode ignorar, como escalas de semáforo e declarações) de mudanças **estruturais** (que mudam a mecânica da tarefa), e dizem que as discursivas criam uma "ilusão de fiscalização". **Opinião dos autores** (artigo conceitual).
+  - **Leitura para o trilha:** pelo argumento deles, a declaração de uso de IA pedida pela PUCPR é uma mudança discursiva. A trilha, gravada pela ferramenta, fica entre as duas: é estrutural no registro, mas pode ser desligada ou contornada (outra conta, outra ferramenta). Isso vai para o B07 (ética e *gaming*).
+- **Lodge, J. M., Howard, S., Bearman, M., Dawson, P. et al. (2023).** *Assessment reform for the age of artificial intelligence*. TEQSA (Austrália). **Não lido** (o site da TEQSA não respondeu). Pelo resumo da UTS, propõe dois "propositions" e cinco princípios e não é normativo. Fica na lista de lacunas, não de paywall (é aberto).
+
+### 3.3 Uso formativo: painéis voltados ao aluno (Ponto B)
+
+- **Bodily, R. e Verbert, K. (2017).** Review of research on student-facing learning analytics dashboards and educational recommender systems. *IEEE Transactions on Learning Technologies*, 10(4), 405–418. <https://doi.org/10.1109/TLT.2017.2740172>. **Só resumo.**
+  - Revisão de mais de 90 artigos (pela versão do LAK '17) sobre sistemas que devolvem ao aluno dados de clique como visualização, feedback ou recomendação. Pedem mais pesquisa sobre o **processo de desenho** desses sistemas e sobre seus efeitos no comportamento e no desempenho. **Revisão (B).**
+- **Jivet, I., Scheffel, M., Specht, M. e Drachsler, H. (2018).** License to evaluate: preparing learning analytics dashboards for educational practice. *LAK '18*, 31–40. <https://doi.org/10.1145/3170358.3170421>. **Só resumo.**
+  - Revisão sistemática: poucos painéis para alunos são avaliados com base nos conceitos educacionais que os fundamentam, e a **comparação com os colegas**, o referencial mais comum nesses painéis, **não foi bem recebida por todos os alunos**. **Revisão (B).**
+- **Leitura para o trilha:**
+  1. Devolver ao aluno a leitura da própria trilha no meio do semestre é um painel voltado ao aluno. A literatura **não garante** que isso ajude; o efeito depende do desenho, e poucos painéis foram avaliados direito.
+  2. **Não comparar com os colegas.** O referencial deve ser o próprio aluno (a trilha dele em semanas anteriores) ou os critérios do RA, não a turma.
+  3. Ponte com o B07: um painel formativo que depois vira nota muda o incentivo (o aluno passa a escrever para o painel).
+
+### 3.4 Normas brasileiras encontradas de passagem
+
+- A busca achou uma resolução nacional do CNE, **CNE/CP nº 1, de 11 de novembro de 2026**, com diretrizes para o uso de IA na educação, e o **Código Humanitas** da PUCPR (agosto de 2026), um código de uso responsável de IA com 12 artigos, que pelo que noticia a imprensa não trata de avaliação de alunos. **Nenhum dos dois foi lido.** A Resolução CONSUN 274/2024, citada nos planos de ensino, **não foi achada** em busca aberta: deve estar na intranet da PUCPR.
+
+## Síntese do bloco
+
+1. **Avaliação formativa é uso, não registro.** Pela definição de Black e Wiliam (1998), a trilha só é formativa se a leitura dela voltar ao aluno ou ao professor e mudar algo durante o semestre.
+2. **A trilha é dado de processo, não portfólio.** É completa e involuntária; o portfólio é escolhido e refletido. A trilha pode alimentar um portfólio se o aluno escolher trechos e comentar.
+3. **Contagem diz pouco.** A tradição de dados de processo em programação (Blikstein, 2011; Ihantola et al., 2015) avisa contra métricas simples e contra generalizar de uma turma.
+4. **O trilha cabe na lógica das escalas de uso permitido.** Ele faz sentido onde a IA é liberada e o aluno precisa avaliar e decidir (níveis 4 e 5 da AIAS). Onde a IA é proibida, vira prova de infração.
+5. **Painel para o aluno, sem comparação com colegas.** O uso formativo é promissor, mas a evidência sobre painéis é fraca e a comparação social tem efeito negativo para parte dos alunos.
+
+## Decisões provisórias (a confirmar com o usuário)
+
+1. Os clássicos de portfólio e diário de bordo (Paulson et al., Moon, autores brasileiros) **não foram lidos**; a distinção entre trilha e portfólio se apoia no traço comum da literatura (escolha e reflexão do aluno) e em Biggs (2014).
+2. Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento.
+
+## Lacunas
+
+- O documento da TEQSA (Lodge et al., 2023) é aberto, mas o site não respondeu. Reler numa próxima sessão.
+- Resolução CONSUN 274/2024 e Diretrizes para uso de IA da PUCPR: não estão em busca aberta. Pedir ao usuário.
+- Resolução CNE/CP nº 1/2026: achada, não lida.
+- Nenhum estudo encontrado usa o registro de prompts como **instrumento de avaliação com nota**; os estudos usam o registro para pesquisa.
+- Produção brasileira: a busca na SBC achou relatos sobre ensinar engenharia de prompt e um estudo do SBES sobre como alunos com e sem experiência escrevem prompts, mas nada sobre avaliar pelo registro de prompts.
+
+## Paywall a recuperar
+
+| Trabalho | Por que importa | Prioridade |
+|---|---|---|
+| Corbin, Dawson e Liu (2025), *Talk is cheap*, AEHE, <https://doi.org/10.1080/02602938.2025.2503964> | Argumento de que declarações e escalas não bastam; pesa na decisão sobre o que o trilha é | Média |
+| Nicol e Macfarlane-Dick (2006), SHE, <https://doi.org/10.1080/03075070600572090> | Sete princípios de feedback ligados à autorregulação | Baixa (há cópias abertas; os sites não responderam) |
+| Bodily e Verbert (2017), IEEE TLT, <https://doi.org/10.1109/TLT.2017.2740172> | Achados da revisão de painéis | Baixa (há cópia na KU Leuven) |
+
+## Fontes lidas
+
+| Referência | Nível | Acesso | O que serviu |
+|---|---|---|---|
+| Black e Wiliam (1998), Assessment in Education | B | Texto completo (extração parcial) | Definição de avaliação formativa |
+| Nicol e Macfarlane-Dick (2006), Studies in Higher Education | C | Só resumo | Feedback e autorregulação |
+| Blikstein (2011), LAK | A | Só resumo | Dados de processo em programação |
+| Ihantola et al. (2015), ITiCSE WG | B | Só resumo | Limites das métricas simples e da replicação |
+| Perkins, Furze, Roe e MacVaugh (2024), JUTLP | C | Texto completo | Escala de uso permitido de IA |
+| Corbin, Dawson e Liu (2025), AEHE | C | Só resumo | Mudança discursiva × estrutural |
+| Bodily e Verbert (2017), IEEE TLT | B | Só resumo | Painéis voltados ao aluno |
+| Jivet et al. (2018), LAK | B | Só resumo | Comparação social em painéis |
+
+## Perguntas para o pedagogo
+
+1. Na PUCPR, um registro que o aluno não escolheu (a trilha) pode entrar como evidência de avaliação, ou só o que o aluno entrega (portfólio, relatório)?
+2. A trilha deveria ser devolvida ao aluno no meio do semestre, como feedback, antes de qualquer uso pelo professor?
+3. A política de IA de cada disciplina tem níveis, como a AIAS, ou é sempre "permitido/proibido"? O NDE pensa em padronizar níveis?
+4. Onde a IA é proibida, o professor quer usar a trilha como prova de uso? A coordenação acha isso aceitável?
