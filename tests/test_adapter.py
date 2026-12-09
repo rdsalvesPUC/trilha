@@ -165,6 +165,80 @@ class Repository(unittest.TestCase):
         self.send("oi", codex=True)
         self.assertEqual([e["author"] for e in self.entries()], ["aluno123"])
 
+    def committed(self):
+        return self.git("show", "--name-only", "--format=", "HEAD").split()
+
+    def commit(self, message="x"):
+        self.git("add", "-A")
+        self.git("commit", "-q", "--allow-empty", "-m", message)
+
+    def test_pre_commit_writes_the_reports_into_the_commit(self):
+        self.cli("enable")
+        self.git("checkout", "-q", "-b", "feat/login")
+        self.send("implemente o login")
+        self.commit()
+        self.assertIn("trilha/aluno123/feat-login.md", self.committed())
+        self.assertIn("trilha/aluno123/feat-login.html", self.committed())
+        self.assertEqual(self.git("status", "--porcelain"), "")
+
+    def test_report_and_redact_commands(self):
+        self.cli("enable")
+        self.send("moro na Rua das Flores")
+        code, out = self.cli("report", "--no-open")
+        self.assertEqual(code, 0, out)
+        self.assertIn("main.html", out)
+        self.assertRegex(out, r"Último prompt gravado: \d\d/")
+        self.assertIn("Rua das Flores", self.cli("search", "flores")[1])
+        code, out = self.cli("redact", "Rua das Flores")
+        self.assertEqual(code, 0, out)
+        self.assertIn("1 prompt", out)
+        self.assertIn("histórico do Git", out)
+        for path in (self.repo / "trilha" / "aluno123").iterdir():
+            self.assertNotIn("Flores", path.read_text(encoding="utf-8"), path.name)
+        code, out = self.cli("verify")
+        self.assertEqual(code, 0, out)
+        self.assertIn("Íntegro", out)
+        self.assertIn("Ocultações manuais registradas: 1", out)
+        [log] = (self.repo / "trilha" / "aluno123").glob("*.jsonl")
+        log.write_text(log.read_text(encoding="utf-8").replace("moro", "vivo"), encoding="utf-8")
+        code, out = self.cli("verify")
+        self.assertEqual(code, 1, out)
+        self.assertIn("ALTERADO", out)
+
+    def broken_plugin(self, cli_source):
+        """Points the installed pre-commit at another cli.py."""
+        self.cli("enable")
+        self.send("oi")
+        fake = self.temp / "cli.py"
+        if cli_source is not None:
+            fake.write_text(cli_source, encoding="utf-8")
+        script = self.pre_commit().read_text(encoding="utf-8")
+        real = (SRC.resolve() / "cli.py").as_posix()
+        self.assertIn(real, script)
+        self.pre_commit().write_text(script.replace(real, fake.as_posix()),
+                                     encoding="utf-8", newline="\n")
+
+    def test_report_failure_does_not_block_the_commit(self):
+        self.broken_plugin("raise RuntimeError('boom')\n")
+        self.commit()
+        self.assertTrue(any(name.endswith(".jsonl") for name in self.committed()))
+        log = self.repo / ".git" / "trilha-errors.log"
+        self.assertIn("boom", log.read_text(encoding="utf-8", errors="replace"))
+
+    def test_missing_plugin_does_not_block_the_commit(self):
+        self.broken_plugin(None)  # as after an uninstall
+        self.commit()
+        self.assertTrue(any(name.endswith(".jsonl") for name in self.committed()))
+        self.assertFalse(any(name.endswith(".md") for name in self.committed()))
+
+    def test_outdated_pre_commit_is_rewritten_by_the_next_prompt(self):
+        self.cli("enable")
+        current = self.pre_commit().read_text(encoding="utf-8")
+        self.pre_commit().write_text(
+            f"#!/bin/sh\n{project.SIGNATURE}\ngit add -- trilha\n", encoding="utf-8")
+        self.send("oi")
+        self.assertEqual(self.pre_commit().read_text(encoding="utf-8"), current)
+
     def test_partial_commit_leaves_the_log_for_the_next_one(self):
         self.cli("enable")
         self.send("oi")

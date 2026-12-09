@@ -4,6 +4,41 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 
 ---
 
+## 2026-12-08 — Sessão 7: leitura
+
+**Como chegamos aqui.** Etapa 4 do caminho até o `0.1.0`: relatórios ([`src/trilha/report.py`](../src/trilha/report.py)), `relatorio`, `buscar`, `verificar` e `ocultar`.
+
+**Como o pre-commit encontra o código do trilha.** O pre-commit é um script do Git, fora da plataforma, e a pasta do plugin muda a cada versão. O hook de captura já sabe onde o plugin está e qual Python o rodou; agora ele **grava esses caminhos e o autor dentro do próprio pre-commit**, e o reescreve quando mudam. Não há arquivo de estado a mais, não é preciso adivinhar `python`/`python3`, e quem só clonou ganha o pre-commit no primeiro prompt. Se o código não estiver lá (plugin desinstalado), o pre-commit só faz o `git add`. Se o relatório falhar, o erro vai para `trilha-errors.log` na pasta do Git do clone e o commit segue.
+
+**Corte por branch.** Vale o campo `branch` de cada linha. Cada commit regenera os relatórios de **todas** as branches presentes nos registros do autor, e não só da atual: assim o relatório sempre corresponde ao registro do mesmo commit, e nenhum prompt sobe sem relatório. Como a saída não tem data de geração, relatório sem novidade não muda.
+
+**Detalhes que a arquitetura não definia**
+
+| Detalhe | Escolha | Por quê |
+|---|---|---|
+| `main` e `master` | Tratadas como a linha principal: relatório fatiado por dia, avisando que não houve branch | O professor precisa ver isso. |
+| Prompt sem branch (HEAD destacado) | Relatório `sem-branch` | Nada gravado fica fora dos relatórios. |
+| Nome do arquivo | Tudo que não é letra sem acento, número, `_`, `.` ou `-` vira `-` | A mesma regra do arquivo de sessão. Branches que caem no mesmo nome dividem um relatório, que lista as duas. |
+| Intervalo | Desde o prompt anterior da mesma sessão, mesmo que seja de outra branch | É o tempo entre a resposta da IA e a reação do aluno. |
+| Prompt longo | Mais de 600 caracteres ou 10 linhas começa recolhido | Cabe na tela sem esconder o comum. |
+| Markdown | O prompt vai como citação, com a formatação escapada | Bloco de código não quebra linha no GitHub; sem escapar, o texto do aluno viraria título ou HTML. |
+| Quem tem os relatórios gerados | Só o autor que está commitando | Evita conflito de merge entre colegas. |
+| Ocultação manual | Nos registros do autor presentes na pasta (e em `unknown`), em todas as ocorrências; marcação `*dado ocultado: manual*` e o campo `manual_redactions` (data e hora) na linha | O próprio pedido de ocultar já foi gravado, com o trecho: é ocultado junto. |
+| Ocultação manual em arquivo já adulterado | Recusada | Recalcular a cadeia faria o arquivo parecer íntegro. |
+| `buscar` | Em todos os autores, sem ligar para maiúsculas e acentos, do mais recente, 10 trechos curtos | Poucos tokens. |
+| `relatorio` | Gera, mostra os caminhos e o último prompt gravado, e abre o HTML no navegador | Como decidido nas sessões 3 e 4. |
+| Versão | `0.0.2` | Mudou o código do plugin. |
+
+**Limites conhecidos.**
+
+- Prompts enviados na `main` antes de criar a branch ficam no relatório da `main`, não no da branch.
+- Depois de atualizar o plugin, o pre-commit só aponta para a versão nova no primeiro prompt seguinte; até lá pode não gerar o relatório (o commit passa).
+- Quem tem pre-commit de outra ferramenta não ganha relatório automático.
+- A ocultação manual não alcança o que já foi commitado (histórico do Git) nem registros que só existem em outra branch.
+- Ocultar e depois recalcular a cadeia é algo que o próprio código aberto permite fazer sem deixar marca; quem protege o que já foi commitado é o histórico do Git.
+
+---
+
 ## 2026-12-08 — Sessão 6: adaptadores e empacotamento
 
 **Como chegamos aqui.** Etapa 3 do caminho até o `0.1.0`: o adaptador ([`src/hook.py`](../src/hook.py)), os manifestos, `ligar`/`desligar` ([`src/cli.py`](../src/cli.py)) e o pre-commit. Testado de verdade nos apps do Claude e do Codex, instalando a partir da branch no GitHub ([resultado](distribuicao.md#o-que-o-teste-do-plugin-mostrou)).
@@ -173,10 +208,12 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [ ] Testar o que o protótipo não cobriu: Mac e Linux; Python só como `py`; Windows sem PowerShell 7; adicionar o marketplace e atualizar o plugin, pela interface dos dois apps e pelos comandos de atualização do README (só a instalação a partir do GitHub foi testada, pela linha de comando); se o app do Codex atualiza o marketplace sozinho (a gravação pararia sem o aluno fazer nada).
 - [x] Implementar o núcleo: registro, ocultação (regras do gitleaks com crédito MIT + lista brasileira) e hash encadeado.
 - [x] Implementar adaptadores, manifestos, `ligar`/`desligar` e o pre-commit.
-- [ ] Etapa 4: como o pre-commit encontra o código do trilha para gerar os relatórios (a pasta do plugin muda a cada versão).
+- [x] Etapa 4: como o pre-commit encontra o código do trilha para gerar os relatórios → o hook de captura grava os caminhos dentro do pre-commit e o reescreve quando mudam (Sessão 7).
 - [x] **Decidir:** `desligar` vale por pessoa ou para o grupo? → **por pessoa** (mantenedor, 2026-12-08): o `desligar` grava `trilha-off` na pasta do Git do clone, que nunca é commitada; o marcador fica e os colegas continuam gravando. O `ligar` remove o `trilha-off`.
 - [ ] Etapa 5: no Codex o login guardado na pasta de dados nunca se atualiza (o `ligar` não sabe qual é a pasta). Troca de conta no `gh` ou máquina compartilhada gravam o autor errado até reinstalar o plugin.
-- [ ] Implementar os relatórios (Markdown e HTML), `buscar`, `verificar` e `ocultar`.
+- [x] Implementar os relatórios (Markdown e HTML), `buscar`, `verificar` e `ocultar`.
+- [ ] Uma sessão que atravessa duas branches ainda não mescladas gera arquivos com o mesmo nome (ou o mesmo arquivo) nas duas: conflito no merge, e resolver à mão quebra a cadeia. Decidir antes do `0.1.0`.
+- [ ] Etapa 5: testar pelos apps o relatório gerado no commit (inclusive na *sandbox* do Codex) e as quatro skills novas.
 - [ ] Lançar o `0.1.0`.
 - [x] Decidir se o projeto vira uma skill, um plugin ou só hooks + scripts → skill/plugin multiplataforma.
 - [x] Confirmar nas docs oficiais o levantamento de [distribuicao.md](distribuicao.md) (instalação, marketplace e gatilhos de captura por plataforma) → Claude Code e Codex confirmados; demais plataformas ficam para quando entrarem.
@@ -187,6 +224,8 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [ ] Testar a hipótese de que só os prompts bastam para entender a trajetória, sem as respostas da IA.
 - [x] Desenhar o relatório por PR (legível por humanos, na linha dos relatórios de cobertura de testes) → Markdown + HTML commitados.
 - [ ] Construir os critérios de avaliação do nível 1 (trajetória), partindo das práticas do mantenedor.
+  - [ ] Pesquisa pedagógica: como a pedagogia estrutura e avalia o aprendizado, e o que um pedagogo tiraria da trilha. Pesquisar frameworks populares de skills de IA foi descartado (mantenedor, 2026-12-09): popularidade não tem validade pedagógica e esses frameworks envelhecem rápido.
+  - [ ] Classificar os prompts por quem toma a decisão (o aluno decide ou entrega a decisão à IA), com o nível esperado por período. Seria uma leitura assistida, que o professor pede à IA dele, e não código do trilha (que continua offline e só com a biblioteca padrão). As categorias dependem da pesquisa acima.
 - [ ] Estudar o PPC e os planos de ensino e derivar o patamar de conhecimento por período (nível 2). Conseguir os planos do 7º e 8º período.
 - [ ] Criar o resumo estruturado por período (texto do próprio projeto) que o nível 2 vai usar.
 - [ ] Sessão dedicada: pontos de virada e ciclo de threads.

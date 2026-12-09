@@ -53,11 +53,12 @@ def capture(payload, platform, data_dir):
                 project.store_author(data_dir, author)
             except OSError:
                 pass  # only a cache: the prompt still gets recorded
+    author = author or "unknown"
     record(root, platform=platform, session=payload["session_id"],
-           author=author or "unknown", prompt=prompt, files=files,
+           author=author, prompt=prompt, files=files,
            branch=project.run("git", "branch", "--show-current", cwd=root) or None,
            mode=payload.get("permission_mode"))
-    project.install_pre_commit(root)
+    project.install_pre_commit(root, author)
 
 
 def main():
