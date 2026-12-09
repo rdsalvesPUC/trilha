@@ -55,7 +55,7 @@
 | Scholl et al. (2024) | 213 alunos de CS1, Alemanha | ChatGPT-3.5 | Prompts e respostas entregues | Codificação qualitativa (Mayring) e contagem | Tipos de pedido (solução, correção…); grupos por volume |
 | Prather et al. (2024) | 21 alunos de CS1, C++ | Copilot e ChatGPT | Observação, entrevista, tela, olhar | Qualitativo | Dificuldades metacognitivas (5 antigas, 3 novas) |
 | Rahe e Maalej (2025) | 37 alunos | ChatGPT monitorado | Conversas | Exploratório | Grau de delegação |
-| EIT (2025) | Não conferido | ChatGPT | Prompts | Perfis | Cinco perfis de dependência |
+| EIT (2025) | 158 alunos (conferido no B08) | ChatGPT | Prompts | Perfis | Cinco perfis de dependência |
 | Ma et al. (2026), B04 | 71 alunos, Python, Japão | GPT-4o | Prompts e submissões | Codificação indutiva, kappa 0,88; sequências | 10 códigos em 4 categorias (conceitual, implementação, depuração, reflexiva) |
 | Shakiba e Chaffey (2026), B03 | 105 alunos, eng. de software, Austrália | Várias | Prompts dos diários de IA | Codificação dedutiva, kappa ponderado 0,88; modelos mistos | HADT, T0 a T5 |
 
@@ -78,7 +78,7 @@
 - **Delegar tudo ajuda na tarefa e pode atrapalhar a seguinte, feita sem IA** (Kazemitabaar et al., 2023). **Empírico, mas com adolescentes e sem efeito significativo no pós-teste.**
 - **O padrão não se associou à nota da tarefa** em Ma et al. (2026), só ao número de submissões (resumo da ferramenta).
 - **Ilusão de competência** em quem já tinha dificuldade (Prather et al., 2024). **Qualitativo, n = 21.**
-- **Evidência forte de dano à aprendizagem**, com experimento controlado, só foi vista fora da programação universitária (Fan et al., 2025, escrita; Bastani et al., 2025, ensino médio de matemática, semente do B06 não lida).
+- **Evidência forte de dano à aprendizagem**, com experimento controlado, só foi vista fora da programação universitária (Fan et al., 2025, escrita; Bastani et al., 2025, ensino médio de matemática, lido completo no B08, seção 6.7).
 
 **Conclusão:** a evidência de que padrões de uso **predizem** aprendizagem em programação universitária é **fraca e preliminar**. A evidência de que delegar tudo é um padrão comum e reconhecível é **forte** (aparece em todos os estudos).
 

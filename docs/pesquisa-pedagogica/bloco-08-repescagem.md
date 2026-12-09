@@ -9,14 +9,14 @@
 
 | Trabalho | Bloco | Prioridade | Resultado |
 |---|---|---|---|
-| Nelson-Le Gall (1981), Developmental Review, <https://doi.org/10.1016/0273-2297(81)90019-8> | B04 | Alta | **Sem acesso.** A ScienceDirect pediu CAPTCHA, que não resolvo. |
-| Slade e Prinsloo (2013), American Behavioral Scientist, <https://doi.org/10.1177/0002764213479366> | B07 | Alta | **Sem acesso** ("Restricted access" na SAGE, mesmo vindo pela CAPES). Li o resumo completo (seção 3). |
+| Nelson-Le Gall (1981), Developmental Review, <https://doi.org/10.1016/0273-2297(81)90019-8> | B04 | Alta | **Sem acesso** na primeira rodada (CAPTCHA na ScienceDirect). **Lido em parte na segunda rodada** (seção 6.3). |
+| Slade e Prinsloo (2013), American Behavioral Scientist, <https://doi.org/10.1177/0002764213479366> | B07 | Alta | **Sem acesso** na primeira rodada; li o resumo completo (seção 3). **Texto completo na segunda rodada** (seção 6.1). |
 | Corbin, Dawson e Liu (2025), AEHE, <https://doi.org/10.1080/02602938.2025.2503964> | B02 | Média | **Texto completo** (seção 2). |
 | Güner e Er (2025), EIT, <https://doi.org/10.1007/s10639-025-13337-7> | B05 | Média | **Texto completo, acesso aberto** (seção 4). |
-| Kalyuga et al. (2003), Educational Psychologist, <https://doi.org/10.1207/S15326985EP3801_4> | B03 | Média | **Só resumo.** Confirma o que o B03 usou (seção 5). |
-| Ifenthaler e Schumacher (2016), ETR&D, <https://doi.org/10.1007/s11423-016-9477-y> | B07 | Média | **Só resumo** (prévia da Springer). Confirma 330 alunos (seção 5). |
-| Aleven et al. (2003), Review of Educational Research | B04 | Média | Não tentado: a sessão sem CAPES não abriria a SAGE, e o resumo já sustenta o uso no B04. |
-| Baker et al. (2004), CHI, <https://doi.org/10.1145/985692.985741> | B07 | Baixa | A ACM mostrou a página sem PDF. Fica o resumo. |
+| Kalyuga et al. (2003), Educational Psychologist, <https://doi.org/10.1207/S15326985EP3801_4> | B03 | Média | **Só resumo**, nas duas rodadas. Confirma o que o B03 usou (seção 5). |
+| Ifenthaler e Schumacher (2016), ETR&D, <https://doi.org/10.1007/s11423-016-9477-y> | B07 | Média | **Só resumo** na primeira rodada (prévia da Springer); confirma 330 alunos (seção 5). **Texto completo na segunda rodada** (seção 6.5). |
+| Aleven et al. (2003), Review of Educational Research | B04 | Média | Não tentado na primeira rodada. **Texto completo na segunda rodada** (seção 6.2). |
+| Baker et al. (2004), CHI, <https://doi.org/10.1145/985692.985741> | B07 | Baixa | A ACM mostrou a página sem PDF na primeira rodada. **Texto completo na segunda rodada** (seção 6.8). |
 | Demais de prioridade baixa | B02–B04 | Baixa | Não tentados; o resumo basta para o uso que tiveram. |
 
 ## 2. Corbin, Dawson e Liu (2025): o que o texto completo acrescenta ao B02
@@ -31,7 +31,7 @@
   - tirar o foco do produto final e criar pontos de verificação autenticados do raciocínio, como discussões ao vivo;
   - os autores avisam que isso **provavelmente avalia outros resultados de aprendizagem**;
   - também propõem olhar a validade no **nível da disciplina**, com tarefas encadeadas, e não tarefa por tarefa.
-- **Declarações de uso falham na prática:** os autores citam Gonsalves (2024, AEHE, <https://doi.org/10.1080/02602938.2024.2415654>), estudo no King's College London em que **até 74% dos alunos não preencheram a declaração de uso de IA como deveriam**, muitos por medo de que admitir o uso pegasse mal. **Achado empírico de segunda mão:** Gonsalves não foi lido.
+- **Declarações de uso falham na prática:** os autores citam Gonsalves (2024, AEHE, <https://doi.org/10.1080/02602938.2024.2415654>), estudo no King's College London em que **até 74% dos alunos não preencheram a declaração de uso de IA como deveriam**, muitos por medo de que admitir o uso pegasse mal. **Achado empírico de segunda mão** na primeira rodada. *Atualização:* Gonsalves foi lido na segunda rodada (seção 6.4). Os "até 74%" são um número de contexto, sem denominador.
 - **A AIAS revista reconhece o limite:** na versão 2 (Perkins, Roe e Furze, 2024, arXiv 2412.09029), os próprios autores dizem que permitir qualquer uso de IA permite, na prática, todo uso. A AIAS passa a servir para "transparent conversations", não para controle (citado por Corbin et al.).
 
 **O que muda para o trilha.** Na classificação de Corbin et al., o trilha fica entre os dois tipos, e a posição depende do uso:
@@ -50,7 +50,7 @@ Isso reforça a decisão provisória do B02, de que a trilha é dado de processo
 - a perspectiva sociocrítica realça **poder, vigilância e transparência**;
 - a identidade do estudante é **"transient, temporal, and context-bound"**.
 
-Esse último ponto sustenta não tratar o rastro de um semestre como retrato permanente do aluno. Os seis princípios **não estão no resumo** e continuam sem leitura.
+Esse último ponto sustenta não tratar o rastro de um semestre como retrato permanente do aluno. Os seis princípios **não estão no resumo**. *Atualização:* foram lidos no texto completo, na segunda rodada (seção 6.1).
 
 ## 4. Güner e Er (2025): os perfis do B05, agora conferidos
 
@@ -99,7 +99,7 @@ Esse último ponto sustenta não tratar o rastro de um semestre como retrato per
 
 ## 6. Segunda repescagem, com a CAPES ativa
 
-**Como:** a mesma de antes: Claude in Chrome numa aba nova, só leitura. O usuário entrou pela CAFe. Antes de abrir os textos, conferi o cabeçalho do portal: "Você está acessando esse portal por: PUCPR". Nada foi baixado para o disco. Os PDFs antigos foram lidos no visualizador do navegador. Nenhum CAPTCHA apareceu. Citação pelo DOI, nunca pelo link da CAPES.
+**Como:** a mesma de antes: Claude in Chrome numa aba nova, só leitura. Antes de abrir os textos, conferi o cabeçalho do portal, que mostrava "Você está acessando esse portal por: PUCPR". Nada foi baixado para o disco. Os PDFs antigos foram lidos no visualizador do navegador. Nenhuma editora acessada pela CAPES pediu CAPTCHA. A PNAS pediu verificação contra robôs, que não faço, e o artigo foi lido no PubMed Central. Citação pelo DOI, nunca pelo link da CAPES.
 
 | Trabalho | Bloco | Resultado |
 |---|---|---|
@@ -112,7 +112,9 @@ Esse último ponto sustenta não tratar o rastro de um semestre como retrato per
 | Kalyuga et al. (2003); Nicol e Macfarlane-Dick (2006); Winne (2010) | B03, B02, B04 | **Sem acesso:** a T&F pede compra mesmo pela CAPES ("Get Access") |
 | Biggs (1996), <https://doi.org/10.1007/BF00138871> | B01 | Acesso existe ("Access provided by CAPES Springer"), mas **não lido**: prioridade baixa, Biggs (2014) cobre |
 | Jivet et al. (2018) | B02 | Acesso aberto na ACM; **não lido** nesta rodada (prioridade baixa) |
-| Fan et al. (2025), Parasuraman et al. (2000), Bastani et al. (2025) | B03, B04, B06 | **Não tentados** nesta rodada: prioridade baixa, e o resumo sustenta o uso |
+| Bastani et al. (2025), <https://doi.org/10.1073/pnas.2422633122> | B06 | **Texto completo** no PubMed Central (a PNAS pediu verificação contra robôs, que não faço). Errata lida (seção 6.7) |
+| Baker et al. (2004), <https://doi.org/10.1145/985692.985741> | B07 | **Texto completo** (leitor da ACM; acesso livre) (seção 6.8) |
+| Fan et al. (2025), Parasuraman et al. (2000) | B04, B03 | **Não tentados:** prioridade baixa, e o resumo sustenta o uso |
 
 ### 6.1 Slade e Prinsloo (2013): os seis princípios
 
@@ -141,7 +143,8 @@ Das "considerações" que seguem os princípios:
 - **No Geometry Cognitive Tutor, os alunos se concentravam na última dica**, a que quase dá a resposta (*bottom-out hint*). Gastavam pouco tempo nas dicas que explicam o porquê e ignoravam o glossário (p. 289–290, relatando Aleven e Koedinger, 2000).
 - **Ajuda instrumental × executiva:** a revisão relata Arbreton (1998), que separou a ajuda instrumental (dicas) da executiva (respostas). Num estudo com 384 alunos de 5º ano, os alunos com metas de aprendizagem relataram pedir mais ajuda instrumental (p. 303).
 - **Orientação para o desempenho** leva ao **uso excessivo de ajuda executiva**, voltada a chegar rápido à resposta certa. Em sala, leva também a **evitar ajuda**, por vergonha; num ambiente digital o risco seria menor, porque a ajuda é mais anônima (p. 309–310).
-- **Correção do B04:** o termo **"abuso de ajuda"** (*help abuse*) **não aparece** neste texto. A revisão fala em "uso excessivo de ajuda executiva" e em foco na última dica.
+- **Subuso e uso excessivo:** a revisão fala em alunos que **usam ajuda de menos** (*underuse*), o que parece frequente, e em alunos que **usam ajuda demais** (*overuse*), quando a etapa estava ao alcance deles. Propõe sistemas que detectem os dois casos (p. 308).
+- **Correção do B04:** o termo **"abuso de ajuda"** (*help abuse*) **não aparece** em nenhuma das 44 páginas (p. 277–320), conferidas por busca no texto inteiro. A revisão fala em "uso excessivo" de ajuda e em foco na última dica.
 
 ### 6.3 Nelson-Le Gall (1981): a distinção, agora no original
 
@@ -163,10 +166,10 @@ Das "considerações" que seguem os princípios:
 
 ### 6.4 Gonsalves (2024): o número dos 74%
 
-**Referência:** Gonsalves, C. (2024). Addressing student non-compliance in AI use declarations: implications for academic integrity and assessment in higher education. *Assessment & Evaluation in Higher Education*. <https://doi.org/10.1080/02602938.2024.2415654>. A versão HTML não tem número de página. **Empírico (A)**, estudo de caso único.
+**Referência:** Gonsalves, C. (2024). Addressing student non-compliance in AI use declarations: implications for academic integrity and assessment in higher education. *Assessment & Evaluation in Higher Education*, 50(4), 592–606 (publicado online em 2024; no fascículo de 2025). <https://doi.org/10.1080/02602938.2024.2415654>. A versão HTML não tem número de página. **Empírico (A)**, estudo de caso único.
 
 - **Os "até 74%"** vêm da descrição do contexto, não da coleta do estudo. Na King's Business School, depois que a folha de rosto passou a pedir a declaração de uso de IA, "até 74% dos alunos" de módulos de graduação e pós-graduação deixaram a declaração em branco. O texto não diz o denominador nem como o número foi medido (seção do contexto).
-- **A política dizia que o uso declarado não afetaria a nota.** Mesmo assim, o medo de punição foi o primeiro motivo para não declarar.
+- **A política dizia que o uso declarado não afetaria a nota.** Mesmo assim, o medo de punição esteve entre os principais motivos para não declarar, junto com a dúvida sobre o que precisa ser declarado.
 - **Dados do estudo:**
   - questionário com 57 respostas válidas, 3,7% da população (a unidade é o aluno). Dos que responderam, 79% disseram usar IA nos trabalhos, e só 65% desses disseram declarar sempre;
   - 17 entrevistas semiestruturadas.
@@ -178,7 +181,7 @@ Das "considerações" que seguem os princípios:
   - pressão dos colegas. "Todo mundo usa" apareceu em 13 das 17 entrevistas.
 - **Limite declarado pela autora:** caso único, amostra pequena.
 
-**Para o trilha e para a PUCPR:** a Resolução CONSUN 274/2024 também se apoia numa declaração manual, e na PUCPR o uso indevido é passível de sanção disciplinar (B01, seção 3.3). Pelo que Gonsalves achou, o medo de punição é o primeiro motivo para não declarar, mesmo quando a política promete não punir. É **indício** de que uma declaração manual, sozinha, tende a sair incompleta. Mas é um caso só, e a medida dos 74% não é descrita. **Fraca.**
+**Para o trilha e para a PUCPR:** a Resolução CONSUN 274/2024 também se apoia numa declaração manual, e na PUCPR o uso indevido é passível de sanção disciplinar (B01, seção 3.3). Pelo que Gonsalves achou, o medo de punição está entre os principais motivos para não declarar, mesmo quando a política promete não punir. É **indício** de que uma declaração manual, sozinha, tende a sair incompleta. Mas é um caso só, e a medida dos 74% não é descrita. **Fraca.**
 
 ### 6.5 Ifenthaler e Schumacher (2016): o que os alunos aceitam compartilhar
 
@@ -204,19 +207,53 @@ Das "considerações" que seguem os princípios:
 
 **Para o trilha:** confirma a conclusão do B02, agora pelo texto completo. Um painel para o aluno tem efeito incerto e pouco uso espontâneo. Se o trilha devolver a leitura ao aluno, ela tende a ser usada mais se chegar até ele do que se ele tiver de ir buscá-la. **Fraca.**
 
+### 6.7 Bastani et al. (2025): o texto completo e a errata
+
+**Referência:** Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö. e Mariman, R. (2025). Generative AI without guardrails can harm learning: evidence from high school mathematics. *PNAS*, 122(26), e2422633122. <https://doi.org/10.1073/pnas.2422633122>. Lido no PubMed Central (PMC12232635). **Empírico (A)**, experimento randomizado por turma.
+
+- **A errata** (<https://doi.org/10.1073/pnas.2518204122>, PMC12403119) só corrige a afiliação de um autor. Não mexe em nenhum número.
+- **Desenho:** quase 1.000 alunos de 9º a 11º ano, em cerca de 50 turmas de uma escola de ensino médio na Turquia, no primeiro semestre de 2023–2024. Foram quatro sessões de 90 minutos. Em cada uma, os alunos faziam uma prática com ou sem o tutor, conforme o braço sorteado, e depois uma prova sem nenhum recurso. As duas partes contavam para a nota.
+- **Os 48% e os 17%** são de **nota**, relativos à média do grupo de controle, e foram conferidos no texto (seção "Main Results", tabela 1):
+  - na prática, o GPT Base subiu a nota em 0,137 de 1, sobre uma média de 0,284 (48%);
+  - na prova, a nota do GPT Base caiu 0,054, sobre uma média de 0,321 (17%);
+  - o GPT Tutor teve +127% na prática e, na prova, ficou estatisticamente igual ao controle.
+- **O padrão das mensagens** (seção "Student Engagement"). No GPT Base, a mensagem mais comum era só pedir a resposta. Considerando a primeira mensagem de cada problema na primeira sessão, 67% das interações no GPT Base **repetiam o enunciado ou pediam a resposta**, contra 37% no GPT Tutor. A unidade é a interação, não o aluno.
+- **Percepção:** os alunos do GPT Base não acharam que aprenderam menos (seção "Student Perception").
+
+**Para o trilha:** "repetir o enunciado ou pedir a resposta" é o mesmo padrão do critério "colou o enunciado" do nível 1, num experimento em que esse padrão vem junto com aprender menos. O nível de ensino e a disciplina são outros, então serve como **analogia forte**, não como achado sobre o BSI.
+
+### 6.8 Baker et al. (2004): o que o estudo de *gaming* mostra e o que não mostra
+
+**Referência:** já no B07. Lido no leitor da ACM; páginas dos anais (383–390). **Empírico (A)**, estudo observacional.
+
+- **Desenho (p. 384–385):**
+  - 70 alunos de 12 a 14 anos, em 5 turmas de duas escolas nos EUA;
+  - uma unidade de duas aulas num tutor cognitivo de matemática;
+  - 563 observações de 20 segundos, cerca de 8 por aluno.
+- **Gaming** é tirar proveito das regularidades do software para chegar à resposta sem pensar no conteúdo: pedir ajuda rápido e repetidas vezes até o tutor dar a resposta, ou chutar em sequência (p. 383).
+- **Resultados (p. 386–387):**
+  - *gaming* apareceu em 3% das observações; 24% dos alunos fizeram *gaming* ao menos uma vez;
+  - foi o único comportamento fora da tarefa correlacionado com a nota do pós-teste (r = −0,38). Continua significativo controlando o conhecimento prévio e o desempenho geral (correlação parcial = −0,34);
+  - quem fazia muito *gaming* (8 alunos) teve 44% no pós-teste, contra 68% de 24 alunos com o mesmo conhecimento prévio baixo que não faziam. A diferença é só marginalmente significativa (p = 0,10).
+- **Ligação com o B04:** os autores aproximam o *gaming* da ajuda **executiva** e da orientação para o desempenho (p. 388).
+- **O que o estudo não mostra:** ele **não testa** se dar nota ao registro provoca *gaming*. O registro não valia nota, e os alunos foram observados sem saber o momento exato (p. 386). Ao contrário: os autores sugerem um "medidor de esforço" visto pelo professor e usado na nota, e admitem que isso tornaria convencer o software de que se está tentando aprender "uma meta de desempenho em si" (p. 389).
+
+**Correção do B07 e do B09:** Baker et al. sustentam que o *gaming* existe e se associa a aprender menos. A ideia de que **dar nota à trilha convida ao *gaming*** vem da lei de Campbell (teoria), não deste estudo. O próprio Baker et al. reconhece esse risco quando propõe o medidor de esforço.
+
 ## Decisões provisórias (a confirmar com o usuário)
 
-1. **Não tentei entrar pela CAFe.** A regra do plano proíbe mexer no login. *Atualização:* o usuário entrou, e a segunda rodada (seção 6) leu o que dependia da sessão institucional.
+1. **Não tentei entrar pela CAFe.** A regra do plano proíbe mexer no login. *Atualização:* na segunda rodada, o cabeçalho do portal mostrava acesso pela PUCPR, e foi lido o que dependia da sessão institucional (seção 6).
 2. **CAPTCHA:** não resolvo CAPTCHA. *Atualização:* na segunda rodada não houve CAPTCHA, e a distinção instrumental × executiva foi conferida em Nelson-Le Gall (1981), p. 227 (seção 6.3).
 3. **η² da EIT:** usei o valor recalculado, não o publicado, e registrei os dois.
 4. **Gonsalves (2024)** entrava como achado de segunda mão, via Corbin et al. *Atualização:* lido na segunda rodada (seção 6.4). Os "até 74%" são uma observação do contexto, sem denominador, e não um resultado medido pelo estudo.
 5. **Nelson-Le Gall (1981)** foi lido só nas p. 224–231, que trazem as definições e o modelo. As p. 231–246 detalham cada etapa e ficaram fora.
+6. **Bastani et al. (2025)** foi lido no PubMed Central, e não na PNAS, porque a PNAS pediu verificação contra robôs.
 
 ## Lacunas
 
 - Kalyuga et al. (2003), Nicol e Macfarlane-Dick (2006) e Winne (2010): a T&F não os libera nem pela CAPES.
 - Nelson-Le Gall (1981), p. 231–246: não lidas.
-- Jivet et al. (2018), Fan et al. (2025), Parasuraman et al. (2000), Bastani et al. (2025) e Biggs (1996): não tentados ou não lidos nesta rodada (prioridade baixa).
+- Jivet et al. (2018), Fan et al. (2025), Parasuraman et al. (2000) e Biggs (1996): não tentados ou não lidos nesta rodada (prioridade baixa).
 
 ## Fontes lidas
 
@@ -233,6 +270,8 @@ Das "considerações" que seguem os princípios:
 | Gonsalves (2024), AEHE | A | Texto completo | "Até 74%" sem denominador; medo de punição; 57 respostas, 17 entrevistas |
 | Ifenthaler e Schumacher (2016), ETR&D (2ª rodada) | A | Texto completo | Alunos recusam compartilhar rastros de comportamento online |
 | Bodily e Verbert (2017), IEEE TLT | B | Texto completo | Efeitos mistos; cerca de 30% de uso |
+| Bastani et al. (2025), PNAS | A | Texto completo (PMC) e errata | 48% e 17% são de nota; 67% × 37% de interações que pedem a resposta |
+| Baker et al. (2004), CHI | A | Texto completo | *Gaming*: r = −0,38; não testa nota como incentivo |
 
 ## Perguntas para o pedagogo
 

@@ -76,7 +76,7 @@ A leitura completa de Slade e Prinsloo (2013) acrescenta duas perguntas que o tr
 
 Os dois achados com mais peso:
 - **Os estudos mais próximos do trilha separaram o registro da nota.** O diário da HADT nunca reduzia nota. Güner e Er tornaram os registros inacessíveis ao professor. Shao et al. só leram depois das notas finais. **Fraca** (é prática de pesquisa, não teste), mas unânime.
-- **Onde a IA é proibida, a trilha vira prova de infração.** Isso destrói o uso formativo, e o aluno passa a ter todo incentivo para desligar a gravação (B01, seção 3.3; B07, seção 5). Pela Resolução CONSUN 274/2024, o uso indevido de IA é "meio ilícito, passível de sanção disciplinar" (seção 3.3, VI, p. 8). Nessas disciplinas, portanto, a trilha pode virar prova num processo disciplinar (B07, seção 3.4). **Opinião**, apoiada na lei de Campbell e na evidência de *gaming* (Baker et al., 2004); a sanção é **institucional**.
+- **Onde a IA é proibida, a trilha vira prova de infração.** Isso destrói o uso formativo, e o aluno passa a ter todo incentivo para desligar a gravação (B01, seção 3.3; B07, seção 5). Pela Resolução CONSUN 274/2024, o uso indevido de IA é "meio ilícito, passível de sanção disciplinar" (seção 3.3, VI, p. 8). Nessas disciplinas, portanto, a trilha pode virar prova num processo disciplinar (B07, seção 3.4). **Opinião**, apoiada na lei de Campbell. Baker et al. (2004) mostram que o *gaming* se associa a aprender menos, mas não testam a nota como causa (B08, seção 6.8). A sanção é **institucional**.
 
 ### Ponto A. Alinhamento construtivo
 
@@ -203,7 +203,7 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 | Ponto | Lado A | Lado B |
 |---|---|---|
 | Padrão de uso prevê aprendizagem? | Prevê: colar o enunciado prevê nota menor (Rinja et al.); os independentes vão melhor no pós-teste (Güner e Er) | Não prevê: a nota não variou com a trajetória (Shao et al.); não houve efeito no pós-teste (Kazemitabaar et al.) |
-| Declarar o uso de IA funciona? | É a base das políticas (AIAS; política da PUCPR) | "Até 74%" dos alunos deixaram a declaração em branco na King's Business School, número de contexto, sem denominador. O primeiro motivo foi o medo de punição, mesmo com a política prometendo não punir (Gonsalves, 2024; B08, seção 6.4). "Ilusão de fiscalização" (Corbin et al.) |
+| Declarar o uso de IA funciona? | É a base das políticas (AIAS; política da PUCPR) | "Até 74%" dos alunos deixaram a declaração em branco na King's Business School, número de contexto, sem denominador. O medo de punição esteve entre os principais motivos, mesmo com a política prometendo não punir (Gonsalves, 2024; B08, seção 6.4). "Ilusão de fiscalização" (Corbin et al.) |
 | Avaliar o processo resolve a validade? | Saída estrutural (Corbin et al.) | Os mesmos autores dizem que isso avalia outros resultados de aprendizagem |
 
 ### 5.4 O que só a prática da PUCPR responde

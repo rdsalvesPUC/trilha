@@ -68,7 +68,7 @@
   - uma proposta de currículo para ensinar Claude Code (arXiv 2604.17460, **só resumo**), que diz que essas ferramentas mudaram o papel do desenvolvedor de **escrever para revisar**;
   - a página de uma disciplina da Carnegie Mellon (15-113, 2026), **não revisada por pares**: no início do semestre de outono, 19 de 55 alunos já diziam usar um agente no editor ou no terminal como fluxo habitual. **Número não conferido:** veio de um resumo de busca, e a auditoria não o achou nas páginas atuais da disciplina (<https://www.cs.cmu.edu/~113/>, <https://www.cs.cmu.edu/~113/bestPractices.html>). Serve só como sinal de que o uso já é comum.
 - **Alunos de períodos avançados:** todos os estudos lidos são de primeiro ou segundo ano. Rinja et al. (disciplina de IA, nível não conferido) é o único que talvez não seja de iniciantes.
-- **Contraste de fora da programação:** Bastani, H. et al. (2025). Generative AI without guardrails can harm learning: evidence from high school mathematics. *PNAS*, 122(26), e2422633122. <https://doi.org/10.1073/pnas.2422633122>. **Só resumo.** Experimento de campo com quase mil alunos de ensino médio na Turquia: com um ChatGPT sem restrições, a nota na prática subiu 48%, mas **na prova sem IA a nota caiu 17%** em relação a quem nunca teve acesso (resumo conferido no PubMed, PMID 40560616; há uma errata publicada, <https://doi.org/10.1073/pnas.2518204122>, não lida); um tutor com salvaguardas evitou quase todo o dano. **Empírico, experimento controlado**, mas outro nível de ensino e outra disciplina.
+- **Contraste de fora da programação:** Bastani, H. et al. (2025). Generative AI without guardrails can harm learning: evidence from high school mathematics. *PNAS*, 122(26), e2422633122. <https://doi.org/10.1073/pnas.2422633122>. **Texto completo** na segunda repescagem, pelo PubMed Central ([B08, seção 6.7](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Experimento de campo com quase mil alunos de ensino médio na Turquia: com um ChatGPT sem restrições, a nota na prática subiu 48%, mas **na prova sem IA a nota caiu 17%** em relação a quem nunca teve acesso (resumo conferido no PubMed, PMID 40560616; a errata, <https://doi.org/10.1073/pnas.2518204122>, só corrige a afiliação de um autor); um tutor com salvaguardas evitou quase todo o dano. Na primeira sessão, 67% das primeiras mensagens de cada problema no ChatGPT sem restrições repetiam o enunciado ou pediam a resposta, contra 37% no tutor com salvaguardas. **Empírico, experimento controlado**, mas outro nível de ensino e outra disciplina.
 
 **O que transfere para o trilha e o que não:**
 - **Transfere:** a distinção delegar × decidir, os sinais concretos (colar o enunciado, pedir com evidência), a leitura por fase.
@@ -94,7 +94,7 @@
 
 ## Paywall a recuperar
 
-Nenhum: os trabalhos centrais deste bloco são abertos. Bastani et al. (2025) é aberto na PNAS e foi lido só pelo resumo por orçamento.
+Nenhum: os trabalhos centrais deste bloco são abertos. Bastani et al. (2025) é aberto e foi lido completo no PubMed Central na segunda repescagem (B08, seção 6.7).
 
 ## Fontes lidas
 
@@ -102,7 +102,7 @@ Nenhum: os trabalhos centrais deste bloco são abertos. Bastani et al. (2025) é
 |---|---|---|---|
 | Shao et al. (2026), arXiv 2604.10400 | D | Texto completo | Tipos de trajetória; reaproveitamento do código da IA |
 | Rinja et al. (2026), arXiv 2604.27134 | D | Texto completo | Busca instrumental × executiva com IA; colar o enunciado prevê nota menor |
-| Bastani et al. (2025), PNAS | A | Só resumo | Dano à aprendizagem sem salvaguardas (contraste) |
+| Bastani et al. (2025), PNAS | A | Texto completo (no B08) | Dano à aprendizagem sem salvaguardas (contraste) |
 | arXiv 2608.05898 (análise de programas de disciplina) | D | Só resumo | Claude Code é a ferramenta mais citada nas disciplinas |
 | arXiv 2604.17460 (currículo para Claude Code) | D | Só resumo | Mudança de escrever para revisar |
 

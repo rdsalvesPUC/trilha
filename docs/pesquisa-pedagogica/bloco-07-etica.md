@@ -22,7 +22,7 @@
 
 ### 2.2 *Gaming* e a lei de Campbell
 
-- **Baker, R. S., Corbett, A. T., Koedinger, K. R. e Wagner, A. Z. (2004).** Off-task behavior in the cognitive tutor classroom: when students "game the system". *CHI 2004*, 383–390. <https://doi.org/10.1145/985692.985741>. **Só resumo.** Explorar as propriedades do sistema para avançar sem aprender (**gaming**) foi o comportamento fora da tarefa **mais associado a aprender menos**, mais do que conversar ou navegar na web. **Empírico.**
+- **Baker, R. S., Corbett, A. T., Koedinger, K. R. e Wagner, A. Z. (2004).** Off-task behavior in the cognitive tutor classroom: when students "game the system". *CHI 2004*, 383–390. <https://doi.org/10.1145/985692.985741>. **Texto completo** na segunda repescagem ([B08, seção 6.8](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Com 70 alunos de 12 a 14 anos, explorar as propriedades do sistema para avançar sem aprender (**gaming**) foi o único comportamento fora da tarefa correlacionado com aprender menos (r = −0,38), mais do que conversar ou navegar na web. **Empírico.** **O estudo não testa** se dar nota ao registro provoca *gaming*: o registro não valia nota.
 - **Campbell, D. T. (1979).** Assessing the impact of planned social change. *Evaluation and Program Planning*, 2(1), 67–90. **Registro.** Origem da "lei de Campbell": quanto mais um indicador quantitativo é usado para decisões, mais ele fica sujeito a pressões que o corrompem e distorcem o processo que deveria medir. **Teórico.**
 - **Corbin, Dawson e Liu (2025)**, do B02: mudanças só de discurso criam uma "ilusão de fiscalização". **Opinião dos autores.**
 - **Evidência dos próprios estudos de prompts:**
@@ -30,7 +30,7 @@
   - Shao et al. (2026) só analisaram os históricos **depois** de as notas finais saírem (p. 7; B06);
   - Scholl et al. (2024) apontam o **paradoxo do observador** como limitação: os alunos sabiam que seriam estudados (B05, pelo resumo da ferramenta).
 
-**Cuidado 2, não transformar o indicador em meta:** se a trilha virar nota, o aluno aprende a escrever prompts "bonitos" (com restrições e justificativas de fachada), e o indício perde valor. Os estudos mais próximos do trilha protegeram o registro **separando-o da nota**. **Certeza:** teoria clássica (Campbell) e evidência empírica de *gaming* em tutores; nenhuma evidência direta com trilhas de prompts.
+**Cuidado 2, não transformar o indicador em meta:** se a trilha virar nota, o aluno aprende a escrever prompts "bonitos" (com restrições e justificativas de fachada), e o indício perde valor. Os estudos mais próximos do trilha protegeram o registro **separando-o da nota**. **Certeza:** teoria clássica (Campbell) e evidência empírica de que o *gaming* em tutores se associa a aprender menos (Baker et al.); nenhuma evidência de que dar nota ao registro provoque *gaming*, nem com tutores nem com trilhas de prompts.
 
 ## 3. Limites do rastro, equidade e LGPD (checkpoint 3)
 
@@ -83,7 +83,7 @@ O [escopo](../escopo.md#4-uso-no-dia-a-dia) quer que o registro seja invisível 
 
 Sim, pelo que os estudos mais próximos fizeram:
 - **registro só formativo, sem nota** (o diário da HADT) foi o desenho escolhido para ter dados honestos;
-- **registro que vale nota** convida ao *gaming* (Baker et al., 2004; Campbell, 1979) e muda a relação do aluno com o registro;
+- **registro que vale nota** convida ao *gaming* (Campbell, 1979, teoria; Baker et al., 2004, mostram que o *gaming* existe e se associa a aprender menos, mas não testam a nota como causa) e muda a relação do aluno com o registro;
 - **registro que prova infração**, nas disciplinas que proíbem IA (B01, seção 3.3), é o caso mais grave, porque o uso indevido é passível de sanção disciplinar pela Resolução CONSUN 274/2024 (seção 3.4): o aluno teria todo incentivo a desligar a gravação ou usar outra conta, e a trilha deixa de servir para qualquer outra coisa.
 
 **Cuidado 5:** decidir e dizer ao aluno, **antes** do semestre, qual dos três usos vale na disciplina: formativo, parte da avaliação, ou prova de uso proibido. Misturar os três destrói o primeiro.
@@ -117,7 +117,6 @@ Sim, pelo que os estudos mais próximos fizeram:
 
 | Trabalho | Por que importa | Prioridade |
 |---|---|---|
-| Baker et al. (2004), CHI, <https://doi.org/10.1145/985692.985741> | *Gaming* e aprendizagem (há cópia aberta do autor) | Baixa |
 
 ## Fontes lidas
 
@@ -128,7 +127,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 | Ifenthaler e Schumacher (2016), ETR&D | A | Texto completo (no B08) | Alunos não aceitam compartilhar rastros de comportamento online |
 | McCambridge, Witton e Elbourne (2014), J Clin Epidemiol | B | Só resumo | Efeito Hawthorne existe, mal conhecido |
 | Fox, Ericsson e Best (2011), Psychological Bulletin | B | Só resumo | Pensar em voz alta não é reativo; explicar é |
-| Baker et al. (2004), CHI | A | Só resumo | *Gaming* associado a aprender menos |
+| Baker et al. (2004), CHI | A | Texto completo (no B08) | *Gaming* associado a aprender menos; não testa a nota como causa |
 | Campbell (1979) | C | Registro | Lei de Campbell |
 | Lei 13.709/2018 (LGPD) | E | Não lida | Marco legal |
 | PUCPR, Resolução nº 274/2024 – CONSUN (Diretrizes para uso da IA na PUCPR), <https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf> | E | Completo | Uso indevido como infração disciplinar; consequências no plano; declaração de uso |
