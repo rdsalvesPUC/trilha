@@ -2,7 +2,7 @@
 
 - **Cobre:** Ponto A do [plano](plano.md#ponto-a-alinhamento-construtivo-cobrar-na-trilha-só-o-que-a-disciplina-ensina) (alinhamento construtivo) e o vocabulário de avaliação do PPC, que serve de base para a P1 e a P2.
 - **Datas:** 09/12/2026.
-- **Situação:** parcial. Checkpoints 1 (PPC) e 2 (planos do 1º ao 3º) concluídos. **Parou em:** checkpoint 3, planos do 4º ao 6º período e Biggs (1996).
+- **Situação:** completo (checkpoints 1, 2 e 3).
 
 ## Fontes locais e como são citadas
 
@@ -100,7 +100,7 @@ Seção 1.19, "Procedimentos de acompanhamento e de avaliação dos processos de
 
 - **O Anexo A do PPC ("Planos de ensino") traz ementa, temas de estudo e bibliografia de todas as disciplinas, inclusive as do 7º e 8º período.** Não traz os RA nem os quadros de alinhamento. Isso cobre em parte a falta dos planos do 7º e 8º apontada no [índice](../referencias/bsi-pucpr/README.md): há ementa, mas não RA. O Anexo A também traz o nome dos professores, que esta pesquisa não reproduz.
 - **DevOps está no 7º período na matriz 2023** (Quadro 8 e seção 1.4, "Relação entre teoria e prática"), mas o plano "Plano de Ensino DevOps 2026.2T8B.pdf" está na pasta do 6º período. Pode ser outra eletiva fora do lugar, uma turma de outro curso ou uma mudança de matriz. **A confirmar com o usuário.**
-- A pasta do 6º período tem ainda "PLANO DE ENSINO - 2026-2.pdf", sem disciplina no nome; o checkpoint 3 identifica qual é.
+- A pasta do 6º período tem ainda "PLANO DE ENSINO - 2026-2.pdf", sem disciplina no nome. É o plano 2026/2 da **eletiva de LGPD** (o cabeçalho diz "Período: Eletiva").
 
 ## 2. Os planos de ensino do 1º ao 3º período
 
@@ -147,7 +147,93 @@ Leitura dos RA, dos indicadores de desempenho e dos processos de avaliação. O 
 - `periodo-3/2025-1S-PUCPR-DFE-PlanoEnsino-v1.0.pdf` é de **Forense Computacional** (competências de cibersegurança), que não está no 3º período da matriz 2023 do BSI. Provavelmente outra eletiva ou disciplina de outro curso. **A confirmar com o usuário.**
 - Alguns planos são compartilhados entre cursos e citam competências de outros cursos: Clínica de TIC lista competências de Ciência da Computação, Engenharia de Software e Sistemas de Informação; Segurança da Informação usa a redação da Engenharia de Software. A redação das competências também varia entre planos e não é idêntica à do PPC (por exemplo, "Construir produtos de software…" em vez de "Implementar sistemas de informação…"). A análise usa a ideia de cada competência, não a redação.
 
-## Perguntas para o pedagogo (até aqui)
+## 3. Os planos de ensino do 4º ao 6º período
+
+Mesmo método da seção 2. Ficam de fora as eletivas guardadas na pasta do 6º período (AI-Assisted Python for Business Problem Solving e as duas versões de LGPD) e, onde há várias versões, valem as mais recentes: Análise e Design de Sistemas de Informação `_v4` e Especificação de Software `- v3`. Todos os achados são **institucionais** (nível E). Os planos do 5º e 6º são de 2026 e seguem um modelo novo do CrEAre ("Percursos Formativos"), com um "RA de recuperação" por disciplina.
+
+### 3.1 Decidir e justificar aparece como RA a partir do 4º período
+
+| Período | Disciplina (arquivo) | RA ou indicador que pede uma decisão do aluno |
+|---|---|---|
+| 4º | Métodos e Ferramentas de Engenharia de Software (`Plano de Ensino - Métodos e Ferramentas de Engenharia de Software.pdf`) | RA1: **selecionar o modelo de ciclo de vida mais adequado** ao contexto. Os outros RA: identificar requisitos, estimar, verificar e validar, identificar o papel dos modelos de qualidade. Todos os EC estão marcados como internalizados (I) |
+| 4º | Back-End: Web Services (`Plano de Ensino - Back-End Web Services.pdf`) | RA2: **projetar novos serviços** com boas práticas e métricas de qualidade; mobiliza o EC B4 (planejar arquiteturas) |
+| 4º | Database Performance Tuning (`Plano de Ensino - Database Performance Tuning.pdf`) | Rubrica de uma avaliação somativa: apresentação oral da equipe sobre **o processo e as decisões tomadas** |
+| 5º | Desenvolvimento Ágil de Software (`Plano de Ensino - Desenvolvimento Ágil de Software.pdf`) | RA1: **selecionar o framework ágil mais adequado** ao contexto organizacional; RA3: elaborar backlog e plano de entregas |
+| 5º | Resolução de Problemas Estruturados (`… (Atualizado).pdf`) | RA1: criar programas com listas "considerando a adequação ao problema" e os recursos, "de forma autônoma"; indicador: implementa listas "de forma autônoma" |
+| 5º | Big Data (`Plano de Ensino - Big Data.pdf`) | RA1 e RA2 "de forma correta e autônoma"; indicador ID2.2: **seleciona ferramentas** de acordo com o cenário |
+| 5º | Análise e Design de Sistemas de Informação (`PE_…_2026_1_v4.pdf`) | RA1: elaborar a especificação do projeto "de forma autorregulada"; indicador ID1.3: **delimita o escopo** a partir de problemas do domínio |
+| 5º | Experiência Criativa: Projetando (`Plano Ensino - Experiencia Criativa Projetando.pdf`) | RA1: propor soluções "com autorregulação"; indicadores: usa um processo de desenvolvimento em equipe "de maneira consciente" (ID1.3) e monitora a execução do projeto (ID1.4) |
+| 6º | Design Patterns (`2026_plano de ensino - Design Patterns.pdf`) | RA1: avaliar e estruturar arquiteturas "considerando decisões técnicas"; indicador IA1.1: **avalia e justifica tecnicamente decisões arquiteturais**, com base em prós e contras e princípios de engenharia de software. RA2: aplicar padrões "de forma crítica e contextualizada" |
+| 6º | Especificação de Software (`BSI_PE_Especificacao de Software_2026_2 - v3.pdf`) | RA1: analisar o contexto e traduzir necessidades de negócio em especificação clara e consistente; RA2 inclui **técnicas de verificação** dos modelos |
+
+**Leitura deste bloco:**
+1. **Existe, no papel, uma progressão de decisão, mas por disciplina, não por período.** No 1º ao 3º, os RA pedem executar e verificar (projetar a solução algorítmica, codificar, conferir se atende). No 4º e 5º aparecem RA de **escolha entre alternativas** (ciclo de vida, framework ágil, ferramenta). No 6º, Design Patterns pede **justificar decisões arquiteturais com prós e contras**. Isso combina com a intuição do usuário (no 6º o aluno deve decidir a arquitetura), e o indicador IA1.1 de Design Patterns é a âncora mais forte encontrada para a ponta alta da régua.
+2. **A progressão não é contínua nem garantida.** Disciplinas do mesmo período variam muito: no 6º, Mobile Development: Framework pede "conhecer" e "aplicar componentes"; no 5º, iOS pede o mesmo. A régua por período, se existir, tem que ser lida **por disciplina e por RA**, não pelo número do período. Isso pesa contra uma régua única "1º ao 8º".
+3. **Até o 6º, "de forma autônoma" ainda aparece só como qualificador**, com raras exceções (Resolução de Problemas Estruturados e Big Data põem "de forma autônoma" num indicador, sem dizer como observar).
+4. **Nenhum plano obrigatório do 4º ao 6º trata de trabalhar com IA.** A busca pelos mesmos termos da seção 2.3 não achou RA, indicador ou atividade sobre usar IA para programar.
+
+### 3.2 Avaliação de processo e de autoria nos projetos do 5º
+
+- Experiência Criativa: Projetando (5º) tem avaliações formativas por "Projeto Critique", "Sprint Review" e feedback em aula. **A recuperação é feita com prova de autoria** do trabalho da disciplina.
+- Design Patterns (6º): avaliação baseada em projeto; a recuperação é feita "aplicando objetivos adicionais no projeto, ao longo do semestre".
+
+### 3.3 Outros planos fora do lugar
+
+- `periodo-6/Plano de Ensino DevOps 2026.2T8B.pdf` é de **Ciência da Computação** (cabeçalho "Curso"), não do BSI. No BSI, DevOps é do 7º período (seção 1.6).
+- `periodo-4/Plano de Ensino - Governanca de Ciberseguranca.pdf` e `periodo-3/2025-1S-PUCPR-DFE-PlanoEnsino-v1.0.pdf` (Forense) são do **Bacharelado em Cibersegurança**.
+- A conferir com o usuário: se esses três arquivos devem sair das pastas de período ou ser marcados no [índice](../referencias/bsi-pucpr/README.md), como já foi feito com a eletiva de IA.
+
+## 4. Alinhamento construtivo segundo Biggs
+
+**Fonte lida:** Biggs, J. (2014). *Constructive alignment in university teaching*. HERDSA Review of Higher Education, 1, 5–22. Texto completo, PDF de acesso aberto em <https://www.tru.ca/__shared/assets/herdsa33493.pdf>. As páginas citadas são as do rodapé do PDF. Revisão do próprio autor do conceito: **teórico**, com um resumo de estudos empíricos de outros autores (evidência de **segunda mão**, não conferida na fonte original).
+
+**Fonte do plano, não lida:** Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education*, 32, 347–364. <https://doi.org/10.1007/BF00138871>. **Paywall** (Springer pede login). O próprio Biggs (2014) cita esse artigo com outra paginação (32: 1–18); vale a do registro da Springer e do JSTOR (347–364). O texto de 2014 cobre o que o B01 precisava; recuperar o de 1996 é opcional.
+
+O que Biggs (2014) diz, em paráfrase:
+
+- **Definição.** Alinhamento construtivo é um desenho de ensino em que o que o aluno deve aprender, e **como ele deve expressar isso**, é definido antes do ensino; as atividades e a avaliação são desenhadas para esses resultados (p. 5–6). "Construtivo" vem do construtivismo: o conhecimento se constrói pela atividade do aluno. "Alinhamento" quer dizer que ensino e avaliação se alinham aos resultados pretendidos (p. 9). **Teórico.**
+- **O verbo é o elo.** Cada resultado pretendido usa um verbo (no máximo dois); as atividades de ensino fazem o aluno exercer esse verbo, e a tarefa de avaliação contém o mesmo verbo (p. 8–9). Verbos de nível alto (levantar hipóteses, refletir, aplicar a problemas novos) pedem tarefas abertas, que admitem resultados não previstos (p. 9). **Teórico.**
+- **Avaliação holística na somativa, analítica na formativa.** A somativa julga o desempenho inteiro contra rubricas públicas, não soma pontos de partes; a avaliação analítica serve para a formativa, para mostrar ao aluno onde está fraco (p. 8). **Opinião do autor.** A avaliação é por critério, não por curva normal; Biggs relata uma implantação que falhou porque a instituição exigia notas na curva (p. 6 e 10). **Relato do autor.**
+- **Portfólio e evidência trazida pelo aluno.** A ideia nasceu numa disciplina em que os alunos montavam um portfólio de exemplos de como a psicologia melhorou sua prática docente, com diário reflexivo entre as atividades (p. 7–8). Biggs defende tarefas em que o aluno **apresenta a própria evidência** de que atingiu os critérios, como portfólios (p. 12). **Relato de experiência e opinião do autor**, sem dados.
+- **Evidência empírica que ele resume (segunda mão).** Estudos de outros autores relatam resultados de nível mais alto, aumento de notas e de engajamento, e mais **abordagem profunda** de aprendizagem em disciplinas alinhadas (Wang et al., 2013, *Assessment & Evaluation in Higher Education*, 38(4)); também relatam mais carga de trabalho para professores e alunos (Hoddinott, 2000) (p. 12–14). Biggs diz que faltam estudos controlados maiores, inclusive sobre metacognição e aprendizagem independente (p. 14). **Não conferido nas fontes originais.**
+
+**Para o trilha:**
+1. **Um critério de leitura da trilha alinhado é um verbo que já está num RA da disciplina.** Os verbos que o B01 encontrou e que um registro de prompts pode evidenciar em parte são: delimitar escopo, verificar (se a solução atende ao problema ou aos requisitos), monitorar a execução do projeto, selecionar a alternativa mais adequada e justificar decisões técnicas. "Usar bem a IA" não é verbo de nenhum RA obrigatório até o 6º período.
+2. **Biggs pede julgamento holístico contra rubrica, não contagem.** Isso sustenta, com uma fonte, a regra que o usuário já tinha: contagem de prompts não mede debate.
+3. **A ideia de o aluno apresentar a própria evidência** sugere um uso que o trilha ainda não prevê: o aluno apontar, na própria trilha, os trechos que mostram um RA (por exemplo, onde justificou uma decisão). A ideia fica registrada para a síntese (B09), sem decisão.
+
+## 5. Síntese do bloco
+
+1. **O PPC já avalia processo, por princípio.** A avaliação é declarada formativa e processual, com feedback ao longo do semestre, indicadores de desempenho observados durante a tarefa ("checkpoints") e rubricas usadas também em autoavaliação. A trilha de prompts entra como mais um instrumento dentro desse modelo, não como um modelo novo.
+2. **O alinhamento construtivo limita o que a trilha pode cobrar.** O que vale é o verbo do RA e os indicadores de cada disciplina. Até o 6º período, nenhum RA obrigatório ensina a trabalhar com IA. Os indicadores que um registro de prompts pode evidenciar já existem: delimitar escopo, verificar, monitorar, selecionar a alternativa adequada e justificar decisões.
+3. **Autonomia e autorregulação são declaradas desde o 1º período, mas quase nunca operacionalizadas.** São qualificadores de RA, sem indicador que diga como observá-las. É a lacuna que a régua "quem decide" ocuparia, e também um risco: cobrar autonomia que nenhuma disciplina ensina ou mede explicitamente fere o alinhamento.
+4. **A progressão de decisão existe por disciplina, não por período.** Executar e verificar (1º ao 3º), escolher entre alternativas (4º e 5º), justificar decisões arquiteturais (Design Patterns, 6º). Disciplinas do mesmo período variam muito. A régua deve ser lida por disciplina e RA, começando pelos projetos integradores (Experiências Criativas e Projetos Finais).
+5. **Acompanhamento de processo e comprovação de autoria já existem nos projetos integradores** (acompanhamento semanal, prova de autoria, defesa). São os dois usos que o usuário descreveu para o trilha; o trilha daria evidência a instrumentos que hoje dependem de observação e defesa oral.
+
+## Lacunas
+
+- **Planos do 7º e 8º período:** continuam faltando. O Anexo A do PPC traz as ementas, mas sem RA nem indicadores. Os Projetos Finais (Desenvolvimento Ágil de Produto I e II), que são certificadores e o caso mais provável de uso do trilha, ficaram sem análise de RA.
+- **Figuras do PPC em imagem** (mapa de competências, matriz por competência, contínuo da aprendizagem ativa, relação de eletivas): não lidas. O mapa de competências diria **onde cada EC é internalizado e onde é mobilizado**, o que é essencial para a régua. Pedir o mapa ao pedagogo ou à coordenação.
+- **Fink (2003) e Krathwohl (2002):** só citados pelo PPC; a leitura fica para o B03. A referência de Krathwohl foi conferida: *Theory Into Practice*, 41(4), 212–218, <https://doi.org/10.1207/s15430421tip4104_2>.
+- **Os estudos empíricos que Biggs (2014) resume** não foram conferidos na fonte original. Se a síntese precisar de evidência de que alinhamento construtivo funciona, conferir Wang et al. (2013) no B02.
+- **Nada foi buscado em SciELO ou SBC** neste bloco: era um bloco de fontes locais. A literatura brasileira sobre alinhamento construtivo e ensino por competências (Scallon é a referência da PUCPR) fica para o B02.
+
+## Paywall a recuperar
+
+| Trabalho | Por que importa | Prioridade |
+|---|---|---|
+| Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education*, 32, 347–364. <https://doi.org/10.1007/BF00138871> | Artigo original do conceito | Baixa: Biggs (2014), aberto, cobre o necessário |
+
+## Fontes lidas
+
+| Referência | Nível | Acesso | O que serviu |
+|---|---|---|---|
+| PUCPR. Projeto Pedagógico do Curso de Bacharelado em Sistemas de Informação, matriz 2023 (versão de 02/08/2024). Arquivo local | E | Completo (texto; figuras não) | Modelo de competências, RA, alinhamento construtivo, avaliação formativa e somativa, matriz curricular |
+| PUCPR. Planos de ensino das pastas do 1º ao 6º período (2024 a 2026), sem as versões antigas e sem as eletivas. Arquivos locais; lidas as seções de RA, indicadores e avaliação | E | Completo (texto extraído) | RA e indicadores por período; autonomia, decisão, autoria, uso de IA |
+| Biggs, J. (2014). Constructive alignment in university teaching. *HERDSA Review of Higher Education*, 1, 5–22 | C (revisão do autor, com resumo de estudos empíricos) | Completo | Definição, papel do verbo, avaliação holística, portfólio |
+| Krathwohl, D. R. (2002). A revision of Bloom's taxonomy: an overview. *Theory Into Practice*, 41(4), 212–218 | C | Só a referência conferida | Citada pelo PPC; leitura no B03 |
+
+## Perguntas para o pedagogo
 
 1. O contínuo da aprendizagem ativa (Figura 10 do PPC) é usado para planejar a progressão de autonomia entre os períodos? De onde ele vem?
 2. As palavras "autônoma" (competência A) e "autorregulada" (competência B e EC A3) têm indicadores próprios em alguma disciplina, ou ficam implícitas?
@@ -156,3 +242,6 @@ Leitura dos RA, dos indicadores de desempenho e dos processos de avaliação. O 
 5. Em quais disciplinas o elemento "testar de forma autorregulada" (A3) é internalizado e em quais é só mobilizado?
 6. "Com autonomia" e "com autorregulação" aparecem em RA desde o 1º período, mas nenhum indicador lido diz como observá-los. Existe uma orientação do NDE ou do CrEAre sobre como avaliar esses qualificadores?
 7. O "acompanhamento semanal da equipe" e a "comprovação de autoria" das Experiências Criativas são feitos como? Que evidência o professor usa hoje?
+8. Existe o mapa de competências do BSI com a marcação de onde cada elemento é internalizado e onde é mobilizado? (No PPC ele está só em imagem.)
+9. "Selecionar a alternativa mais adequada" (4º e 5º) e "justificar decisões arquiteturais" (Design Patterns, 6º) são vistos pelo NDE como uma progressão planejada de autonomia de decisão, ou são RA independentes de cada disciplina?
+10. Os planos do 7º e 8º período, principalmente dos Projetos Finais, estão disponíveis? Eles têm RA sobre decisão e autonomia?
