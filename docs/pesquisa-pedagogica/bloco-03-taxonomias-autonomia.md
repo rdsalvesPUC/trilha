@@ -1,0 +1,126 @@
+# Bloco 03: taxonomias e autonomia de decisão
+
+- **Pergunta:** P2 (taxonomia para descrever a autonomia de decisão por período, no eixo "quem decide, o aluno ou a IA").
+- **Data:** 09/12/2026.
+- **Situação:** completo. Leitura enxuta: dois textos completos (Shakiba e Chaffey, 2026; Fuller et al., 2007); o resto pelo resumo ou pelo registro, marcado em cada item.
+
+## 1. Taxonomias cognitivas: Bloom revisada, Fink, SOLO e a de computação (checkpoint 1)
+
+### 1.1 O que cada uma descreve
+
+- **Bloom revisada.** Krathwohl, D. R. (2002). A revision of Bloom's taxonomy: an overview. *Theory Into Practice*, 41(4), 212–218. <https://doi.org/10.1207/s15430421tip4104_2>. **Registro** (texto não lido). É a taxonomia que o PPC cita. Pela descrição que Fuller et al. (2007) fazem dela (texto completo, seção 2.1.1), organiza objetivos numa **matriz de duas dimensões**: tipo de conhecimento (factual, conceitual, procedimental, metacognitivo) × processo cognitivo (lembrar, entender, aplicar, analisar, avaliar, criar). **Teórico.**
+- **Fink.** Fink, L. D. (2003). *Creating significant learning experiences*. Jossey-Bass. **Não lido**; só fontes secundárias de centros de ensino (por exemplo, a descrição do próprio Fink hospedada pela Villanova). Seis dimensões **não hierárquicas** e interativas: conhecimento fundamental, aplicação, integração, dimensão humana, cuidado (*caring*) e **aprender a aprender**, que inclui tornar-se um aluno que se dirige sozinho (*self-directing learner*). **Teórico.**
+- **SOLO.** Biggs, J. e Collis, K. (1982). *Evaluating the quality of learning: the SOLO taxonomy*. Academic Press. **Registro.** Classifica a **estrutura da resposta** do aluno (de pré-estrutural a abstrato estendido). Fuller et al. (2007) notam que a SOLO não descreve características do aluno, só do desempenho (p. 4 do PDF). **Teórico.**
+- **Taxonomia de computação.** Fuller, U., Johnson, C. G., Ahoniemi, T. et al. (2007). Developing a computer science-specific learning taxonomy. *ACM SIGCSE Bulletin*, 39(4). <https://doi.org/10.1145/1345375.1345438>. **Texto completo** (cópia da Universidade de Kent; as páginas são as do PDF).
+  - Dizem que Bloom e SOLO têm limitações em computação, porque **ler, depurar e escrever código são capacidades separáveis**: há alunos que leem, analisam e avaliam código mas não conseguem produzir, e alunos que produzem mas não conseguem depurar a própria solução (p. 12–13). **Opinião dos autores, com base em estudos citados.**
+  - Propõem a **taxonomia matricial**: uma dimensão de **interpretar** (lembrar, entender, analisar, avaliar) e outra de **produzir** (aplicar, criar), percorridas de modo independente (seção 6.1, p. 12–13). **Teórico.**
+
+### 1.2 Teste de encaixe no eixo "quem decide"
+
+**Nenhuma das quatro descreve quem decide.** Todas classificam o nível cognitivo de uma tarefa, de um objetivo ou de um produto. A evidência mais direta disso vem de um estudo com prompts:
+
+- **Shakiba, A. e Chaffey, T. (2026).** Who is doing the thinking? Characterising human agency in first-year students' AI interactions. arXiv 2611.04783. <https://arxiv.org/abs/2611.04783>. **Preprint, não revisado (D); texto completo.**
+  - Os autores **começaram codificando os prompts com Bloom revisada** e abandonaram a tentativa: o rótulo de Bloom classifica o que a IA produziu, não o que o aluno contribuiu. O mesmo pedido pode ser um prompt de nível "criar" tanto quando o aluno já definiu quase todo o problema quanto quando só colou o enunciado (p. 1 e 3). **Empírico (relato do processo de codificação).**
+  - Exemplo deles: um prompt muito específico do projeto pode ter **pouca agência**, quando o aluno cola o enunciado inteiro e pede à IA que resolva (p. 5). É exatamente o caso "colou o enunciado e mandou resolver" do trilha.
+
+**Conclusão do checkpoint:** Bloom e Fink continuam úteis para o que o PPC já usa: dizer **o que** o RA pede (o verbo). Não servem para dizer **quem** fez. O eixo do trilha precisa de uma segunda escala, de agência ou de decisão. A dimensão "aprender a aprender" de Fink é a ligação natural com a autorregulação (B04), mas não é uma escala de autonomia.
+
+## 2. Escalas de divisão de decisão entre pessoa e máquina (checkpoint 2)
+
+### 2.1 Níveis de automação
+
+- **Parasuraman, R., Sheridan, T. B. e Wickens, C. D. (2000).** A model for types and levels of human interaction with automation. *IEEE Transactions on Systems, Man, and Cybernetics, Part A*, 30(3), 286–297. <https://doi.org/10.1109/3468.844354>. **Só resumo.**
+  - Dividem o que pode ser automatizado em quatro funções: **aquisição** de informação, **análise** de informação, **seleção de decisão e de ação**, e **implementação** da ação. Cada função pode ser automatizada num nível diferente, do manual ao automático. **Teórico.**
+  - **Leitura para o trilha:** o modelo separa o que o usuário mistura quando diz "a IA fez". Um aluno do 6º período pode deixar a IA **implementar** (escrever o código) e manter consigo a **seleção da decisão** (qual arquitetura, qual padrão). O eixo "quem decide" é a terceira função do modelo, não as outras. Assim, "a IA escreveu todo o código" não implica, por si, falta de autonomia.
+- Sheridan e Verplank (1978), a escala original de dez níveis, não foi lida.
+
+### 2.2 Uma taxonomia de agência no prompt
+
+- **Shakiba e Chaffey (2026)**, o mesmo preprint da seção 1.2. Propõem a **HADT** (*Human Agency Depth Taxonomy*), que classifica **cada prompt** pela contribuição de engenharia do aluno, **independentemente da resposta da IA**, em três dimensões: largura de contexto, nível de abstração de engenharia e agência do aluno (p. 1 e 5–6). Seis níveis (p. 5–6, tabela 2):
+  - **T0, delegar o problema:** o prompt repassa a tarefa sem contribuição do aluno, por exemplo colando o enunciado.
+  - **T1, consultar conhecimento:** pergunta factual ou de "como faço" (definição, sintaxe, recurso de ferramenta).
+  - **T2, pedir componentes:** pede um artefato local, nomeando o próprio componente; a IA ainda define o problema.
+  - **T3, especificar restrições:** pede um artefato e fixa as restrições do sistema que ele deve respeitar.
+  - **T4, analisar o sistema existente:** traz evidência do que o aluno construiu (um erro, uma saída) com uma hipótese, e pede à IA que diagnostique ou avalie. Um "conserta" ou "tenta de novo" sem evidência não conta.
+  - **T5, explorar a arquitetura sob restrições:** o aluno enquadra alternativas e **guarda a decisão** para si.
+  - **Regras de borda:** um prompt com várias partes recebe o nível mais alto sustentado pelo texto do aluno; anexo sozinho nunca sobe o nível (p. 5).
+- **O estudo** (**empírico; preprint**): 962 prompts de 105 alunos, num primeiro semestre de engenharia de software da Universidade de Sydney com IA permitida, em diários de IA (*AI Journals*) semanais (p. 1 e 3).
+  - Concordância entre dois codificadores em 261 prompts: 87,4%; kappa ponderado de 0,88 (p. 6). A maior parte das discordâncias foi entre T3 e T5.
+  - **84,2% dos prompts** tinham alguma contribuição do aluno além da delegação; T0 foi 15,8% (p. 6–7).
+  - **A agência acompanhou a fase do projeto**, não o aluno: só 32% da variação de nível estava entre alunos e 68% dentro do mesmo aluno (ICC = 0,32) (p. 1 e 7).
+  - **Mais T0 nas semanas de entrega** (19,8% contra 13,3%), mas o efeito sumiu quando se controlou que os prompts estão agrupados por aluno (p. 7).
+  - T3 (especificar restrições) foi raro em todas as semanas; os autores interpretam como **falta de conhecimento** do iniciante, não falta de instrução (p. 1). **Interpretação dos autores.**
+  - O diário era uma tarefa obrigatória **sem nota**, e os alunos foram avisados de que ele **nunca** reduziria a nota, para incentivar a declaração honesta (p. 3). O estudo analisa **só os prompts**, não as respostas (p. 3).
+- **Leitura para o trilha:**
+  1. É a escala mais próxima do eixo "quem decide" que a pesquisa achou, e foi feita com prompts de alunos, sem a resposta da IA, que é o que o trilha grava.
+  2. **A agência depende da fase do trabalho.** Uma régua que dê um número por aluno no semestre lê errado. A leitura tem que ser por fase (levantar requisitos, projetar, implementar, verificar).
+  3. É um preprint, com uma turma, numa disciplina, com prompts declarados pelo aluno (não gravados automaticamente). Os números não se transferem; a estrutura da escala sim, como ponto de partida a validar.
+
+## 3. Ajuda que diminui com a experiência (checkpoint 3)
+
+- **Andaime.** Wood, D., Bruner, J. S. e Ross, G. (1976). The role of tutoring in problem solving. *Journal of Child Psychology and Psychiatry*, 17(2), 89–100. <https://doi.org/10.1111/j.1469-7610.1976.tb00381.x>. **Registro.** Introduz o andaime: a ajuda do tutor que permite ao novato atingir um objetivo que não atingiria sozinho. **Teórico com observação** (tutoria de crianças num quebra-cabeça).
+- **Aprendizagem cognitiva.** Collins, A., Brown, J. S. e Newman, S. E. (1989). Cognitive apprenticeship: teaching the crafts of reading, writing, and mathematics. Em L. B. Resnick (Org.), *Knowing, learning, and instruction* (p. 453–494). Erlbaum. **Só fontes secundárias.** Seis métodos: modelagem, *coaching*, andaime **com retirada gradual** (*fading*), articulação, reflexão e exploração. A retirada passa ao aprendiz cada vez mais responsabilidade; articulação e reflexão servem para **tornar o pensamento visível**. **Teórico.**
+- **Efeito de reversão da expertise.** Kalyuga, S., Ayres, P., Chandler, P. e Sweller, J. (2003). The expertise reversal effect. *Educational Psychologist*, 38(1), 23–31. <https://doi.org/10.1207/S15326985EP3801_4>. **Só resumo.** Técnicas de ensino muito eficazes para iniciantes podem perder a eficácia e até **prejudicar** alunos mais experientes. **Empírico de segunda mão** (artigo de síntese dos autores sobre seus experimentos de carga cognitiva).
+- **Dreyfus** (modelo novato–especialista): não lido.
+
+**Teste da inversão da régua.** A literatura sustenta, **por analogia**, a ideia do usuário de que perguntar muito é bom no 1º período e estranho no 6º:
+- andaime e retirada gradual dizem que a ajuda deve diminuir conforme o aluno avança;
+- a reversão da expertise diz que a ajuda que serve ao iniciante pode atrapalhar quem já sabe.
+
+**Cuidado:** nenhum desses trabalhos estudou IA nem pedidos de ajuda feitos pelo aluno. Eles falam de ajuda **dada pelo professor ou pelo material**. A transferência para "pedidos à IA" é uma interpretação deste bloco, não um achado.
+
+## 4. Esboço: como descrever a autonomia esperada por período
+
+Proposta de trabalho para a síntese (B09), **a validar com o pedagogo, nunca regra**. Combina duas escalas:
+
+1. **O que o RA pede** (Bloom ou Fink, como o PPC já faz): o verbo da disciplina.
+2. **Quem decide no prompt** (níveis da HADT, lidos como indício, e a função de "seleção de decisão" de Parasuraman et al.).
+
+| Período | RA do BSI que ancoram (B01) | O que é esperado no registro | O que acende alerta |
+|---|---|---|---|
+| 1º ao 3º | Executar e verificar: projetar a solução algorítmica, codificar, verificar se atende aos requisitos | Muitas perguntas de conhecimento e pedidos de componentes (T1, T2) são normais e bons (andaime) | Delegar justamente a tarefa cujo verbo é o RA (T0 sobre o exercício avaliado) |
+| 4º e 5º | Escolher entre alternativas: ciclo de vida, *framework* ágil, ferramenta; verificar e validar | Especificar restrições (T3) e diagnosticar com evidência do próprio sistema (T4) aparecem nas fases de projeto e teste | Pedir à IA que escolha sem dar critérios; "conserta" sem evidência |
+| 6º | Justificar decisões arquiteturais com prós e contras (Design Patterns, IA1.1) | Enquadrar alternativas e guardar a decisão (T5); a IA pode implementar | A IA decide a arquitetura e o aluno só aceita |
+
+Três regras de leitura que saem do bloco:
+- **Ler por fase, não por aluno:** a agência muda com a fase do projeto dentro do mesmo aluno (Shakiba e Chaffey, 2026).
+- **Separar decidir de implementar:** a IA escrever o código não é, sozinho, falta de autonomia (Parasuraman et al., 2000).
+- **A régua sai dos RA de cada disciplina, não do número do período** (B01, seção 3.1).
+
+## Decisões provisórias (a confirmar com o usuário)
+
+1. **A HADT é a base do eixo de agência**, apesar de ser um preprint de 2026 com uma turma. Escolhida porque é a única escala achada que classifica prompts de alunos sem a resposta da IA. Se aparecer versão revisada, trocar a referência.
+2. Fink, Dreyfus e Sheridan e Verplank **não foram lidos**; Bloom e Fink entram só como o vocabulário que o PPC já usa.
+
+## Lacunas
+
+- Nenhuma escala de automação **adaptada para educação** foi achada além da HADT. As sementes APCP (arXiv 2508.14825) e o metamodelo de autonomia (arXiv 2609.06720) não foram lidos.
+- Nenhum estudo testou a inversão da régua com IA (mais perguntas no início, mais decisão no fim) em alunos de períodos diferentes.
+- A HADT foi aplicada só no primeiro semestre; não se sabe como ela se distribui no 4º ou no 6º período.
+
+## Paywall a recuperar
+
+| Trabalho | Por que importa | Prioridade |
+|---|---|---|
+| Kalyuga et al. (2003), Educational Psychologist, <https://doi.org/10.1207/S15326985EP3801_4> | Sustenta a inversão da régua | Média |
+| Parasuraman et al. (2000), IEEE SMC-A, <https://doi.org/10.1109/3468.844354> | Separação entre decidir e implementar | Baixa (o resumo basta) |
+
+## Fontes lidas
+
+| Referência | Nível | Acesso | O que serviu |
+|---|---|---|---|
+| Shakiba e Chaffey (2026), arXiv 2611.04783 | D | Texto completo | Escala de agência por prompt; Bloom não serve; agência depende da fase |
+| Fuller et al. (2007), SIGCSE Bulletin | C | Texto completo | Taxonomia matricial (interpretar × produzir) |
+| Krathwohl (2002), Theory Into Practice | C | Registro (descrição via Fuller et al.) | Bloom revisada, que o PPC usa |
+| Fink (2003) | C | Fontes secundárias | Dimensão "aprender a aprender" |
+| Parasuraman, Sheridan e Wickens (2000) | C | Só resumo | Quatro funções; decidir × implementar |
+| Wood, Bruner e Ross (1976) | C | Registro | Andaime |
+| Collins, Brown e Newman (1989) | C | Fontes secundárias | Retirada gradual da ajuda |
+| Kalyuga et al. (2003) | B | Só resumo | Reversão da expertise |
+
+## Perguntas para o pedagogo
+
+1. O NDE vê "autonomia" como algo que cresce por período, ou como algo que cada disciplina define? Uma régua por período faz sentido para a PUCPR?
+2. Uma escala de agência por prompt (delegar, consultar, pedir componente, especificar, diagnosticar, decidir) é legível para o professor? Que nome a PUCPR daria a esses níveis?
+3. No 1º período, delegar à IA o próprio exercício avaliado é sempre problema, ou depende do RA?
+4. Para o 6º período: deixar a IA implementar e guardar a decisão é aceitável, ou o professor espera que o aluno também escreva o código?
