@@ -3,7 +3,7 @@
 - **Pergunta:** nenhuma nova; confere fontes que pesam nas conclusões dos blocos 02 a 07.
 - **Data:** 09/12/2026.
 - **Como:** Claude in Chrome, numa aba nova, só leitura, sem baixar arquivos, sem mexer na conta e sem aceitar termos. Referências citadas pelo DOI, nunca pelo link da CAPES.
-- **Situação:** completo. **A sessão institucional da CAPES não estava ativa:** o portal mostrava o botão "Acesso CAFe", e as editoras mostravam só a prévia. Pela regra do plano, não toquei no login. Abriu apenas o que já é de acesso aberto ou liberado pela editora.
+- **Situação:** completo, em duas rodadas. **Na primeira, a sessão institucional da CAPES não estava ativa:** o portal mostrava o botão "Acesso CAFe", e as editoras mostravam só a prévia. Pela regra do plano, não toquei no login. Abriu apenas o que já é de acesso aberto ou liberado pela editora. **Na segunda rodada, com a CAPES ativa**, foram lidos Slade e Prinsloo, Aleven et al., parte de Nelson-Le Gall, Gonsalves, Ifenthaler e Schumacher, e Bodily e Verbert (seção 6).
 
 ## 1. Resultado por trabalho
 
@@ -97,18 +97,126 @@ Esse último ponto sustenta não tratar o rastro de um semestre como retrato per
 
   Corrige o B07, que dava o número como não conferido.
 
+## 6. Segunda repescagem, com a CAPES ativa
+
+**Como:** a mesma de antes: Claude in Chrome numa aba nova, só leitura. O usuário entrou pela CAFe. Antes de abrir os textos, conferi o cabeçalho do portal: "Você está acessando esse portal por: PUCPR". Nada foi baixado para o disco. Os PDFs antigos foram lidos no visualizador do navegador. Nenhum CAPTCHA apareceu. Citação pelo DOI, nunca pelo link da CAPES.
+
+| Trabalho | Bloco | Resultado |
+|---|---|---|
+| Slade e Prinsloo (2013), <https://doi.org/10.1177/0002764213479366> | B07 | **Texto completo** (HTML da SAGE) |
+| Aleven et al. (2003), <https://doi.org/10.3102/00346543073003277> | B04 | **Texto completo** (leitor da SAGE; páginas do periódico) |
+| Nelson-Le Gall (1981), <https://doi.org/10.1016/0273-2297(81)90019-8> | B04 | **Parcial:** p. 224–231, com as definições e o modelo. As p. 231–246, sobre cada etapa do modelo, não foram lidas |
+| Gonsalves (2024), <https://doi.org/10.1080/02602938.2024.2415654> | B02, B09 | **Texto completo** (HTML da T&F) |
+| Ifenthaler e Schumacher (2016), <https://doi.org/10.1007/s11423-016-9477-y> | B07 | **Texto completo** (HTML da Springer) |
+| Bodily e Verbert (2017), <https://doi.org/10.1109/TLT.2017.2740172> | B02 | **Texto completo** (HTML do IEEE; as tabelas não vieram no texto) |
+| Kalyuga et al. (2003); Nicol e Macfarlane-Dick (2006); Winne (2010) | B03, B02, B04 | **Sem acesso:** a T&F pede compra mesmo pela CAPES ("Get Access") |
+| Biggs (1996), <https://doi.org/10.1007/BF00138871> | B01 | Acesso existe ("Access provided by CAPES Springer"), mas **não lido**: prioridade baixa, Biggs (2014) cobre |
+| Jivet et al. (2018) | B02 | Acesso aberto na ACM; **não lido** nesta rodada (prioridade baixa) |
+| Fan et al. (2025), Parasuraman et al. (2000), Bastani et al. (2025) | B03, B04, B06 | **Não tentados** nesta rodada: prioridade baixa, e o resumo sustenta o uso |
+
+### 6.1 Slade e Prinsloo (2013): os seis princípios
+
+**Referência:** Slade, S. e Prinsloo, P. (2013). Learning analytics: ethical issues and dilemmas. *American Behavioral Scientist*, 57(10), 1509–1528. <https://doi.org/10.1177/0002764213479366>. A versão HTML não tem número de página, então a citação é por seção. **Teórico (C).**
+
+Os princípios (seção "Principles for an Ethical Framework for Learning Analytics"), em paráfrase:
+1. ***Learning analytics* como prática moral:** a análise deve servir para **entender**, não só para medir.
+2. **Alunos como agentes:** além de consentir, o aluno colabora e é **co-intérprete dos próprios dados**. Os autores citam Kruse e Pongsajapan (2012), em que o aluno usa os dados para refletir e mudar o próprio comportamento.
+3. **Identidade e desempenho são temporários:** a análise é um retrato de um momento. Os dados devem ter **prazo de validade combinado** e um mecanismo para o aluno pedir a exclusão.
+4. **O sucesso do aluno é complexo e multidimensional:** os dados são incompletos e "sujos", e a análise é sujeita a viés e a má interpretação.
+5. **Transparência:** a instituição diz para que os dados serão usados, em que condições, quem terá acesso e como a identidade será protegida.
+6. **A instituição não pode deixar de usar os dados** que ajudam o aluno.
+
+Das "considerações" que seguem os princípios:
+- **Consentimento:** há "poucas, se alguma" razões para não informar o aluno sobre os usos dos dados e os modelos aplicados, e para não ter consentimento informado. Esse consentimento talvez precise ser renovado. O aluno pode recusar iniciativas de personalização, desde que saiba as consequências (seção "Conditions for Consent, Deidentification, and Opting Out").
+- **Rótulos:** os autores alertam contra rotular o aluno pelo resto do curso e pedem que ele tenha como **provar que a análise inicial estava errada** (seção "Vulnerability and Harm").
+- **Acesso:** o aluno deve poder ver os dados guardados sobre ele e saber quem tem acesso a eles (seção "Access to data").
+
+**Para o trilha:** confirmam os cuidados 1 e 4 do B07, agora pelo texto completo, e acrescentam dois: **prazo de guarda da trilha** e **acesso do aluno à própria trilha**. O princípio 2 sustenta o uso em que o aluno lê a própria trilha (B01, seção 4; B02). Tudo é **teoria**.
+
+### 6.2 Aleven et al. (2003): o que a revisão diz de fato
+
+**Referência:** Aleven, V., Stahl, E., Schworm, S., Fischer, F. e Wallace, R. (2003). Help seeking and help design in interactive learning environments. *Review of Educational Research*, 73(3), 277–320. <https://doi.org/10.3102/00346543073003277>. **Revisão (B).**
+
+- Pedir ajuda é tratado como **habilidade metacognitiva**, com base em Nelson-Le Gall (1981) e Newman (1994) (p. 278).
+- **No Geometry Cognitive Tutor, os alunos se concentravam na última dica**, a que quase dá a resposta (*bottom-out hint*). Gastavam pouco tempo nas dicas que explicam o porquê e ignoravam o glossário (p. 289–290, relatando Aleven e Koedinger, 2000).
+- **Ajuda instrumental × executiva:** a revisão relata Arbreton (1998), que separou a ajuda instrumental (dicas) da executiva (respostas). Num estudo com 384 alunos de 5º ano, os alunos com metas de aprendizagem relataram pedir mais ajuda instrumental (p. 303).
+- **Orientação para o desempenho** leva ao **uso excessivo de ajuda executiva**, voltada a chegar rápido à resposta certa. Em sala, leva também a **evitar ajuda**, por vergonha; num ambiente digital o risco seria menor, porque a ajuda é mais anônima (p. 309–310).
+- **Correção do B04:** o termo **"abuso de ajuda"** (*help abuse*) **não aparece** neste texto. A revisão fala em "uso excessivo de ajuda executiva" e em foco na última dica.
+
+### 6.3 Nelson-Le Gall (1981): a distinção, agora no original
+
+**Referência:** Nelson-Le Gall, S. (1981). Help-seeking: an understudied problem-solving skill in children. *Developmental Review*, 1(3), 224–246. <https://doi.org/10.1016/0273-2297(81)90019-8>. Lidas as p. 224–231. **Teórico (C)**, com revisão de estudos com crianças.
+
+- **Definições (p. 227).** A ajuda **executiva** é quando a intenção é que **outra pessoa resolva o problema** ou atinja a meta por ela; pode incluir pedir ajuda de que não se precisa, e pode ter efeitos negativos a longo prazo. A ajuda **instrumental** é pedir só **a quantidade e o tipo de ajuda necessários** para resolver o problema **por conta própria**.
+- **Pedir ajuda não é dependência (p. 226–227).** É uma habilidade e um sinal de iniciativa. Quem tem boa habilidade de pedir ajuda também sabe **recusar ajuda** quando consegue fazer sozinho (p. 227).
+- **Modelo de cinco etapas (p. 230, Fig. 1):**
+  1. perceber que precisa de ajuda;
+  2. decidir pedir;
+  3. identificar quem pode ajudar;
+  4. usar estratégias para obter a ajuda;
+  5. avaliar a ajuda recebida e a própria tentativa.
+
+  A autora diz que o modelo é heurístico, não uma teoria formal.
+- **Limite:** o texto trata de crianças pedindo ajuda a pessoas. Aplicar a distinção a universitários pedindo ajuda a uma IA é **analogia**, a mesma que Rinja et al. (2026) já fazem.
+
+**Para o trilha:** a distinção do nível 1 está conferida no original, com as definições que o B04 usava. Das cinco etapas, a trilha mostra a 4 (o pedido) e às vezes a 5 (o aluno rejeita ou corrige a resposta). As etapas 1 a 3 ficam fora do registro.
+
+### 6.4 Gonsalves (2024): o número dos 74%
+
+**Referência:** Gonsalves, C. (2024). Addressing student non-compliance in AI use declarations: implications for academic integrity and assessment in higher education. *Assessment & Evaluation in Higher Education*. <https://doi.org/10.1080/02602938.2024.2415654>. A versão HTML não tem número de página. **Empírico (A)**, estudo de caso único.
+
+- **Os "até 74%"** vêm da descrição do contexto, não da coleta do estudo. Na King's Business School, depois que a folha de rosto passou a pedir a declaração de uso de IA, "até 74% dos alunos" de módulos de graduação e pós-graduação deixaram a declaração em branco. O texto não diz o denominador nem como o número foi medido (seção do contexto).
+- **A política dizia que o uso declarado não afetaria a nota.** Mesmo assim, o medo de punição foi o primeiro motivo para não declarar.
+- **Dados do estudo:**
+  - questionário com 57 respostas válidas, 3,7% da população (a unidade é o aluno). Dos que responderam, 79% disseram usar IA nos trabalhos, e só 65% desses disseram declarar sempre;
+  - 17 entrevistas semiestruturadas.
+- **Cinco temas nas entrevistas:**
+  - medo de consequências acadêmicas;
+  - orientação ambígua;
+  - a crença de que o uso de IA é assunto privado;
+  - fiscalização inconsistente;
+  - pressão dos colegas. "Todo mundo usa" apareceu em 13 das 17 entrevistas.
+- **Limite declarado pela autora:** caso único, amostra pequena.
+
+**Para o trilha e para a PUCPR:** a Resolução CONSUN 274/2024 também se apoia numa declaração manual, e na PUCPR o uso indevido é passível de sanção disciplinar (B01, seção 3.3). Pelo que Gonsalves achou, o medo de punição é o primeiro motivo para não declarar, mesmo quando a política promete não punir. É **indício** de que uma declaração manual, sozinha, tende a sair incompleta. Mas é um caso só, e a medida dos 74% não é descrita. **Fraca.**
+
+### 6.5 Ifenthaler e Schumacher (2016): o que os alunos aceitam compartilhar
+
+**Referência:** já no B07. Texto completo, seções "Method" e "Results". **Empírico (A).**
+
+- **Desenho:** 330 respostas válidas, de 333, de alunos de uma universidade alemã (223 mulheres e 107 homens; 80% de graduação), em junho de 2015. Estudo de laboratório online, com três sistemas de exemplo **hipotéticos**: os alunos não usavam nenhum desses sistemas. Os dados são autorrelato.
+- **O que aceitam compartilhar** (percentuais dos alunos): matrícula nas disciplinas, 84%; resultados de teste de estratégias de aprendizagem, 78%; resultados de teste de motivação, 75%.
+- **O que recusam:** dados médicos, 92%; renda, 91%; dados externos, como redes sociais, 90%; estado civil, 87%. Os autores dizem que os alunos **não aceitam compartilhar os rastros do comportamento online**: caminho de navegação, horários online, downloads (seção "Hypothesis 2").
+- **Controle sobre os dados se associa a aceitar o sistema:** correlações de r = 0,14 a 0,44, conforme o exemplo de sistema (seção "Hypothesis 3").
+- **Recomendações dos autores:** transparência; estratégias de consentimento, como *opt-in* no início com novo consentimento a cada mudança; e envolver os alunos na implantação.
+- **Limites declarados:** autorrelato, uma instituição, sistemas hipotéticos e pouco tempo de exposição.
+
+**Para o trilha:** a trilha é um rastro de comportamento online, justamente o tipo de dado que esses alunos não queriam compartilhar. Isso é **analogia**, porque os prompts não estavam na lista de dados. Reforça o cuidado 1 do B07 e pede consentimento explícito. **Fraca.**
+
+### 6.6 Bodily e Verbert (2017): o efeito dos painéis para o aluno
+
+**Referência:** já no B02. Texto completo; as tabelas 7 a 13 não vieram no texto da página. **Revisão (B).**
+
+- Dos 945 artigos achados, 93 entraram na revisão (seção 3). Um pesquisador codificou tudo; um segundo codificou 20% dos artigos, com 86% de concordância (seção 5).
+- **Quantos estudos mediram efeito (seção 6.3):** 15 dos 93 (16%) mediram efeito no comportamento, 14 (15%) no desempenho e 2 (3%) em habilidades como autoconsciência. **Os resultados são mistos.** Alguns estudos acharam benefício, outros prejuízo, e outros as duas coisas.
+- **Pouco uso:** 13% dos artigos acompanharam o uso. Em média, **cerca de 30% dos alunos** acessavam os sistemas. Sistemas que mandavam notificação por e-mail ou mensagem tinham mais uso (seção 8.1).
+- O objetivo mais comum dos sistemas era a consciência e a reflexão do aluno (35 artigos), mas só 2 testaram efeito sobre isso (seção 8.2.3).
+
+**Para o trilha:** confirma a conclusão do B02, agora pelo texto completo. Um painel para o aluno tem efeito incerto e pouco uso espontâneo. Se o trilha devolver a leitura ao aluno, ela tende a ser usada mais se chegar até ele do que se ele tiver de ir buscá-la. **Fraca.**
+
 ## Decisões provisórias (a confirmar com o usuário)
 
-1. **Não tentei entrar pela CAFe.** A regra do plano proíbe mexer no login. Os trabalhos que dependem da sessão institucional ficam como "sem acesso" até o usuário entrar na CAPES e pedir nova repescagem.
-2. **CAPTCHA:** não resolvo CAPTCHA. Nelson-Le Gall (1981) continua sem acesso, e a distinção instrumental × executiva segue apoiada em Rinja et al. (2026), que cita Karabenick e Berger (2013).
+1. **Não tentei entrar pela CAFe.** A regra do plano proíbe mexer no login. *Atualização:* o usuário entrou, e a segunda rodada (seção 6) leu o que dependia da sessão institucional.
+2. **CAPTCHA:** não resolvo CAPTCHA. *Atualização:* na segunda rodada não houve CAPTCHA, e a distinção instrumental × executiva foi conferida em Nelson-Le Gall (1981), p. 227 (seção 6.3).
 3. **η² da EIT:** usei o valor recalculado, não o publicado, e registrei os dois.
-4. **Gonsalves (2024)** entra como achado de segunda mão, via Corbin et al., até ser lido.
+4. **Gonsalves (2024)** entrava como achado de segunda mão, via Corbin et al. *Atualização:* lido na segunda rodada (seção 6.4). Os "até 74%" são uma observação do contexto, sem denominador, e não um resultado medido pelo estudo.
+5. **Nelson-Le Gall (1981)** foi lido só nas p. 224–231, que trazem as definições e o modelo. As p. 231–246 detalham cada etapa e ficaram fora.
 
 ## Lacunas
 
-- Os seis princípios de Slade e Prinsloo (2013) e o original de Nelson-Le Gall (1981) continuam sem leitura.
-- Gonsalves (2024), sobre declarações de uso de IA não preenchidas, não foi lido; vale buscar.
-- Aleven et al. (2003) continua só pelo resumo.
+- Kalyuga et al. (2003), Nicol e Macfarlane-Dick (2006) e Winne (2010): a T&F não os libera nem pela CAPES.
+- Nelson-Le Gall (1981), p. 231–246: não lidas.
+- Jivet et al. (2018), Fan et al. (2025), Parasuraman et al. (2000), Bastani et al. (2025) e Biggs (1996): não tentados ou não lidos nesta rodada (prioridade baixa).
 
 ## Fontes lidas
 
@@ -119,6 +227,12 @@ Esse último ponto sustenta não tratar o rastro de um semestre como retrato per
 | Slade e Prinsloo (2013), ABS | C | Resumo completo | Identidade transitória; consentimento, vigilância |
 | Ifenthaler e Schumacher (2016), ETR&D | A | Resumo | 330 alunos; conservadores ao compartilhar |
 | Kalyuga et al. (2003), EP | B | Resumo | Reversão pela expertise |
+| Slade e Prinsloo (2013), ABS (2ª rodada) | C | Texto completo | Seis princípios; prazo de guarda; aluno como co-intérprete |
+| Aleven et al. (2003), RER | B | Texto completo | Foco na última dica; uso excessivo de ajuda executiva; evitação |
+| Nelson-Le Gall (1981), Developmental Review | C | Parcial (p. 224–231) | Definições de ajuda instrumental e executiva; modelo de cinco etapas |
+| Gonsalves (2024), AEHE | A | Texto completo | "Até 74%" sem denominador; medo de punição; 57 respostas, 17 entrevistas |
+| Ifenthaler e Schumacher (2016), ETR&D (2ª rodada) | A | Texto completo | Alunos recusam compartilhar rastros de comportamento online |
+| Bodily e Verbert (2017), IEEE TLT | B | Texto completo | Efeitos mistos; cerca de 30% de uso |
 
 ## Perguntas para o pedagogo
 

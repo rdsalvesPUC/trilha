@@ -80,8 +80,8 @@ Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do regist
 
 ### 3.3 Uso formativo: painéis voltados ao aluno (Ponto B)
 
-- **Bodily, R. e Verbert, K. (2017).** Review of research on student-facing learning analytics dashboards and educational recommender systems. *IEEE Transactions on Learning Technologies*, 10(4), 405–418. <https://doi.org/10.1109/TLT.2017.2740172>. **Só resumo.**
-  - Revisão de mais de 90 artigos (pela versão do LAK '17) sobre sistemas que devolvem ao aluno dados de clique como visualização, feedback ou recomendação. Pedem mais pesquisa sobre o **processo de desenho** desses sistemas e sobre seus efeitos no comportamento e no desempenho. **Revisão (B).**
+- **Bodily, R. e Verbert, K. (2017).** Review of research on student-facing learning analytics dashboards and educational recommender systems. *IEEE Transactions on Learning Technologies*, 10(4), 405–418. <https://doi.org/10.1109/TLT.2017.2740172>. **Texto completo** na segunda repescagem ([B08, seção 6.6](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Dos 93 artigos, só 15 mediram efeito no comportamento e 14 no desempenho, com resultados mistos. Em média, cerca de 30% dos alunos usavam os sistemas.
+  - Revisão de 93 artigos sobre sistemas que devolvem ao aluno dados de clique como visualização, feedback ou recomendação. Pedem mais pesquisa sobre o **processo de desenho** desses sistemas e sobre seus efeitos no comportamento e no desempenho. **Revisão (B).**
 - **Jivet, I., Scheffel, M., Specht, M. e Drachsler, H. (2018).** License to evaluate: preparing learning analytics dashboards for educational practice. *LAK '18*, 31–40. <https://doi.org/10.1145/3170358.3170421>. **Só resumo.**
   - Revisão sistemática: poucos painéis para alunos são avaliados com base nos conceitos educacionais que os fundamentam, e a **comparação com os colegas**, o referencial mais comum nesses painéis, **não foi bem recebida por todos os alunos**. **Revisão (B).**
 - **Leitura para o trilha:**
@@ -120,7 +120,6 @@ Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do regist
 |---|---|---|
 | Corbin, Dawson e Liu (2025), *Talk is cheap*, AEHE, <https://doi.org/10.1080/02602938.2025.2503964> | Argumento de que declarações e escalas não bastam; pesa na decisão sobre o que o trilha é | Média |
 | Nicol e Macfarlane-Dick (2006), SHE, <https://doi.org/10.1080/03075070600572090> | Sete princípios de feedback ligados à autorregulação | Baixa (há cópias abertas; os sites não responderam) |
-| Bodily e Verbert (2017), IEEE TLT, <https://doi.org/10.1109/TLT.2017.2740172> | Achados da revisão de painéis | Baixa (há cópia na KU Leuven) |
 
 ## Fontes lidas
 
@@ -132,7 +131,7 @@ Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do regist
 | Ihantola et al. (2015), ITiCSE WG | B | Só resumo | Limites das métricas simples e da replicação |
 | Perkins, Furze, Roe e MacVaugh (2024), JUTLP | C | Texto completo | Escala de uso permitido de IA |
 | Corbin, Dawson e Liu (2025), AEHE | C | Só resumo | Mudança discursiva × estrutural |
-| Bodily e Verbert (2017), IEEE TLT | B | Só resumo | Painéis voltados ao aluno |
+| Bodily e Verbert (2017), IEEE TLT | B | Texto completo (no B08) | Painéis voltados ao aluno: efeitos mistos, pouco uso |
 | Jivet et al. (2018), LAK | B | Só resumo | Comparação social em painéis |
 
 ## Perguntas para o pedagogo

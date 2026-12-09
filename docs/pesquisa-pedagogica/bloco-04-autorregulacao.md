@@ -26,9 +26,9 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 
 ### 2.1 O enquadramento clássico
 
-- **Nelson-Le Gall, S. (1981).** Help-seeking: an understudied problem-solving skill in children. *Developmental Review*, 1(3), 224–246. <https://doi.org/10.1016/0273-2297(81)90019-8>. **Registro** (texto não lido). Trata pedir ajuda como **habilidade de resolução de problemas**, não como fraqueza; a literatura posterior a cita pela ideia de pedir ajuda de modo seletivo, para **maximizar a aprendizagem**. A distinção entre ajuda **instrumental** (para aprender) e **executiva** (para que outro faça) é atribuída a essa autora pela literatura secundária, mas **não foi conferida no original**.
-- **Aleven, V., Stahl, E., Schworm, S., Fischer, F. e Wallace, R. (2003).** Help seeking and help design in interactive learning environments. *Review of Educational Research*, 73(3), 277–320. <https://doi.org/10.3102/00346543073003277>. **Só resumo.** Revisão: pedir ajuda de forma eficaz se associa a aprender melhor, mas os alunos muitas vezes **evitam** a ajuda quando precisam e **abusam** dela em outras vezes; a literatura seguinte chama isso de *help avoidance* e *help abuse*. **Revisão (B).**
-- **Leitura para o trilha:** "colou o enunciado e mandou resolver" é **ajuda executiva** ou **abuso de ajuda**, nos dois vocabulários. Isso dá ao critério do nível 1 um nome citável. O contrário também vale: o aluno que **nunca** pergunta nada não é, por isso, autônomo; pode estar evitando ajuda de que precisa.
+- **Nelson-Le Gall, S. (1981).** Help-seeking: an understudied problem-solving skill in children. *Developmental Review*, 1(3), 224–246. <https://doi.org/10.1016/0273-2297(81)90019-8>. **Lidas as p. 224–231** na segunda repescagem ([B08, seção 6.3](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Trata pedir ajuda como **habilidade de resolução de problemas**, não como dependência. A distinção está no original, na p. 227. A ajuda **executiva** é quando a intenção é que outra pessoa resolva o problema pelo aluno. A ajuda **instrumental** é pedir só o necessário para resolver **por conta própria**. Na p. 230 está um modelo de cinco etapas: perceber a necessidade, decidir pedir, escolher a quem pedir, pedir e avaliar a ajuda. **Teórico**, sobre crianças.
+- **Aleven, V., Stahl, E., Schworm, S., Fischer, F. e Wallace, R. (2003).** Help seeking and help design in interactive learning environments. *Review of Educational Research*, 73(3), 277–320. <https://doi.org/10.3102/00346543073003277>. **Texto completo** na segunda repescagem ([B08, seção 6.2](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Revisão: pedir ajuda de forma eficaz se associa a aprender melhor, mas os alunos usam mal a ajuda. Num tutor de geometria, concentravam-se na última dica, a que quase dá a resposta (p. 289–290). A orientação para o desempenho leva ao **uso excessivo de ajuda executiva** e, em sala, a **evitar ajuda** (p. 309–310). O termo *help abuse* **não aparece** neste texto. **Revisão (B).**
+- **Leitura para o trilha:** "colou o enunciado e mandou resolver" é **ajuda executiva** (Nelson-Le Gall, 1981, p. 227), ou uso excessivo dela (Aleven et al., 2003, p. 310). Isso dá ao critério do nível 1 um nome citável. O contrário também vale: o aluno que **nunca** pergunta nada não é, por isso, autônomo; pode estar evitando ajuda de que precisa.
 
 ### 2.2 Busca de ajuda com IA em programação
 
@@ -65,7 +65,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 | O que o registro de prompts **pode** indicar | O que ele **não** mostra |
 |---|---|
 | Fase de **desempenho**: pedir, corrigir, verificar (Ma et al., 2026) | Antecipação e reflexão feitas fora da ferramenta (no papel, com o grupo, de cabeça) |
-| Ajuda **executiva** ou abuso de ajuda: colar o enunciado e pedir a solução (Nelson-Le Gall; Aleven et al.; HADT T0) | Se o aluno entendeu o que recebeu |
+| Ajuda **executiva**, ou uso excessivo dela: colar o enunciado e pedir a solução (Nelson-Le Gall; Aleven et al.; HADT T0) | Se o aluno entendeu o que recebeu |
 | Pedidos de **verificação** e de diagnóstico com evidência (Ma et al.; HADT T4) | Ilusão de competência e falsa confiança (Prather et al., só por observação e entrevista) |
 | Mudança de padrão ao longo das semanas e por fase do projeto | Evitar ajuda: a ausência de prompts não distingue autonomia de evitação |
 
@@ -73,7 +73,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 
 ## Decisões provisórias (a confirmar com o usuário)
 
-1. A distinção **instrumental × executiva** é usada como enquadramento do nível 1, atribuída a Nelson-Le Gall (1981) pela literatura secundária, **sem conferência no original**. **Atualização do B06:** Rinja et al. (2026) usam a mesma distinção com as mesmas definições, citando Karabenick e Berger (2013), e a aplicam a conversas de alunos com IA ([bloco 06, seção 1.2](bloco-06-estudos-empiricos-b.md#12-rinja-et-al-2026-busca-de-ajuda-instrumental-e-executiva-com-ia)). Se o pedagogo preferir, usar "abuso de ajuda" (Aleven et al., 2003), também só pelo resumo.
+1. A distinção **instrumental × executiva** é usada como enquadramento do nível 1, atribuída a Nelson-Le Gall (1981) pela literatura secundária, **sem conferência no original**. **Atualização do B06:** Rinja et al. (2026) usam a mesma distinção com as mesmas definições, citando Karabenick e Berger (2013), e a aplicam a conversas de alunos com IA ([bloco 06, seção 1.2](bloco-06-estudos-empiricos-b.md#12-rinja-et-al-2026-busca-de-ajuda-instrumental-e-executiva-com-ia)). Se o pedagogo preferir, usar "uso excessivo de ajuda executiva" (Aleven et al., 2003, p. 310). O termo "abuso de ajuda" não está nesse texto. **Atualização da segunda repescagem:** a distinção foi conferida no original (Nelson-Le Gall, 1981, p. 227; [B08, seção 6.3](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)).
 2. O esquema de Ma et al. (2026) entra como vocabulário candidato ao lado da HADT, embora seja um preprint.
 
 ## Lacunas
@@ -86,8 +86,6 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 
 | Trabalho | Por que importa | Prioridade |
 |---|---|---|
-| Nelson-Le Gall (1981), Developmental Review, <https://doi.org/10.1016/0273-2297(81)90019-8> | Conferir a distinção instrumental × executiva no original | Alta |
-| Aleven et al. (2003), Review of Educational Research, <https://doi.org/10.3102/00346543073003277> | Abuso e evitação de ajuda | Média |
 | Fan et al. (2025), BJET, <https://doi.org/10.1111/bjet.13544> | Preguiça metacognitiva (há preprint aberto) | Baixa |
 
 ## Fontes lidas
@@ -96,8 +94,8 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 |---|---|---|---|
 | Panadero (2017), Frontiers in Psychology | B | Texto completo (até a discussão) | Modelos e fases; dados de rastro |
 | Winne (2010), Educational Psychologist | C | Só resumo | Rastros como medida |
-| Nelson-Le Gall (1981), Developmental Review | C | Registro | Ajuda instrumental × executiva |
-| Aleven et al. (2003), Review of Educational Research | B | Só resumo | Abuso e evitação de ajuda |
+| Nelson-Le Gall (1981), Developmental Review | C | Parcial (p. 224–231, no B08) | Ajuda instrumental × executiva; modelo de cinco etapas |
+| Aleven et al. (2003), Review of Educational Research | B | Texto completo (no B08) | Uso excessivo de ajuda executiva; evitação |
 | Ma et al. (2026), arXiv 2606.22809 | D | Parcial (métodos verbatim) | Codificação de prompts por função e fase |
 | Prather et al. (2024), ICER | A | Parcial | Dificuldades metacognitivas com IA; ilusão de competência |
 | Fan et al. (2025), BJET | A | Só resumo | Preguiça metacognitiva |

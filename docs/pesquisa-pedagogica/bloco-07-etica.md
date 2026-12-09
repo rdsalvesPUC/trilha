@@ -2,15 +2,15 @@
 
 - **Pergunta:** P5 (e a subpergunta 4 do Ponto B).
 - **Data:** 09/12/2026.
-- **Situação:** completo, mas quase tudo **só pelo resumo**: o repositório da Open University recusou a leitura (Slade e Prinsloo) e os demais clássicos estão atrás de paywall. Os cuidados abaixo dizem o grau de certeza de cada um.
+- **Situação:** completo. Na primeira rodada, quase tudo foi lido **só pelo resumo**. Na segunda repescagem, com a CAPES ativa, Slade e Prinsloo e Ifenthaler e Schumacher foram lidos completos ([B08, seções 6.1 e 6.5](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Os cuidados abaixo dizem o grau de certeza de cada um.
 
 ## 1. *Frameworks* de ética em *learning analytics* e percepção dos estudantes (checkpoint 1)
 
-- **Slade, S. e Prinsloo, P. (2013).** Learning analytics: ethical issues and dilemmas. *American Behavioral Scientist*, 57(10), 1509–1528. <https://doi.org/10.1177/0002764213479366>. **Só resumo** (o repositório da Open University devolveu 403). Propõem seis princípios para orientar instituições de ensino superior. Os trabalhos seguintes dos mesmos autores pedem que o aluno seja tratado como **agente** no uso dos próprios dados, decidindo de forma informada o que compartilha (Prinsloo e Slade, 2016, *Journal of Learning Analytics*, só o registro). **Teórico.**
+- **Slade, S. e Prinsloo, P. (2013).** Learning analytics: ethical issues and dilemmas. *American Behavioral Scientist*, 57(10), 1509–1528. <https://doi.org/10.1177/0002764213479366>. **Texto completo** na segunda repescagem ([B08, seção 6.1](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Propõem seis princípios para orientar instituições de ensino superior: prática moral, aluno como agente, identidade temporária, sucesso multidimensional, transparência e o dever de usar os dados. Pedem também consentimento informado, prazo de validade para os dados e acesso do aluno ao que foi guardado sobre ele. Os trabalhos seguintes dos mesmos autores pedem que o aluno seja tratado como **agente** no uso dos próprios dados, decidindo de forma informada o que compartilha (Prinsloo e Slade, 2016, *Journal of Learning Analytics*, só o registro). **Teórico.**
 - **Drachsler, H. e Greller, W. (2016).** Privacy and analytics: it's a DELICATE issue. A checklist for trusted learning analytics. *LAK '16*. <https://doi.org/10.1145/2883851.2883893>. **Só resumo.** Lista de verificação de oito pontos para implantar *learning analytics* com confiança, voltada a pesquisadores, gestores e formuladores de política. **Teórico/prático.**
-- **Ifenthaler, D. e Schumacher, C. (2016).** Student perceptions of privacy principles for learning analytics. *Educational Technology Research and Development*, 64(5), 923–938. <https://doi.org/10.1007/s11423-016-9477-y>. **Só resumo.** Estudo com estudantes na Alemanha (330, conferido no resumo pelo [B08](bloco-08-repescagem.md#5-confirmações-pelo-resumo)): os alunos **não se dispunham a compartilhar todos** os dados que poderiam ser usados; os autores recomendam envolver alunos, professores e gestores na decisão de implantar. **Empírico.**
+- **Ifenthaler, D. e Schumacher, C. (2016).** Student perceptions of privacy principles for learning analytics. *Educational Technology Research and Development*, 64(5), 923–938. <https://doi.org/10.1007/s11423-016-9477-y>. **Texto completo** na segunda repescagem ([B08, seção 6.5](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Estudo com 330 alunos de uma universidade alemã, diante de sistemas hipotéticos. Os alunos **não se dispunham a compartilhar todos** os dados, e em especial **os rastros do comportamento online**: caminho de navegação, horários, downloads. Quanto mais controle sobre os dados esperavam ter, mais aceitavam o sistema. Os autores recomendam transparência, consentimento a cada mudança e envolver alunos, professores e gestores na decisão de implantar. **Empírico**, por autorrelato.
 
-**Cuidado 1, transparência e agência:** a literatura de ética de *learning analytics* converge em que o aluno deve **saber** o que é registrado, para quê e por quem, e ter alguma voz nisso. **Certeza:** consenso teórico; evidência empírica só de que os alunos não aceitam compartilhar tudo.
+**Cuidado 1, transparência e agência:** a literatura de ética de *learning analytics* converge em que o aluno deve **saber** o que é registrado, para quê e por quem, e ter alguma voz nisso. **Certeza:** consenso teórico; evidência empírica só de que os alunos não aceitam compartilhar tudo, e em especial os rastros do comportamento online (Ifenthaler e Schumacher, 2016). Slade e Prinsloo acrescentam dois pontos que o trilha ainda não decidiu: **prazo de guarda** da trilha e **acesso do aluno** à própria trilha.
 
 ## 2. Efeito de ser observado e escrever para o avaliador (checkpoint 2)
 
@@ -117,17 +117,15 @@ Sim, pelo que os estudos mais próximos fizeram:
 
 | Trabalho | Por que importa | Prioridade |
 |---|---|---|
-| Slade e Prinsloo (2013), American Behavioral Scientist, <https://doi.org/10.1177/0002764213479366> | Os seis princípios, base de todo o campo | Alta |
-| Ifenthaler e Schumacher (2016), ETR&D, <https://doi.org/10.1007/s11423-016-9477-y> | O que os alunos aceitam compartilhar | Média |
 | Baker et al. (2004), CHI, <https://doi.org/10.1145/985692.985741> | *Gaming* e aprendizagem (há cópia aberta do autor) | Baixa |
 
 ## Fontes lidas
 
 | Referência | Nível | Acesso | O que serviu |
 |---|---|---|---|
-| Slade e Prinsloo (2013) | C | Só resumo | Princípios; aluno como agente |
+| Slade e Prinsloo (2013) | C | Texto completo (no B08) | Seis princípios; prazo de guarda; acesso do aluno |
 | Drachsler e Greller (2016), LAK | C | Só resumo | Checklist DELICATE |
-| Ifenthaler e Schumacher (2016), ETR&D | A | Só resumo | Alunos não aceitam compartilhar tudo |
+| Ifenthaler e Schumacher (2016), ETR&D | A | Texto completo (no B08) | Alunos não aceitam compartilhar rastros de comportamento online |
 | McCambridge, Witton e Elbourne (2014), J Clin Epidemiol | B | Só resumo | Efeito Hawthorne existe, mal conhecido |
 | Fox, Ericsson e Best (2011), Psychological Bulletin | B | Só resumo | Pensar em voz alta não é reativo; explicar é |
 | Baker et al. (2004), CHI | A | Só resumo | *Gaming* associado a aprender menos |

@@ -72,6 +72,8 @@ Sete cuidados, cada um com a fonte e o grau de certeza (B07, tabela final):
 6. Os grupos possivelmente prejudicados são perguntados ao pedagogo.
 7. A base legal fica com a instituição.
 
+A leitura completa de Slade e Prinsloo (2013) acrescenta duas perguntas que o trilha ainda não respondeu: **por quanto tempo a trilha é guardada** e **se o aluno pode ver a própria trilha** (B08, seção 6.1). Ifenthaler e Schumacher (2016) mostram que os alunos recusam compartilhar os rastros do comportamento online (B08, seção 6.5). **Teoria** e **fraca**, respectivamente.
+
 Os dois achados com mais peso:
 - **Os estudos mais próximos do trilha separaram o registro da nota.** O diário da HADT nunca reduzia nota. Güner e Er tornaram os registros inacessíveis ao professor. Shao et al. só leram depois das notas finais. **Fraca** (é prática de pesquisa, não teste), mas unânime.
 - **Onde a IA é proibida, a trilha vira prova de infração.** Isso destrói o uso formativo, e o aluno passa a ter todo incentivo para desligar a gravação (B01, seção 3.3; B07, seção 5). Pela Resolução CONSUN 274/2024, o uso indevido de IA é "meio ilícito, passível de sanção disciplinar" (seção 3.3, VI, p. 8). Nessas disciplinas, portanto, a trilha pode virar prova num processo disciplinar (B07, seção 3.4). **Opinião**, apoiada na lei de Campbell e na evidência de *gaming* (Baker et al., 2004); a sanção é **institucional**.
@@ -86,7 +88,7 @@ Os dois achados com mais peso:
 ### Ponto B. Uso formativo
 
 - **Formativo é uso, não registro** (Black e Wiliam, 1998; B02). A trilha só é formativa se a leitura voltar ao aluno ou ao professor durante o semestre e mudar algo. **Teoria clássica.**
-- **Painéis voltados ao aluno têm evidência fraca de efeito**, e a comparação com colegas prejudica parte dos alunos (Bodily e Verbert, 2017; Jivet et al., 2018; B02, só resumo). **Fraca.**
+- **Painéis voltados ao aluno têm evidência fraca de efeito**, e a comparação com colegas prejudica parte dos alunos (Bodily e Verbert, 2017, texto completo: só 15 de 93 estudos mediram efeito no comportamento, com resultados mistos, e cerca de 30% dos alunos usavam os painéis; Jivet et al., 2018, só resumo; B02, B08). **Fraca.**
 - **Ensinar a pedir ajuda muda o padrão:** 20 minutos de treino e um roteiro com prompts de exemplo mudaram os perfis de forma significativa (Güner e Er, 2025; B08). É o uso formativo com melhor apoio empírico achado, e não depende do trilha: o trilha só mostra o efeito. **Fraca:** um estudo, quase-experimento sem grupo controle, e cada intervenção veio com tarefa diferente e semana mais tarde, então a mudança pode vir da tarefa ou do tempo.
 - **O uso formativo muda a ética, sim** (B07, seção 5). Um registro só formativo permite dados honestos; um registro que vale nota convida a escrever para o leitor. **Teoria e prática de pesquisa.**
 
@@ -201,7 +203,7 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 | Ponto | Lado A | Lado B |
 |---|---|---|
 | Padrão de uso prevê aprendizagem? | Prevê: colar o enunciado prevê nota menor (Rinja et al.); os independentes vão melhor no pós-teste (Güner e Er) | Não prevê: a nota não variou com a trajetória (Shao et al.); não houve efeito no pós-teste (Kazemitabaar et al.) |
-| Declarar o uso de IA funciona? | É a base das políticas (AIAS; política da PUCPR) | Até 74% de declarações falhas em Gonsalves (2024, via Corbin et al.); "ilusão de fiscalização" |
+| Declarar o uso de IA funciona? | É a base das políticas (AIAS; política da PUCPR) | "Até 74%" dos alunos deixaram a declaração em branco na King's Business School, número de contexto, sem denominador. O primeiro motivo foi o medo de punição, mesmo com a política prometendo não punir (Gonsalves, 2024; B08, seção 6.4). "Ilusão de fiscalização" (Corbin et al.) |
 | Avaliar o processo resolve a validade? | Saída estrutural (Corbin et al.) | Os mesmos autores dizem que isso avalia outros resultados de aprendizagem |
 
 ### 5.4 O que só a prática da PUCPR responde
@@ -226,9 +228,8 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 5. **Planos do 7º e 8º período** e o mapa de competências em imagem (B01).
 6. **Equidade:** nenhum estudo sobre quem a leitura de prompts prejudica (B07).
 7. **Clássicos não lidos:**
-   - Nelson-Le Gall (1981);
-   - os seis princípios de Slade e Prinsloo (2013);
-   - Aleven et al. (2003), além do resumo;
+   - Nelson-Le Gall (1981), p. 231–246 (as definições e o modelo foram lidos);
+   - Kalyuga et al. (2003), que a T&F não libera nem pela CAPES;
    - TEQSA;
    - portfólio;
    - feedback;
@@ -245,7 +246,7 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 | B02 | Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento. |
 | B03 | A HADT é a base do eixo de agência, apesar de ser um preprint com uma turma. |
 | B03 | Fink, Dreyfus e Sheridan e Verplank não foram lidos; Bloom e Fink entram só como vocabulário do PPC. |
-| B04 | A distinção instrumental × executiva é o enquadramento do nível 1, apoiada em Rinja et al. (2026) e Karabenick e Berger (2013), sem conferir Nelson-Le Gall (1981). |
+| B04 | A distinção instrumental × executiva é o enquadramento do nível 1, apoiada em Rinja et al. (2026) e Karabenick e Berger (2013). *Atualização:* conferida em Nelson-Le Gall (1981), p. 227 (B08, seção 6.3). |
 | B04 | O esquema de Ma et al. (2026) entra como vocabulário candidato ao lado da HADT, embora seja preprint. |
 | B05 | Os estudos brasileiros entram só como sinal de lacuna. |
 | B05 | Prather et al. (2023), Becker et al. (2023), Denny et al. (2024), CodeHelp e CodeAid não foram lidos. |
@@ -254,10 +255,10 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 | B07 | Os grupos possivelmente prejudicados entram como hipótese, sem fonte. |
 | B07 | A seção de LGPD não interpreta a lei. |
 | B07 | "Registrar prompts é pouco reativo" é analogia com a meta-análise de *think-aloud*. |
-| B08 | Não tentei entrar pela CAFe; a sessão institucional da CAPES não estava ativa. |
-| B08 | Não resolvo CAPTCHA; Nelson-Le Gall (1981) continua sem acesso. |
+| B08 | Não tentei entrar pela CAFe; a sessão institucional da CAPES não estava ativa. *Atualização:* o usuário entrou, e a segunda rodada leu o que faltava (B08, seção 6). |
+| B08 | Não resolvo CAPTCHA. *Atualização:* na segunda rodada não houve CAPTCHA. |
 | B08 | O η² de Güner e Er foi recalculado (≈ 0,08–0,09) em vez do publicado (0,81–0,87). |
-| B08 | Gonsalves (2024) entra como achado de segunda mão, via Corbin et al. |
+| B08 | Gonsalves (2024) entrava como achado de segunda mão, via Corbin et al. *Atualização:* lido; os "até 74%" são número de contexto, sem denominador (B08, seção 6.4). |
 | B09 | "Profundidade do debate" foi operacionalizada como refinar, corrigir, verificar e pedir explicação, lido pelo conteúdo, nunca pela contagem de turnos. |
 | B09 | Planejar antes do código entra como indício positivo quando aparece, nunca como falta quando não aparece. |
 | B09 | A recomendação é que o primeiro uso seja formativo e voltado ao aluno, e que a avaliação use a trilha como roteiro de conversa. |
@@ -266,11 +267,7 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 
 | Trabalho | Motivo | Peso para as conclusões |
 |---|---|---|
-| Nelson-Le Gall (1981), <https://doi.org/10.1016/0273-2297(81)90019-8> | CAPTCHA na ScienceDirect | Baixo: a distinção está em Rinja et al. |
-| Slade e Prinsloo (2013), <https://doi.org/10.1177/0002764213479366> | Paywall SAGE; repositório aberto com 403 | Médio: os seis princípios |
-| Aleven et al. (2003), <https://doi.org/10.3102/00346543073003277> | Paywall, sem sessão CAPES | Baixo |
-| Ifenthaler e Schumacher (2016), <https://doi.org/10.1007/s11423-016-9477-y> | Prévia da Springer | Baixo: o resumo basta |
-| Kalyuga et al. (2003), <https://doi.org/10.1207/S15326985EP3801_4> | Só o resumo na T&F | Baixo: uso por analogia |
+| Nelson-Le Gall (1981), p. 231–246 | Não lidas; as definições e o modelo (p. 224–231) foram | Baixo |
+| Kalyuga et al. (2003), <https://doi.org/10.1207/S15326985EP3801_4> | A T&F não libera nem pela CAPES | Baixo: uso por analogia |
+| Winne (2010), Nicol e Macfarlane-Dick (2006) | A T&F não libera nem pela CAPES | Baixo |
 | TEQSA (Lodge et al., 2023) | Site não respondeu (aberto) | Baixo |
-| Nicol e Macfarlane-Dick (2006), Bodily e Verbert (2017) | Sites das cópias abertas não responderam | Baixo |
-| Gonsalves (2024), <https://doi.org/10.1080/02602938.2024.2415654> | Não buscado | Médio: 74% de declarações falhas |
