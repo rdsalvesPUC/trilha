@@ -67,7 +67,7 @@ Cada bloco grava `docs/pesquisa-pedagogica/bloco-NN-<tema>.md` com esta estrutur
    - o tipo: **empírico** (o estudo mostrou com dados), **opinião/interpretação do autor**, **teórico** ou **institucional**;
    - o acesso: texto completo, **só resumo** ou **paywall**.
 3. **Fontes lidas:** tabela com referência, nível (A–E), acesso e uma linha sobre o que serviu.
-4. **Paywall a recuperar:** trabalhos importantes que não abriram, para o usuário buscar pelo Portal de Periódicos CAPES no navegador embutido. Nunca contornar paywall (Sci-Hub, espelhos e afins).
+4. **Paywall a recuperar:** trabalhos importantes que não abriram. O usuário deixa o Portal de Periódicos CAPES logado no Chrome dele; o bloco lê pelo Claude in Chrome (ferramentas `mcp__claude-in-chrome__*`, não o navegador embutido), numa aba nova, **só lendo**: sem mexer na conta, sem sair do login, sem aceitar termos e sem baixar arquivos sem pedir ao usuário. A citação usa a referência e o DOI, nunca o link do proxy da CAPES. Se o login não estiver aberto, o trabalho fica na lista para o B08. Nunca contornar paywall (Sci-Hub, espelhos e afins).
 5. **Lacunas** e o que o bloco muda no plano.
 6. **Perguntas para o pedagogo** que o bloco levantou. A síntese junta todas.
 
@@ -388,7 +388,7 @@ Ordem sugerida: B01, B02, B03, B04, B05, B06, B07, B08, B09. B04 não depende do
 | **B05** | `bloco-05-estudos-empiricos-a.md` | P4, subperguntas 1 a 4 e 8 | (1) revisões sistemáticas; (2) estudos com chat e Copilot de 2023 e 2024; (3) catálogo de métodos e categorias | Tabela comparativa de estudos (amostra, contexto, método, categorias, achados) e as categorias que se repetem |
 | **B06** | `bloco-06-estudos-empiricos-b.md` | P4, subperguntas 5 a 7 | (1) trajetórias e agência (2025–2026); (2) prompts só × prompt e resposta; (3) ferramentas agênticas e alunos de períodos mais avançados | Achados sobre trajetória, o que se perde sem as respostas da IA e o que falta na literatura para o caso do trilha |
 | **B07** | `bloco-07-etica.md` | P5 | (1) *frameworks* de ética em *learning analytics* e percepção dos estudantes; (2) reatividade, Hawthorne, *gaming*, lei de Campbell; (3) limites do rastro, equidade e LGPD | Lista de cuidados com a fonte de cada um, e o que muda no desenho do relatório do trilha |
-| **B08** | `bloco-08-repescagem.md` | Paywalls listados pelos blocos anteriores | Um por trabalho recuperado | Leitura dos trabalhos que só abriram pelo Portal de Periódicos CAPES, com o login feito pelo usuário no navegador embutido. Se nenhum paywall for importante, o bloco é pulado e o arquivo diz isso |
+| **B08** | `bloco-08-repescagem.md` | Paywalls listados pelos blocos anteriores | Um por trabalho recuperado | Leitura dos trabalhos que só abriram pelo Portal de Periódicos CAPES, pelo Claude in Chrome, com o login feito pelo usuário (regras na seção 4). Se nenhum paywall for importante, o bloco é pulado e o arquivo diz isso |
 | **B09** | `bloco-09-sintese.md` | Tudo | (1) respostas às cinco perguntas e aos dois pontos; (2) proposta de critérios e régua; (3) roteiro do pedagogo | Ver abaixo |
 
 ### Bloco final: síntese (B09)
