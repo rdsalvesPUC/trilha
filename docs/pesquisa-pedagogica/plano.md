@@ -75,7 +75,7 @@ Cada bloco grava `docs/pesquisa-pedagogica/bloco-NN-<tema>.md` com esta estrutur
 
 - **Checkpoints:** cada bloco tem 2 ou 3 pontos de parada. Em cada um, acrescenta o que já leu ao arquivo e faz commit local. Se o limite de uso cortar a sessão, o bloco seguinte retoma do arquivo, a partir da linha "parou em".
 - **Commit** local ao fim de cada checkpoint e de cada bloco, na branch `docs/pedagogical-research`, em inglês (`docs: …`). Nada de push sem o ok do usuário.
-- **PDFs** são lidos com a ferramenta de leitura (até 20 páginas por chamada), sem instalar pacotes.
+- **PDFs:** nunca ler o PDF inteiro com a ferramenta de leitura (ela renderiza as páginas como imagem, o que gasta muito, e o parâmetro de páginas não funciona nesta máquina). Extrair o texto com `pdftotext -enc UTF-8 -layout` (vem com o Git para Windows) para o scratchpad e ler o texto. Para papers da web, o web-fetch salva o PDF baixado num arquivo local: rodar o `pdftotext` nesse arquivo. Scripts Python que leem esse texto rodam com `python -I -X utf8` (o `-I` ignora `PYTHONIOENCODING`). Nada de instalar pacotes.
 - **Currículo da PUCPR:** os PDFs de `trilha-referencias/bsi-pucpr/` são só para consulta, citados por arquivo e página. Nunca copiar trechos longos nem commitar os PDFs. Onde houver várias versões do mesmo plano (v1 a v4), vale a mais recente.
 - **Sementes "a verificar":** os trabalhos-semente da seção 5 vêm de memória ou de resultados de busca, sem leitura. Antes de citar, o bloco confere autor, ano, título e veículo na fonte. Se a semente não existir ou não disser o que se esperava, o arquivo do bloco diz isso.
 

@@ -170,14 +170,40 @@ Mesmo método da seção 2. Ficam de fora as eletivas guardadas na pasta do 6º 
 1. **Existe, no papel, uma progressão de decisão, mas por disciplina, não por período.** No 1º ao 3º, os RA pedem executar e verificar (projetar a solução algorítmica, codificar, conferir se atende). No 4º e 5º aparecem RA de **escolha entre alternativas** (ciclo de vida, framework ágil, ferramenta). No 6º, Design Patterns pede **justificar decisões arquiteturais com prós e contras**. Isso combina com a intuição do usuário (no 6º o aluno deve decidir a arquitetura), e o indicador IA1.1 de Design Patterns é a âncora mais forte encontrada para a ponta alta da régua.
 2. **A progressão não é contínua nem garantida.** Disciplinas do mesmo período variam muito: no 6º, Mobile Development: Framework pede "conhecer" e "aplicar componentes"; no 5º, iOS pede o mesmo. A régua por período, se existir, tem que ser lida **por disciplina e por RA**, não pelo número do período. Isso pesa contra uma régua única "1º ao 8º".
 3. **Até o 6º, "de forma autônoma" ainda aparece só como qualificador**, com raras exceções (Resolução de Problemas Estruturados e Big Data põem "de forma autônoma" num indicador, sem dizer como observar).
-4. **Nenhum plano obrigatório do 4º ao 6º trata de trabalhar com IA.** A busca pelos mesmos termos da seção 2.3 não achou RA, indicador ou atividade sobre usar IA para programar.
+4. **Nenhum RA ou indicador obrigatório do 4º ao 6º trata de trabalhar com IA.** A única menção a IA como prática é uma atividade extraclasse (TDE) chamada "AI Driven Development" no fim do cronograma de Design Patterns (6º), sem RA associado. O que os planos de 2026 trazem é uma **política de uso**, não um ensino (seção 3.3).
 
 ### 3.2 Avaliação de processo e de autoria nos projetos do 5º
 
 - Experiência Criativa: Projetando (5º) tem avaliações formativas por "Projeto Critique", "Sprint Review" e feedback em aula. **A recuperação é feita com prova de autoria** do trabalho da disciplina.
 - Design Patterns (6º): avaliação baseada em projeto; a recuperação é feita "aplicando objetivos adicionais no projeto, ao longo do semestre".
 
-### 3.3 Outros planos fora do lugar
+### 3.3 A política de uso de IA generativa nos planos de 2026
+
+Os planos de 2026 (5º e 6º período) trazem uma seção padrão, "Orientações para uso de Inteligência Artificial Generativa (IAGen)". Ela cita a **Resolução CONSUN 274/2024** e diz, em paráfrase:
+
+- O uso de IA generativa segue orientações explícitas do professor, que diz **quando, se e de que forma** ela pode ser usada.
+- O estudante que usar IA deve **declarar o uso** nos materiais, com uma declaração padrão: tipo de conteúdo, ferramenta e versão, motivos, e que revisou o conteúdo e assume a responsabilidade (por exemplo, `PE_Analise e Design de Sistemas de Informacao_2026_1_v4.pdf`, seção 7.1).
+- Há um link para "Diretrizes para uso de IA na PUCPR", que não foi seguido (o link está no PDF, não no texto extraído).
+
+Cada professor completa a política. Nos planos lidos:
+
+| Período | Disciplina | O que o plano diz sobre IA |
+|---|---|---|
+| 4º | Performance em Sistemas Ciber-Físicos | Proíbe qualquer tipo de IA para resolver os problemas da disciplina; o uso zera a atividade |
+| 5º | Desenvolvimento Ágil de Software | Proíbe IA generativa; casos pontuais são orientados em sala |
+| 5º | Experiência Criativa: Projetando | Permite IA para criar *assets* (imagens, sons); **proíbe que a IA construa o código-fonte**, e diz que isso será aferido por defesas e testes de autoria individuais |
+| 5º e 6º | Análise e Design, Big Data, iOS, Resolução de Problemas Estruturados, Design Patterns, Especificação de Software, Data Analytics, Mobile Development: Framework | Só o texto padrão, sem regra própria da disciplina |
+| (CC) | DevOps, do curso de Ciência da Computação | Permite IA como apoio ao projeto, com condições |
+
+Os planos do 1º ao 4º período, mais antigos (2024 e 2025), não têm a seção padrão; só Performance em Sistemas Ciber-Físicos (4º) tem uma regra própria. Tudo aqui é **institucional**.
+
+**Leitura deste bloco:**
+1. **A IA não é ensinada, mas é regulada.** A PUCPR já trata o uso de IA como coisa que o professor libera, limita ou proíbe por disciplina, e pede declaração do aluno. Isso muda o enquadramento do trilha: em muitas disciplinas, a pergunta do professor não é "o aluno usou bem a IA?", e sim "o uso respeitou a regra da disciplina?".
+2. **A declaração padrão é um registro manual do que o trilha registra automaticamente.** Ferramenta, motivo e revisão são o que a declaração pede; o trilha grava o que foi pedido à ferramenta. Vale perguntar ao pedagogo se a trilha poderia substituir ou acompanhar a declaração.
+3. **Cuidado ético sério para o B07.** Numa disciplina que proíbe IA, a trilha vira prova de infração. A trilha passa a ser instrumento disciplinar, o que muda a relação do aluno com o registro, e faz o efeito de ser observado e o incentivo a desligar a gravação pesarem muito mais.
+4. **Experiência Criativa: Projetando (5º) proíbe a IA de escrever o código e confere isso por defesa e teste de autoria.** É o mesmo problema que o trilha quer ajudar a resolver, com a regra oposta à premissa do trilha, que parte do princípio de que a IA foi usada ([escopo.md](../escopo.md)). Os projetos integradores, que a seção 1.6 apontou como primeiro uso natural do trilha, podem ser justamente os que proíbem IA no código.
+
+### 3.4 Outros planos fora do lugar
 
 - `periodo-6/Plano de Ensino DevOps 2026.2T8B.pdf` é de **Ciência da Computação** (cabeçalho "Curso"), não do BSI. No BSI, DevOps é do 7º período (seção 1.6).
 - `periodo-4/Plano de Ensino - Governanca de Ciberseguranca.pdf` e `periodo-3/2025-1S-PUCPR-DFE-PlanoEnsino-v1.0.pdf` (Forense) são do **Bacharelado em Cibersegurança**.
@@ -185,7 +211,7 @@ Mesmo método da seção 2. Ficam de fora as eletivas guardadas na pasta do 6º 
 
 ## 4. Alinhamento construtivo segundo Biggs
 
-**Fonte lida:** Biggs, J. (2014). *Constructive alignment in university teaching*. HERDSA Review of Higher Education, 1, 5–22. Texto completo, PDF de acesso aberto em <https://www.tru.ca/__shared/assets/herdsa33493.pdf>. As páginas citadas são as do rodapé do PDF. Revisão do próprio autor do conceito: **teórico**, com um resumo de estudos empíricos de outros autores (evidência de **segunda mão**, não conferida na fonte original).
+**Fonte lida:** Biggs, J. (2014). *Constructive alignment in university teaching*. HERDSA Review of Higher Education, 1 (julho de 2014), 5–22. <https://herdsa.org.au/herdsa-review-higher-education-vol-1/5-22>. Texto completo lido no PDF de acesso aberto em <https://www.tru.ca/__shared/assets/herdsa33493.pdf>. As páginas citadas são as do rodapé do PDF. Revisão do próprio autor do conceito: **teórico**, com um resumo de estudos empíricos de outros autores (evidência de **segunda mão**, não conferida na fonte original).
 
 **Fonte do plano, não lida:** Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education*, 32, 347–364. <https://doi.org/10.1007/BF00138871>. **Paywall** (Springer pede login). O próprio Biggs (2014) cita esse artigo com outra paginação (32: 1–18); vale a do registro da Springer e do JSTOR (347–364). O texto de 2014 cobre o que o B01 precisava; recuperar o de 1996 é opcional.
 
@@ -205,13 +231,14 @@ O que Biggs (2014) diz, em paráfrase:
 ## 5. Síntese do bloco
 
 1. **O PPC já avalia processo, por princípio.** A avaliação é declarada formativa e processual, com feedback ao longo do semestre, indicadores de desempenho observados durante a tarefa ("checkpoints") e rubricas usadas também em autoavaliação. A trilha de prompts entra como mais um instrumento dentro desse modelo, não como um modelo novo.
-2. **O alinhamento construtivo limita o que a trilha pode cobrar.** O que vale é o verbo do RA e os indicadores de cada disciplina. Até o 6º período, nenhum RA obrigatório ensina a trabalhar com IA. Os indicadores que um registro de prompts pode evidenciar já existem: delimitar escopo, verificar, monitorar, selecionar a alternativa adequada e justificar decisões.
+2. **O alinhamento construtivo limita o que a trilha pode cobrar.** O que vale é o verbo do RA e os indicadores de cada disciplina. Até o 6º período, nenhum RA obrigatório ensina a trabalhar com IA; o que existe é uma **política de uso** (Resolução CONSUN 274/2024), com declaração obrigatória, que o professor completa e que em várias disciplinas proíbe a IA, inclusive no código de um projeto integrador (seção 3.3). Os indicadores que um registro de prompts pode evidenciar já existem: delimitar escopo, verificar, monitorar, selecionar a alternativa adequada e justificar decisões.
 3. **Autonomia e autorregulação são declaradas desde o 1º período, mas quase nunca operacionalizadas.** São qualificadores de RA, sem indicador que diga como observá-las. É a lacuna que a régua "quem decide" ocuparia, e também um risco: cobrar autonomia que nenhuma disciplina ensina ou mede explicitamente fere o alinhamento.
 4. **A progressão de decisão existe por disciplina, não por período.** Executar e verificar (1º ao 3º), escolher entre alternativas (4º e 5º), justificar decisões arquiteturais (Design Patterns, 6º). Disciplinas do mesmo período variam muito. A régua deve ser lida por disciplina e RA, começando pelos projetos integradores (Experiências Criativas e Projetos Finais).
 5. **Acompanhamento de processo e comprovação de autoria já existem nos projetos integradores** (acompanhamento semanal, prova de autoria, defesa). São os dois usos que o usuário descreveu para o trilha; o trilha daria evidência a instrumentos que hoje dependem de observação e defesa oral.
 
 ## Lacunas
 
+- **A Resolução CONSUN 274/2024 e as "Diretrizes para uso de IA na PUCPR"** não foram lidas: os planos só trazem o link. São a fonte primária da política institucional e devem entrar no B02 (avaliação na era da IA) ou no B07 (ética).
 - **Planos do 7º e 8º período:** continuam faltando. O Anexo A do PPC traz as ementas, mas sem RA nem indicadores. Os Projetos Finais (Desenvolvimento Ágil de Produto I e II), que são certificadores e o caso mais provável de uso do trilha, ficaram sem análise de RA.
 - **Figuras do PPC em imagem** (mapa de competências, matriz por competência, contínuo da aprendizagem ativa, relação de eletivas): não lidas. O mapa de competências diria **onde cada EC é internalizado e onde é mobilizado**, o que é essencial para a régua. Pedir o mapa ao pedagogo ou à coordenação.
 - **Fink (2003) e Krathwohl (2002):** só citados pelo PPC; a leitura fica para o B03. A referência de Krathwohl foi conferida: *Theory Into Practice*, 41(4), 212–218, <https://doi.org/10.1207/s15430421tip4104_2>.
@@ -245,3 +272,5 @@ O que Biggs (2014) diz, em paráfrase:
 8. Existe o mapa de competências do BSI com a marcação de onde cada elemento é internalizado e onde é mobilizado? (No PPC ele está só em imagem.)
 9. "Selecionar a alternativa mais adequada" (4º e 5º) e "justificar decisões arquiteturais" (Design Patterns, 6º) são vistos pelo NDE como uma progressão planejada de autonomia de decisão, ou são RA independentes de cada disciplina?
 10. Os planos do 7º e 8º período, principalmente dos Projetos Finais, estão disponíveis? Eles têm RA sobre decisão e autonomia?
+11. Em disciplinas que proíbem IA (por exemplo, Desenvolvimento Ágil, ou o código em Experiência Criativa: Projetando), o trilha faz sentido? Ou o trilha só cabe onde o professor libera a IA?
+12. A trilha de prompts poderia acompanhar ou substituir a declaração de uso de IA pedida pela Resolução CONSUN 274/2024?
