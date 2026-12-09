@@ -39,7 +39,7 @@ Todos **sem link público**.
 
 ### 3º período
 
-- Computação Forense (plano do curso de Cibersegurança, 5º período; 2025/1)
+- Computação Forense (eletiva do BSI; o plano é do curso de Cibersegurança, onde é do 5º período; 2025/1)
 - Clínica de TIC (2025/1)
 - Conectividade em Sistemas Ciberfísicos (2025/1)
 - Experiência Criativa: Implementando Sistemas de Informação (2025/1)
@@ -52,7 +52,7 @@ Todos **sem link público**.
 
 - Back-End Web Services (2025/2)
 - Database Performance Tuning (2025/2)
-- Governança de Cibersegurança (plano do curso de Cibersegurança, 8º período; 2025/2)
+- Governança de Cibersegurança (eletiva do BSI; o plano é do curso de Cibersegurança, onde é do 8º período; 2025/2)
 - Desenvolvimento Mobile Android (2025/2)
 - Métodos e Ferramentas de Engenharia de Software (2025/2)
 - Performance em Sistemas Ciberfísicos (2025/2)
@@ -82,5 +82,5 @@ Todos **sem link público**.
 
 - **Faltam o 7º e o 8º período.**
 - Onde há várias versões de um plano, na análise vale a mais recente.
-- Os planos são de semestres diferentes (2023 a 2026), e alguns são de outros cursos, como indicado acima.
+- Os planos são de semestres diferentes (2023 a 2026). Alguns foram escritos para turmas de outros cursos, mas as disciplinas fazem parte do BSI, como obrigatórias ou eletivas, como indicado acima.
 - Nada disso foi analisado ainda.

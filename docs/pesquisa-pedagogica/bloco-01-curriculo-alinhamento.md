@@ -90,7 +90,7 @@ Seção 1.19, "Procedimentos de acompanhamento e de avaliação dos processos de
   - **7º:** Gestão de Equipes de Alto Desempenho; Gestão de Projetos de TI; DevOps; Desenvolvimento Ágil de Produto I; Inovação e Empreendedorismo em Sistemas de Informação.
   - **8º:** Desenvolvimento Ágil de Produto II; Governança de TI; Management Science; Inovação nos Processos de Negócio; Sistemas de Informação Inteligentes.
   - Mais eletivas, atividades complementares e Projeto Comunitário.
-- **Conferência no portal do aluno** (WebAluno, acesso restrito; turma CBSI 2026/2; consulta em 2026-12-09). A grade curricular do portal tem as mesmas disciplinas obrigatórias, nos mesmos períodos, que o Quadro 8. DevOps aparece no 7º período (PSI134A). **Governança de Cibersegurança e Computação Forense não estão na grade obrigatória do BSI.** As eletivas aparecem só como vagas codificadas, sem o nome da disciplina, então o portal não diz quais eletivas foram cursadas. Notas e situação do aluno não são reproduzidas aqui.
+- **Conferência no portal do aluno** (WebAluno, acesso restrito; turma CBSI 2026/2; consulta em 2026-12-09). A grade curricular do portal tem as mesmas disciplinas obrigatórias, nos mesmos períodos, que o Quadro 8. DevOps aparece no 7º período (PSI134A). **Governança de Cibersegurança e Computação Forense não estão na grade obrigatória do BSI.** As eletivas aparecem só como vagas codificadas, sem o nome da disciplina. O usuário confirmou que as duas foram cursadas como **eletivas do BSI**. Notas e situação do aluno não são reproduzidas aqui.
 - **Nenhuma disciplina obrigatória da matriz 2023 tem trabalho assistido por IA no nome.** "Sistemas de Informação Inteligentes" (8º) parece tratar a IA como assunto, não como ferramenta de trabalho; o B01 não leu o plano dela, que não está na pasta.
 - A **relação de eletivas** (Anexo F) está em imagem e não foi lida.
 - **As Experiências Criativas** (1º, 3º e 5º) são as disciplinas integradoras, com progressão explícita no PPC: no 1º o aluno investiga um problema, define escopo e funcionalidades e faz protótipos de baixa complexidade, documentando a especificação; no 3º especifica e implementa uma aplicação web com banco relacional; no 5º aprofunda especificação, sistemas em camadas, testes, gerência de configuração, versionamento e gestão de mudanças. Os Projetos Finais (Desenvolvimento Ágil de Produto I e II, 7º e 8º) fecham a sequência (seção 1.4, "Interdisciplinaridade curricular").
@@ -145,7 +145,7 @@ Leitura dos RA, dos indicadores de desempenho e dos processos de avaliação. O 
 
 ### 2.4 Arquivos que não são do BSI ou estão fora do lugar
 
-- `periodo-3/2025-1S-PUCPR-DFE-PlanoEnsino-v1.0.pdf` é de **Forense Computacional** (competências de cibersegurança), que não está no 3º período da matriz 2023 do BSI. Provavelmente outra eletiva ou disciplina de outro curso. *Atualização:* o portal do aluno confirma que Forense não está na grade obrigatória do BSI (seção 1.6). Se foi cursada como eletiva, ainda **a confirmar com o usuário**.
+- `periodo-3/2025-1S-PUCPR-DFE-PlanoEnsino-v1.0.pdf` é de **Forense Computacional** (competências de cibersegurança), que não está no 3º período da matriz 2023 do BSI. *Atualização:* o portal do aluno confirma que Forense não está na grade obrigatória do BSI (seção 1.6). O usuário confirmou que foi cursada como **eletiva do BSI**.
 - Alguns planos são compartilhados entre cursos e citam competências de outros cursos: Clínica de TIC lista competências de Ciência da Computação, Engenharia de Software e Sistemas de Informação; Segurança da Informação usa a redação da Engenharia de Software. A redação das competências também varia entre planos e não é idêntica à do PPC (por exemplo, "Construir produtos de software…" em vez de "Implementar sistemas de informação…"). A análise usa a ideia de cada competência, não a redação.
 
 ## 3. Os planos de ensino do 4º ao 6º período
@@ -232,7 +232,7 @@ Os planos do 1º ao 4º período, mais antigos (2024 e 2025), não têm a seçã
 ### 3.4 Outros planos fora do lugar
 
 - `periodo-6/Plano de Ensino DevOps 2026.2T8B.pdf` traz o cabeçalho de **Ciência da Computação**, mas DevOps **é disciplina do BSI**, do 7º período (seção 1.6). O usuário a cursou adiantada, numa turma de CC. O plano é o da turma de CC e serve de evidência da disciplina DevOps do BSI, com essa ressalva.
-- `periodo-4/Plano de Ensino - Governanca de Ciberseguranca.pdf` e `periodo-3/2025-1S-PUCPR-DFE-PlanoEnsino-v1.0.pdf` (Forense) são do **Bacharelado em Cibersegurança** e não estão na grade obrigatória do BSI (portal do aluno, seção 1.6). Se foram cursadas como eletivas, ainda está **a confirmar com o usuário**.
+- `periodo-4/Plano de Ensino - Governanca de Ciberseguranca.pdf` e `periodo-3/2025-1S-PUCPR-DFE-PlanoEnsino-v1.0.pdf` (Forense) são do **Bacharelado em Cibersegurança** e não estão na grade obrigatória do BSI (portal do aluno, seção 1.6). O usuário as cursou como **eletivas do BSI**. Os planos servem de evidência do BSI como eletivas, com a ressalva de que são do curso de Cibersegurança.
 
 ## 4. Alinhamento construtivo segundo Biggs
 

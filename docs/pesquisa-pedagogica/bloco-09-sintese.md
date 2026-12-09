@@ -243,7 +243,7 @@ A revisão é feita uma decisão por vez, em conversa com o usuário. Cada uma t
 
 | # | Bloco | Decisão | Resultado da revisão |
 |---|---|---|---|
-| 1 | B01 | Os planos de DevOps, Governança de Cibersegurança e Forense estão marcados como de outro curso no índice e não servem de evidência do BSI (instrução da sessão principal; nada apagado). | **Em revisão.** DevOps é do BSI (7º período), cursada numa turma de CC: o plano volta a valer como evidência, com ressalva. Governança de Cibersegurança e Forense não estão na grade obrigatória (portal do aluno); falta saber se foram eletivas. |
+| 1 | B01 | Os planos de DevOps, Governança de Cibersegurança e Forense estão marcados como de outro curso no índice e não servem de evidência do BSI (instrução da sessão principal; nada apagado). | **Alterada** (revisão de 2026-12-09). Os três planos são evidência do BSI. DevOps é obrigatória do 7º período, cursada adiantada numa turma de Ciência da Computação. Governança de Cibersegurança e Forense não estão na grade obrigatória (portal do aluno) e foram cursadas como eletivas do BSI. A ressalva é que os três planos foram escritos para turmas de outros cursos. |
 | 2 | B02 | Os clássicos de portfólio e diário de bordo não foram lidos; a distinção trilha × portfólio se apoia no traço comum da literatura e em Biggs (2014). | Pendente |
 | 3 | B02 | Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento. | Pendente |
 | 4 | B03 | A HADT é a base do eixo de agência, apesar de ser um preprint com uma turma. | Pendente |
