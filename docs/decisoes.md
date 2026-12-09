@@ -224,6 +224,8 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [ ] Testar a hipótese de que só os prompts bastam para entender a trajetória, sem as respostas da IA.
 - [x] Desenhar o relatório por PR (legível por humanos, na linha dos relatórios de cobertura de testes) → Markdown + HTML commitados.
 - [ ] Construir os critérios de avaliação do nível 1 (trajetória), partindo das práticas do mantenedor.
+  - [ ] Pesquisa pedagógica: como a pedagogia estrutura e avalia o aprendizado, e o que um pedagogo tiraria da trilha. Pesquisar frameworks populares de skills de IA foi descartado (mantenedor, 2026-12-09): popularidade não tem validade pedagógica e esses frameworks envelhecem rápido.
+  - [ ] Classificar os prompts por quem toma a decisão (o aluno decide ou entrega a decisão à IA), com o nível esperado por período. Seria uma leitura assistida, que o professor pede à IA dele, e não código do trilha (que continua offline e só com a biblioteca padrão). As categorias dependem da pesquisa acima.
 - [ ] Estudar o PPC e os planos de ensino e derivar o patamar de conhecimento por período (nível 2). Conseguir os planos do 7º e 8º período.
 - [ ] Criar o resumo estruturado por período (texto do próprio projeto) que o nível 2 vai usar.
 - [ ] Sessão dedicada: pontos de virada e ciclo de threads.
