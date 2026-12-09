@@ -133,7 +133,11 @@ Das "considerações" que seguem os princípios:
 - **Rótulos:** os autores alertam contra rotular o aluno pelo resto do curso e pedem que ele tenha como **provar que a análise inicial estava errada** (seção "Vulnerability and Harm").
 - **Acesso:** o aluno deve poder ver os dados guardados sobre ele e saber quem tem acesso a eles (seção "Access to data").
 
-**Para o trilha:** confirmam os cuidados 1 e 4 do B07, agora pelo texto completo, e acrescentam dois: **prazo de guarda da trilha** e **acesso do aluno à própria trilha**. O princípio 2 sustenta o uso em que o aluno lê a própria trilha (B01, seção 4; B02). Tudo é **teoria**.
+**Para o trilha:** confirmam os cuidados 1 e 4 do B07, agora pelo texto completo. O princípio 2 sustenta o uso em que o aluno lê a própria trilha (B01, seção 4; B02). Tudo é **teoria**.
+
+Dois pontos de Slade e Prinsloo **já têm resposta no projeto**:
+- **Acesso do aluno:** o aluno vê tudo o que foi gravado antes de qualquer entrega. A trilha fica na pasta `trilha/` do próprio projeto e aparece no diff antes de cada commit ([escopo](../escopo.md); [arquitetura](../arquitetura.md)).
+- **Prazo de guarda:** não há prazo. A trilha é commitada no repositório do aluno e fica lá enquanto o aluno não a apagar ou não apagar o repositório (decisão do usuário, na revisão de 2026-12-09). O princípio 3 pede um prazo de validade combinado e um meio de pedir a exclusão. No trilha, quem exclui é o próprio aluno.
 
 ### 6.2 Aleven et al. (2003): o que a revisão diz de fato
 
@@ -189,12 +193,14 @@ Das "considerações" que seguem os princípios:
 
 - **Desenho:** 330 respostas válidas, de 333, de alunos de uma universidade alemã (223 mulheres e 107 homens; 80% de graduação), em junho de 2015. Estudo de laboratório online, com três sistemas de exemplo **hipotéticos**: os alunos não usavam nenhum desses sistemas. Os dados são autorrelato.
 - **O que aceitam compartilhar** (percentuais dos alunos): matrícula nas disciplinas, 84%; resultados de teste de estratégias de aprendizagem, 78%; resultados de teste de motivação, 75%.
-- **O que recusam:** dados médicos, 92%; renda, 91%; dados externos, como redes sociais, 90%; estado civil, 87%. Os autores dizem que os alunos **não aceitam compartilhar os rastros do comportamento online**: caminho de navegação, horários online, downloads (seção "Hypothesis 2").
+- **O que recusam:** dados médicos, 92%; renda, 91%; dados externos, como redes sociais, 90%; estado civil, 87%. Os autores dizem que os alunos **não aceitam compartilhar os rastros do comportamento online** (seção "Hypothesis 2").
+- **O que o estudo chama de "comportamento online":** é o rastro de navegação **dentro do sistema de aprendizagem**: caminho do usuário, horários online e downloads. Na introdução, os autores tratam esses dados como "atividades no ambiente de aprendizagem". **Não é** a vida online do aluno: redes sociais são um item à parte, "dados externos", e é esse item que 90% recusam. O estudo **não pergunta nada sobre uso de IA**.
+- **Os itens mais próximos de uma trilha de prompts** são os textos que o aluno escreve no ambiente da disciplina: participação nas discussões da disciplina e análise semântica das postagens. Pela leitura aproximada da figura 1, cerca de 44% e 47% dos alunos aceitam compartilhá-los, contra cerca de 12% para o caminho de navegação, 32% para os horários online e 36% para os downloads. O texto não dá esses números; eles vêm do gráfico.
 - **Controle sobre os dados se associa a aceitar o sistema:** correlações de r = 0,14 a 0,44, conforme o exemplo de sistema (seção "Hypothesis 3").
 - **Recomendações dos autores:** transparência; estratégias de consentimento, como *opt-in* no início com novo consentimento a cada mudança; e envolver os alunos na implantação.
 - **Limites declarados:** autorrelato, uma instituição, sistemas hipotéticos e pouco tempo de exposição.
 
-**Para o trilha:** a trilha é um rastro de comportamento online, justamente o tipo de dado que esses alunos não queriam compartilhar. Isso é **analogia**, porque os prompts não estavam na lista de dados. Reforça o cuidado 1 do B07 e pede consentimento explícito. **Fraca.**
+**Para o trilha:** a trilha **não é** o rastro de navegação que esses alunos recusaram. Ela é texto que o aluno escreve para uma ferramenta, mais perto da análise das postagens, que dividiu os alunos mais ou menos ao meio. Os prompts não estavam na lista, então isso é **analogia**. O estudo reforça o cuidado 1 do B07 (transparência e consentimento), mas não mostra que os alunos recusariam a trilha. **Fraca.**
 
 ### 6.6 Bodily e Verbert (2017): o efeito dos painéis para o aluno
 
@@ -264,11 +270,11 @@ Das "considerações" que seguem os princípios:
 | Slade e Prinsloo (2013), ABS | C | Resumo completo | Identidade transitória; consentimento, vigilância |
 | Ifenthaler e Schumacher (2016), ETR&D | A | Resumo | 330 alunos; conservadores ao compartilhar |
 | Kalyuga et al. (2003), EP | B | Resumo | Reversão pela expertise |
-| Slade e Prinsloo (2013), ABS (2ª rodada) | C | Texto completo | Seis princípios; prazo de guarda; aluno como co-intérprete |
+| Slade e Prinsloo (2013), ABS (2ª rodada) | C | Texto completo | Seis princípios; aluno como co-intérprete; acesso e guarda já resolvidos no projeto |
 | Aleven et al. (2003), RER | B | Texto completo | Foco na última dica; uso excessivo de ajuda executiva; evitação |
 | Nelson-Le Gall (1981), Developmental Review | C | Parcial (p. 224–231) | Definições de ajuda instrumental e executiva; modelo de cinco etapas |
 | Gonsalves (2024), AEHE | A | Texto completo | "Até 74%" sem denominador; medo de punição; 57 respostas, 17 entrevistas |
-| Ifenthaler e Schumacher (2016), ETR&D (2ª rodada) | A | Texto completo | Alunos recusam compartilhar rastros de comportamento online |
+| Ifenthaler e Schumacher (2016), ETR&D (2ª rodada) | A | Texto completo | Alunos recusam compartilhar o rastro de navegação no sistema; os textos que escrevem dividem a turma ao meio; não trata de IA |
 | Bodily e Verbert (2017), IEEE TLT | B | Texto completo | Efeitos mistos; cerca de 30% de uso |
 | Bastani et al. (2025), PNAS | A | Texto completo (PMC) e errata | 48% e 17% são de nota; 67% × 37% de interações que pedem a resposta |
 | Baker et al. (2004), CHI | A | Texto completo | *Gaming*: r = −0,38; não testa nota como incentivo |

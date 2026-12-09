@@ -72,7 +72,7 @@ Sete cuidados, cada um com a fonte e o grau de certeza (B07, tabela final):
 6. Os grupos possivelmente prejudicados são perguntados ao pedagogo.
 7. A base legal fica com a instituição.
 
-A leitura completa de Slade e Prinsloo (2013) acrescenta duas perguntas que o trilha ainda não respondeu: **por quanto tempo a trilha é guardada** e **se o aluno pode ver a própria trilha** (B08, seção 6.1). Ifenthaler e Schumacher (2016) mostram que os alunos recusam compartilhar os rastros do comportamento online (B08, seção 6.5). **Teoria** e **fraca**, respectivamente.
+Slade e Prinsloo (2013) pedem acesso do aluno aos próprios dados e prazo de guarda. O projeto já responde aos dois: o aluno vê a trilha no diff antes de qualquer entrega, e a trilha fica no repositório dele enquanto ele não a apagar (B08, seção 6.1). Ifenthaler e Schumacher (2016) mostram que os alunos recusam compartilhar o rastro de navegação dentro do sistema de aprendizagem. O estudo não trata de IA, e os textos que o aluno escreve, o item mais próximo de uma trilha de prompts, dividiram os alunos ao meio (B08, seção 6.5). **Teoria** e **fraca**, respectivamente.
 
 Os dois achados com mais peso:
 - **Os estudos mais próximos do trilha separaram o registro da nota.** O diário da HADT nunca reduzia nota. Güner e Er tornaram os registros inacessíveis ao professor. Shao et al. só leram depois das notas finais. **Fraca** (é prática de pesquisa, não teste), mas unânime.
@@ -243,7 +243,7 @@ A revisão é feita uma decisão por vez, em conversa com o usuário. Cada uma t
 
 | # | Bloco | Decisão | Resultado da revisão |
 |---|---|---|---|
-| 1 | B01 | Os planos de DevOps, Governança de Cibersegurança e Forense estão marcados como de outro curso no índice e não servem de evidência do BSI (instrução da sessão principal; nada apagado). | Pendente |
+| 1 | B01 | Os planos de DevOps, Governança de Cibersegurança e Forense estão marcados como de outro curso no índice e não servem de evidência do BSI (instrução da sessão principal; nada apagado). | **Em revisão.** DevOps é do BSI (7º período), cursada numa turma de CC: o plano volta a valer como evidência, com ressalva. Governança de Cibersegurança e Forense não estão na grade obrigatória (portal do aluno); falta saber se foram eletivas. |
 | 2 | B02 | Os clássicos de portfólio e diário de bordo não foram lidos; a distinção trilha × portfólio se apoia no traço comum da literatura e em Biggs (2014). | Pendente |
 | 3 | B02 | Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento. | Pendente |
 | 4 | B03 | A HADT é a base do eixo de agência, apesar de ser um preprint com uma turma. | Pendente |
