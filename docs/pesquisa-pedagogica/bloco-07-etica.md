@@ -1,0 +1,132 @@
+# Bloco 07: cuidados éticos ao avaliar alguém pelo registro do que faz
+
+- **Pergunta:** P5 (e a subpergunta 4 do Ponto B).
+- **Data:** 09/12/2026.
+- **Situação:** completo, mas quase tudo **só pelo resumo**: o repositório da Open University recusou a leitura (Slade e Prinsloo) e os demais clássicos estão atrás de paywall. Os cuidados abaixo dizem o grau de certeza de cada um.
+
+## 1. *Frameworks* de ética em *learning analytics* e percepção dos estudantes (checkpoint 1)
+
+- **Slade, S. e Prinsloo, P. (2013).** Learning analytics: ethical issues and dilemmas. *American Behavioral Scientist*, 57(10), 1509–1528. <https://doi.org/10.1177/0002764213479366>. **Só resumo** (o repositório da Open University devolveu 403). Propõem seis princípios para orientar instituições de ensino superior. Os trabalhos seguintes dos mesmos autores pedem que o aluno seja tratado como **agente** no uso dos próprios dados, decidindo de forma informada o que compartilha (Prinsloo e Slade, 2016, *Journal of Learning Analytics*, só o registro). **Teórico.**
+- **Drachsler, H. e Greller, W. (2016).** Privacy and analytics: it's a DELICATE issue. A checklist for trusted learning analytics. *LAK '16*. <https://doi.org/10.1145/2883851.2883893>. **Só resumo.** Lista de verificação de oito pontos para implantar *learning analytics* com confiança, voltada a pesquisadores, gestores e formuladores de política. **Teórico/prático.**
+- **Ifenthaler, D. e Schumacher, C. (2016).** Student perceptions of privacy principles for learning analytics. *Educational Technology Research and Development*, 64(5), 923–938. <https://doi.org/10.1007/s11423-016-9477-y>. **Só resumo.** Estudo com estudantes na Alemanha (330, segundo um trabalho posterior; não conferido): os alunos **não se dispunham a compartilhar todos** os dados que poderiam ser usados; os autores recomendam envolver alunos, professores e gestores na decisão de implantar. **Empírico.**
+
+**Cuidado 1, transparência e agência:** a literatura de ética de *learning analytics* converge em que o aluno deve **saber** o que é registrado, para quê e por quem, e ter alguma voz nisso. **Certeza:** consenso teórico; evidência empírica só de que os alunos não aceitam compartilhar tudo.
+
+## 2. Efeito de ser observado e escrever para o avaliador (checkpoint 2)
+
+### 2.1 Reatividade
+
+- **McCambridge, J., Witton, J. e Elbourne, D. R. (2014).** Systematic review of the Hawthorne effect: new concepts are needed to study research participation effects. *Journal of Clinical Epidemiology*, 67(3), 267–277. <https://doi.org/10.1016/j.jclinepi.2013.08.015>. **Só resumo.** Dezenove estudos: a maioria achou algum efeito de participar de uma pesquisa sobre o comportamento estudado, mas **pouco se sabe** sobre as condições, os mecanismos e o tamanho. **Revisão sistemática (B).**
+- **Fox, M. C., Ericsson, K. A. e Best, R. (2011).** Do procedures for verbal reporting of thinking have to be reactive? A meta-analysis and recommendations for best reporting methods. *Psychological Bulletin*, 137(2), 316–344. <https://doi.org/10.1037/a0021663>. **Só resumo.** Meta-análise de 94 estudos: **pensar em voz alta** não muda o desempenho (r = −0,03), mas pedir que a pessoa **descreva ou explique** o que pensa **muda** o desempenho (para melhor) e todos os procedimentos aumentam o tempo. **Empírico (meta-análise).**
+- **Leitura para o trilha:** o registro automático de prompts se parece com pensar em voz alta (registra o que a pessoa já faria), não com pedir explicação. Por analogia, gravar em si deve mudar pouco o trabalho. O que muda o comportamento é o aluno **saber que o registro vale nota**: aí ele passa a escrever para o leitor. A analogia é deste bloco, não dos autores.
+
+### 2.2 *Gaming* e a lei de Campbell
+
+- **Baker, R. S., Corbett, A. T., Koedinger, K. R. e Wagner, A. Z. (2004).** Off-task behavior in the cognitive tutor classroom: when students "game the system". *CHI 2004*, 383–390. <https://doi.org/10.1145/985692.985741>. **Só resumo.** Explorar as propriedades do sistema para avançar sem aprender (**gaming**) foi o comportamento fora da tarefa **mais associado a aprender menos**, mais do que conversar ou navegar na web. **Empírico.**
+- **Campbell, D. T. (1979).** Assessing the impact of planned social change. *Evaluation and Program Planning*, 2(1), 67–90. **Registro.** Origem da "lei de Campbell": quanto mais um indicador quantitativo é usado para decisões, mais ele fica sujeito a pressões que o corrompem e distorcem o processo que deveria medir. **Teórico.**
+- **Corbin, Dawson e Liu (2025)**, do B02: mudanças só de discurso criam uma "ilusão de fiscalização". **Opinião dos autores.**
+- **Evidência dos próprios estudos de prompts:**
+  - no diário de IA analisado pela HADT, os alunos foram avisados de que o diário **nunca reduziria a nota**, justamente para estimular a declaração honesta (Shakiba e Chaffey, 2026, p. 3; B03);
+  - Shao et al. (2026) só analisaram os históricos **depois** de as notas finais saírem (p. 7; B06);
+  - Scholl et al. (2024) apontam o **paradoxo do observador** como limitação: os alunos sabiam que seriam estudados (B05, pelo resumo da ferramenta).
+
+**Cuidado 2, não transformar o indicador em meta:** se a trilha virar nota, o aluno aprende a escrever prompts "bonitos" (com restrições e justificativas de fachada), e o indício perde valor. Os estudos mais próximos do trilha protegeram o registro **separando-o da nota**. **Certeza:** teoria clássica (Campbell) e evidência empírica de *gaming* em tutores; nenhuma evidência direta com trilhas de prompts.
+
+## 3. Limites do rastro, equidade e LGPD (checkpoint 3)
+
+### 3.1 Ausência de rastro não é ausência de raciocínio
+
+Os estudos lidos dizem isso sobre os próprios dados:
+- Ma et al. (2026, B04): o uso de colegas, professores, web e outras IAs **não foi observado**; o rastro não mede estados de autorregulação diretamente (pelo resumo da ferramenta).
+- Os prompts de **reflexão** são 1,6% (Ma et al.): a reflexão acontece, se acontece, fora da ferramenta.
+- Em ferramentas agênticas, um prompt curto pode apontar para um plano escrito pelo aluno em arquivo (B06, seção 3).
+- Aceitar ajuda pode ser silencioso: examinar e testar o código recebido não gera prompt (Shao et al., 2026, B06).
+
+**Cuidado 3:** o relatório nunca pode ler pouca atividade como pouco raciocínio, nem a falta de um tipo de prompt como falta da habilidade. **Certeza:** limitação declarada pelos próprios autores dos estudos.
+
+### 3.2 Quem pode ser prejudicado
+
+**Não foi achada** evidência empírica específica sobre quem a leitura de prompts prejudica. Hipóteses que o bloco levanta, sem fonte, para o pedagogo:
+- quem escreve pouco ou de forma curta por estilo;
+- quem escreve em segunda língua, ou mistura idiomas;
+- estudantes neurodivergentes, cujo modo de pedir ajuda pode fugir do padrão;
+- quem trabalha muito em grupo, fora da ferramenta.
+
+**Decisão provisória (a confirmar com o usuário):** esses grupos entram como risco a perguntar, não como achado.
+
+### 3.3 LGPD
+
+- **Lei nº 13.709/2018 (LGPD).** **Institucional (E); não lida neste bloco.** A busca não achou guia da ANPD específico para dados de estudantes de ensino superior; achou um guia da ANPD sobre tratamento para fins acadêmicos e de pesquisa e guias da CAPES sobre compartilhamento de dados, nenhum lido.
+- O que o bloco consegue dizer com segurança: os alunos de graduação são em geral **maiores de idade**, e a instituição é quem define a finalidade e a base legal do tratamento. O trilha já oculta dados sensíveis antes de gravar ([arquitetura.md](../arquitetura.md)).
+- **Lacuna:** a base legal do uso da trilha em avaliação precisa de parecer jurídico da PUCPR; não é algo que esta pesquisa resolve.
+
+## 4. A tensão com o escopo: "o aluno não deveria nem sentir que está sendo avaliado"
+
+O [escopo](../escopo.md#4-uso-no-dia-a-dia) quer que o registro seja invisível no dia a dia. A literatura separa duas coisas:
+1. **Não atrapalhar o trabalho** (sem passos a mais, sem pedir explicação): compatível com a literatura. A meta-análise de Fox et al. (2011) sugere que registrar sem pedir explicação é o modo menos reativo.
+2. **Não saber que há registro:** **incompatível** com os princípios de transparência e agência (Slade e Prinsloo, 2013; Ifenthaler e Schumacher, 2016) e com a prática dos estudos de prompts lidos, todos com alunos avisados e, em geral, com consentimento.
+
+**Cuidado 4:** "invisível" deve querer dizer **sem atrito**, nunca **sem conhecimento**. O aluno sabe que há registro, para que serve e quem lê.
+
+## 5. Uso formativo muda a ética? (Ponto B, subpergunta 4)
+
+Sim, pelo que os estudos mais próximos fizeram:
+- **registro só formativo, sem nota** (o diário da HADT) foi o desenho escolhido para ter dados honestos;
+- **registro que vale nota** convida ao *gaming* (Baker et al., 2004; Campbell, 1979) e muda a relação do aluno com o registro;
+- **registro que prova infração**, nas disciplinas que proíbem IA (B01, seção 3.3), é o caso mais grave: o aluno teria todo incentivo a desligar a gravação ou usar outra conta, e a trilha deixa de servir para qualquer outra coisa.
+
+**Cuidado 5:** decidir e dizer ao aluno, **antes** do semestre, qual dos três usos vale na disciplina: formativo, parte da avaliação, ou prova de uso proibido. Misturar os três destrói o primeiro.
+
+## Lista de cuidados para o desenho do relatório
+
+| # | Cuidado | Fonte | Certeza |
+|---|---|---|---|
+| 1 | Aluno sabe o que é registrado, para quê e quem lê | Slade e Prinsloo (2013); Ifenthaler e Schumacher (2016) | Consenso teórico; empírico fraco |
+| 2 | Não transformar o indício em meta (nota por contagem ou por estilo de prompt) | Campbell (1979); Baker et al. (2004); Corbin et al. (2025) | Teoria clássica; empírico indireto |
+| 3 | Ausência de prompt não é ausência de raciocínio; o relatório diz o que não vê | Ma et al. (2026); Shao et al. (2026); B06 | Limitação declarada pelos autores |
+| 4 | "Invisível" é sem atrito, nunca sem conhecimento | Fox et al. (2011); Slade e Prinsloo (2013) | Meta-análise (reatividade) + teoria |
+| 5 | Uso declarado antes do semestre: formativo, avaliativo ou prova de infração | Shakiba e Chaffey (2026); B01 | Prática de pesquisa; sem estudo direto |
+| 6 | Grupos que a leitura pode prejudicar ficam como pergunta ao pedagogo | Nenhuma | Hipótese |
+| 7 | Base legal (LGPD) definida pela instituição, com parecer jurídico | Lei 13.709/2018 | Não lida |
+
+## Decisões provisórias (a confirmar com o usuário)
+
+1. Os grupos possivelmente prejudicados (seção 3.2) entram como hipótese, sem fonte.
+2. A seção de LGPD não traz interpretação jurídica; só registra que a questão existe.
+3. A leitura de que registrar prompts é pouco reativo é uma **analogia** com a meta-análise de *think-aloud*, não um achado sobre prompts.
+
+## Lacunas
+
+- Nenhum estudo achado sobre a **percepção dos alunos** de terem os prompts registrados por uma ferramenta de IA.
+- Nenhum estudo sobre equidade na leitura de prompts.
+- Guia da ANPD para fins acadêmicos e a Resolução CNE/CP nº 1/2026 (B02): achados, não lidos.
+- Selwyn (2019), Pardo e Siemens (2014), Kitto e Knight (2019), Tsai e Gašević (2017): não lidos.
+
+## Paywall a recuperar
+
+| Trabalho | Por que importa | Prioridade |
+|---|---|---|
+| Slade e Prinsloo (2013), American Behavioral Scientist, <https://doi.org/10.1177/0002764213479366> | Os seis princípios, base de todo o campo | Alta |
+| Ifenthaler e Schumacher (2016), ETR&D, <https://doi.org/10.1007/s11423-016-9477-y> | O que os alunos aceitam compartilhar | Média |
+| Baker et al. (2004), CHI, <https://doi.org/10.1145/985692.985741> | *Gaming* e aprendizagem (há cópia aberta do autor) | Baixa |
+
+## Fontes lidas
+
+| Referência | Nível | Acesso | O que serviu |
+|---|---|---|---|
+| Slade e Prinsloo (2013) | C | Só resumo | Princípios; aluno como agente |
+| Drachsler e Greller (2016), LAK | C | Só resumo | Checklist DELICATE |
+| Ifenthaler e Schumacher (2016), ETR&D | A | Só resumo | Alunos não aceitam compartilhar tudo |
+| McCambridge, Witton e Elbourne (2014), J Clin Epidemiol | B | Só resumo | Efeito Hawthorne existe, mal conhecido |
+| Fox, Ericsson e Best (2011), Psychological Bulletin | B | Só resumo | Pensar em voz alta não é reativo; explicar é |
+| Baker et al. (2004), CHI | A | Só resumo | *Gaming* associado a aprender menos |
+| Campbell (1979) | C | Registro | Lei de Campbell |
+| Lei 13.709/2018 (LGPD) | E | Não lida | Marco legal |
+
+## Perguntas para o pedagogo
+
+1. A PUCPR já tem uma política sobre registro de atividade dos alunos (Canvas, por exemplo)? A trilha entraria nela?
+2. Quem decide o uso da trilha numa disciplina: o professor, o NDE ou a coordenação? O aluno pode recusar?
+3. A trilha deve poder ser usada como prova de uso proibido de IA? Se sim, como isso conviveria com o uso formativo?
+4. Que grupos de alunos o pedagogo acha que seriam prejudicados por uma leitura de prompts?
+5. Há na PUCPR um setor jurídico ou de proteção de dados que deveria ver o trilha antes do uso em sala?
