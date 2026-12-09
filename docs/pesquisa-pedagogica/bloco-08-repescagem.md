@@ -83,8 +83,8 @@ Esse último ponto sustenta não tratar o rastro de um semestre como retrato per
   - **Atenção:** o artigo relata η² de 0,87 e 0,81 nas aulas 2 e 3, valores incompatíveis com os F relatados. Recalculado a partir de F e graus de liberdade, η² ≈ 0,09 e 0,08. O cálculo é deste bloco.
 
 **O que muda para o trilha:**
-1. **"Colou o enunciado" é um indício recorrente.** Aparece em Rinja et al. (B06), onde prevê nota menor, e aqui, onde é quase um quinto dos prompts e cai com treino. Isso sustenta o critério de nível 1 do B09.
-2. **Ensinar a pedir ajuda muda o padrão, e muda rápido.** O perfil é resposta ao desenho da aula, não traço do aluno. Combina com a HADT (B03).
+1. **"Colou o enunciado" é um indício recorrente.** Aparece em Rinja et al. (B06), único estudo que o liga à nota (prevê nota menor), e aqui: a cópia exata é cerca de 5% dos prompts (124 de 2.388) e cai com treino (65 → 32 → 27); com cópia parcial e resumo do enunciado, 19%. Güner e Er mostram quanto é comum, não o efeito na nota. Isso sustenta o critério de nível 1 do B09.
+2. **Ensinar a pedir ajuda parece mudar o padrão.** O perfil é resposta ao desenho da aula, não traço do aluno. Combina com a HADT (B03). **Ressalva:** cada intervenção veio com uma tarefa diferente (triângulo, pedra-papel-tesoura, dicionário com arquivos) e numa semana mais tarde (4ª, 7ª, 12ª); a mudança pode vir da tarefa ou do tempo, não só do treino. Não há grupo controle.
 3. **O perfil se liga ao conhecimento prévio.** Um perfil "dependente" pode indicar um aluno que chegou com menos base, não um aluno com menos esforço. Isso reforça o cuidado de equidade do B07.
 
 ## 5. Confirmações pelo resumo

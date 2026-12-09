@@ -73,7 +73,7 @@ Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do regist
 
 ### 3.2 Mudança estrutural, não só discurso
 
-- **Corbin, T., Dawson, P. e Liu, D. (2025).** Talk is cheap: why structural assessment changes are needed for a time of GenAI. *Assessment & Evaluation in Higher Education*, 50(7), 1087–1097. <https://doi.org/10.1080/02602938.2025.2503964>. **Só resumo** (dados conferidos no Crossref).
+- **Corbin, T., Dawson, P. e Liu, D. (2025).** Talk is cheap: why structural assessment changes are needed for a time of GenAI. *Assessment & Evaluation in Higher Education*, 50(7), 1087–1097. <https://doi.org/10.1080/02602938.2025.2503964>. **Só resumo** (dados conferidos no Crossref). *Lido completo no [B08](bloco-08-repescagem.md#2-corbin-dawson-e-liu-2025-o-que-o-texto-completo-acrescenta-ao-b02).*
   - Distinguem mudanças **discursivas** (instruções que o aluno pode ignorar, como escalas de semáforo e declarações) de mudanças **estruturais** (que mudam a mecânica da tarefa), e dizem que as discursivas criam uma "ilusão de fiscalização". **Opinião dos autores** (artigo conceitual).
   - **Leitura para o trilha:** pelo argumento deles, a declaração de uso de IA pedida pela PUCPR é uma mudança discursiva. A trilha, gravada pela ferramenta, fica entre as duas: é estrutural no registro, mas pode ser desligada ou contornada (outra conta, outra ferramenta). Isso vai para o B07 (ética e *gaming*).
 - **Lodge, J. M., Howard, S., Bearman, M., Dawson, P. et al. (2023).** *Assessment reform for the age of artificial intelligence*. TEQSA (Austrália). **Não lido** (o site da TEQSA não respondeu). Pelo resumo da UTS, propõe dois "propositions" e cinco princípios e não é normativo. Fica na lista de lacunas, não de paywall (é aberto).

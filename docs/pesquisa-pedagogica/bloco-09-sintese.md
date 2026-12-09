@@ -48,7 +48,7 @@
   **Forte.**
 - **Colar o enunciado é o sinal mais bem sustentado.** Ele aparece em dois estudos:
   - Rinja et al. (2026): prevê nota menor (β −0,56, p = 0,009);
-  - Güner e Er (2025): são 19% dos prompts, e a cópia cai depois de 20 minutos de treino.
+  - Güner e Er (2025): a cópia exata é cerca de 5% dos prompts (19% somando cópia parcial e resumo do enunciado) e cai de 65 para 32 e 27 nas aulas seguintes. Mostram quanto é comum, não o efeito na nota; só Rinja et al. ligam colar o enunciado à nota.
 
   (B06, seção 1.2; B08, seção 4.) **Fraca a moderada:** um preprint e um artigo revisado.
 - **A evidência de que o padrão de uso prevê aprendizagem é fraca e misturada.**
@@ -87,7 +87,7 @@ Os dois achados com mais peso:
 
 - **Formativo é uso, não registro** (Black e Wiliam, 1998; B02). A trilha só é formativa se a leitura voltar ao aluno ou ao professor durante o semestre e mudar algo. **Teoria clássica.**
 - **Painéis voltados ao aluno têm evidência fraca de efeito**, e a comparação com colegas prejudica parte dos alunos (Bodily e Verbert, 2017; Jivet et al., 2018; B02, só resumo). **Fraca.**
-- **Ensinar a pedir ajuda muda o padrão:** 20 minutos de treino e um roteiro com prompts de exemplo mudaram os perfis de forma significativa (Güner e Er, 2025; B08). É o uso formativo com melhor apoio empírico achado, e não depende do trilha: o trilha só mostra o efeito. **Fraca** (um estudo, quase-experimento sem grupo controle).
+- **Ensinar a pedir ajuda muda o padrão:** 20 minutos de treino e um roteiro com prompts de exemplo mudaram os perfis de forma significativa (Güner e Er, 2025; B08). É o uso formativo com melhor apoio empírico achado, e não depende do trilha: o trilha só mostra o efeito. **Fraca:** um estudo, quase-experimento sem grupo controle, e cada intervenção veio com tarefa diferente e semana mais tarde, então a mudança pode vir da tarefa ou do tempo.
 - **O uso formativo muda a ética, sim** (B07, seção 5). Um registro só formativo permite dados honestos; um registro que vale nota convida a escrever para o leitor. **Teoria e prática de pesquisa.**
 
 ## 2. Proposta de critérios do nível 1
@@ -145,7 +145,7 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 1. **Declarar o uso antes do semestre.** Dizer qual dos três vale na disciplina: formativo, parte da avaliação ou prova de uso proibido. Não misturar (B07, cuidado 5).
 2. **Devolver ao aluno a leitura da própria trilha**, de preferência com a rubrica da disciplina, como autoavaliação. O PPC já recomenda autoavaliação por rubrica (B01, pergunta 4).
 3. **Sem comparação com colegas** e sem nota por contagem (B02; B07, cuidado 2).
-4. **Combinar com ensino explícito de como pedir ajuda à IA** (Güner e Er, 2025). É o que tem efeito medido; o trilha mostra o antes e o depois.
+4. **Combinar com ensino explícito de como pedir ajuda à IA** (Güner e Er, 2025). É o que tem efeito medido, ainda que misturado com a troca de tarefa e o passar do semestre; o trilha mostra o antes e o depois.
 5. **Para avaliar, usar a trilha como roteiro de conversa** (defesa, acompanhamento semanal), não como veredito. É a forma "estrutural" (Corbin et al., 2025) e já existe nos projetos integradores (B01, seção 5).
 6. **O relatório diz o que não vê:** uso fora da ferramenta, respostas da IA, raciocínio não escrito (B06, seção 2; B07, cuidado 3).
 
