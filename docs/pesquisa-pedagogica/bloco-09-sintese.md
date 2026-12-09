@@ -239,29 +239,33 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 
 ## 7. Decisões provisórias de todos os blocos (a confirmar com o usuário)
 
-| Bloco | Decisão |
-|---|---|
-| B01 | Os planos de DevOps, Governança de Cibersegurança e Forense estão marcados como de outro curso no índice e não servem de evidência do BSI (instrução da sessão principal; nada apagado). |
-| B02 | Os clássicos de portfólio e diário de bordo não foram lidos; a distinção trilha × portfólio se apoia no traço comum da literatura e em Biggs (2014). |
-| B02 | Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento. |
-| B03 | A HADT é a base do eixo de agência, apesar de ser um preprint com uma turma. |
-| B03 | Fink, Dreyfus e Sheridan e Verplank não foram lidos; Bloom e Fink entram só como vocabulário do PPC. |
-| B04 | A distinção instrumental × executiva é o enquadramento do nível 1, apoiada em Rinja et al. (2026) e Karabenick e Berger (2013). *Atualização:* conferida em Nelson-Le Gall (1981), p. 227 (B08, seção 6.3). |
-| B04 | O esquema de Ma et al. (2026) entra como vocabulário candidato ao lado da HADT, embora seja preprint. |
-| B05 | Os estudos brasileiros entram só como sinal de lacuna. |
-| B05 | Prather et al. (2023), Becker et al. (2023), Denny et al. (2024), CodeHelp e CodeAid não foram lidos. |
-| B06 | Shao et al. e Rinja et al. (2026) entram como base mesmo sendo preprints. |
-| B06 | As sementes TutorTrace, *Three years with classroom AI* e *From prompts to propositions* não foram lidas. |
-| B07 | Os grupos possivelmente prejudicados entram como hipótese, sem fonte. |
-| B07 | A seção de LGPD não interpreta a lei. |
-| B07 | "Registrar prompts é pouco reativo" é analogia com a meta-análise de *think-aloud*. |
-| B08 | Não tentei entrar pela CAFe; a sessão institucional da CAPES não estava ativa. *Atualização:* o usuário entrou, e a segunda rodada leu o que faltava (B08, seção 6). |
-| B08 | Não resolvo CAPTCHA. *Atualização:* na segunda rodada não houve CAPTCHA. |
-| B08 | O η² de Güner e Er foi recalculado (≈ 0,08–0,09) em vez do publicado (0,81–0,87). |
-| B08 | Gonsalves (2024) entrava como achado de segunda mão, via Corbin et al. *Atualização:* lido; os "até 74%" são número de contexto, sem denominador (B08, seção 6.4). |
-| B09 | "Profundidade do debate" foi operacionalizada como refinar, corrigir, verificar e pedir explicação, lido pelo conteúdo, nunca pela contagem de turnos. |
-| B09 | Planejar antes do código entra como indício positivo quando aparece, nunca como falta quando não aparece. |
-| B09 | A recomendação é que o primeiro uso seja formativo e voltado ao aluno, e que a avaliação use a trilha como roteiro de conversa. |
+A revisão é feita uma decisão por vez, em conversa com o usuário. Cada uma termina **confirmada**, **alterada** ou **descartada**, e o resultado fica na última coluna. Antes da revisão eram 21 decisões. A segunda repescagem acrescentou duas, ambas do B08, e o total passou a 23.
+
+| # | Bloco | Decisão | Resultado da revisão |
+|---|---|---|---|
+| 1 | B01 | Os planos de DevOps, Governança de Cibersegurança e Forense estão marcados como de outro curso no índice e não servem de evidência do BSI (instrução da sessão principal; nada apagado). | Pendente |
+| 2 | B02 | Os clássicos de portfólio e diário de bordo não foram lidos; a distinção trilha × portfólio se apoia no traço comum da literatura e em Biggs (2014). | Pendente |
+| 3 | B02 | Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento. | Pendente |
+| 4 | B03 | A HADT é a base do eixo de agência, apesar de ser um preprint com uma turma. | Pendente |
+| 5 | B03 | Fink, Dreyfus e Sheridan e Verplank não foram lidos; Bloom e Fink entram só como vocabulário do PPC. | Pendente |
+| 6 | B04 | A distinção instrumental × executiva é o enquadramento do nível 1, apoiada em Rinja et al. (2026) e Karabenick e Berger (2013). *Atualização:* conferida em Nelson-Le Gall (1981), p. 227 (B08, seção 6.3). | Pendente |
+| 7 | B04 | O esquema de Ma et al. (2026) entra como vocabulário candidato ao lado da HADT, embora seja preprint. | Pendente |
+| 8 | B05 | Os estudos brasileiros entram só como sinal de lacuna. | Pendente |
+| 9 | B05 | Prather et al. (2023), Becker et al. (2023), Denny et al. (2024), CodeHelp e CodeAid não foram lidos. | Pendente |
+| 10 | B06 | Shao et al. e Rinja et al. (2026) entram como base mesmo sendo preprints. | Pendente |
+| 11 | B06 | As sementes TutorTrace, *Three years with classroom AI* e *From prompts to propositions* não foram lidas. | Pendente |
+| 12 | B07 | Os grupos possivelmente prejudicados entram como hipótese, sem fonte. | Pendente |
+| 13 | B07 | A seção de LGPD não interpreta a lei. | Pendente |
+| 14 | B07 | "Registrar prompts é pouco reativo" é analogia com a meta-análise de *think-aloud*. | Pendente |
+| 15 | B08 | Não tentei entrar pela CAFe; a sessão institucional da CAPES não estava ativa. *Atualização:* o usuário entrou, e a segunda rodada leu o que faltava (B08, seção 6). | Pendente |
+| 16 | B08 | Não resolvo CAPTCHA. *Atualização:* na segunda rodada não houve CAPTCHA. | Pendente |
+| 17 | B08 | O η² de Güner e Er foi recalculado (≈ 0,08–0,09) em vez do publicado (0,81–0,87). | Pendente |
+| 18 | B08 | Gonsalves (2024) entrava como achado de segunda mão, via Corbin et al. *Atualização:* lido; os "até 74%" são número de contexto, sem denominador (B08, seção 6.4). | Pendente |
+| 19 | B08 | Nelson-Le Gall (1981) foi lido só nas p. 224–231 (definições e modelo); as p. 231–246 ficaram fora. | Pendente |
+| 20 | B08 | Bastani et al. (2025) foi lido no PubMed Central, porque a PNAS pediu verificação contra robôs. | Pendente |
+| 21 | B09 | "Profundidade do debate" foi operacionalizada como refinar, corrigir, verificar e pedir explicação, lido pelo conteúdo, nunca pela contagem de turnos. | Pendente |
+| 22 | B09 | Planejar antes do código entra como indício positivo quando aparece, nunca como falta quando não aparece. | Pendente |
+| 23 | B09 | A recomendação é que o primeiro uso seja formativo e voltado ao aluno, e que a avaliação use a trilha como roteiro de conversa. | Pendente |
 
 ## 8. O que ficou sem acesso
 
