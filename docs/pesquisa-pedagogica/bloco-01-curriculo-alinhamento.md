@@ -207,7 +207,7 @@ Os planos do 1º ao 4º período, mais antigos (2024 e 2025), não têm a seçã
 
 - `periodo-6/Plano de Ensino DevOps 2026.2T8B.pdf` é de **Ciência da Computação** (cabeçalho "Curso"), não do BSI. No BSI, DevOps é do 7º período (seção 1.6).
 - `periodo-4/Plano de Ensino - Governanca de Ciberseguranca.pdf` e `periodo-3/2025-1S-PUCPR-DFE-PlanoEnsino-v1.0.pdf` (Forense) são do **Bacharelado em Cibersegurança**.
-- A conferir com o usuário: se esses três arquivos devem sair das pastas de período ou ser marcados no [índice](../referencias/bsi-pucpr/README.md), como já foi feito com a eletiva de IA.
+- Os três estão marcados como de outro curso no [índice](../referencias/bsi-pucpr/README.md) e não entram como evidência do BSI.
 
 ## 4. Alinhamento construtivo segundo Biggs
 

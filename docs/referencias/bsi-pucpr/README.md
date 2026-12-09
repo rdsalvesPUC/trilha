@@ -74,7 +74,7 @@ Todos **sem link público**.
 - Especificação de Software (2026/2; 2 versões)
 - Data Analytics (2026/2)
 - LGPD: Proteção de Dados e Privacidade na Era Digital, eletiva (2 planos: 2025/2 e 2026/2)
-- DevOps (2026/2)
+- DevOps (plano do curso de Ciência da Computação, guardado na pasta do 6º período; no BSI, DevOps é do 7º período; 2026/2)
 - Desenvolvimento Mobile Híbrido (2026/2)
 - Backend: Cloud Computing (2026/2)
 
