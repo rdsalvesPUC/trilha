@@ -75,7 +75,7 @@ Esse último ponto sustenta não tratar o rastro de um semestre como retrato per
   - independente.
 - **Os perfis mudam com a intervenção (seção 4.2):**
   - McNemar-Bowker significativo da aula 1 para a 2 (χ² = 34,5) e da 2 para a 3 (χ² = 57,1), ambos p < 0,001;
-  - o perfil colaborativo foi de 11% para **51%** na aula 3.
+  - o perfil colaborativo foi de 11,6% dos alunos na aula 2 para **51,4%** na aula 3.
 - **Conhecimento prévio (seção 4.3):** quem tinha mais conhecimento prévio tendia a ser refinador assistido, e não gerador dependente (F = 3,35, p = 0,012).
 - **Perfil e pós-teste (seção 4.4):**
   - na aula 1, os **independentes** e os refinadores tiveram pós-teste maior que os geradores dependentes (Tukey, p entre 0,003 e 0,047);

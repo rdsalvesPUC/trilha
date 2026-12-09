@@ -43,7 +43,7 @@
   - Scholl et al. (2024);
   - Güner e Er (2025);
   - HADT;
-  - Shao et al. (2026), onde a delegação simples é 35,6%.
+  - Shao et al. (2026), onde a delegação simples é a trajetória de 52 dos 146 alunos (35,6%).
 
   **Forte.**
 - **Colar o enunciado é o sinal mais bem sustentado.** Ele aparece em dois estudos:
@@ -97,7 +97,7 @@ Cada critério é um **indício** observável no registro do trilha, não uma pr
 | # | Indício | Como aparece no registro | Fonte (bloco) | O que **não** prova | Risco ético |
 |---|---|---|---|---|---|
 | 1 | **Colou o enunciado e mandou resolver** (ajuda executiva, T0) | Prompt com o texto do enunciado, ou de boa parte dele, e pedido de solução completa | Rinja et al. 2026 (B06); Güner e Er 2025 (B08); Kazemitabaar et al. 2023, Scholl et al. 2024 (B05); HADT T0 (B03) | Que o aluno não entendeu, ou que não testou e corrigiu depois. Copiar o enunciado também pode ser só o jeito de dar contexto. | Vira regra fácil de burlar (parafrasear o enunciado). Pesa mais sobre quem chegou com menos base (Güner e Er, seção 4.3). |
-| 2 | **Profundidade do debate**: refinar, corrigir e verificar em vez de aceitar a primeira resposta | Sequência de prompts sobre a mesma subtarefa que aponta erro, pede ajuste, traz evidência própria ou pede explicação | Scholl et al. 2024: correções sobem de 3% para 22% entre quem faz mais prompts (B05); perfis "refinador" e "colaborativo" (Güner e Er); "colaboração na depuração" (Shao et al., B06); passo a passo e híbrido (Kazemitabaar) | Entendimento. O debate pode ser só tentativa e erro. Sem a resposta da IA, o contexto de "tenta de novo" se perde (B06, seção 2). | Se virar meta, o aluno alonga a conversa (lei de Campbell, B07). **Nunca contar turnos**: ler o conteúdo. |
+| 2 | **Profundidade do debate**: refinar, corrigir e verificar em vez de aceitar a primeira resposta | Sequência de prompts sobre a mesma subtarefa que aponta erro, pede ajuste, traz evidência própria ou pede explicação | Scholl et al. 2024: correções sobem de 3% para 22% dos prompts, do grupo com menos prompts para o com mais (B05); perfis "refinador" e "colaborativo" (Güner e Er); "colaboração na depuração" (Shao et al., B06); passo a passo e híbrido (Kazemitabaar) | Entendimento. O debate pode ser só tentativa e erro. Sem a resposta da IA, o contexto de "tenta de novo" se perde (B06, seção 2). | Se virar meta, o aluno alonga a conversa (lei de Campbell, B07). **Nunca contar turnos**: ler o conteúdo. |
 | 3 | **Especificou restrições antes de pedir** (T3) | Prompt com requisitos, limites, tecnologia escolhida ou critério de aceite | HADT (B03) | Que as restrições são boas, ou que foram decididas pelo aluno e não copiadas do enunciado | Favorece quem escreve muito e bem. Escrever em segunda língua pesa (B07, seção 3.2). |
 | 4 | **Diagnosticou com evidência do próprio sistema** (T4) | Prompt com mensagem de erro, saída de teste ou trecho do próprio código e uma hipótese | HADT T4 (B03); depuração em Ma et al. 2026 (B04); "depurar o próprio código" em Güner e Er | Que a hipótese era do aluno. Colar o erro sem hipótese é T2, não T4. | Baixo. |
 | 5 | **Pediu explicação ou conceito** (ajuda instrumental) | Prompt que pergunta "por que", "o que é", ou pede que a IA explique o código recebido | Rinja et al. 2026: explicações recebidas preveem nota maior (B06); conceitual em Ma et al.; T1 na HADT | Que a explicação foi lida ou entendida. O efeito positivo em Rinja et al. foi medido na **resposta**, que o trilha não grava. | Baixo. É o comportamento que o uso formativo quer estimular. |

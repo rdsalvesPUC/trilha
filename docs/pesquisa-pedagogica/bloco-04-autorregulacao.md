@@ -33,7 +33,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 ### 2.2 Busca de ajuda com IA em programação
 
 - **Ma, B., Li, H., Li, G., Chen, L., Shimada, A. e Konomi, S. (2026).** AI-assisted help-seeking trajectories in programming education from an SRL-informed perspective. arXiv 2606.22809. <https://arxiv.org/abs/2606.22809>. **Preprint (D).** Lidos verbatim: resumo, seções 1 a 3 e parte da 4.1; o resto, por resumo da ferramenta.
-  - **Contexto:** disciplina introdutória de Python numa universidade do Japão, duas ofertas (2024 e 2025); GPT-4o numa interface própria que gravava as conversas; 1.290 prompts de 71 alunos com pelo menos cinco prompts, ligados a 17.190 submissões de código (seção 3). **Empírico.**
+  - **Contexto:** disciplina introdutória de Python numa universidade do Japão, duas ofertas (2024 e 2025); GPT-4o numa interface própria que gravava as conversas; 1.290 prompts **ligados a tarefas** (de 3.649 prompts brutos em 744 conversas), de 71 alunos com pelo menos cinco prompts (de 166 matriculados), ligados a 17.190 submissões de código (seção 3). **Empírico.**
   - **Codificação dos prompts:** 10 códigos em 4 categorias, lidas pela ótica de Zimmerman (seção 3.3.1, tabela 2):
     - **conceitual** (pergunta de conceito, entender o problema, pedir exemplo), ligada à fase de antecipação;
     - **implementação** (pergunta de implementação, gerar código), ligada ao desempenho;
@@ -50,7 +50,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 ## 3. Metacognição em programação e *offloading* (checkpoint 3)
 
 - **Prather, J. et al. (2024).** The widening gap: the benefits and harms of generative AI for novice programmers. *ICER 2024*. arXiv 2405.17739. <https://arxiv.org/abs/2405.17739>. **Revisado (A)**; lido o HTML do arXiv até cerca de um terço, o resto por resumo da ferramenta. O DOI da versão do ICER não aparece no preprint.
-  - **Contexto:** 21 alunos de CS1 (C++) em sessões de laboratório, com Copilot no VS Code e ChatGPT no navegador; observação, entrevista, rastreamento do olhar e gravação de tela (seções 3.2 e 3.3). **Não** analisaram só prompts.
+  - **Contexto:** 21 alunos de CS1 (C++), de 27 matriculados, que aceitaram participar, em sessões de laboratório, com Copilot no VS Code e ChatGPT no navegador; observação, entrevista, rastreamento do olhar e gravação de tela (seções 3.2 e 3.3). **Não** analisaram só prompts.
   - **Achados:** cerca de metade dos alunos teve alguma dificuldade metacognitiva (10 de 21, tabela 3). Os que **aceleraram** usavam a IA para escrever o código que já pretendiam escrever e ignoravam sugestões erradas; os que **tiveram dificuldade** viram as dificuldades conhecidas continuarem e até piorarem (resumo e seção 4.1). **Empírico, qualitativo, amostra pequena.**
   - Três dificuldades novas, ligadas à IA (tabela 2): **progressão** (estar atrasado no conteúdo sem perceber, por falsa confiança), **interrupção** (não conseguir se concentrar por causa das sugestões frequentes) e **desvio** (a ferramenta leva o aluno pelo caminho errado). Os alunos com dificuldade terminaram com uma **ilusão de competência**: achavam que tinham se saído melhor do que se saíram (resumo).
 - **Fan, Y. et al. (2025).** Beware of metacognitive laziness: effects of generative artificial intelligence on learning motivation, processes, and performance. *British Journal of Educational Technology*, 56(2), 489–530. <https://doi.org/10.1111/bjet.13544>. **Só resumo** (preprint arXiv 2412.09315).

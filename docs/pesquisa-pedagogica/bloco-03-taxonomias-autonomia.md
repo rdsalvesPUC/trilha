@@ -48,7 +48,7 @@
   - Concordância entre dois codificadores em 261 prompts: 87,4%; kappa ponderado de 0,88 (p. 6). A maior parte das discordâncias foi entre T3 e T5.
   - **84,2% dos prompts** tinham alguma contribuição do aluno além da delegação; T0 foi 15,8% (p. 6–7).
   - **A agência acompanhou a fase do projeto**, não o aluno: só 32% da variação de nível estava entre alunos e 68% dentro do mesmo aluno (ICC = 0,32) (p. 1 e 7).
-  - **Mais T0 nas semanas de entrega** (19,8% contra 13,3%), mas o efeito sumiu quando se controlou que os prompts estão agrupados por aluno (p. 7).
+  - **Mais T0 nas semanas de entrega** (T0 em 19,8% dos prompts das semanas de entrega, 74 de 374, contra 13,3% nas demais), mas o efeito sumiu quando se controlou que os prompts estão agrupados por aluno (p. 7).
   - T3 (especificar restrições) foi raro em todas as semanas; os autores interpretam como **falta de conhecimento** do iniciante, não falta de instrução (p. 1). **Interpretação dos autores.**
   - O diário era uma tarefa obrigatória **sem nota**, e os alunos foram avisados de que ele **nunca** reduziria a nota, para incentivar a declaração honesta (p. 3). O estudo analisa **só os prompts**, não as respostas (p. 3).
 - **Leitura para o trilha:**
