@@ -21,10 +21,43 @@
 
 ### 1.2 Feedback e autorregulação
 
-- **Nicol, D. J. e Macfarlane-Dick, D. (2006).** Formative assessment and self-regulated learning: a model and seven principles of good feedback practice. *Studies in Higher Education*, 31(2), 199–218. <https://doi.org/10.1080/03075070600572090>. **Só resumo** (os repositórios da Strathclyde e de Glasgow não responderam).
-  - Releem a pesquisa sobre avaliação formativa para mostrar como o feedback pode ajudar o aluno a se tornar **autorregulado**, e propõem sete princípios de boa prática de feedback. **Teórico** (modelo conceitual), pelo resumo.
+- **Nicol, D. J. e Macfarlane-Dick, D. (2006).** Formative assessment and self-regulated learning: a model and seven principles of good feedback practice. *Studies in Higher Education*, 31(2), 199–218. <https://doi.org/10.1080/03075070600572090>. **Texto completo**, lido na revisão de 2026-12-14 no manuscrito aceito do repositório da Strathclyde. As páginas citadas são as do manuscrito (1–15), não as da revista. **Teórico** (modelo conceitual, apoiado em revisão de literatura).
+  - **O modelo:** o aluno sempre gera **feedback interno** ao acompanhar o próprio trabalho e compará-lo com as metas. O feedback externo, do professor, de um colega ou de um computador, só faz efeito se o aluno o interpretar e o incorporar (p. 4–5).
+  - **As três condições de Sadler (1989)**, retomadas pelos autores. Para aproveitar o feedback, o aluno precisa saber o que é um bom desempenho, comparar o desempenho atual com ele e saber como agir para fechar a distância. Daí a conclusão de que o aluno precisa ter parte da capacidade de julgamento do professor (p. 6).
+  - **Os sete princípios (p. 7).** A boa prática de feedback:
+    1. esclarece o que é um bom desempenho;
+    2. desenvolve a autoavaliação;
+    3. dá ao aluno informação de qualidade;
+    4. estimula o diálogo com o professor e com os colegas;
+    5. estimula crenças motivacionais positivas;
+    6. dá oportunidade de fechar a distância;
+    7. dá ao professor informação para ajustar o ensino.
+  - **Feedback de qualidade** é o que ajuda o aluno a diagnosticar e corrigir o próprio trabalho (p. 9). **O momento certo** é antes da entrega, enquanto o aluno ainda pode mudar o trabalho, e não só logo depois dela. Os comentários devem ser poucos, priorizados e trazer sugestão de correção (p. 10).
+  - **Nota atrapalha o comentário.** No estudo de Butler (1988), comentário sem nota aumentou o interesse do aluno mais do que nota sozinha ou nota com comentário. Com nota, os alunos prestavam menos atenção ao comentário. Os autores sugerem dar a nota só depois de o aluno responder aos comentários (p. 12–13). **Empírico de segunda mão.**
+  - **Fechar a distância:** feedback sobre o trabalho em andamento, reenvio, tarefas em duas etapas e "pontos de ação" que o próprio aluno identifica depois de ler o feedback (p. 13–14).
+  - **Limite declarado:** os princípios são um ponto de partida e precisam de mais evidência (p. 15).
   - É a ponte entre a P1 e a P3: a avaliação formativa não é só o professor dizer o que está errado, é dar ao aluno meios de monitorar o próprio trabalho.
-- **Sementes não lidas neste bloco:** Scriven (1967), Sadler (1989), Wiliam (2011), Hattie e Timperley (2007), Boud (2000), Carless e Boud (2018). Ficaram fora por orçamento; a definição de Black e Wiliam e o modelo de Nicol e Macfarlane-Dick cobrem o que a síntese precisa. Sadler entra só pela retomada que Black e Wiliam fazem dele.
+- **Carless, D. e Boud, D. (2018).** The development of student feedback literacy: enabling uptake of feedback. *Assessment & Evaluation in Higher Education*, 43(8), 1315–1325. <https://doi.org/10.1080/02602938.2018.1463354>. **Texto completo**, lido na revisão de 2026-12-14 no manuscrito aceito do repositório da UTS. As páginas citadas são as do manuscrito (1–14). **Teórico** (artigo conceitual).
+  - **Feedback é um processo, não uma informação:** o aluno dá sentido a informações de várias fontes, inclusive sistemas automáticos, e as usa para melhorar o trabalho (p. 2). A informação **só vira feedback quando o aluno age sobre ela** (p. 13).
+  - **Letramento em feedback** é a capacidade de entender e usar essas informações. Tem quatro partes (p. 7–8):
+    - valorizar o feedback e o próprio papel ativo nele;
+    - fazer julgamentos sobre a qualidade do próprio trabalho e do trabalho dos outros;
+    - lidar com as emoções diante da crítica;
+    - agir.
+  - **Os alunos mais fracos avaliam pior o próprio trabalho** e confundem esforço com qualidade (p. 5). Os alunos só mudam o que fazem quando eles mesmos concluem que é preciso (p. 5).
+  - **Feedback no fim do semestre chega tarde:** sobra pouco espaço para o aluno usar o que recebeu (p. 6).
+  - **Risco das ferramentas digitais:** mesmo com *learning analytics*, o feedback pode continuar sendo só "dizer ao aluno", sem agência e sem ação, se não houver um desenho para o aluno usar a informação (p. 4).
+  - **Atividades que ajudam:** dar feedback a colegas e analisar exemplos de trabalhos, com orientação do professor (p. 9–11). Também propõem pedir que o aluno mostre, no trabalho seguinte, como usou os comentários anteriores (p. 13).
+- **Hattie e Timperley (2007) e Sadler (1989): ainda de segunda mão.** A sessão da CAPES tinha expirado na revisão de 2026-12-14, e as cópias abertas encontradas não são das editoras nem dos autores. O que se sabe deles vem dos dois textos acima:
+  - Hattie e Timperley descrevem quatro níveis de feedback (tarefa, processo, autorregulação e pessoa). Os de processo e autorregulação são os que mais levam o aluno a melhorar, e o elogio à pessoa é o que menos ajuda (Carless e Boud, p. 6).
+  - As três condições de Sadler estão acima (Nicol e Macfarlane-Dick, p. 6).
+- **Sementes não lidas neste bloco:** Scriven (1967), Wiliam (2011) e Boud (2000).
+- **Leitura para o trilha: como devolver a trilha ao aluno.**
+  1. **No meio do trabalho, não no fim.** A trilha só ajuda como feedback se voltar ao aluno enquanto ele ainda pode mudar o trabalho (Nicol e Macfarlane-Dick, p. 10 e 13; Carless e Boud, p. 6).
+  2. **Devolver a trilha não basta.** A trilha é informação, e só vira feedback se o aluno agir sobre ela (Carless e Boud, p. 13). O uso formativo precisa de um passo em que o aluno lê a própria trilha e escreve o que vai fazer diferente, como os "pontos de ação" de Nicol e Macfarlane-Dick (p. 14). **Opinião**, apoiada nos dois textos.
+  3. **Um relatório que só aponta defeitos é "dizer ao aluno".** Frases como "você colou o enunciado" repetem o risco que Carless e Boud apontam nas ferramentas digitais (p. 4). O relatório deveria ajudar o aluno a julgar a própria trilha, por exemplo com critérios ou com exemplos de trilhas boas. **Opinião.**
+  4. **Sem nota.** Com nota, o aluno lê menos o comentário (Butler, 1988, por Nicol e Macfarlane-Dick, p. 12). Isso reforça manter a trilha separada da nota (B07, cuidado 2).
+  5. **Quem mais precisa é quem menos se avalia bem.** Os alunos mais fracos julgam pior o próprio trabalho (Carless e Boud, p. 5). Ler a própria trilha sozinho pode ajudar menos justamente esses alunos. A leitura com o professor ou com colegas ajuda mais. **Interpretação.**
 
 ### 1.3 O que a PUCPR já pede (retomada do B01)
 
@@ -100,11 +133,12 @@ Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do regist
 3. **Contagem diz pouco.** A tradição de dados de processo em programação (Blikstein, 2011; Ihantola et al., 2015) avisa contra métricas simples e contra generalizar de uma turma.
 4. **O trilha cabe na lógica das escalas de uso permitido.** Ele faz sentido onde a IA é liberada e o aluno precisa avaliar e decidir (níveis 4 e 5 da AIAS). Onde a IA é proibida, vira prova de infração.
 5. **Painel para o aluno, sem comparação com colegas.** O uso formativo é promissor, mas a evidência sobre painéis é fraca e a comparação social tem efeito negativo para parte dos alunos.
+6. **Devolver a trilha só ajuda se o aluno agir sobre ela.** Tem de ser durante o trabalho, sem nota e com um passo em que o aluno decide o que mudar (Nicol e Macfarlane-Dick, 2006; Carless e Boud, 2018).
 
 ## Decisões provisórias (a confirmar com o usuário)
 
 1. Os clássicos de portfólio e diário de bordo (Paulson et al., Moon, autores brasileiros) **não foram lidos**. A distinção entre trilha e portfólio não depende deles: o portfólio reúne trabalhos, e a trilha registra o processo.
-2. Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento.
+2. Os clássicos de feedback ficaram fora por orçamento. *Revisão de 2026-12-14:* Nicol e Macfarlane-Dick (2006) e Carless e Boud (2018) foram lidos inteiros. Hattie e Timperley (2007) e Sadler (1989) aguardam a CAPES e entram de segunda mão.
 
 ## Lacunas
 
@@ -119,14 +153,16 @@ Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do regist
 | Trabalho | Por que importa | Prioridade |
 |---|---|---|
 | Corbin, Dawson e Liu (2025), *Talk is cheap*, AEHE, <https://doi.org/10.1080/02602938.2025.2503964> | Argumento de que declarações e escalas não bastam; pesa na decisão sobre o que o trilha é | Média |
-| Nicol e Macfarlane-Dick (2006), SHE, <https://doi.org/10.1080/03075070600572090> | Sete princípios de feedback ligados à autorregulação | Baixa (há cópias abertas; os sites não responderam) |
+| Hattie e Timperley (2007), Review of Educational Research, <https://doi.org/10.3102/003465430298487> | Os quatro níveis de feedback e o momento de devolver | Alta (aguarda nova sessão da CAPES) |
+| Sadler (1989), Instructional Science, <https://doi.org/10.1007/BF00117714> | As três condições para o feedback servir | Alta (aguarda nova sessão da CAPES) |
 
 ## Fontes lidas
 
 | Referência | Nível | Acesso | O que serviu |
 |---|---|---|---|
 | Black e Wiliam (1998), Assessment in Education | B | Texto completo (extração parcial) | Definição de avaliação formativa |
-| Nicol e Macfarlane-Dick (2006), Studies in Higher Education | C | Só resumo | Feedback e autorregulação |
+| Nicol e Macfarlane-Dick (2006), Studies in Higher Education | C | Texto completo (manuscrito aceito) | Sete princípios; momento de devolver; nota atrapalha o comentário |
+| Carless e Boud (2018), AEHE | C | Texto completo (manuscrito aceito) | Feedback só existe se o aluno agir; letramento em feedback |
 | Blikstein (2011), LAK | A | Só resumo | Dados de processo em programação |
 | Ihantola et al. (2015), ITiCSE WG | B | Só resumo | Limites das métricas simples e da replicação |
 | Perkins, Furze, Roe e MacVaugh (2024), JUTLP | C | Texto completo | Escala de uso permitido de IA |

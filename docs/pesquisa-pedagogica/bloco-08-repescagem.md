@@ -109,7 +109,7 @@ Esse último ponto sustenta não tratar o rastro de um semestre como retrato per
 | Gonsalves (2024), <https://doi.org/10.1080/02602938.2024.2415654> | B02, B09 | **Texto completo** (HTML da T&F) |
 | Ifenthaler e Schumacher (2016), <https://doi.org/10.1007/s11423-016-9477-y> | B07 | **Texto completo** (HTML da Springer) |
 | Bodily e Verbert (2017), <https://doi.org/10.1109/TLT.2017.2740172> | B02 | **Texto completo** (HTML do IEEE; as tabelas não vieram no texto) |
-| Kalyuga et al. (2003); Nicol e Macfarlane-Dick (2006); Winne (2010) | B03, B02, B04 | **Sem acesso:** a T&F pede compra mesmo pela CAPES ("Get Access") |
+| Kalyuga et al. (2003); Nicol e Macfarlane-Dick (2006); Winne (2010) | B03, B02, B04 | **Sem acesso:** a T&F pede compra mesmo pela CAPES ("Get Access"). *Atualização:* Nicol e Macfarlane-Dick foi lido depois, no manuscrito aceito aberto (B02, seção 1.2) |
 | Biggs (1996), <https://doi.org/10.1007/BF00138871> | B01 | Acesso existe ("Access provided by CAPES Springer"), mas **não lido**: prioridade baixa, Biggs (2014) cobre |
 | Jivet et al. (2018) | B02 | Acesso aberto na ACM; **não lido** nesta rodada (prioridade baixa) |
 | Bastani et al. (2025), <https://doi.org/10.1073/pnas.2422633122> | B06 | **Texto completo** no PubMed Central (a PNAS pediu verificação contra robôs, que não faço). Errata lida (seção 6.7) |
@@ -257,7 +257,7 @@ Dois pontos de Slade e Prinsloo **já têm resposta no projeto**:
 
 ## Lacunas
 
-- Kalyuga et al. (2003), Nicol e Macfarlane-Dick (2006) e Winne (2010): a T&F não os libera nem pela CAPES.
+- Kalyuga et al. (2003) e Winne (2010): a T&F não os libera nem pela CAPES. Nicol e Macfarlane-Dick (2006) foi lido depois, no manuscrito aceito aberto (B02, seção 1.2).
 - Nelson-Le Gall (1981), p. 231–246: não lidas.
 - Jivet et al. (2018), Fan et al. (2025), Parasuraman et al. (2000) e Biggs (1996): não tentados ou não lidos nesta rodada (prioridade baixa).
 

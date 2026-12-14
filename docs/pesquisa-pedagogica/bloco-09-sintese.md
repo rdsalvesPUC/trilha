@@ -145,7 +145,7 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 
 **Recomendação:** o trilha deve servir **primeiro** ao meio do semestre e **primeiro** ao aluno, com estes cuidados.
 1. **Declarar o uso antes do semestre.** Dizer qual dos três vale na disciplina: formativo, parte da avaliação ou prova de uso proibido. Não misturar (B07, cuidado 5).
-2. **Devolver ao aluno a leitura da própria trilha**, de preferência com a rubrica da disciplina, como autoavaliação. O PPC já recomenda autoavaliação por rubrica (B01, pergunta 4).
+2. **Devolver ao aluno a leitura da própria trilha**, de preferência com a rubrica da disciplina, como autoavaliação. O PPC já recomenda autoavaliação por rubrica (B01, pergunta 4). A literatura de feedback acrescenta três condições: devolver durante o trabalho, não no fim; sem nota; e com um passo em que o aluno escreve o que vai mudar. Devolver a trilha sem esse passo é só informação (B02, seção 1.2).
 3. **Sem comparação com colegas** e sem nota por contagem (B02; B07, cuidado 2).
 4. **Combinar com ensino explícito de como pedir ajuda à IA** (Güner e Er, 2025). É o que tem efeito medido, ainda que misturado com a troca de tarefa e o passar do semestre; o trilha mostra o antes e o depois.
 5. **Para avaliar, usar a trilha como roteiro de conversa** (defesa, acompanhamento semanal), não como veredito. É a forma "estrutural" (Corbin et al., 2025) e já existe nos projetos integradores (B01, seção 5).
@@ -232,7 +232,7 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
    - Kalyuga et al. (2003), que a T&F não libera nem pela CAPES;
    - TEQSA;
    - portfólio;
-   - feedback;
+   - feedback: Hattie e Timperley (2007) e Sadler (1989), que aguardam a CAPES;
    - Fink.
 
    (B02, B03, B04, B07, B08.)
@@ -245,7 +245,7 @@ A revisão é feita uma decisão por vez, em conversa com o usuário. Cada uma t
 |---|---|---|---|
 | 1 | B01 | Os planos de DevOps, Governança de Cibersegurança e Forense estão marcados como de outro curso no índice e não servem de evidência do BSI (instrução da sessão principal; nada apagado). | **Alterada** (revisão de 2026-12-09). Os três planos são evidência do BSI. DevOps é obrigatória do 7º período, cursada adiantada numa turma de Ciência da Computação. Governança de Cibersegurança e Forense não estão na grade obrigatória (portal do aluno) e foram cursadas como eletivas do BSI. A ressalva é que os três planos foram escritos para turmas de outros cursos. |
 | 2 | B02 | Os clássicos de portfólio e diário de bordo não foram lidos; a distinção trilha × portfólio se apoia no traço comum da literatura e em Biggs (2014). | **Alterada** (revisão de 2026-12-14). A trilha não é portfólio porque o portfólio reúne trabalhos, e a trilha registra o processo de um trabalho: um prompt não é um trabalho. Com isso, a distinção não depende dos clássicos, que seguem não lidos. |
-| 3 | B02 | Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento. | Pendente |
+| 3 | B02 | Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento. | **Descartada** (revisão de 2026-12-14). Não era decisão sobre o trilha, era leitura por fazer. Nicol e Macfarlane-Dick e Carless e Boud foram lidos inteiros. Hattie e Timperley e Sadler aguardam a CAPES. |
 | 4 | B03 | A HADT é a base do eixo de agência, apesar de ser um preprint com uma turma. | Pendente |
 | 5 | B03 | Fink, Dreyfus e Sheridan e Verplank não foram lidos; Bloom e Fink entram só como vocabulário do PPC. | Pendente |
 | 6 | B04 | A distinção instrumental × executiva é o enquadramento do nível 1, apoiada em Rinja et al. (2026) e Karabenick e Berger (2013). *Atualização:* conferida em Nelson-Le Gall (1981), p. 227 (B08, seção 6.3). | Pendente |
@@ -273,5 +273,6 @@ A revisão é feita uma decisão por vez, em conversa com o usuário. Cada uma t
 |---|---|---|
 | Nelson-Le Gall (1981), p. 231–246 | Não lidas; as definições e o modelo (p. 224–231) foram | Baixo |
 | Kalyuga et al. (2003), <https://doi.org/10.1207/S15326985EP3801_4> | A T&F não libera nem pela CAPES | Baixo: uso por analogia |
-| Winne (2010), Nicol e Macfarlane-Dick (2006) | A T&F não libera nem pela CAPES | Baixo |
+| Winne (2010) | A T&F não libera nem pela CAPES | Baixo |
+| Hattie e Timperley (2007), Sadler (1989) | A sessão da CAPES expirou; as cópias abertas não são das editoras nem dos autores | Médio |
 | TEQSA (Lodge et al., 2023) | Site não respondeu (aberto) | Baixo |
