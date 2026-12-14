@@ -78,7 +78,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Karabenick (2004), *Journal of Educational Psychology* (APA); Karabenick (1998) (livro). N. **Sem acesso** ao artigo de 2004 (APA PsycNET pela CAPES pede compra).
 - Karabenick e Berger (2013): conferido; **nunca foi lido**, só citado por Rinja et al. (2026). S
 - Winne (2010), *Educational Psychologist* (T&F). R. **Sem acesso** pela CAPES (T&F mostra "Get access").
-- Winne e Hadwin (1998) (capítulo). N. Descrição secundária em Loksa et al. (2022), seção 6.2.
+- Winne e Hadwin (1998) (capítulo). N. Descrição secundária em Loksa et al. (2022), seção 6.2, e descrição do próprio Winne em Winne e Perry (2000), capítulo do *Handbook of Self-Regulation*, **lido** na releitura (CAPES, ScienceDirect; acréscimo ao plano).
 - Zimmerman (2000) (capítulo): **lido** na releitura (CAPES, ScienceDirect). Zimmerman (2002), *Theory Into Practice* (T&F). N. **Sem acesso** pela CAPES (T&F mostra "Get access").
 - Pintrich (2000) (capítulo). N
 - Veenman (2005) (capítulo). N
