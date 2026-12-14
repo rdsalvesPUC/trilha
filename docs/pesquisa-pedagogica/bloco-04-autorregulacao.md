@@ -83,6 +83,25 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 
 ## 3. Metacognição em programação e *offloading* (checkpoint 3)
 
+- **Loksa, D.; Ko, A. J. (2016).** The role of self-regulation in programming problem solving process and success. *ICER 2016*, p. 83–91. <https://doi.org/10.1145/2960310.2960334>. **Revisado (A)**; **texto completo** (cópia na página da autora), lido na releitura de 2026-12-14. Estudo anterior à IA generativa.
+  - **Quadro (p. 83–84):** cinco tipos de autorregulação na programação: **planejamento**, **monitoramento do processo** (declarar uma subtarefa concluída), **monitoramento da compreensão** ("não entendi isso"), **reflexão sobre a própria cognição** ("li o enunciado errado") e **autoexplicação** (dizer por que uma decisão está certa). Eles se aplicam a seis etapas de resolução: reinterpretar o enunciado, buscar problemas análogos, buscar solução, avaliar a solução, implementar, avaliar o implementado.
+  - **Método (p. 84–85):** 37 alunos (21 de CS1, 16 de CS2) resolvendo seis problemas de laço em pseudocódigo, **pensando em voz alta**; verbalizações codificadas nesses tipos (83% de concordância em 10% das transcrições) e erros contados nas soluções.
+  - **Achados (p. 85–90):**
+    - a autorregulação apareceu, mas **rara e rasa**: só 15 dos 37 reinterpretaram o enunciado; muitos começaram a codificar sem entender o problema e pararam no meio para resolver a dúvida;
+    - em CS1, a autorregulação verbalizada **não se relacionou** com os erros. Em CS2, cada verbalização de monitoramento da compreensão veio com cerca de 3 erros a menos e cada uma de planejamento com cerca de 1 a menos (modelo não significativo no todo, n = 16);
+    - **autoexplicação verbalizada veio com mais erros** em CS2. Os autores sugerem que quem está com dificuldade verbaliza mais, e quem vai bem explica para si mesmo em silêncio (p. 90).
+  - **Conclusão dos autores (resumo; p. 90):** a autorregulação só ajuda **quando há conhecimento de programação suficiente** para o problema; por isso o momento de ensiná-la importa.
+  - **Limites (p. 90):** amostra pequena, correlação, ruído do pensamento em voz alta e efeito teto nos erros.
+- **Loksa, D. et al. (2016).** Programming, problem solving, and self-awareness: effects of explicit guidance. *CHI 2016*, p. 1449–1458. <https://doi.org/10.1145/2858036.2858252>. **Revisado (A)**; **texto completo** (cópia na página da autora), lido na releitura de 2026-12-14. Estudo anterior à IA generativa.
+  - **Desenho (p. 1451–1453):** dois acampamentos de desenvolvimento web de duas semanas com 48 alunos de ensino médio (25 no experimental, 23 no controle). O experimental recebeu quatro intervenções juntas: aula de uma hora sobre as seis etapas, folha com as etapas e uma ficha para marcar a etapa atual, **pergunta de etapa** a cada pedido de ajuda e dicas contextuais na IDE.
+  - **Protocolo de pedido de ajuda (p. 1453):** nos **dois** grupos, o monitor perguntava antes de ajudar "Descreva o problema com o máximo de detalhe" e "O que você já tentou?". Só o experimental ouvia também "Em que etapa de resolução você acha que está?". Os monitores nunca davam código.
+  - **Resultados (p. 1454–1457):**
+    - o experimental descreveu **mais estratégias** nos questionários do fim do dia;
+    - os **tipos de pedido de ajuda** mudaram: o controle pediu mais ajuda para decidir como abordar o problema e que recurso da linguagem usar; o experimental, mais ajuda para entender uma falha, ou seja, **depois de já ter tentado** (diferença pequena, p = 0,049);
+    - produtividade nas tarefas prescritas igual, maior nas tarefas que o próprio aluno inventou; no controle, quem pedia mais ajuda produzia mais, no experimental não;
+    - autoeficácia e mentalidade de crescimento maiores no experimental.
+  - **Limites (p. 1458):** não separa as quatro intervenções; o experimental foi de manhã e o controle à tarde; alunos de classe média alta; instrutores sem experiência.
+
 - **Prather, J. et al. (2024).** The widening gap: the benefits and harms of generative AI for novice programmers. *ICER 2024*. arXiv 2405.17739. <https://arxiv.org/abs/2405.17739>. **Revisado (A)**; **texto completo** do preprint (27 p.; até um terço na primeira rodada, o resto na releitura de 2026-12-14). O DOI da versão do ICER não aparece no preprint.
   - **Contexto:** 21 alunos de CS1 (C++), de 27 matriculados, que aceitaram participar, em sessões de laboratório, com Copilot no VS Code e ChatGPT no navegador; observação com pensamento em voz alta, entrevista, rastreamento do olhar e gravação de tela (seções 3.2 e 3.3). **Não** analisaram só prompts. A participação valia **ponto extra**, com alternativa para quem não quisesse participar (seção 3.2). É a replicação de um estudo anterior dos mesmos autores, feito antes da IA, com o mesmo problema (seção 3.1).
   - **Achados:** cerca de metade dos alunos teve alguma dificuldade metacognitiva (10 de 21, tabela 3). Os que **aceleraram** usavam a IA para escrever o código que já pretendiam escrever e ignoravam sugestões erradas; os que **tiveram dificuldade** viram as dificuldades conhecidas continuarem e até piorarem (resumo e seção 4.1). **Empírico, qualitativo, amostra pequena.**
@@ -105,13 +124,19 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
   - **Limites:** uma tarefa de escrita, curta, em laboratório; amostra de 117, com 70% de mulheres. **Empírico**; o contexto é escrita, não programação.
 
 **Leitura para o trilha:**
-1. **Produto bom não prova aprendizagem** (Fan et al.) e o aluno pode achar que aprendeu sem ter aprendido (Prather et al.). É o argumento mais forte para olhar o **processo**, que é a premissa do trilha.
+1. **Verbalizar não é regular bem** (Loksa e Ko, 2016). Um prompt é uma verbalização dirigida à IA. O estudo mostra que contar verbalizações engana: a autoexplicação dita em voz alta veio com **mais** erros, e em CS1 nenhuma forma de autorregulação dita se relacionou com o resultado.
+   - **Confronto com o trilha:** uma régua que conte prompts "reflexivos" pode premiar justamente quem está perdido. E se a autorregulação só ajuda com conhecimento suficiente, a mesma trilha pode significar coisas diferentes num aluno de primeiro período e num de período avançado.
+   - **Vocabulário:** os cinco tipos (planejamento, monitoramento do processo, monitoramento da compreensão, reflexão sobre a cognição, autoexplicação) são candidatos a categorias de leitura de prompts, ao lado das fases de Zimmerman usadas por Ma et al. Os exemplos de fala do estudo (tabela 2, p. 85) têm a forma de prompts típicos.
+2. **O pedido de ajuda pode ser estruturado** (Loksa et al., 2016). "Descreva o problema", "o que você já tentou" e "em que etapa você está" são um protocolo de pedido de ajuda, e o tipo de pedido mudou com o ensino de etapas.
+   - **Confronto com o trilha:** esse protocolo descreve o que um bom prompt contém, e pode virar critério de leitura (o prompt diz o que já foi tentado?). Mas o estudo não separa o efeito da pergunta de etapa do resto da intervenção; não é evidência de que a pergunta sozinha funcione.
+   - A classificação dos pedidos por **barreira** (Ko et al., 2004: projeto, seleção, uso, coordenação, entendimento, informação) foi aplicada a pedidos de ajuda humanos e serve para codificar prompts sem depender da resposta da IA.
+3. **Produto bom não prova aprendizagem** (Fan et al.) e o aluno pode achar que aprendeu sem ter aprendido (Prather et al.). É o argumento mais forte para olhar o **processo**, que é a premissa do trilha.
    - **Confronto com o trilha (Fan et al.):** a "preguiça" só apareceu **em comparação** com outros grupos, num experimento. Uma trilha individual não tem grupo de comparação; ela não consegue mostrar "preguiça metacognitiva", só padrões que o professor interpreta. E a nota melhor veio, em parte, de cópia para atender à **rubrica**: se a régua do trilha virar rubrica conhecida, o aluno pode aprender a produzir a trilha que a régua pede.
    - **Precedente de método:** o estudo converte rastros em processos de autorregulação por **regras explícitas** (biblioteca de ações e de processos no anexo). É o mesmo tipo de operação que o nível 1 do trilha faria com prompts, com a vantagem de as regras ficarem públicas e auditáveis.
-2. Os sinais de dificuldade de Prather et al. vieram de **observação e entrevista**, não do registro de prompts. Uma trilha não mostra "ilusão de competência"; no máximo mostra padrões compatíveis com ela (aceitar sem verificar). A trilha não substitui a conversa com o aluno.
-3. **Confronto com o trilha (Prather et al., seção 5.1):** os alunos descreveram o próprio uso de IA de um jeito que a observação desmentiu. Isso pesa contra a **declaração de uso** como única evidência (a escala de Perkins et al. e a declaração exigida pela Resolução 274/2024, B02 e B01) e a favor de um registro do que foi feito. O estudo não testou um registro de prompts; testou observação em laboratório.
-4. **O que a trilha não vê:** metade das dificuldades do estudo veio do **Copilot**, por sugestões dentro do editor, que não são prompts (interrupção, desvio). Uma trilha de prompts não registra sugestões aceitas no editor. O relatório do trilha precisa dizer isso quando o aluno usa autocompletar.
-5. **Colar o enunciado apareceu de novo** entre os que tiveram dificuldade, como em Kazemitabaar et al. (2023) e Güner e Er (2025). Mas o mesmo gesto foi feito por alunos que depois entenderam o problema. É um sinal para olhar a sequência, não um veredito.
+4. Os sinais de dificuldade de Prather et al. vieram de **observação e entrevista**, não do registro de prompts. Uma trilha não mostra "ilusão de competência"; no máximo mostra padrões compatíveis com ela (aceitar sem verificar). A trilha não substitui a conversa com o aluno.
+5. **Confronto com o trilha (Prather et al., seção 5.1):** os alunos descreveram o próprio uso de IA de um jeito que a observação desmentiu. Isso pesa contra a **declaração de uso** como única evidência (a escala de Perkins et al. e a declaração exigida pela Resolução 274/2024, B02 e B01) e a favor de um registro do que foi feito. O estudo não testou um registro de prompts; testou observação em laboratório.
+6. **O que a trilha não vê:** metade das dificuldades do estudo veio do **Copilot**, por sugestões dentro do editor, que não são prompts (interrupção, desvio). Uma trilha de prompts não registra sugestões aceitas no editor. O relatório do trilha precisa dizer isso quando o aluno usa autocompletar.
+7. **Colar o enunciado apareceu de novo** entre os que tiveram dificuldade, como em Kazemitabaar et al. (2023) e Güner e Er (2025). Mas o mesmo gesto foi feito por alunos que depois entenderam o problema. É um sinal para olhar a sequência, não um veredito.
 
 ## Síntese do bloco
 
@@ -131,7 +156,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 
 ## Lacunas
 
-- Zimmerman (2000, 2002), Pintrich, Veenman, Karabenick, Loksa e Ko, Margulieux et al.: não lidos. Panadero (2017) cobre os modelos.
+- Zimmerman (2000, 2002), Pintrich, Veenman, Karabenick, Margulieux et al.: não lidos. Panadero (2017) cobre os modelos. Loksa e Ko (2016) e Loksa et al. (2016) foram lidos na releitura (seção 3).
 - Nelson-Le Gall (1985), *Review of Research in Education*, 12, 55–90, <https://doi.org/10.3102/0091732X012001055>: **sem acesso** na releitura de 2026-12-14. Pela CAPES, o SAGE reconhece a PUCPR mas mostra "Restricted access" para esse volume. No JSTOR, pela CAPES, a página pede login de biblioteca; não entrei.
 - O estudo de Utrecht (364 prompts codificados por estratégia de autorregulação) não foi lido. O arXiv 2511.04144 foi lido na releitura (seção 2.2).
 - Nenhum estudo achado tem alunos de períodos avançados; todos são de primeiro ano.
@@ -152,6 +177,8 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 | Aleven et al. (2003), Review of Educational Research | B | Texto completo (no B08) | Uso excessivo de ajuda executiva; evitação |
 | Ma et al. (2025), arXiv 2511.04144 | D | Texto completo | Fases metacognitivas nos prompts; a IA entrega código a pedidos de verificação; visão de professores |
 | Ma et al. (2026), arXiv 2606.22809 | D | Texto completo | Codificação de prompts por função; cinco trajetórias; nota não distingue, submissões distinguem |
+| Loksa e Ko (2016), ICER | A | Texto completo (página da autora) | Cinco tipos de autorregulação; verbalizar não é regular bem; autorregulação depende de conhecimento |
+| Loksa et al. (2016), CHI | A | Texto completo (página da autora) | Protocolo de pedido de ajuda; tipos de pedido por barreira |
 | Prather et al. (2024), ICER | A | Texto completo | Dificuldades metacognitivas com IA; ilusão de competência; autorrelato desmentido pela observação |
 | Fan et al. (2025), BJET | A | Texto completo (CAPES) | Nota sobe com ChatGPT, transferência não; laço escrever-consultar; cópia para a rubrica |
 

@@ -73,8 +73,8 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Metamodelo de autonomia, arXiv 2609.06720. N
 
 ### B04: autorregulação
-- Nelson-Le Gall (1981), p. 231–246 (Elsevier). P
-- Nelson-Le Gall (1985), *Review of Research in Education* (SAGE). N
+- Nelson-Le Gall (1981), p. 231–246 (Elsevier). **Lido** na releitura.
+- Nelson-Le Gall (1985), *Review of Research in Education* (SAGE). **Sem acesso** (SAGE restrito; JSTOR pede login de biblioteca).
 - Karabenick (2004), *Journal of Educational Psychology* (APA); Karabenick (1998) (livro). N
 - Karabenick e Berger (2013): conferir se foi lido inteiro. ?
 - Winne (2010), *Educational Psychologist* (T&F). R
@@ -83,15 +83,15 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Pintrich (2000) (capítulo). N
 - Veenman (2005) (capítulo). N
 - Panadero (2017): terminar a discussão (aberto). P
-- Ma et al. (2026), arXiv 2606.22809: ler inteiro. P
-- Prather et al. (2024), ICER: ler inteiro. P
+- Ma et al. (2026), arXiv 2606.22809. **Lido** na releitura.
+- Prather et al. (2024), ICER. **Lido** na releitura.
 - Prather et al. (2020), ICER (ACM). N
-- Loksa e Ko (2016), ICER; Loksa et al. (2016), CHI (ACM). N
+- Loksa e Ko (2016), ICER; Loksa et al. (2016), CHI (ACM). **Lidos** na releitura (cópias na página da autora).
 - Margulieux et al. (2024), ITiCSE (ACM). N
-- Fan et al. (2025), *BJET* (Wiley). R
+- Fan et al. (2025), *BJET* (Wiley). **Lido** na releitura (CAPES).
 - Pôster do EDM 2024 sobre ações epistêmicas (aberto). N
 - Estudo de Utrecht (Springer, 2025), 364 prompts por estratégia de autorregulação. N
-- *Scaffolding metacognition*, arXiv 2511.04144. N
+- *Scaffolding metacognition*, arXiv 2511.04144. **Lido** na releitura.
 
 ### B05: estudos empíricos (parte A)
 - Elnaffar et al. (2025), arXiv 2510.03884: ler inteiro. P
