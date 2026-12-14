@@ -35,9 +35,9 @@ O PPC declara avaliação formativa, somativa e diagnóstica, com feedback ao lo
 ### 2.1 Portfólio e diário de bordo
 
 - **Biggs (2014)**, lido no B01, conta que o alinhamento construtivo nasceu de uma disciplina avaliada por **portfólio**, com diário reflexivo, e defende tarefas em que o aluno apresenta a própria evidência de que atingiu os critérios ([bloco 01, seção 4](bloco-01-curriculo-alinhamento.md#4-alinhamento-construtivo-segundo-biggs)). **Relato e opinião do autor.**
-- **Sementes não lidas:** Paulson, Paulson e Meyer (1991), Moon (2006), Villas Boas, Hoffmann, Luckesi, Perrenoud. A literatura de portfólio tem um traço comum, que aparece até no relato de Biggs: no portfólio **o aluno escolhe** o que entra e escreve uma reflexão sobre a escolha. **Decisão provisória (a confirmar com o usuário):** este bloco não leu os clássicos de portfólio; a diferença abaixo entre trilha e portfólio parte desse traço, conhecido, e de Biggs (2014).
+- **Sementes não lidas:** Paulson, Paulson e Meyer (1991), Moon (2006), Villas Boas, Hoffmann, Luckesi, Perrenoud. A literatura de portfólio tem um traço comum, que aparece até no relato de Biggs: no portfólio **o aluno escolhe** o que entra e escreve uma reflexão sobre a escolha. Este bloco não leu os clássicos de portfólio. *Revisão de 2026-12-14:* a diferença entre trilha e portfólio não depende deles (ver a leitura abaixo).
 
-**Leitura para o trilha:** a trilha **não é um portfólio**. O portfólio é uma seleção feita pelo aluno, com reflexão; a trilha é um registro completo e involuntário. A trilha se parece mais com o **dado de processo** da seção 2.2. Ela pode, porém, **alimentar** um portfólio: o aluno escolhe trechos da própria trilha que mostram um RA e comenta por quê (a ideia levantada no B01 a partir de Biggs).
+**Leitura para o trilha:** a trilha **não é um portfólio**. O portfólio reúne **trabalhos** do aluno, ou seja, resultados. A trilha não é um trabalho: é o registro dos prompts com que um trabalho foi feito, ou seja, do processo. Um prompt não é um trabalho (formulação do usuário, na revisão de 2026-12-14). A escolha e a reflexão do aluno, que a literatura de portfólio destaca, são uma diferença a mais, não a principal. A trilha se parece mais com o **dado de processo** da seção 2.2. Ela pode, porém, **alimentar** um portfólio: o aluno escolhe trechos da própria trilha que mostram um RA e comenta por quê (a ideia levantada no B01 a partir de Biggs).
 
 ### 2.2 Dados de processo em programação
 
@@ -96,14 +96,14 @@ Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do regist
 ## Síntese do bloco
 
 1. **Avaliação formativa é uso, não registro.** Pela definição de Black e Wiliam (1998), a trilha só é formativa se a leitura dela voltar ao aluno ou ao professor e mudar algo durante o semestre.
-2. **A trilha é dado de processo, não portfólio.** É completa e involuntária; o portfólio é escolhido e refletido. A trilha pode alimentar um portfólio se o aluno escolher trechos e comentar.
+2. **A trilha é dado de processo, não portfólio.** O portfólio reúne trabalhos; a trilha registra como um trabalho foi feito, e um prompt não é um trabalho. A trilha pode alimentar um portfólio se o aluno escolher trechos e comentar.
 3. **Contagem diz pouco.** A tradição de dados de processo em programação (Blikstein, 2011; Ihantola et al., 2015) avisa contra métricas simples e contra generalizar de uma turma.
 4. **O trilha cabe na lógica das escalas de uso permitido.** Ele faz sentido onde a IA é liberada e o aluno precisa avaliar e decidir (níveis 4 e 5 da AIAS). Onde a IA é proibida, vira prova de infração.
 5. **Painel para o aluno, sem comparação com colegas.** O uso formativo é promissor, mas a evidência sobre painéis é fraca e a comparação social tem efeito negativo para parte dos alunos.
 
 ## Decisões provisórias (a confirmar com o usuário)
 
-1. Os clássicos de portfólio e diário de bordo (Paulson et al., Moon, autores brasileiros) **não foram lidos**; a distinção entre trilha e portfólio se apoia no traço comum da literatura (escolha e reflexão do aluno) e em Biggs (2014).
+1. Os clássicos de portfólio e diário de bordo (Paulson et al., Moon, autores brasileiros) **não foram lidos**. A distinção entre trilha e portfólio não depende deles: o portfólio reúne trabalhos, e a trilha registra o processo.
 2. Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento.
 
 ## Lacunas

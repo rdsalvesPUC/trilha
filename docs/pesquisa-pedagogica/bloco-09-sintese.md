@@ -13,7 +13,7 @@
 
 ### P1. Formas de avaliar o processo e onde a trilha se encaixa
 
-- **A trilha é dado de processo, não portfólio.** O portfólio é escolhido e comentado pelo aluno; a trilha é completa e involuntária. A trilha pode alimentar um portfólio se o aluno escolher trechos e comentar (B02, seção 2). **Teoria.**
+- **A trilha é dado de processo, não portfólio.** O portfólio reúne trabalhos do aluno; a trilha registra os prompts com que um trabalho foi feito, e um prompt não é um trabalho. A trilha pode alimentar um portfólio se o aluno escolher trechos e comentar (B02, seção 2). **Teoria.**
 - **Avaliar o processo é uma resposta "estrutural" à IA generativa**, mas só quando o processo é verificado de verdade, por exemplo numa conversa ou defesa (Corbin, Dawson e Liu, 2025; B08, seção 2). Usar a trilha para fiscalizar uma regra é "discursivo": o uso fora da ferramenta não aparece. **Opinião de autores de referência.**
 - **Contagens dizem pouco.** A tradição de dados de processo em programação avisa contra métricas simples e contra generalizar de uma turma (Blikstein, 2011; Ihantola et al., 2015; B02). Nos dados de Scholl et al. (2024), quem fez mais prompts pediu **menos** soluções prontas (B05, seção 2.2). **Fraca, mas consistente.**
 - **Nenhum estudo achado usa o registro de prompts como instrumento de avaliação com nota.** Todos usam o registro para pesquisa, quase sempre protegido da nota (B02, B07). **Lacuna.**
@@ -244,7 +244,7 @@ A revisão é feita uma decisão por vez, em conversa com o usuário. Cada uma t
 | # | Bloco | Decisão | Resultado da revisão |
 |---|---|---|---|
 | 1 | B01 | Os planos de DevOps, Governança de Cibersegurança e Forense estão marcados como de outro curso no índice e não servem de evidência do BSI (instrução da sessão principal; nada apagado). | **Alterada** (revisão de 2026-12-09). Os três planos são evidência do BSI. DevOps é obrigatória do 7º período, cursada adiantada numa turma de Ciência da Computação. Governança de Cibersegurança e Forense não estão na grade obrigatória (portal do aluno) e foram cursadas como eletivas do BSI. A ressalva é que os três planos foram escritos para turmas de outros cursos. |
-| 2 | B02 | Os clássicos de portfólio e diário de bordo não foram lidos; a distinção trilha × portfólio se apoia no traço comum da literatura e em Biggs (2014). | Pendente |
+| 2 | B02 | Os clássicos de portfólio e diário de bordo não foram lidos; a distinção trilha × portfólio se apoia no traço comum da literatura e em Biggs (2014). | **Alterada** (revisão de 2026-12-14). A trilha não é portfólio porque o portfólio reúne trabalhos, e a trilha registra o processo de um trabalho: um prompt não é um trabalho. Com isso, a distinção não depende dos clássicos, que seguem não lidos. |
 | 3 | B02 | Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento. | Pendente |
 | 4 | B03 | A HADT é a base do eixo de agência, apesar de ser um preprint com uma turma. | Pendente |
 | 5 | B03 | Fink, Dreyfus e Sheridan e Verplank não foram lidos; Bloom e Fink entram só como vocabulário do PPC. | Pendente |
