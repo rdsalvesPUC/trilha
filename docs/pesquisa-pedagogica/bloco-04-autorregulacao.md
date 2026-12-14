@@ -102,6 +102,16 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
     - autoeficácia e mentalidade de crescimento maiores no experimental.
   - **Limites (p. 1458):** não separa as quatro intervenções; o experimental foi de manhã e o controle à tarde; alunos de classe média alta; instrutores sem experiência.
 
+- **Margulieux, L. E. et al. (2024).** Self-regulation, self-efficacy, and fear of failure interactions with how novices use LLMs to solve programming problems. *ITiCSE 2024*, p. 276–282. <https://doi.org/10.1145/3649217.3653621>. **Revisado (A)**; **texto completo** (cópia no repositório público da NSF), lido na releitura de 2026-12-14.
+  - **Desenho (seção 3):** uma turma de introdução à programação numa universidade pública dos EUA, no primeiro semestre de 2023, com uso de IA **incentivado**. Seis vezes no semestre, junto com a tarefa, o aluno marcava **quando** usou IA (antes de tentar, antes de terminar, depois de terminar, não usou) e **para quê**, e escrevia uma reflexão. No início e no fim, escalas de autorregulação (subescala do MSLQ), autoeficácia em programação e medo de fracassar. 54 participantes; 40 com dados completos. **Todo o dado de uso de IA é autorrelato**; não há registro de prompts.
+  - **Achados (seção 4):**
+    - o uso de IA foi **bimodal** (pouco ou muito) e cada aluno manteve, em geral, o seu nível ao longo do semestre;
+    - **nenhuma relação** entre a autorregulação medida pelo questionário e o uso de IA (seção 4.2);
+    - quem usou IA **mais e mais cedo** tinha **autoeficácia menor**, **medo de fracassar maior** e notas anteriores e finais menores. A autoeficácia subiu no mesmo ritmo em todos os grupos;
+    - o uso para entender o enunciado caiu ao longo do semestre; o uso para resolver várias partes do problema subiu no meio do semestre, quando os problemas ficaram mais difíceis;
+    - nas reflexões, os alunos disseram desconfiar de respostas erradas ou em outra linguagem.
+  - **Leitura dos autores (seção 5):** os mesmos fatores que predizem o uso de IA predizem a nota, então os dados **não mostram** que a IA afeta o desempenho. Eles leem o uso maior pelos menos preparados como possível andaime, e dizem que o medo de dependência excessiva "pode ser exagerado". Essa última frase se apoia no autorrelato.
+  - **Limites (seção 3.3):** não se sabe que outras ferramentas usaram nem quanto tempo gastaram; uma turma; estudo correlacional.
 - **Prather, J. et al. (2024).** The widening gap: the benefits and harms of generative AI for novice programmers. *ICER 2024*. arXiv 2405.17739. <https://arxiv.org/abs/2405.17739>. **Revisado (A)**; **texto completo** do preprint (27 p.; até um terço na primeira rodada, o resto na releitura de 2026-12-14). O DOI da versão do ICER não aparece no preprint.
   - **Contexto:** 21 alunos de CS1 (C++), de 27 matriculados, que aceitaram participar, em sessões de laboratório, com Copilot no VS Code e ChatGPT no navegador; observação com pensamento em voz alta, entrevista, rastreamento do olhar e gravação de tela (seções 3.2 e 3.3). **Não** analisaram só prompts. A participação valia **ponto extra**, com alternativa para quem não quisesse participar (seção 3.2). É a replicação de um estudo anterior dos mesmos autores, feito antes da IA, com o mesmo problema (seção 3.1).
   - **Achados:** cerca de metade dos alunos teve alguma dificuldade metacognitiva (10 de 21, tabela 3). Os que **aceleraram** usavam a IA para escrever o código que já pretendiam escrever e ignoravam sugestões erradas; os que **tiveram dificuldade** viram as dificuldades conhecidas continuarem e até piorarem (resumo e seção 4.1). **Empírico, qualitativo, amostra pequena.**
@@ -124,19 +134,22 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
   - **Limites:** uma tarefa de escrita, curta, em laboratório; amostra de 117, com 70% de mulheres. **Empírico**; o contexto é escrita, não programação.
 
 **Leitura para o trilha:**
-1. **Verbalizar não é regular bem** (Loksa e Ko, 2016). Um prompt é uma verbalização dirigida à IA. O estudo mostra que contar verbalizações engana: a autoexplicação dita em voz alta veio com **mais** erros, e em CS1 nenhuma forma de autorregulação dita se relacionou com o resultado.
+1. **Muito uso de IA, cedo, pode ser perfil do aluno, não preguiça** (Margulieux et al., 2024). No estudo, quem usou mais e mais cedo era quem tinha menos autoeficácia, mais medo de fracassar e notas menores **antes** da disciplina; o questionário de autorregulação não se relacionou com o uso.
+   - **Confronto com o trilha:** uma trilha com muitos pedidos logo no começo de cada tarefa pode estar mostrando o aluno menos preparado ou mais inseguro pedindo andaime. Se a régua penaliza esse padrão, ela pune quem já entra em desvantagem. O padrão pede conversa, não nota baixa automática.
+   - **Sobre o método:** o estudo mediu o uso por caixas de marcar no fim de cada tarefa. O trilha registra o que foi feito; os dois juntos permitiriam comparar o que o aluno diz com o que fez, que é a lacuna apontada por Prather et al. (2024).
+2. **Verbalizar não é regular bem** (Loksa e Ko, 2016). Um prompt é uma verbalização dirigida à IA. O estudo mostra que contar verbalizações engana: a autoexplicação dita em voz alta veio com **mais** erros, e em CS1 nenhuma forma de autorregulação dita se relacionou com o resultado.
    - **Confronto com o trilha:** uma régua que conte prompts "reflexivos" pode premiar justamente quem está perdido. E se a autorregulação só ajuda com conhecimento suficiente, a mesma trilha pode significar coisas diferentes num aluno de primeiro período e num de período avançado.
    - **Vocabulário:** os cinco tipos (planejamento, monitoramento do processo, monitoramento da compreensão, reflexão sobre a cognição, autoexplicação) são candidatos a categorias de leitura de prompts, ao lado das fases de Zimmerman usadas por Ma et al. Os exemplos de fala do estudo (tabela 2, p. 85) têm a forma de prompts típicos.
-2. **O pedido de ajuda pode ser estruturado** (Loksa et al., 2016). "Descreva o problema", "o que você já tentou" e "em que etapa você está" são um protocolo de pedido de ajuda, e o tipo de pedido mudou com o ensino de etapas.
+3. **O pedido de ajuda pode ser estruturado** (Loksa et al., 2016). "Descreva o problema", "o que você já tentou" e "em que etapa você está" são um protocolo de pedido de ajuda, e o tipo de pedido mudou com o ensino de etapas.
    - **Confronto com o trilha:** esse protocolo descreve o que um bom prompt contém, e pode virar critério de leitura (o prompt diz o que já foi tentado?). Mas o estudo não separa o efeito da pergunta de etapa do resto da intervenção; não é evidência de que a pergunta sozinha funcione.
    - A classificação dos pedidos por **barreira** (Ko et al., 2004: projeto, seleção, uso, coordenação, entendimento, informação) foi aplicada a pedidos de ajuda humanos e serve para codificar prompts sem depender da resposta da IA.
-3. **Produto bom não prova aprendizagem** (Fan et al.) e o aluno pode achar que aprendeu sem ter aprendido (Prather et al.). É o argumento mais forte para olhar o **processo**, que é a premissa do trilha.
+4. **Produto bom não prova aprendizagem** (Fan et al.) e o aluno pode achar que aprendeu sem ter aprendido (Prather et al.). É o argumento mais forte para olhar o **processo**, que é a premissa do trilha.
    - **Confronto com o trilha (Fan et al.):** a "preguiça" só apareceu **em comparação** com outros grupos, num experimento. Uma trilha individual não tem grupo de comparação; ela não consegue mostrar "preguiça metacognitiva", só padrões que o professor interpreta. E a nota melhor veio, em parte, de cópia para atender à **rubrica**: se a régua do trilha virar rubrica conhecida, o aluno pode aprender a produzir a trilha que a régua pede.
    - **Precedente de método:** o estudo converte rastros em processos de autorregulação por **regras explícitas** (biblioteca de ações e de processos no anexo). É o mesmo tipo de operação que o nível 1 do trilha faria com prompts, com a vantagem de as regras ficarem públicas e auditáveis.
-4. Os sinais de dificuldade de Prather et al. vieram de **observação e entrevista**, não do registro de prompts. Uma trilha não mostra "ilusão de competência"; no máximo mostra padrões compatíveis com ela (aceitar sem verificar). A trilha não substitui a conversa com o aluno.
-5. **Confronto com o trilha (Prather et al., seção 5.1):** os alunos descreveram o próprio uso de IA de um jeito que a observação desmentiu. Isso pesa contra a **declaração de uso** como única evidência (a escala de Perkins et al. e a declaração exigida pela Resolução 274/2024, B02 e B01) e a favor de um registro do que foi feito. O estudo não testou um registro de prompts; testou observação em laboratório.
-6. **O que a trilha não vê:** metade das dificuldades do estudo veio do **Copilot**, por sugestões dentro do editor, que não são prompts (interrupção, desvio). Uma trilha de prompts não registra sugestões aceitas no editor. O relatório do trilha precisa dizer isso quando o aluno usa autocompletar.
-7. **Colar o enunciado apareceu de novo** entre os que tiveram dificuldade, como em Kazemitabaar et al. (2023) e Güner e Er (2025). Mas o mesmo gesto foi feito por alunos que depois entenderam o problema. É um sinal para olhar a sequência, não um veredito.
+5. Os sinais de dificuldade de Prather et al. vieram de **observação e entrevista**, não do registro de prompts. Uma trilha não mostra "ilusão de competência"; no máximo mostra padrões compatíveis com ela (aceitar sem verificar). A trilha não substitui a conversa com o aluno.
+6. **Confronto com o trilha (Prather et al., seção 5.1):** os alunos descreveram o próprio uso de IA de um jeito que a observação desmentiu. Isso pesa contra a **declaração de uso** como única evidência (a escala de Perkins et al. e a declaração exigida pela Resolução 274/2024, B02 e B01) e a favor de um registro do que foi feito. O estudo não testou um registro de prompts; testou observação em laboratório.
+7. **O que a trilha não vê:** metade das dificuldades do estudo veio do **Copilot**, por sugestões dentro do editor, que não são prompts (interrupção, desvio). Uma trilha de prompts não registra sugestões aceitas no editor. O relatório do trilha precisa dizer isso quando o aluno usa autocompletar.
+8. **Colar o enunciado apareceu de novo** entre os que tiveram dificuldade, como em Kazemitabaar et al. (2023) e Güner e Er (2025). Mas o mesmo gesto foi feito por alunos que depois entenderam o problema. É um sinal para olhar a sequência, não um veredito.
 
 ## Síntese do bloco
 
@@ -156,7 +169,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 
 ## Lacunas
 
-- Zimmerman (2000, 2002), Pintrich, Veenman, Karabenick, Margulieux et al.: não lidos. Panadero (2017) cobre os modelos. Loksa e Ko (2016) e Loksa et al. (2016) foram lidos na releitura (seção 3).
+- Zimmerman (2000, 2002), Pintrich, Veenman, Karabenick: não lidos. Panadero (2017) cobre os modelos. Loksa e Ko (2016), Loksa et al. (2016) e Margulieux et al. (2024) foram lidos na releitura (seção 3).
 - Nelson-Le Gall (1985), *Review of Research in Education*, 12, 55–90, <https://doi.org/10.3102/0091732X012001055>: **sem acesso** na releitura de 2026-12-14. Pela CAPES, o SAGE reconhece a PUCPR mas mostra "Restricted access" para esse volume. No JSTOR, pela CAPES, a página pede login de biblioteca; não entrei.
 - O estudo de Utrecht (364 prompts codificados por estratégia de autorregulação) não foi lido. O arXiv 2511.04144 foi lido na releitura (seção 2.2).
 - Nenhum estudo achado tem alunos de períodos avançados; todos são de primeiro ano.
@@ -179,6 +192,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 | Ma et al. (2026), arXiv 2606.22809 | D | Texto completo | Codificação de prompts por função; cinco trajetórias; nota não distingue, submissões distinguem |
 | Loksa e Ko (2016), ICER | A | Texto completo (página da autora) | Cinco tipos de autorregulação; verbalizar não é regular bem; autorregulação depende de conhecimento |
 | Loksa et al. (2016), CHI | A | Texto completo (página da autora) | Protocolo de pedido de ajuda; tipos de pedido por barreira |
+| Margulieux et al. (2024), ITiCSE | A | Texto completo (repositório da NSF) | Uso de IA ligado a autoeficácia, medo de fracassar e notas anteriores; sem relação com o questionário de autorregulação |
 | Prather et al. (2024), ICER | A | Texto completo | Dificuldades metacognitivas com IA; ilusão de competência; autorrelato desmentido pela observação |
 | Fan et al. (2025), BJET | A | Texto completo (CAPES) | Nota sobe com ChatGPT, transferência não; laço escrever-consultar; cópia para a rubrica |
 
