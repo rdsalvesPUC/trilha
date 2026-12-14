@@ -75,8 +75,8 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 ### B04: autorregulação
 - Nelson-Le Gall (1981), p. 231–246 (Elsevier). **Lido** na releitura.
 - Nelson-Le Gall (1985), *Review of Research in Education* (SAGE). **Sem acesso** (SAGE restrito; JSTOR pede login de biblioteca).
-- Karabenick (2004), *Journal of Educational Psychology* (APA); Karabenick (1998) (livro). N
-- Karabenick e Berger (2013): conferir se foi lido inteiro. ?
+- Karabenick (2004), *Journal of Educational Psychology* (APA); Karabenick (1998) (livro). N. **Sem acesso** ao artigo de 2004 (APA PsycNET pela CAPES pede compra).
+- Karabenick e Berger (2013): conferido; **nunca foi lido**, só citado por Rinja et al. (2026). S
 - Winne (2010), *Educational Psychologist* (T&F). R. **Sem acesso** pela CAPES (T&F mostra "Get access").
 - Winne e Hadwin (1998) (capítulo). N. Descrição secundária em Loksa et al. (2022), seção 6.2.
 - Zimmerman (2000) (capítulo); Zimmerman (2002), *Theory Into Practice* (T&F). N. **Sem acesso** pela CAPES (T&F mostra "Get access").
@@ -90,7 +90,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Margulieux et al. (2024), ITiCSE (ACM). **Lido** na releitura (cópia no repositório da NSF).
 - Fan et al. (2025), *BJET* (Wiley). **Lido** na releitura (CAPES).
 - Pôster do EDM 2024 sobre ações epistêmicas (aberto). **Lido** na releitura (Majumdar et al., 2024).
-- Estudo de Utrecht (Springer, 2025), 364 prompts por estratégia de autorregulação. N
+- Estudo de Utrecht (Springer, 2025), 364 prompts por estratégia de autorregulação. **Sem acesso** (Springer pela CAPES pede compra; portal da Utrecht com verificação da Cloudflare). Viberg et al., AIED 2025, doi 10.1007/978-3-031-98465-5_57.
 - *Scaffolding metacognition*, arXiv 2511.04144. **Lido** na releitura.
 
 ### B05: estudos empíricos (parte A)
