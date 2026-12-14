@@ -66,6 +66,21 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
   4. **Confronto com o trilha:** com a mesma nota final, as trajetórias tiveram **custos de processo** muito diferentes (seção 4.3.3). Isso apoia, em parte, a ideia do trilha de que o processo mostra algo que o produto não mostra. Dois limites: a nota igual vem do reenvio ilimitado do CodeRunner, que não é como os projetos da PUCPR são avaliados; e o estudo **não mostra** que a sequência separa quem delegou de quem raciocinou. Os casos só sugerem isso, e os autores chamam a trajetória de **lente**, não de medida do que o aluno pensou (seção 5.5).
   5. **Contar prompts não serve (seção 5.4).** Muitos prompts podem ser persistência na depuração ou troca de modo; poucos podem ser um pedido de código ou uma verificação do próprio trabalho. O relatório do trilha deve descrever **sequências**, não totais.
 
+- **Ma, B., Li, H., Li, G., Chen, L., Tang, C., Xie, Y., Gu, C., Shimada, A. e Konomi, S. (2025).** Scaffolding metacognition in programming education: understanding student–AI interactions and design implications. arXiv 2511.04144. <https://arxiv.org/abs/2511.04144>. **Preprint (D)**, 29 p., **texto completo** lido na releitura de 2026-12-14. Mesmo grupo e mesma disciplina de Python do estudo acima, em quatro ofertas de 2023 a 2025 (248 alunos). **Empírico**, com questionários de alunos e de 11 professores.
+  - **Dados (seções 3.2 a 3.4):** 10.632 interações gravadas; uma amostra estratificada de 2.782 (26%) foi codificada. O uso da IA era **opcional**, e a participação **não afetava a nota**. Os alunos deviam citar as fontes externas que usassem.
+  - **Duas dimensões codificadas (tabela 1).** Os prompts foram codificados por fase metacognitiva: **planejamento**, **monitoramento** e **avaliação**. As **respostas da IA** foram codificadas por quanto revelam da solução, se estão corretas e se ajudam. Concordância entre 88% e 100% (kappa de 0,79 a 1,0).
+  - **O mesmo esquema, outra fase.** Aqui, pedir implementação e **pedir o código pronto** contam como **planejamento** (tabela 1). No artigo de 2026, os mesmos códigos ficam na fase de **desempenho**. O vocabulário que o trilha pegar emprestado precisa dizer qual dos dois mapeamentos usa.
+  - **Achados sobre os prompts (seção 4.1):** o monitoramento domina; muitas sessões **começam já na depuração**; a avaliação aparece no fim, "como um adendo"; quase não há ciclos completos de planejar, monitorar e avaliar. Numa cadeia de Markov, o monitoramento tende a se repetir (0,49).
+  - **Achados sobre as respostas (seção 4.2, tabela 2).** No monitoramento, a IA **entregou o código pronto** em 51,7% das respostas. Isso inclui 66,5% das respostas a pedidos de **verificação** ("isso está certo?") e 80% das respostas a pedidos de correção. Nos pedidos de correção, só 80% das respostas estavam certas; a IA às vezes "melhorava" código correto e o estragava (tabela 3).
+  - **Professores (seção 6.2.1, fig. 7a):** dão mais valor a perguntas de conceito, interpretação de erro e explicação de código; pedir o código pronto teve a nota mais baixa; a verificação dividiu opiniões. Todos preferem que a IA responda com andaime indireto, não com código executável (seção 6.3.1). Nas políticas condicionais, alguns exigem **evidência de esforço anterior** antes de gerar código, como decompor o problema (seção 6.1).
+  - **Alunos (seção 5.2.2):** eles mesmos dizem que pegar a resposta rápido os faz parar de pensar, e que copiam sem ler.
+  - **Propostas dos autores (seção 7.4):** um painel que mostre ao **aluno** quais fases ele percorreu e que tipo de ajuda pediu, para que ele reflita sobre o próprio padrão; e resumos da interação no fim da tarefa (seção 7.1).
+  - **Limites (seção 8):** uma disciplina; o modelo de IA mudou entre os anos (GPT-3.5 em 2023, depois GPT-4 e GPT-4o); o pensamento crítico pode estar fora do registro do chat (colegas, IDE, material, soluções anteriores).
+- **Leitura para o trilha:**
+  1. **O pedido sozinho não diz o que o aluno recebeu.** Um "isso está certo?" recebeu código pronto em dois terços dos casos. Um critério do nível 1 que só leia o prompt pode contar como verificação o que, na prática, foi uma entrega de solução. Isso pesa na decisão sobre registrar ou não a resposta da IA na trilha.
+  2. **A proposta de painel para o próprio aluno coincide com a ideia de devolver a trilha a ele** (B02, Nicol e Macfarlane-Dick). Os autores **propõem**, não testam.
+  3. **"Evidência de esforço anterior" já é critério de alguns professores** (seção 6.1). É próximo do que o trilha quer ler, mas vem de 11 professores de um questionário, não de um estudo de validade.
+
 ## 3. Metacognição em programação e *offloading* (checkpoint 3)
 
 - **Prather, J. et al. (2024).** The widening gap: the benefits and harms of generative AI for novice programmers. *ICER 2024*. arXiv 2405.17739. <https://arxiv.org/abs/2405.17739>. **Revisado (A)**; lido o HTML do arXiv até cerca de um terço, o resto por resumo da ferramenta. O DOI da versão do ICER não aparece no preprint.
@@ -99,7 +114,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 
 - Zimmerman (2000, 2002), Pintrich, Veenman, Karabenick, Loksa e Ko, Margulieux et al.: não lidos. Panadero (2017) cobre os modelos.
 - Nelson-Le Gall (1985), *Review of Research in Education*, 12, 55–90, <https://doi.org/10.3102/0091732X012001055>: **sem acesso** na releitura de 2026-12-14. Pela CAPES, o SAGE reconhece a PUCPR mas mostra "Restricted access" para esse volume. No JSTOR, pela CAPES, a página pede login de biblioteca; não entrei.
-- O estudo de Utrecht (364 prompts codificados por estratégia de autorregulação) e o arXiv 2511.04144 (10 mil diálogos) não foram lidos.
+- O estudo de Utrecht (364 prompts codificados por estratégia de autorregulação) não foi lido. O arXiv 2511.04144 foi lido na releitura (seção 2.2).
 - Nenhum estudo achado tem alunos de períodos avançados; todos são de primeiro ano.
 
 ## Paywall a recuperar
@@ -116,6 +131,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 | Winne (2010), Educational Psychologist | C | Só resumo | Rastros como medida |
 | Nelson-Le Gall (1981), Developmental Review | C | Texto completo (p. 224–231 no B08; p. 231–242 na releitura) | Ajuda instrumental × executiva; modelo de cinco etapas; custo de pedir ajuda; forma do pedido |
 | Aleven et al. (2003), Review of Educational Research | B | Texto completo (no B08) | Uso excessivo de ajuda executiva; evitação |
+| Ma et al. (2025), arXiv 2511.04144 | D | Texto completo | Fases metacognitivas nos prompts; a IA entrega código a pedidos de verificação; visão de professores |
 | Ma et al. (2026), arXiv 2606.22809 | D | Texto completo | Codificação de prompts por função; cinco trajetórias; nota não distingue, submissões distinguem |
 | Prather et al. (2024), ICER | A | Parcial | Dificuldades metacognitivas com IA; ilusão de competência |
 | Fan et al. (2025), BJET | A | Só resumo | Preguiça metacognitiva |
