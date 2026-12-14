@@ -152,7 +152,7 @@ Dois pontos de Slade e Prinsloo **já têm resposta no projeto**:
 
 ### 6.3 Nelson-Le Gall (1981): a distinção, agora no original
 
-**Referência:** Nelson-Le Gall, S. (1981). Help-seeking: an understudied problem-solving skill in children. *Developmental Review*, 1(3), 224–246. <https://doi.org/10.1016/0273-2297(81)90019-8>. Lidas as p. 224–231. **Teórico (C)**, com revisão de estudos com crianças.
+**Referência:** Nelson-Le Gall, S. (1981). Help-seeking: an understudied problem-solving skill in children. *Developmental Review*, 1(3), 224–246. <https://doi.org/10.1016/0273-2297(81)90019-8>. Lidas as p. 224–231. **Teórico (C)**, com revisão de estudos com crianças. *Atualização de 2026-12-14:* as p. 231–242 foram lidas na releitura e estão no [B04, seção 2.1](bloco-04-autorregulacao.md#21-o-enquadramento-clássico).
 
 - **Definições (p. 227).** A ajuda **executiva** é quando a intenção é que **outra pessoa resolva o problema** ou atinja a meta por ela; pode incluir pedir ajuda de que não se precisa, e pode ter efeitos negativos a longo prazo. A ajuda **instrumental** é pedir só **a quantidade e o tipo de ajuda necessários** para resolver o problema **por conta própria**.
 - **Pedir ajuda não é dependência (p. 226–227).** É uma habilidade e um sinal de iniciativa. Quem tem boa habilidade de pedir ajuda também sabe **recusar ajuda** quando consegue fazer sozinho (p. 227).
@@ -258,7 +258,7 @@ Dois pontos de Slade e Prinsloo **já têm resposta no projeto**:
 ## Lacunas
 
 - Kalyuga et al. (2003) e Winne (2010): a T&F não os libera nem pela CAPES. Nicol e Macfarlane-Dick (2006) foi lido depois, no manuscrito aceito aberto (B02, seção 1.2).
-- Nelson-Le Gall (1981), p. 231–246: não lidas.
+- Nelson-Le Gall (1981), p. 231–246: lidas na releitura de 2026-12-14 (B04).
 - Jivet et al. (2018), Fan et al. (2025), Parasuraman et al. (2000) e Biggs (1996): não tentados ou não lidos nesta rodada (prioridade baixa).
 
 ## Fontes lidas

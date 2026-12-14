@@ -37,7 +37,7 @@
 ### 3.1 Ausência de rastro não é ausência de raciocínio
 
 Os estudos lidos dizem isso sobre os próprios dados:
-- Ma et al. (2026, B04): o uso de colegas, professores, web e outras IAs **não foi observado**; o rastro não mede estados de autorregulação diretamente (pelo resumo da ferramenta).
+- Ma et al. (2026, B04): o uso de colegas, professores, web e outras IAs **não foi observado**; o rastro não mede estados de autorregulação diretamente (seção 5.5, lida na releitura). A participação não afetava a nota (seção 3.1.2).
 - Os prompts de **reflexão** são 1,6% (Ma et al.): a reflexão acontece, se acontece, fora da ferramenta.
 - Em ferramentas agênticas, um prompt curto pode apontar para um plano escrito pelo aluno em arquivo (B06, seção 3).
 - Aceitar ajuda pode ser silencioso: examinar e testar o código recebido não gera prompt (Shao et al., 2026, B06).

@@ -76,7 +76,7 @@
 ## 4. Relação entre padrão de uso e aprendizagem
 
 - **Delegar tudo ajuda na tarefa e pode atrapalhar a seguinte, feita sem IA** (Kazemitabaar et al., 2023). **Empírico, mas com adolescentes e sem efeito significativo no pós-teste.**
-- **O padrão não se associou à nota da tarefa** em Ma et al. (2026), só ao número de submissões (resumo da ferramenta).
+- **O padrão não se associou à nota da tarefa** em Ma et al. (2026), só ao número de submissões (seção 4.3.3, lida na releitura).
 - **Ilusão de competência** em quem já tinha dificuldade (Prather et al., 2024). **Qualitativo, n = 21.**
 - **Evidência forte de dano à aprendizagem**, com experimento controlado, só foi vista fora da programação universitária (Fan et al., 2025, escrita; Bastani et al., 2025, ensino médio de matemática, lido completo no B08, seção 6.7).
 
