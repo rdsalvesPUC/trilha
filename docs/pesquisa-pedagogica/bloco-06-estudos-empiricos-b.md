@@ -39,6 +39,22 @@
   1. **"Colou o enunciado" é um indício com evidência empírica de associação com nota menor**, e é detectável **só pelo prompt**. É o critério do nível 1 com melhor sustentação achada na pesquisa. Associação não é causa, e a amostra é de uma disciplina.
   2. O rótulo agregado ("instrumental" ou "executivo") não previu nota; o elemento concreto (colar o enunciado) previu. Critérios do nível 1 devem ser **sinais concretos e observáveis**, não rótulos amplos.
 
+### 1.3 Barron et al. (2026): TutorTrace, o que o aluno fez antes de pedir
+
+- **Barron, D., Tang, X., Dwisantika, R., Kim, M., Smith IV, D. H., Cui, J. e Chen, Y. (2026).** TutorTrace: a dataset and taxonomy for classifying learner behavioral states during AI-assisted programming education. arXiv 2608.26184. <https://arxiv.org/abs/2608.26184>. **Texto completo** (releitura de 2026-12-14; p. 1–10 e referências; apêndices não lidos). O preprint diz ter sido aceito no UIST '26 (<https://doi.org/10.1145/3830398.3830712>); a versão publicada não foi conferida. **Empírico (D).**
+  - **Dados:** 480 alunos em quatro aplicações em duas disciplinas introdutórias de Python de uma universidade, em tarefas curtas (10 ou 15 minutos) numa plataforma própria com editor, terminal, testes e chat com GPT-4o instruído a não dar a solução. Capturam cerca de 180 mil eventos de interface, 1.386 interações com a IA e classificam o comportamento por regras derivadas de anotação de especialistas (concordância geral de 78% a 87%, κ de 0,73 a 0,83; p. 3–5).
+  - **Pedido guiado e pedido dependente (p. 7):** guiado é o que **articula** uma necessidade, pergunta ou dúvida específica; dependente é o que **transfere à IA** identificar o problema ou decidir o próximo passo (pedido vago, ordem de completar, ou código sem pergunta). Os autores ligam a distinção à de busca de ajuda adaptativa e improdutiva (Aleven et al., 2016; Marwan et al., 2020). Rótulos dados pelo GPT-4o a partir do texto do pedido, do código e do histórico do chat; dois avaliadores humanos concordaram entre si com κ = 0,897 em 97 pedidos, e o GPT-4o concordou com eles com κ = 0,709 e 0,690.
+  - **Achados (p. 6–8):**
+    - quem perguntou sem editar nem rodar código antes ("Cold Start", 20%) fez **96,7%** de primeiros pedidos dependentes, contra cerca de 30% dos que tentaram antes; mesmo assim, completou a tarefa em **97%** das sessões;
+    - entre um pedido e outro, 46% dos intervalos foram **passivos** (nenhuma edição nem execução depois da resposta), e em todos os perfis a maioria dos pedidos seguintes foi dependente (64% a 74%);
+    - quando o tutor recebeu no prompt o perfil de comportamento do aluno, os intervalos passivos caíram de 50,0% para 20,7%. A comparação foi entre turma da manhã e turma da tarde, **sem sorteio**; a taxa de conclusão não mudou de forma significativa (p = 0,273), e não mediram aprendizagem.
+  - **Conclusão dos autores (p. 8):** o pedido sozinho dá um relato **incompleto** do que o aluno precisa; o tutor deve olhar o que ele fez antes. **Limites declarados (p. 9):** uma instituição, tarefas curtas, rótulos guiado/dependente são aproximações e não medida do engajamento cognitivo.
+- **Leitura para o trilha:**
+  1. **A classificação guiado × dependente é operável a partir do texto**, com boa concordância entre humanos e concordância menor, mas razoável, de um modelo de linguagem. É um precedente para a análise assistida por IA prevista no escopo ([escopo, seção 2](../escopo.md#depois-do-mvp)) e também o seu limite: o próprio artigo chama os rótulos de aproximação.
+  2. **O trilha não vê o intervalo entre pedidos.** O sinal mais forte do TutorTrace (o que o aluno fez entre a resposta e o próximo pedido) vem do editor e do terminal, que o trilha não grava; ele grava só as mensagens da pessoa ([escopo, seção 2](../escopo.md#mvp-010)). O horário dos prompts dá só um indício fraco (um pedido 10 segundos depois da resposta). **Na minha leitura**, numa ferramenta agêntica o sinal muda de natureza: quem edita e roda os testes é o agente, então "editou e rodou antes de perguntar" não se aplica como no TutorTrace.
+  3. **Concluir a tarefa não diz nada sobre o processo:** o grupo que mais delegou completou 97%. Converge com Fan et al. (2025; B04) e Shao et al. (2026; seção 1.1): o produto de uma tarefa com IA diz pouco.
+  4. **O efeito aparece quando o registro volta para o tutor em tempo real**, não quando fica guardado. O trilha registra para leitura posterior; o TutorTrace não diz nada sobre esse uso.
+
 ## 2. Só os prompts × prompt e resposta (checkpoint 2)
 
 | Estudo | O que analisou | O que dependeu da resposta da IA |
@@ -84,7 +100,7 @@
 ## Decisões provisórias (a confirmar com o usuário)
 
 1. Os estudos de 2026 (Shao et al.; Rinja et al.) entram como base mesmo sendo preprints, porque são os mais próximos do trilha; a versão AIED de Shao et al. não foi conferida.
-2. As sementes TutorTrace (arXiv 2608.26184), *Three years with classroom AI* (arXiv 2603.22672) e *From prompts to propositions* (arXiv 2504.18691) **não foram lidas**.
+2. A semente TutorTrace (arXiv 2608.26184) foi lida na releitura (seção 1.3). As sementes *Three years with classroom AI* (arXiv 2603.22672) e *From prompts to propositions* (arXiv 2504.18691) **não foram lidas**.
 
 ## Lacunas
 
@@ -102,6 +118,7 @@ Nenhum: os trabalhos centrais deste bloco são abertos. Bastani et al. (2025) é
 |---|---|---|---|
 | Shao et al. (2026), arXiv 2604.10400 | D | Texto completo | Tipos de trajetória; reaproveitamento do código da IA |
 | Rinja et al. (2026), arXiv 2604.27134 | D | Texto completo | Busca instrumental × executiva com IA; colar o enunciado prevê nota menor |
+| Barron et al. (2026), TutorTrace, arXiv 2608.26184 | D | Texto completo (releitura) | Pedido guiado × dependente classificável pelo texto; o pedido sozinho é relato incompleto; quem delega pode concluir a tarefa |
 | Bastani et al. (2025), PNAS | A | Texto completo (no B08) | Dano à aprendizagem sem salvaguardas (contraste) |
 | arXiv 2608.05898 (análise de programas de disciplina) | D | Só resumo | Claude Code é a ferramenta mais citada nas disciplinas |
 | arXiv 2604.17460 (currículo para Claude Code) | D | Só resumo | Mudança de escrever para revisar |

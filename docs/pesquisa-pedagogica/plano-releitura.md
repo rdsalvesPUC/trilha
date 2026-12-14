@@ -112,7 +112,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Estudos brasileiros: localizar e ler na SBC OpenLib (SBIE, WEI, RBIE, SBES), com referência completa. S
 
 ### B06: estudos empíricos (parte B)
-- TutorTrace, arXiv 2608.26184. N
+- TutorTrace, arXiv 2608.26184. **Lido** na releitura (B06, seção 1.3).
 - Três anos de IA em sala, arXiv 2603.22672. N
 - *From prompts to propositions*, arXiv 2504.18691. N
 - Trabalho em andamento da ASEE sobre padrões de interação. N
