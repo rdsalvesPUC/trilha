@@ -1,0 +1,148 @@
+# Pesquisa pedagógica: plano de releitura
+
+## 1. Por que este plano existe
+
+A primeira rodada (B01 a B09) leu pouco. Muitas fontes entraram **só pelo resumo**, pelo registro bibliográfico ou por fontes secundárias, e várias sementes do [plano](plano.md#5-perguntas-termos-bases-e-sementes) nem foram abertas. O usuário tinha pedido uma pesquisa profunda, sem economizar leitura. Na revisão de 2026-12-14 ficou claro que as "decisões provisórias" eram, na maior parte, anotações de leituras não feitas, e não confrontos entre os autores e o trilha.
+
+Este plano corrige isso. Cada fonte abaixo é lida **inteira**, com página, antes de qualquer nova revisão com o usuário. Só depois vem o confronto de verdade (seção 6).
+
+## 2. Regras da releitura
+
+- **Texto completo ou nada.** O resumo não conta como leitura. Se não houver acesso legítimo depois de tentar a CAPES e as cópias abertas da editora ou dos autores, o bloco registra **o que foi tentado e por que falhou**.
+- **Só cópias legítimas:** editora, repositório institucional dos autores, arXiv, PubMed Central, SciELO, SBC OpenLib. Cópias de terceiros, como páginas de disciplina e Scribd, não são usadas.
+- **Não contornar nada:** nenhum CAPTCHA, verificação contra robôs ou paywall. Quando aparecer um, a leitura para e o caso vai para o usuário.
+- **CAPES:** só leitura, numa aba própria do Claude in Chrome. Não mexer na conta, não sair do login, não aceitar termos e não baixar arquivos sem pedir. A citação usa a referência e o DOI, nunca o link do proxy.
+- **PDFs abertos:** pelo leitor da web, que guarda o arquivo na pasta da sessão, mais `pdftotext` para o scratchpad. Nada de PDF no repositório.
+- **Registro:** cada leitura entra no bloco de origem, com página, tipo (empírico, teórico, opinião, institucional) e o que muda para o trilha. O que a leitura completa corrigir no texto antigo é corrigido no mesmo commit.
+- **Commit e push** ao fim de cada grupo da seção 5, na branch `docs/pedagogical-research`.
+
+## 3. Rotas de acesso
+
+| Rota | Editoras e bases | Depende de |
+|---|---|---|
+| CAPES pelo Chrome | SAGE, Springer, Wiley, Taylor & Francis, ACM, IEEE, APA, Elsevier | O usuário entrar pela CAFe. A sessão expira, então ele confere antes de cada grupo |
+| Acesso aberto | arXiv, PubMed Central, Frontiers, SciELO, SBC OpenLib, Journal of Learning Analytics, repositórios dos autores | Nada |
+| Livros | Fink, Biggs e Collis, Biggs e Tang, Wiggins e McTighe, Moon, Perrenoud, Hoffmann, Luckesi, Villas Boas, Anderson e Krathwohl | Verificar e-books pela CAPES e pela biblioteca da PUCPR. Sem acesso, o livro fica registrado como não lido, com o que foi tentado |
+| Arquivos locais da PUCPR | Figuras do PPC (em imagem) | Só consulta, nunca copiar nem commitar |
+
+## 4. O que falta, por bloco
+
+Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto; **S** fonte secundária.
+
+### B01: currículo e alinhamento
+- Biggs (1996), *Higher Education* 32 (Springer). N
+- Biggs e Tang, *Teaching for quality learning at university* (livro). N
+- Wiggins e McTighe, *Understanding by design* (livro). N
+- Krathwohl (2002), *Theory Into Practice* 41(4) (T&F). R
+- Figuras do PPC em imagem: mapa de competências, matriz por competência, contínuo da aprendizagem ativa, relação de eletivas (arquivo local). N
+- Planos do 7º e 8º período: não estão na pasta. **Pedir ao usuário.**
+
+### B02: avaliação de processo e uso formativo
+- Hattie e Timperley (2007), *RER* 77(1) (SAGE). S
+- Sadler (1989), *Instructional Science* 18(2) (Springer). S
+- Black e Wiliam (1998): reler as páginas com extração ruim (T&F). P
+- Wiliam (2011), *Studies in Educational Evaluation* (Elsevier). N
+- Boud (2000), *Studies in Continuing Education* (T&F). N
+- Scriven (1967), capítulo de livro. N
+- Paulson, Paulson e Meyer (1991), *Educational Leadership*. N
+- Moon (2006); Perrenoud (1999); Hoffmann; Luckesi; Villas Boas (livros). N
+- Blikstein (2011), LAK (ACM). R
+- Blikstein et al. (2014), *Journal of the Learning Sciences* (T&F). R
+- Ihantola et al. (2015), ITiCSE WG (ACM). R
+- Jivet et al. (2018), LAK (ACM, aberto); Jivet et al. (2017), EC-TEL (Springer). R / N
+- Teasley (2017), painéis e comparação social (Springer). N
+- Lodge et al. (2023), TEQSA (aberto). N
+- Cheng e Lyons (2024), arXiv 2401.08964. N
+- Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints 13645. N
+- Tessaro (2026), *Revista Docência do Ensino Superior* (aberta). N
+- *Give me the code*, arXiv 2411.17855. R
+- Resolução CNE/CP nº 1/2026 (aberta). N
+
+### B03: taxonomias e autonomia
+- Fink (2003) (livro). S
+- Anderson e Krathwohl (2001) (livro). N
+- Biggs e Collis (1982), SOLO (livro). R
+- Lister et al. (2006), novatos e SOLO (ACM). N
+- Parasuraman, Sheridan e Wickens (2000), *IEEE SMC-A* (IEEE). R
+- Sheridan e Verplank (1978), relatório do MIT. N
+- Wood, Bruner e Ross (1976), *J Child Psychol Psychiatry* (Wiley). R
+- Collins, Brown e Newman (1989), aprendizagem cognitiva (capítulo; há relatório técnico). S
+- Kalyuga et al. (2003), *Educational Psychologist* (T&F; tentar de novo). R
+- Dreyfus e Dreyfus (1980), relatório (aberto no DTIC). N
+- Framework APCP, arXiv 2508.14825. N
+- Metamodelo de autonomia, arXiv 2609.06720. N
+
+### B04: autorregulação
+- Nelson-Le Gall (1981), p. 231–246 (Elsevier). P
+- Nelson-Le Gall (1985), *Review of Research in Education* (SAGE). N
+- Karabenick (2004), *Journal of Educational Psychology* (APA); Karabenick (1998) (livro). N
+- Karabenick e Berger (2013): conferir se foi lido inteiro. ?
+- Winne (2010), *Educational Psychologist* (T&F). R
+- Winne e Hadwin (1998) (capítulo). N
+- Zimmerman (2000) (capítulo); Zimmerman (2002), *Theory Into Practice* (T&F). N
+- Pintrich (2000) (capítulo). N
+- Veenman (2005) (capítulo). N
+- Panadero (2017): terminar a discussão (aberto). P
+- Ma et al. (2026), arXiv 2606.22809: ler inteiro. P
+- Prather et al. (2024), ICER: ler inteiro. P
+- Prather et al. (2020), ICER (ACM). N
+- Loksa e Ko (2016), ICER; Loksa et al. (2016), CHI (ACM). N
+- Margulieux et al. (2024), ITiCSE (ACM). N
+- Fan et al. (2025), *BJET* (Wiley). R
+- Pôster do EDM 2024 sobre ações epistêmicas (aberto). N
+- Estudo de Utrecht (Springer, 2025), 364 prompts por estratégia de autorregulação. N
+- *Scaffolding metacognition*, arXiv 2511.04144. N
+
+### B05: estudos empíricos (parte A)
+- Elnaffar et al. (2025), arXiv 2510.03884: ler inteiro. P
+- Kazemitabaar et al. (2023), Koli Calling: ler inteiro; Kazemitabaar et al. (2023), CHI. P / N
+- Kazemitabaar et al. (2024), CodeAid, CHI (ACM). N
+- Liffiton et al. (2023), CodeHelp, Koli Calling (ACM). N
+- Prather et al. (2023), *The robots are here*, arXiv 2310.00658. N
+- Prather et al. (2023), *It's weird that it knows what I want*, TOCHI (ACM). N
+- Becker et al. (2023), SIGCSE (ACM). N
+- Denny et al. (2024), *Communications of the ACM*. N
+- Scholl, Schiffner e Kiesler (2024): ler inteiro; Scholl e Kiesler (2024), FIE (IEEE). P / N
+- Rahe e Maalej (2025), arXiv 2501.10091. R
+- *AI in the classroom*, EIT (2025), s10639-025-13337-7 (Springer). R
+- Revisão na IJAIED, s40593-025-00524-3 (Springer). N
+- Barke, James e Polikarpova (2023), OOPSLA (ACM, aberto). N
+- Lau e Guo (2023), ICER (ACM). N
+- Ghimire e Edwards (2024), AIED (Springer). N
+- Estudos brasileiros: localizar e ler na SBC OpenLib (SBIE, WEI, RBIE, SBES), com referência completa. S
+
+### B06: estudos empíricos (parte B)
+- TutorTrace, arXiv 2608.26184. N
+- Três anos de IA em sala, arXiv 2603.22672. N
+- *From prompts to propositions*, arXiv 2504.18691. N
+- Trabalho em andamento da ASEE sobre padrões de interação. N
+- Estudos com desenvolvedores profissionais e ferramentas agênticas (2025–2026): localizar. N
+- arXiv 2608.05898 (programas de disciplina) e arXiv 2604.17460 (currículo para Claude Code). R
+
+### B07: ética
+- Prinsloo e Slade (2016/2017), vulnerabilidade, agência e consentimento. N
+- Pardo e Siemens (2014), *BJET* (Wiley). N
+- Kitto e Knight (2019), *BJET* (Wiley). N
+- Tsai e Gašević (2017), SHEILA, LAK (ACM). N
+- Selwyn (2019), *Journal of Learning Analytics* (aberto). N
+- Drachsler e Greller (2016), LAK (ACM). R
+- McCambridge, Witton e Elbourne (2014), *J Clin Epidemiol* (Elsevier; há versão no PMC). R
+- Fox, Ericsson e Best (2011), *Psychological Bulletin* (APA). R
+- Campbell (1979), *Evaluation and Program Planning* (Elsevier). R
+- Lei 13.709/2018 (LGPD) e guia da ANPD para fins acadêmicos (abertos). N
+
+## 5. Ordem de execução
+
+A ordem segue o peso de cada fonte nas propostas do trilha: critérios do nível 1, régua por período, uso formativo e ética.
+
+1. **Base do nível 1:** B04 e B06, mais os estudos com registro de prompts do B05.
+2. **Régua por período:** B03 e B01.
+3. **Uso formativo e avaliação:** B02.
+4. **Ética:** B07.
+5. **Livros:** primeiro se verifica o acesso, depois se lê o que abrir.
+
+Antes de cada grupo que dependa da CAPES, o usuário confere o login. Cada grupo termina com commit e push.
+
+## 6. Depois da leitura: o confronto
+
+Com tudo lido, a síntese (B09) é refeita, e a revisão com o usuário passa a ser uma lista de **confrontos**. Cada item diz o que o trilha propõe hoje ([escopo](../escopo.md), [decisões](../decisoes.md), [arquitetura](../arquitetura.md)) e o que os autores dizem: se confirmam, contradizem ou acrescentam. A tabela antiga de "decisões provisórias" do B09 vira um registro de método e sai da pauta.
