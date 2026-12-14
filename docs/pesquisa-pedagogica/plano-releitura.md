@@ -89,7 +89,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Loksa e Ko (2016), ICER; Loksa et al. (2016), CHI (ACM). **Lidos** na releitura (cópias na página da autora).
 - Margulieux et al. (2024), ITiCSE (ACM). **Lido** na releitura (cópia no repositório da NSF).
 - Fan et al. (2025), *BJET* (Wiley). **Lido** na releitura (CAPES).
-- Pôster do EDM 2024 sobre ações epistêmicas (aberto). N
+- Pôster do EDM 2024 sobre ações epistêmicas (aberto). **Lido** na releitura (Majumdar et al., 2024).
 - Estudo de Utrecht (Springer, 2025), 364 prompts por estratégia de autorregulação. N
 - *Scaffolding metacognition*, arXiv 2511.04144. **Lido** na releitura.
 
