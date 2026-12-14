@@ -78,7 +78,7 @@
 - **Delegar tudo ajuda na tarefa e pode atrapalhar a seguinte, feita sem IA** (Kazemitabaar et al., 2023). **Empírico, mas com adolescentes e sem efeito significativo no pós-teste.**
 - **O padrão não se associou à nota da tarefa** em Ma et al. (2026), só ao número de submissões (seção 4.3.3, lida na releitura).
 - **Ilusão de competência** em quem já tinha dificuldade (Prather et al., 2024). **Qualitativo, n = 21.**
-- **Evidência forte de dano à aprendizagem**, com experimento controlado, só foi vista fora da programação universitária (Fan et al., 2025, escrita; Bastani et al., 2025, ensino médio de matemática, lido completo no B08, seção 6.7).
+- **Experimentos controlados** com IA só foram vistos fora da programação universitária. Bastani et al. (2025), em matemática no ensino médio, acharam **dano** à aprendizagem sem salvaguardas (B08, seção 6.7). Fan et al. (2025), em escrita, acharam nota maior **sem ganho** de conhecimento nem de transferência, o que não é dano medido (B04, lido completo na releitura).
 
 **Conclusão:** a evidência de que padrões de uso **predizem** aprendizagem em programação universitária é **fraca e preliminar**. A evidência de que delegar tudo é um padrão comum e reconhecível é **forte** (aparece em todos os estudos).
 

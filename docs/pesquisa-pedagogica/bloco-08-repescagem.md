@@ -114,7 +114,7 @@ Esse último ponto sustenta não tratar o rastro de um semestre como retrato per
 | Jivet et al. (2018) | B02 | Acesso aberto na ACM; **não lido** nesta rodada (prioridade baixa) |
 | Bastani et al. (2025), <https://doi.org/10.1073/pnas.2422633122> | B06 | **Texto completo** no PubMed Central (a PNAS pediu verificação contra robôs, que não faço). Errata lida (seção 6.7) |
 | Baker et al. (2004), <https://doi.org/10.1145/985692.985741> | B07 | **Texto completo** (leitor da ACM; acesso livre) (seção 6.8) |
-| Fan et al. (2025), Parasuraman et al. (2000) | B04, B03 | **Não tentados:** prioridade baixa, e o resumo sustenta o uso |
+| Fan et al. (2025), Parasuraman et al. (2000) | B04, B03 | **Não tentados:** prioridade baixa, e o resumo sustenta o uso. *Atualização de 2026-12-14:* Fan et al. lido completo na releitura (B04); a leitura corrigiu o que o resumo dizia sobre os processos metacognitivos. |
 
 ### 6.1 Slade e Prinsloo (2013): os seis princípios
 
