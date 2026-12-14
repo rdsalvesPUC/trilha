@@ -79,7 +79,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Karabenick e Berger (2013): conferido; **nunca foi lido**, só citado por Rinja et al. (2026). S
 - Winne (2010), *Educational Psychologist* (T&F). R. **Sem acesso** pela CAPES (T&F mostra "Get access").
 - Winne e Hadwin (1998) (capítulo). N. Descrição secundária em Loksa et al. (2022), seção 6.2.
-- Zimmerman (2000) (capítulo); Zimmerman (2002), *Theory Into Practice* (T&F). N. **Sem acesso** pela CAPES (T&F mostra "Get access").
+- Zimmerman (2000) (capítulo): **lido** na releitura (CAPES, ScienceDirect). Zimmerman (2002), *Theory Into Practice* (T&F). N. **Sem acesso** pela CAPES (T&F mostra "Get access").
 - Pintrich (2000) (capítulo). N
 - Veenman (2005) (capítulo). N
 - Panadero (2017): discussão **lida** na releitura.
