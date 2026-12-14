@@ -8,12 +8,19 @@
 
 ### 1.1 Os modelos
 
-- **Panadero, E. (2017).** A review of self-regulated learning: six models and four directions for research. *Frontiers in Psychology*, 8, 422. <https://doi.org/10.3389/fpsyg.2017.00422>. **Texto completo** até a discussão (acesso aberto, PMC). Revisão **narrativa**, sem protocolo sistemático.
+- **Panadero, E. (2017).** A review of self-regulated learning: six models and four directions for research. *Frontiers in Psychology*, 8, 422. <https://doi.org/10.3389/fpsyg.2017.00422>. **Texto completo** (acesso aberto); a discussão e a conclusão foram lidas na releitura de 2026-12-14. Revisão **narrativa**, sem protocolo sistemático.
   - Compara seis modelos: Zimmerman; Boekaerts; Winne e Hadwin; Pintrich; Efklides; Hadwin, Järvelä e Miller. **Teórico (revisão).**
   - **Zimmerman:** o modelo cíclico tem três fases, **antecipação** (*forethought*: planejar, fixar metas), **desempenho** (*performance*: executar e monitorar) e **autorreflexão** (*self-reflection*: avaliar e atribuir causas) (seção "Zimmerman's cyclical phases model", tabela 2). **Teórico.**
   - **Winne e Hadwin:** acrescentam as facetas da tarefa que voltam em todas as fases, chamadas COPES: condições, operações, produtos, avaliações e padrões (seção "Winne and Hadwin's model of SRL"). **Teórico.**
   - **Medida:** os dados de rastro abriram espaço para analisar a autorregulação **no tempo e em sequência** (seção "Instruments and measurement methods"). Winne (2011), citado ali, avisa que, sem o próprio aluno registrar os produtos do seu pensamento, o acompanhamento dos eventos cognitivos ao longo do tempo pode não ser confiável. **Teórico.**
-  - **Evidência das intervenções:** pelas meta-análises que a revisão retoma (Dignath e Büttner, 2008), intervenções de autorregulação têm efeito positivo, maior quando incluem estratégias metacognitivas e de reflexão (seção "Meta-analytical empirical evidence"). **Empírico de segunda mão.**
+  - **Evidência das intervenções (seção "Meta-analytical empirical evidence for the models", lida na releitura):** as meta-análises retomadas mostram que intervenções de autorregulação bem desenhadas melhoram a aprendizagem, com efeito que **muda com o nível de ensino**:
+    - no fundamental, funcionaram melhor as de base sociocognitiva; no médio, as de base metacognitiva (Dignath e Büttner, 2008);
+    - no ensino superior **não há meta-análise que compare modelos**. Os maiores preditores achados em adultos (nível de meta, persistência, esforço e autoeficácia; Sitzmann e Ely, 2011) são motivacionais. A ideia de que modelos com ênfase em motivação funcionariam melhor no superior é **hipótese** do autor;
+    - intervenções com trabalho em grupo prejudicaram no fundamental e ajudaram no médio. **Empírico de segunda mão.**
+  - **Implicações (seção "Educational implications"):**
+    - professores do ensino superior tendem a focar no conteúdo e dar **pouco andaime** de autorregulação (Moos e Ringdal, 2012, citado ali);
+    - a autorregulação deve ser desenvolvida em **etapas**, como no modelo de níveis de Zimmerman e Kitsantas (2005): **observação**, **emulação**, autocontrole e autorregulação.
+  - **Pesquisa futura (seção "Future research lines"):** estudos longitudinais em períodos curtos e decisivos (como o primeiro ano), **diários de aprendizagem** como fonte longitudinal, e computadores para medir **e** apoiar a autorregulação. **Teórico.**
 - **Winne, P. H. (2010).** Improving measurements of self-regulated learning. *Educational Psychologist*, 45(4), 267–276. <https://doi.org/10.1080/00461520.2010.517150>. **Só resumo.** Defende que os **rastros** de cognição e metacognição dão informação sobre autorregulação que outras medidas não dão. **Opinião do autor** (comentário de número especial).
 
 ### 1.2 O que um prompt é, nesse vocabulário
@@ -142,26 +149,29 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
   - **Limites:** uma tarefa de escrita, curta, em laboratório; amostra de 117, com 70% de mulheres. **Empírico**; o contexto é escrita, não programação.
 
 **Leitura para o trilha:**
-1. **Medir autorregulação é o ponto fraco da área** (Loksa et al., 2022). Na computação, a medida dominante é questionário de autorrelato, e a maioria dos estudos nem mede. Um registro de pedidos de ajuda não aparece entre os instrumentos do corpus (até 2021).
+1. **A autorregulação se desenvolve em etapas** (Panadero, 2017, citando Zimmerman e Kitsantas, 2005): observação, emulação, autocontrole e autorregulação.
+   - **Confronto com o trilha:** é uma escala de progressão que fala de **quem conduz** o aprendizado, como a régua do trilha. Mas é um modelo de aquisição de habilidade, não de divisão de decisão com uma máquina; o encaixe precisa ser testado no B03, não presumido.
+   - **Instrumento:** os diários de aprendizagem, que Panadero chama de linha promissora para dados longitudinais, são o parente mais próximo de uma trilha de prompts na literatura de autorregulação. A diferença é que o diário é escrito pelo aluno para refletir, e a trilha registra o que ele pediu.
+2. **Medir autorregulação é o ponto fraco da área** (Loksa et al., 2022). Na computação, a medida dominante é questionário de autorrelato, e a maioria dos estudos nem mede. Um registro de pedidos de ajuda não aparece entre os instrumentos do corpus (até 2021).
    - **Confronto com o trilha:** o trilha seria um instrumento de rastro num campo que mede quase só por autorrelato. Isso é uma vantagem, e também um aviso: não há validação prévia na área para apoiar a leitura dos prompts como medida de autorregulação.
    - **Registro e monitoramento:** os alunos de Falkner et al. não citaram "manter registros" como estratégia. O trilha faz esse registro pelo aluno. Devolver a trilha ao aluno pode apoiar o monitoramento; registrar sem devolver deixa a estratégia com o professor. É uma hipótese, não um achado.
    - **Trabalho em grupo:** o modelo de regulação socialmente compartilhada diz que, em grupo, parte da regulação é do grupo. A trilha de um aluno não mostra a corregulação nem o que o grupo decidiu fora da ferramenta.
-2. **Muito uso de IA, cedo, pode ser perfil do aluno, não preguiça** (Margulieux et al., 2024). No estudo, quem usou mais e mais cedo era quem tinha menos autoeficácia, mais medo de fracassar e notas menores **antes** da disciplina; o questionário de autorregulação não se relacionou com o uso.
+3. **Muito uso de IA, cedo, pode ser perfil do aluno, não preguiça** (Margulieux et al., 2024). No estudo, quem usou mais e mais cedo era quem tinha menos autoeficácia, mais medo de fracassar e notas menores **antes** da disciplina; o questionário de autorregulação não se relacionou com o uso.
    - **Confronto com o trilha:** uma trilha com muitos pedidos logo no começo de cada tarefa pode estar mostrando o aluno menos preparado ou mais inseguro pedindo andaime. Se a régua penaliza esse padrão, ela pune quem já entra em desvantagem. O padrão pede conversa, não nota baixa automática.
    - **Sobre o método:** o estudo mediu o uso por caixas de marcar no fim de cada tarefa. O trilha registra o que foi feito; os dois juntos permitiriam comparar o que o aluno diz com o que fez, que é a lacuna apontada por Prather et al. (2024).
-3. **Verbalizar não é regular bem** (Loksa e Ko, 2016). Um prompt é uma verbalização dirigida à IA. O estudo mostra que contar verbalizações engana: a autoexplicação dita em voz alta veio com **mais** erros, e em CS1 nenhuma forma de autorregulação dita se relacionou com o resultado.
+4. **Verbalizar não é regular bem** (Loksa e Ko, 2016). Um prompt é uma verbalização dirigida à IA. O estudo mostra que contar verbalizações engana: a autoexplicação dita em voz alta veio com **mais** erros, e em CS1 nenhuma forma de autorregulação dita se relacionou com o resultado.
    - **Confronto com o trilha:** uma régua que conte prompts "reflexivos" pode premiar justamente quem está perdido. E se a autorregulação só ajuda com conhecimento suficiente, a mesma trilha pode significar coisas diferentes num aluno de primeiro período e num de período avançado.
    - **Vocabulário:** os cinco tipos (planejamento, monitoramento do processo, monitoramento da compreensão, reflexão sobre a cognição, autoexplicação) são candidatos a categorias de leitura de prompts, ao lado das fases de Zimmerman usadas por Ma et al. Os exemplos de fala do estudo (tabela 2, p. 85) têm a forma de prompts típicos.
-4. **O pedido de ajuda pode ser estruturado** (Loksa et al., 2016). "Descreva o problema", "o que você já tentou" e "em que etapa você está" são um protocolo de pedido de ajuda, e o tipo de pedido mudou com o ensino de etapas.
+5. **O pedido de ajuda pode ser estruturado** (Loksa et al., 2016). "Descreva o problema", "o que você já tentou" e "em que etapa você está" são um protocolo de pedido de ajuda, e o tipo de pedido mudou com o ensino de etapas.
    - **Confronto com o trilha:** esse protocolo descreve o que um bom prompt contém, e pode virar critério de leitura (o prompt diz o que já foi tentado?). Mas o estudo não separa o efeito da pergunta de etapa do resto da intervenção; não é evidência de que a pergunta sozinha funcione.
    - A classificação dos pedidos por **barreira** (Ko et al., 2004: projeto, seleção, uso, coordenação, entendimento, informação) foi aplicada a pedidos de ajuda humanos e serve para codificar prompts sem depender da resposta da IA.
-5. **Produto bom não prova aprendizagem** (Fan et al.) e o aluno pode achar que aprendeu sem ter aprendido (Prather et al.). É o argumento mais forte para olhar o **processo**, que é a premissa do trilha.
+6. **Produto bom não prova aprendizagem** (Fan et al.) e o aluno pode achar que aprendeu sem ter aprendido (Prather et al.). É o argumento mais forte para olhar o **processo**, que é a premissa do trilha.
    - **Confronto com o trilha (Fan et al.):** a "preguiça" só apareceu **em comparação** com outros grupos, num experimento. Uma trilha individual não tem grupo de comparação; ela não consegue mostrar "preguiça metacognitiva", só padrões que o professor interpreta. E a nota melhor veio, em parte, de cópia para atender à **rubrica**: se a régua do trilha virar rubrica conhecida, o aluno pode aprender a produzir a trilha que a régua pede.
    - **Precedente de método:** o estudo converte rastros em processos de autorregulação por **regras explícitas** (biblioteca de ações e de processos no anexo). É o mesmo tipo de operação que o nível 1 do trilha faria com prompts, com a vantagem de as regras ficarem públicas e auditáveis.
-6. Os sinais de dificuldade de Prather et al. vieram de **observação e entrevista**, não do registro de prompts. Uma trilha não mostra "ilusão de competência"; no máximo mostra padrões compatíveis com ela (aceitar sem verificar). A trilha não substitui a conversa com o aluno.
-7. **Confronto com o trilha (Prather et al., seção 5.1):** os alunos descreveram o próprio uso de IA de um jeito que a observação desmentiu. Isso pesa contra a **declaração de uso** como única evidência (a escala de Perkins et al. e a declaração exigida pela Resolução 274/2024, B02 e B01) e a favor de um registro do que foi feito. O estudo não testou um registro de prompts; testou observação em laboratório.
-8. **O que a trilha não vê:** metade das dificuldades do estudo veio do **Copilot**, por sugestões dentro do editor, que não são prompts (interrupção, desvio). Uma trilha de prompts não registra sugestões aceitas no editor. O relatório do trilha precisa dizer isso quando o aluno usa autocompletar.
-9. **Colar o enunciado apareceu de novo** entre os que tiveram dificuldade, como em Kazemitabaar et al. (2023) e Güner e Er (2025). Mas o mesmo gesto foi feito por alunos que depois entenderam o problema. É um sinal para olhar a sequência, não um veredito.
+7. Os sinais de dificuldade de Prather et al. vieram de **observação e entrevista**, não do registro de prompts. Uma trilha não mostra "ilusão de competência"; no máximo mostra padrões compatíveis com ela (aceitar sem verificar). A trilha não substitui a conversa com o aluno.
+8. **Confronto com o trilha (Prather et al., seção 5.1):** os alunos descreveram o próprio uso de IA de um jeito que a observação desmentiu. Isso pesa contra a **declaração de uso** como única evidência (a escala de Perkins et al. e a declaração exigida pela Resolução 274/2024, B02 e B01) e a favor de um registro do que foi feito. O estudo não testou um registro de prompts; testou observação em laboratório.
+9. **O que a trilha não vê:** metade das dificuldades do estudo veio do **Copilot**, por sugestões dentro do editor, que não são prompts (interrupção, desvio). Uma trilha de prompts não registra sugestões aceitas no editor. O relatório do trilha precisa dizer isso quando o aluno usa autocompletar.
+10. **Colar o enunciado apareceu de novo** entre os que tiveram dificuldade, como em Kazemitabaar et al. (2023) e Güner e Er (2025). Mas o mesmo gesto foi feito por alunos que depois entenderam o problema. É um sinal para olhar a sequência, não um veredito.
 
 ## Síntese do bloco
 
@@ -181,7 +191,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 
 ## Lacunas
 
-- Zimmerman (2000, 2002), Pintrich, Veenman, Karabenick: não lidos. Panadero (2017) cobre os modelos. Loksa e Ko (2016), Loksa et al. (2016) e Margulieux et al. (2024) foram lidos na releitura (seção 3).
+- Zimmerman (2000, 2002), Pintrich, Veenman, Karabenick: não lidos. **Sem acesso** pela CAPES na releitura de 2026-12-14: Winne (2010) e Zimmerman (2002), ambos da Taylor & Francis (*Educational Psychologist* e *Theory Into Practice*), mostram "Get access" para a PUCPR. Panadero (2017) cobre os modelos. Loksa e Ko (2016), Loksa et al. (2016) e Margulieux et al. (2024) foram lidos na releitura (seção 3).
 - Nelson-Le Gall (1985), *Review of Research in Education*, 12, 55–90, <https://doi.org/10.3102/0091732X012001055>: **sem acesso** na releitura de 2026-12-14. Pela CAPES, o SAGE reconhece a PUCPR mas mostra "Restricted access" para esse volume. No JSTOR, pela CAPES, a página pede login de biblioteca; não entrei.
 - O estudo de Utrecht (364 prompts codificados por estratégia de autorregulação) não foi lido. O arXiv 2511.04144 foi lido na releitura (seção 2.2).
 - Nenhum estudo achado tem alunos de períodos avançados; todos são de primeiro ano.
@@ -196,7 +206,7 @@ Um prompt é um **rastro**: é registrado enquanto o aluno trabalha, não relata
 
 | Referência | Nível | Acesso | O que serviu |
 |---|---|---|---|
-| Panadero (2017), Frontiers in Psychology | B | Texto completo (até a discussão) | Modelos e fases; dados de rastro |
+| Panadero (2017), Frontiers in Psychology | B | Texto completo (discussão lida na releitura) | Modelos e fases; dados de rastro; efeito varia com o nível de ensino; etapas de aquisição |
 | Winne (2010), Educational Psychologist | C | Só resumo | Rastros como medida |
 | Nelson-Le Gall (1981), Developmental Review | C | Texto completo (p. 224–231 no B08; p. 231–242 na releitura) | Ajuda instrumental × executiva; modelo de cinco etapas; custo de pedir ajuda; forma do pedido |
 | Aleven et al. (2003), Review of Educational Research | B | Texto completo (no B08) | Uso excessivo de ajuda executiva; evitação |

@@ -77,12 +77,12 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Nelson-Le Gall (1985), *Review of Research in Education* (SAGE). **Sem acesso** (SAGE restrito; JSTOR pede login de biblioteca).
 - Karabenick (2004), *Journal of Educational Psychology* (APA); Karabenick (1998) (livro). N
 - Karabenick e Berger (2013): conferir se foi lido inteiro. ?
-- Winne (2010), *Educational Psychologist* (T&F). R
+- Winne (2010), *Educational Psychologist* (T&F). R. **Sem acesso** pela CAPES (T&F mostra "Get access").
 - Winne e Hadwin (1998) (capítulo). N. Descrição secundária em Loksa et al. (2022), seção 6.2.
-- Zimmerman (2000) (capítulo); Zimmerman (2002), *Theory Into Practice* (T&F). N
+- Zimmerman (2000) (capítulo); Zimmerman (2002), *Theory Into Practice* (T&F). N. **Sem acesso** pela CAPES (T&F mostra "Get access").
 - Pintrich (2000) (capítulo). N
 - Veenman (2005) (capítulo). N
-- Panadero (2017): terminar a discussão (aberto). P
+- Panadero (2017): discussão **lida** na releitura.
 - Ma et al. (2026), arXiv 2606.22809. **Lido** na releitura.
 - Prather et al. (2024), ICER. **Lido** na releitura.
 - Prather et al. (2020), ICER (ACM). **Sem acesso** (cópia da Georgia State recusou; leitor da ACM não carregou). Coberto pela versão ampliada, Loksa et al. (2022), *TOCE*, **lida** na releitura (repositório da NSF).
