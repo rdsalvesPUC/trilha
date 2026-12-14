@@ -80,8 +80,8 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Winne (2010), *Educational Psychologist* (T&F). R. **Sem acesso** pela CAPES (T&F mostra "Get access").
 - Winne e Hadwin (1998) (capítulo). N. Descrição secundária em Loksa et al. (2022), seção 6.2, e descrição do próprio Winne em Winne e Perry (2000), capítulo do *Handbook of Self-Regulation*, **lido** na releitura (CAPES, ScienceDirect; acréscimo ao plano).
 - Zimmerman (2000) (capítulo): **lido** na releitura (CAPES, ScienceDirect). Zimmerman (2002), *Theory Into Practice* (T&F). N. **Sem acesso** pela CAPES (T&F mostra "Get access").
-- Pintrich (2000) (capítulo). N
-- Veenman (2005) (capítulo). N
+- Pintrich (2000) (capítulo): **lido** na releitura (CAPES, ScienceDirect).
+- Veenman (2005), "The assessment of metacognitive skills: what can be learned from multi-method designs?", em Artelt e Moschner (Orgs.), *Lernstrategien und Metakognition*, Waxmann, p. 77–99. N. **Sem acesso**: o registro no repositório da Universidade de Amsterdã (<https://hdl.handle.net/11245/1.252255>) não tem arquivo, e o livro não está na CAPES. O tema (medidas durante × antes ou depois da tarefa) é coberto em parte por Winne e Perry (2000).
 - Panadero (2017): discussão **lida** na releitura.
 - Ma et al. (2026), arXiv 2606.22809. **Lido** na releitura.
 - Prather et al. (2024), ICER. **Lido** na releitura.
