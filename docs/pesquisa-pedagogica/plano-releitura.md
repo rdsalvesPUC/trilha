@@ -122,7 +122,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - arXiv 2608.05898 (programas de disciplina) e arXiv 2604.17460 (currículo para Claude Code). **Lidos** em texto completo na releitura (B06, seção 3).
 
 ### B07: ética
-- Prinsloo e Slade (2016/2017), vulnerabilidade, agência e consentimento. N
+- Prinsloo e Slade (2016/2017), vulnerabilidade, agência e consentimento: **Lidos** os dois (B07, seção 1).
 - Pardo e Siemens (2014), *BJET* (Wiley). N
 - Kitto e Knight (2019), *BJET* (Wiley). N
 - Tsai e Gašević (2017), SHEILA, LAK (ACM): **Lido** (B07, seção 1).
