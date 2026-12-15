@@ -191,12 +191,16 @@
 | Prather et al. (2024) | 21 alunos de CS1, C++ | Copilot e ChatGPT | Observação, entrevista, tela, olhar | Qualitativo | Dificuldades metacognitivas (5 antigas, 3 novas) |
 | Rahe e Maalej (2025) | 37 alunos (23 usaram o chat) | ChatGPT monitorado | Conversas, código, copiar e colar, submissões | Exploratório | Grau de delegação; pedir depois de tentar |
 | EIT (2025) | 158 alunos (conferido no B08) | ChatGPT | Prompts | Perfis | Cinco perfis de dependência |
+| CodeAid (Kazemitabaar et al., 2024) | ~700 alunos de 2º ano, C | Assistente próprio | 7.003 pedidos e respostas, questionários, entrevistas | Codificação temática, κ = 0,85 | Tipos de pedido (pergunta, depuração, escrever, explicar) |
+| Hak et al. (2025) | 14 alunos de CS0 e CS1, C++ | Qualquer LLM | Tela, voz, prompts, entrevistas | Codificação indutiva conjunta | Intenções do prompt × ações depois; pseudoaprendizado |
+| Akçapınar e Sidan (2024) | 45 alunos de 1º ano, C# | Assistente próprio | Prompts, respostas, notas | Pré e pós-teste; leitura dos registros de uma questão | Copiou a resposta errada / usou / ignorou |
+| Branco et al. (2025) | 28 alunos de 5º período, eng. de software (UFPI) | Assistente próprio (GPT-4o) | Prompts, respostas, curtidas | Contagens, nuvens de palavras, bigramas | Experiência profissional × estilo do prompt |
 | Ma et al. (2026), B04 | 71 alunos, Python, Japão | GPT-4o | Prompts e submissões | Codificação indutiva, kappa 0,88; sequências | 10 códigos em 4 categorias (conceitual, implementação, depuração, reflexiva) |
 | Shakiba e Chaffey (2026), B03 | 105 alunos, eng. de software, Austrália | Várias | Prompts dos diários de IA | Codificação dedutiva, kappa ponderado 0,88; modelos mistos | HADT, T0 a T5 |
 
 ### 3.2 Categorias que se repetem
 
-1. **Delegação total** aparece em todos: prompt único (Kazemitabaar), pedido de solução (Scholl), gerador dependente (EIT), T0 (HADT). É o "colou o enunciado e mandou resolver".
+1. **Delegação total** aparece em todos: prompt único (Kazemitabaar), pedido de solução (Scholl; Rahe e Maalej), gerador dependente (EIT), T0 (HADT). É o "colou o enunciado e mandou resolver". **Colar o enunciado** sem instrução foi contado em Kazemitabaar et al. (Koli), Scholl et al. e Hak et al.: é o sinal mais repetido que se lê só no texto do prompt.
 2. **Divisão do problema pelo aluno**: passo a passo, híbrida (Kazemitabaar); pedir componente, especificar restrições (HADT T2, T3).
 3. **Correção e depuração**: correções (Scholl), depuração (Ma), análise do sistema com evidência (HADT T4).
 4. **Pedidos de conceito ou explicação**: conceitual (Ma), consultar conhecimento (HADT T1).
@@ -206,12 +210,14 @@
 
 - Quase todos usam **codificação qualitativa feita por pessoas**, com concordância entre dois codificadores quando é relatada (kappa de cerca de 0,88 em Ma et al. e na HADT). Nenhum dos estudos lidos usou LLM para codificar.
 - Os estudos de trajetória (Ma et al.) acrescentam **análise de sequência** e agrupamento.
-- A maioria analisa **prompts**; Scholl et al. tinham também as respostas, e Prather et al. tinham tela e entrevista.
+- A maioria analisa **prompts**. Tinham também as respostas Scholl et al., CodeAid, Akçapınar e Sidan e Branco et al.; Rahe e Maalej tinham código, submissões e copiar e colar; Prather et al. e Hak et al. tinham tela e entrevista.
+- **Os achados mais fortes sobre o que o aluno fez com a IA vieram de fora do prompt:** a resposta errada copiada (Akçapınar e Sidan), o pedido "me ensine" que voltou com código pronto (Hak et al.), a tentativa antes de pedir (Rahe e Maalej). Na minha leitura, é o ponto metodológico do bloco que mais pesa para o MVP, que grava só a mensagem da pessoa.
 
 ## 4. Relação entre padrão de uso e aprendizagem
 
 - **Delegar tudo ajuda na tarefa e pode atrapalhar a seguinte, feita sem IA** (Kazemitabaar et al., 2023, Koli). **Empírico, mas com jovens de 10 a 17 anos e sem efeito significativo no pós-teste.** No experimento controlado com os mesmos jovens (Kazemitabaar et al., 2023, CHI), ter a IA **não piorou** o desempenho sem IA, e quem sabia mais antes ganhou na retenção.
-- **O padrão não se associou à nota da tarefa** em Ma et al. (2026), só ao número de submissões (seção 4.3.3, lida na releitura).
+- **O padrão não se associou à nota da tarefa** em Ma et al. (2026), só ao número de submissões (seção 4.3.3, lida na releitura). Em Rahe e Maalej (2025), usar o chat não se associou ao acerto.
+- **Com a IA liberada, a nota de prova sobe** (Akçapınar e Sidan, 2024: 48 → 74), mas a segunda prova repetia a primeira, e isso mede desempenho com ajuda, não aprendizagem.
 - **Ilusão de competência** em quem já tinha dificuldade (Prather et al., 2024). **Qualitativo, n = 21.**
 - **Experimentos controlados** com IA só foram vistos fora da programação universitária. Bastani et al. (2025), em matemática no ensino médio, acharam **dano** à aprendizagem sem salvaguardas (B08, seção 6.7). Fan et al. (2025), em escrita, acharam nota maior **sem ganho** de conhecimento nem de transferência, o que não é dano medido (B04, lido completo na releitura).
 
@@ -252,13 +258,14 @@ Na releitura (2026-12-14), uma nova busca na SBC OpenLib achou dois estudos que 
 
 - Nenhuma revisão separa estudos com iniciantes e com alunos avançados.
 - Nenhum estudo lido avalia **ferramentas agênticas**; fica para o B06.
-- O artigo da EIT (2025) não teve autores nem números conferidos.
+- Ghimire e Edwards (2024, AIED) ficou sem acesso (ver plano de releitura).
+- Nenhum estudo compara a leitura só dos prompts com a leitura de prompt e resposta, que é a pergunta que o MVP levanta.
 
 ## Paywall a recuperar
 
 | Trabalho | Por que importa | Prioridade |
 |---|---|---|
-| EIT (2025), <https://doi.org/10.1007/s10639-025-13337-7> | Perfis que mudam com a intervenção do professor | Média |
+| Ghimire e Edwards (2024), AIED, pp. 259–267 | Uso de ChatGPT em disciplinas introdutórias; sem cópia aberta achada | Baixa |
 
 ## Fontes lidas
 
@@ -290,3 +297,4 @@ Na releitura (2026-12-14), uma nova busca na SBC OpenLib achou dois estudos que 
 1. O professor da PUCPR já pediu aos alunos que entregassem a conversa com a IA? O que ele leu nela?
 2. "Muitos prompts" é visto como bom ou ruim? Os dados de Scholl et al. sugerem que depende do tipo de prompt, não do número.
 3. O que pesaria mais numa conversa com o aluno: o padrão de uso (delegar tudo) ou o resultado numa tarefa sem IA?
+4. Para o professor, ler o pedido do aluno sem a resposta da IA basta para julgar o uso? Hak et al. e Akçapınar e Sidan sugerem que não.
