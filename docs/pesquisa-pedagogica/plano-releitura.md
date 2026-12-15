@@ -101,14 +101,14 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - *Observing without doing: pseudo-apprenticeship patterns in student LLM use*, arXiv 2510.04986 (achado na releitura do B06; divisão do trabalho cognitivo e posse da solução). N
 - Liffiton et al. (2023), CodeHelp, Koli Calling (ACM). **Lido** (B05, seção 2.5).
 - Prather et al. (2023), *The robots are here*, arXiv 2310.00658. N
-- Prather et al. (2023), *It's weird that it knows what I want*, TOCHI (ACM). N
+- Prather et al. (2023), *It's weird that it knows what I want*, TOCHI (ACM). **Lido** (B05, seção 2.6).
 - Becker et al. (2023), SIGCSE (ACM). N
 - Denny et al. (2024), *Communications of the ACM*. N
 - Scholl, Schiffner e Kiesler (2024): ler inteiro; Scholl e Kiesler (2024), FIE (IEEE). P / N
 - Rahe e Maalej (2025), arXiv 2501.10091. R
 - *AI in the classroom*, EIT (2025), s10639-025-13337-7 (Springer). R
 - Revisão na IJAIED, s40593-025-00524-3 (Springer). N
-- Barke, James e Polikarpova (2023), OOPSLA (ACM, aberto). N
+- Barke, James e Polikarpova (2023), OOPSLA (ACM, aberto). **Lido** (B05, seção 2.6).
 - Lau e Guo (2023), ICER (ACM). N
 - Ghimire e Edwards (2024), AIED (Springer). N
 - Estudos brasileiros: localizar e ler na SBC OpenLib (SBIE, WEI, RBIE, SBES), com referência completa. S

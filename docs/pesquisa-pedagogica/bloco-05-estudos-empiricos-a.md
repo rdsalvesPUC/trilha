@@ -79,6 +79,20 @@
   3. **O registro de um canal não é o registro do uso.** Com a IA oficial disponível, mais da metade dos que responderam usou também o ChatGPT. O trilha tem o mesmo limite: o chat no navegador fica fora ([escopo, seção 2](../escopo.md#restrições-do-uso-real-e-unidade-de-trabalho)).
   4. O CodeAid é de segundo ano, um pouco acima dos outros estudos deste bloco; ainda não é o aluno avançado que falta.
 
+### 2.6 Copilot no modo autocompletar: interação quase sem prompt (Barke et al.; Prather et al.)
+
+- **Barke, S., James, M. B. e Polikarpova, N. (2023).** Grounded Copilot: how programmers interact with code-generating models. *Proceedings of the ACM on Programming Languages*, 7(OOPSLA1), 85–111 (referência conferida na bibliografia de Kazemitabaar et al., 2023, Koli). arXiv 2206.15000v3. **Revisado (A), texto completo** (releitura de 2026-12-14). Teoria fundamentada a partir da observação de 20 programadores (15 da academia, 5 da indústria), uma hora cada, em tarefas dos autores (seção 3).
+  - **Dois modos (seção 4):** **aceleração**, quando a pessoa sabe o que fazer e usa a sugestão para ir mais rápido, validando "de olho"; e **exploração**, quando não sabe e usa a IA para ver opções, validando explicitamente (rodando, lendo a documentação).
+  - **Comentários como prompt (seção 4.2.3):** quase todos escreveram comentários em linguagem natural para guiar o Copilot, sobretudo ao explorar, e vários disseram que esses comentários não eram os que escreveriam para documentar o código.
+  - Quem tinha mais experiência na linguagem passou mais tempo acelerando; quem usava o Copilot pela primeira vez às vezes dependeu demais dele (seções 5.1.1 e 8).
+- **Prather, J., Reeves, B. N., Denny, P., Becker, B. A., Leinonen, J., Luxton-Reilly, A., Powell, G., Finnie-Ansley, J. e Santos, E. A. (2023).** "It's weird that it knows what I want": usability and interactions with Copilot for novice programmers. *ACM Transactions on Computer-Human Interaction*. arXiv 2304.02491. **Revisado (A), texto completo** (releitura; versão publicada não conferida). Observação com pensar em voz alta e entrevista curta com 19 alunos de CS1 (C++), 30 minutos numa tarefa, no primeiro contato com o Copilot (seção 3).
+  - **Dois padrões novos (seção 4.1):** **pastorear** (passar a maior parte do tempo tentando fazer a ferramenta gerar o código desejado: aceitar devagar, apagar o que acabou de aceitar, adaptar) e **derivar** (ir de uma sugestão à outra sem direção, adaptando código errado).
+  - **Limites declarados (seção 5.5):** sem gravação de tela nem áudio, por exigência do comitê de ética; condição parecida com laboratório; primeiro contato, com efeito de novidade.
+- **Leitura para o trilha:**
+  1. **No modo autocompletar quase não há mensagem da pessoa.** Aceitar, rejeitar, apagar e adaptar sugestões acontece no editor, e os padrões dos dois estudos (aceleração, exploração, pastorear, derivar) só foram vistos por observação. O trilha, que grava mensagens ([escopo, seção 2](../escopo.md#mvp-010)), não veria nada disso; **na minha leitura**, o único rastro seriam comentários escritos para o Copilot, que ficam no código e não no registro.
+  2. **O mesmo pedido pode ser aceleração ou exploração** conforme o que a pessoa já sabe. Converge com Kazemitabaar et al. (2023, CHI, seção 2.1): o significado do uso depende do conhecimento prévio.
+  3. Os dois são de 2022, antes do chat e dos agentes; o modo de interação dominante mudou desde então (SWE-chat, B06, seção 3).
+
 ## 3. Catálogo de métodos e categorias (checkpoint 3)
 
 ### 3.1 Tabela comparativa
@@ -151,6 +165,8 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 | Kazemitabaar et al. (2023), Koli Calling | A | Texto completo (releitura) | Quatro abordagens; 52% dos prompts copiados do enunciado; autorregulação visível no editor, não no prompt |
 | Liffiton et al. (2023), CodeHelp, Koli Calling | A | Texto completo (releitura) | O professor lê os pedidos de cada aluno; visão "sem filtro", usada para ensinar, não para dar nota |
 | Kazemitabaar et al. (2024), CodeAid, CHI | A | Texto completo (releitura) | Dados escondidos dos professores; 57% usaram também o ChatGPT; professores pedem painel, mas citam GDPR e o aluno observado |
+| Barke, James e Polikarpova (2023), OOPSLA | A | Texto completo (releitura) | Aceleração × exploração; comentários como prompt; quase nada passa por mensagem |
+| Prather et al. (2023), TOCHI | A | Texto completo (releitura) | Iniciantes com Copilot: pastorear e derivar, vistos só por observação |
 | Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |
 | Scholl, Schiffner e Kiesler (2024), DELFI | A | Parcial | Protocolos entregues; volume de prompts × pedidos de solução |
 | Rahe e Maalej (2025), FSE | A | Só resumo | Perda de agência; seguir a IA |
