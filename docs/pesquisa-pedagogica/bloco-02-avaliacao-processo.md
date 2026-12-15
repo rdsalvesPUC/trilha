@@ -291,16 +291,15 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 4. **O trilha cabe na lógica das escalas de uso permitido.** Ele faz sentido onde a IA é liberada e o aluno precisa avaliar e decidir (níveis 4 e 5 da AIAS). Onde a IA é proibida, vira prova de infração.
 5. **Painel para o aluno, sem comparação com colegas.** O uso formativo é promissor, mas a evidência sobre painéis é fraca e a comparação social tem efeito negativo para parte dos alunos.
 6. **Devolver a trilha só ajuda se o aluno agir sobre ela.** Tem de ser durante o trabalho, sem nota e com um passo em que o aluno decide o que mudar (Nicol e Macfarlane-Dick, 2006; Carless e Boud, 2018).
-
-## Decisões provisórias (a confirmar com o usuário)
-
-1. Os clássicos de portfólio e diário de bordo (Paulson et al., Moon, autores brasileiros) **não foram lidos**. A distinção entre trilha e portfólio não depende deles: o portfólio reúne trabalhos, e a trilha registra o processo.
-2. Os clássicos de feedback ficaram fora por orçamento. *Revisão de 2026-12-14:* Nicol e Macfarlane-Dick (2006) e Carless e Boud (2018) foram lidos inteiros. Hattie e Timperley (2007) e Sadler (1989) aguardam a CAPES e entram de segunda mão.
+7. **O produto final esconde o processo, mas ler o processo pede conteúdo, não contagem.** Blikstein et al. (2014) viram alunos entregarem programas que funcionavam sem dominar o conteúdo; só a análise do conteúdo das versões separou trajetórias, e de forma modesta.
+8. **A norma nacional separa acompanhar de dar nota.** Pela Resolução CNE/CP nº 1/2026, acompanhamento sem efeito na nota é risco moderado. Se uma leitura por IA influir na nota, é alto risco, com validação humana individual e documentada. O enquadramento cabe à PUCPR.
 
 ## Lacunas
 
 - Resolução CONSUN 274/2024 e Diretrizes para uso de IA da PUCPR: lidas depois, no B01 (seção 3.3).
 - Parecer CNE/CP nº 15/2026, que fundamenta a resolução: não lido.
+- Clássicos de portfólio e diário de bordo (Paulson et al., Moon, autores brasileiros): livros, não lidos. A distinção entre trilha e portfólio (seção 2.1) não depende deles.
+- Hattie e Timperley (2007) e Sadler (1989) entram de segunda mão até a nova sessão da CAPES.
 - Nenhum estudo encontrado dá nota pelo **conteúdo** do registro de prompts. Dois dão um pouco de nota pela **entrega** do registro (Alves e Cipriano, 2025; Scholl et al., 2024), mas usam o registro para pesquisa.
 - Produção brasileira: a busca na SBC achou relatos sobre ensinar engenharia de prompt e um estudo do SBES sobre como alunos com e sem experiência escrevem prompts, mas nada sobre avaliar pelo registro de prompts.
 
@@ -311,6 +310,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 | Corbin, Dawson e Liu (2025), *Talk is cheap*, AEHE, <https://doi.org/10.1080/02602938.2025.2503964> | Argumento de que declarações e escalas não bastam; pesa na decisão sobre o que o trilha é | Média |
 | Hattie e Timperley (2007), Review of Educational Research, <https://doi.org/10.3102/003465430298487> | Os quatro níveis de feedback e o momento de devolver | Alta (aguarda nova sessão da CAPES) |
 | Sadler (1989), Instructional Science, <https://doi.org/10.1007/BF00117714> | As três condições para o feedback servir | Alta (aguarda nova sessão da CAPES) |
+| Teasley (2017), *Technology, Knowledge and Learning*, <https://doi.org/10.1007/s10758-017-9314-3> | Painéis personalizados e efeito da comparação com colegas | Média (aguarda nova sessão da CAPES) |
 
 ## Fontes lidas
 
