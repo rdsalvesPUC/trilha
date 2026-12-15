@@ -40,6 +40,25 @@
     2. **Sair da coleta: o Jisc dá a posição do meio.** Se a ideia de nota pelo uso for adiante ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)), na minha leitura o mínimo é dizer **antes** quanto o aluno perde se não usar. Isso fica entre o "sem consequências" do LACE (Drachsler e Greller) e o "sem saída" de Nottingham Trent.
     3. **Se o professor lê a trilha e vê um aluno travado, ele tem de agir?** As políticas divergem, e o escopo não trata disso. É pergunta para o pedagogo e para a PUCPR.
     4. **Falta o passo pedagógico.** O escopo diz o que o professor recebe (relatório, indícios, nunca nota; [escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)), não o que ele faz depois. Na minha leitura, é a lacuna que os autores apontam em todas as políticas, e a que o B02 (seção 1.2) também aponta.
+- **Selwyn, N. (2019).** What's the problem with learning analytics? *Journal of Learning Analytics*, 6(3), 11–19. <https://doi.org/10.18608/jla.2019.63.3>. **Texto completo** (releitura de 2026-12-15, aberto; cito seções). **Ensaio crítico (C)**, de um autor de fora da área, que se apresenta como "amigo crítico". Não traz dados.
+  - **Consequências (seção 3):**
+    - o dado reduz a educação ao que se pode medir;
+    - um indicador vira **medida direta** na cabeça de quem o lê, sobretudo em painéis e semáforos (3.1);
+    - o sistema que diz apoiar a decisão humana acaba por **dirigi-la** (3.3);
+    - o dado criado para apoiar migra para outros fins, de gestão ou de perfil (3.4);
+    - o aluno passa a agir para **agradar o indicador** (3.5);
+    - há quem "faz dados" e quem "tem dados feitos sobre si" (3.6).
+  - **Valores (seção 4):** a fé no dado, a economia de dados (o aluno trabalha de graça gerando valor para o fornecedor) e a lógica de "empurrar" o comportamento, que pode infantilizar em vez de formar.
+  - **O que propõe para o desenho (seção 5.1):**
+    - transparência dos critérios ("caixa branca") e um responsável humano por cada decisão;
+    - adesão ativa (*opt-in*) em vez de saída;
+    - **direito de pausar** a coleta a qualquer momento;
+    - **curadoria pelo aluno** do que o sistema diz sobre ele.
+  - **Leitura para o trilha (Selwyn):**
+    1. **Indício não pode virar medida no relatório.** O escopo pede um relatório para um humano ler, não números soltos, e "indícios, nunca nota" ([escopo, seções 2 e 6](../escopo.md#depois-do-mvp)). Na minha leitura, Selwyn adiciona um cuidado de forma: semáforos, pontuações-resumo e ordenações fazem o leitor tratar o indício como medida, mesmo que o texto diga o contrário.
+    2. **Adesão já é por projeto; pausa não existe.** O escopo liga a gravação por projeto, com um comando do aluno ([escopo, seção 5](../escopo.md#gravação-por-projeto-decidido)): é adesão ativa. Depois de ligada, porém, todas as sessões do projeto são gravadas, sem pausa. A pausa que Selwyn propõe é um ponto a pesar, não uma conclusão.
+    3. **Curadoria pelo aluno × integridade do registro.** O aluno vê a trilha antes de entregar. Se puder editá-la, ganha o controle que Selwyn pede e perde a integridade que faltou à planilha editável de Scholl et al. ([B05, seção 2.2](bloco-05-estudos-empiricos-a.md#22-scholl-schiffner-e-kiesler-2024-protocolos-de-conversa-entregues-pelos-alunos)). Na minha leitura, é uma tensão que o escopo ainda não trata.
+    4. **A economia de dados pesa menos aqui.** A trilha fica no repositório do aluno e não alimenta um fornecedor do trilha. Os prompts, porém, já passam pelo provedor de IA que o aluno usa, fora do alcance do trilha.
 - **Ifenthaler, D. e Schumacher, C. (2016).** Student perceptions of privacy principles for learning analytics. *Educational Technology Research and Development*, 64(5), 923–938. <https://doi.org/10.1007/s11423-016-9477-y>. **Texto completo** na segunda repescagem ([B08, seção 6.5](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Estudo com 330 alunos de uma universidade alemã, diante de sistemas hipotéticos. Os alunos **não se dispunham a compartilhar todos** os dados, e em especial o **rastro de navegação dentro do sistema de aprendizagem** (caminho, horários online, downloads), que os autores chamam de "comportamento online". Não se trata de redes sociais, que são outro item, nem de uso de IA, que o estudo não pergunta. Os textos que o aluno escreve na disciplina, o item mais próximo de uma trilha de prompts, dividiram os alunos mais ou menos ao meio (B08, seção 6.5). Quanto mais controle sobre os dados esperavam ter, mais aceitavam o sistema. Os autores recomendam transparência, consentimento a cada mudança e envolver alunos, professores e gestores na decisão de implantar. **Empírico**, por autorrelato.
 
 **Cuidado 1, transparência e agência:** a literatura de ética de *learning analytics* converge em que o aluno deve **saber** o que é registrado, para quê e por quem, e ter alguma voz nisso. **Certeza:** consenso teórico; evidência empírica só de que os alunos não aceitam compartilhar tudo, e em especial o rastro de navegação dentro do sistema (Ifenthaler e Schumacher, 2016). Slade e Prinsloo pedem acesso do aluno aos próprios dados e prazo de guarda. O projeto já responde aos dois: o aluno vê a trilha no diff antes de qualquer entrega, e a trilha fica no repositório dele enquanto ele não a apagar (B08, seção 6.1).
@@ -134,6 +153,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 | 8 | A trilha serve ao fim declarado; outro uso (pesquisa, análise institucional, treino de modelo) pede novo consentimento | Drachsler e Greller (2016); Resolução CNE/CP nº 1/2026 | Consenso de especialistas e norma |
 | 9 | Dizer por quanto tempo a trilha fica e quem a lê, inclusive se o repositório for público | Drachsler e Greller (2016) | Consenso de especialistas |
 | 10 | Se não usar o trilha tiver consequência (nota), dizer qual antes do semestre | Tsai e Gašević (2017), política do Jisc; Drachsler e Greller (2016) | Políticas institucionais; sem estudo de efeito |
+| 11 | O relatório apresenta indício como indício: sem semáforo, pontuação-resumo ou ordenação que o leitor tome por medida | Selwyn (2019); Resolução CNE/CP nº 1/2026 (ranqueamento) | Ensaio crítico e norma |
 
 ## Decisões provisórias (a confirmar com o usuário)
 
@@ -146,7 +166,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 - Nenhum estudo achado sobre a **percepção dos alunos** de terem os prompts registrados por uma ferramenta de IA.
 - Nenhum estudo sobre equidade na leitura de prompts.
 - Guia da ANPD para fins acadêmicos: achado, não lido. A Resolução CNE/CP nº 1/2026 foi lida no [B02, seção 3.4](bloco-02-avaliacao-processo.md#34-normas-brasileiras) (perfilização, monitoramento automatizado, classificação de risco).
-- Selwyn (2019), Pardo e Siemens (2014), Kitto e Knight (2019): não lidos.
+- Pardo e Siemens (2014), Kitto e Knight (2019): não lidos.
 
 ## Paywall a recuperar
 
@@ -160,6 +180,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 | Slade e Prinsloo (2013) | C | Texto completo (no B08) | Seis princípios; acesso do aluno e prazo de guarda, já resolvidos no projeto |
 | Drachsler e Greller (2016), LAK | C | Texto completo | DELICATE: fim, prazo e acesso; sair sem consequências; novo consentimento se a análise mudar; fornecedor externo |
 | Tsai e Gašević (2017), LAK | B | Texto completo | Oito políticas: painel fora da avaliação; dever de agir divergente; saída da coleta; nenhuma diz o que o professor faz |
+| Selwyn (2019), JLA | C | Texto completo | Indicador vira medida; desvio de fim; agradar o indicador; adesão, pausa e curadoria pelo aluno |
 | Ifenthaler e Schumacher (2016), ETR&D | A | Texto completo (no B08) | Alunos não aceitam compartilhar o rastro de navegação no sistema; não trata de IA |
 | McCambridge, Witton e Elbourne (2014), J Clin Epidemiol | B | Só resumo | Efeito Hawthorne existe, mal conhecido |
 | Fox, Ericsson e Best (2011), Psychological Bulletin | B | Só resumo | Pensar em voz alta não é reativo; explicar é |

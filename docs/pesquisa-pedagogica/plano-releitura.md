@@ -126,7 +126,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Pardo e Siemens (2014), *BJET* (Wiley). N
 - Kitto e Knight (2019), *BJET* (Wiley). N
 - Tsai e Gašević (2017), SHEILA, LAK (ACM): **Lido** (B07, seção 1).
-- Selwyn (2019), *Journal of Learning Analytics* (aberto). N
+- Selwyn (2019), *Journal of Learning Analytics* (aberto): **Lido** (B07, seção 1).
 - Drachsler e Greller (2016), LAK (ACM): **Lido** (B07, seção 1).
 - McCambridge, Witton e Elbourne (2014), *J Clin Epidemiol* (Elsevier; há versão no PMC). R
 - Fox, Ericsson e Best (2011), *Psychological Bulletin* (APA). R
