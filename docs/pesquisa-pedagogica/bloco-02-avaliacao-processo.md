@@ -193,9 +193,38 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
   2. **Não comparar com os colegas.** O referencial deve ser o próprio aluno (a trilha dele em semanas anteriores) ou os critérios do RA, não a turma.
   3. Ponte com o B07: um painel formativo que depois vira nota muda o incentivo (o aluno passa a escrever para o painel).
 
-### 3.4 Normas brasileiras encontradas de passagem
+### 3.4 Normas brasileiras
 
-- A busca achou uma resolução nacional do CNE, **CNE/CP nº 1, de 11 de novembro de 2026**, com diretrizes para o uso de IA na educação, e o **Código Humanitas** da PUCPR (agosto de 2026), um código de uso responsável de IA com 12 artigos, que pelo que noticia a imprensa não trata de avaliação de alunos. **Nenhum dos dois foi lido.** A Resolução CONSUN 274/2024, citada nos planos de ensino, não foi achada na busca deste bloco. Depois o usuário achou o PDF público, lido no B01 (seção 3.3).
+- **Brasil. Conselho Nacional de Educação (2026).** Resolução CNE/CP nº 1, de 11 de novembro de 2026: institui as Diretrizes para a Utilização da Inteligência Artificial na Educação Brasileira. Fundamenta-se no Parecer CNE/CP nº 15/2026. **Texto completo** (releitura de 2026-12-14), lido na cópia em PDF publicada pela ABMES (<https://abmes.org.br/arquivos/legislacoes/legislacoes-2026-11-12-369a065e.pdf>); vale conferir no *Diário Oficial da União*. Cito artigos; o Anexo I é um glossário de 94 verbetes e o Anexo II, um guia da classificação de risco. **Norma**, não estudo. Não sou jurista: o que segue é leitura de texto, não parecer.
+  - **Alcance e prazo (arts. 1º e 46):** vale para todas as instituições, públicas e privadas, em todos os níveis. Elas têm **doze meses** para adequar políticas, práticas e contratos; as proibições do art. 41 valem de imediato.
+  - **Uso individual × institucional (art. 1º, § 4º; Anexo I, verbetes 87 e 88):** o uso que o aluno faz por conta própria é "individual", mas não fica fora das normas da instituição. Quando o docente **recomenda ou exige** uma ferramenta externa, com anuência ou tolerância da instituição, isso **equipara-se a uso institucional** para fins de responsabilidade.
+  - **Ensino superior (arts. 25, 27 e 30):** cada instituição faz sua política de IA, incorporada sempre que pertinente ao PDI e ao PPC, podendo prever declaração de uso (art. 27). Entre as competências a desenvolver estão a reflexão crítica e metacognitiva sobre a tomada de decisão mediada por IA e o limite entre apoio tecnológico e produção própria (art. 30, VI e VII). O uso pedagógico inclui a **formulação de comandos, perguntas e instruções** e a análise crítica das respostas (art. 8º, § 2º).
+  - **Autoria (art. 10, § 1º):** o aluno responde pelo conteúdo e deve dar transparência ao uso de IA, com autoria "compatível com a contribuição humana efetiva".
+  - **Avaliação nunca automática (arts. 14, 29, 40 e 41):**
+    - é vedada a substituição do docente (art. 14);
+    - é vedada a decisão exclusivamente automatizada com impacto relevante sobre a trajetória acadêmica (art. 29, parágrafo único; art. 41, V);
+    - é vedado dar nota a produção autoral **só por IA ou sem correção humana** (art. 41, IX).
+
+    A "pré-correção" por IA de produções autorais é de **alto risco** e só pode ser preparatória. Exige **leitura integral** da produção pelo professor e veda a validação em bloco e a "mera ratificação do resultado sugerido" (art. 40, § 1º, X, e § 4º).
+  - **Classificação de risco (arts. 36 a 41; Anexo II):**
+    - **acompanhamento de aprendizagem e feedback formativo sem repercussão automática sobre nota** são de risco **moderado** (art. 39, § 1º, II e VI). As salvaguardas são comunicação clara, registro da aplicação, revisão humana, canal de contestação e proibição de usar os dados para treinar modelos de terceiros (art. 39, § 2º);
+    - viram **alto risco** quando passam a influenciar nota ou progressão (art. 40, § 1º, VIII), assim como a **perfilização acadêmica individualizada** (art. 40, § 1º, III) e as inferências comportamentais relevantes (art. 40, § 1º, VI). O Anexo II inclui aí "triagens e ranqueamentos que condicionem de fato a decisão humana";
+    - são **vedados** a perfilização comportamental para fins classificatórios, o monitoramento permanente e a sanção baseada só em detector de IA (art. 41, IV, VI e X).
+
+    Na dúvida, vale a classificação mais grave (Anexo II). Quem classifica é a instituição.
+  - **Definições que tocam o trilha (art. 2º, V; Anexo I):**
+    - **perfilização** é o tratamento automatizado de dados pessoais para avaliar, classificar ou inferir comportamento, desempenho ou **trajetórias** de estudantes;
+    - **monitoramento automatizado** é observar, **registrar**, classificar ou alertar sobre condutas e **interações**, de admissibilidade "excepcional e de interpretação restritiva" (verbete 58);
+    - **automação convencional**, por regras fixas e sem inferência, deve ser distinguida de IA para fins de proporcionalidade (verbete 17);
+    - para **agentes de IA**, pede-se registro das ações executadas (verbete 3).
+- **Leitura para o trilha:**
+  1. **A norma separa duas coisas que o escopo também separa.** A **captura** do MVP grava prompts por regras fixas, sem inferência. Na minha leitura, ela se aproxima da "automação convencional", não de um sistema de IA, mas registra interações de estudantes, o que encosta na definição de monitoramento automatizado. A **fase de avaliação** do escopo, a análise assistida por IA que gera indícios ([escopo, seção 2](../escopo.md#depois-do-mvp)), é sistema de IA. Pela regra de "na dúvida, o mais grave", ela tende a cair em **alto risco** se os indícios chegarem ao professor que dá a nota, e em **moderado** se ficarem só no uso formativo. O enquadramento é da PUCPR, não do trilha.
+  2. **"Indícios, nunca nota" está alinhado com a norma, mas a norma pede mais.** Validação humana individual e documentada, leitura da produção inteira, proibição de ratificar em bloco, canal de contestação, rastreabilidade e avaliação de impacto (art. 40, §§ 2º e 4º). Na minha leitura, um relatório que **ordena ou classifica alunos** pela trilha se aproxima de "triagem e ranqueamento" ou de "perfilização acadêmica individualizada". Um relatório que **mostra trechos** para o professor ler se afasta disso. É pergunta para a coordenação e o jurídico da PUCPR, não conclusão.
+  3. **Gravação por projeto pesa a favor.** A norma veda o monitoramento permanente. O escopo grava só onde o aluno ligou a gravação, por projeto ([escopo, seção 5](../escopo.md#gravação-por-projeto-decidido)), e mostra no setup o que é gravado ([escopo, seção 5](../escopo.md#setup-inicial-o-mínimo)). Na minha leitura, isso ajuda a afastar a leitura de monitoramento permanente, sem resolver sozinho o enquadramento.
+  4. **Se o professor exigir o trilha, é uso institucional** (verbete 88). Os deveres de governança, comunicação e registro passam a ser da PUCPR. Isso conversa com a ideia de atrelar parte da nota ao uso ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)).
+  5. **Dados para terceiros.** A norma veda usar conteúdo de estudantes para treinar modelos de terceiros sem autorização específica (art. 15; art. 39, § 2º, V). Se a análise da fase de avaliação mandar a trilha para um modelo comercial, os termos desse provedor sobre treinamento entram na conta. É ponte com o B07.
+  6. **A norma também dá base ao objeto do trilha.** Ela inclui a formulação de comandos no uso pedagógico (art. 8º, § 2º), pede metacognição sobre decisões mediadas por IA (art. 30, VI) e pede autoria compatível com a contribuição humana efetiva (art. 10, § 1º). Na minha leitura, a trilha é um jeito de o aluno mostrar essa contribuição. A norma não fala de registro de prompts; a ligação é minha.
+- O **Código Humanitas** da PUCPR (agosto de 2026), um código de uso responsável de IA com 12 artigos, que pelo que noticia a imprensa não trata de avaliação de alunos, **não foi lido**. A Resolução CONSUN 274/2024, citada nos planos de ensino, não foi achada na busca deste bloco. Depois o usuário achou o PDF público, lido no B01 (seção 3.3).
 
 ## Síntese do bloco
 
@@ -214,7 +243,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 ## Lacunas
 
 - Resolução CONSUN 274/2024 e Diretrizes para uso de IA da PUCPR: lidas depois, no B01 (seção 3.3).
-- Resolução CNE/CP nº 1/2026: achada, não lida.
+- Parecer CNE/CP nº 15/2026, que fundamenta a resolução: não lido.
 - Nenhum estudo encontrado dá nota pelo **conteúdo** do registro de prompts. Dois dão um pouco de nota pela **entrega** do registro (Alves e Cipriano, 2025; Scholl et al., 2024), mas usam o registro para pesquisa.
 - Produção brasileira: a busca na SBC achou relatos sobre ensinar engenharia de prompt e um estudo do SBES sobre como alunos com e sem experiência escrevem prompts, mas nada sobre avaliar pelo registro de prompts.
 
@@ -243,6 +272,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 | Lodge, Howard, Bearman, Dawson e associados (2023), TEQSA | C | Texto completo | Dois princípios e cinco proposições; triangulação; processo; log avaliado como exemplo |
 | Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints | D | Texto completo | Portfólio e IA: triagem por IA, julgamento do docente; nada sobre registro de prompts |
 | Tessaro (2026), Revista Docência do Ensino Superior | A | Texto completo | Portfólio em dupla com entrega parcial comentada; achados são discurso dos alunos |
+| Resolução CNE/CP nº 1/2026 | Norma | Texto completo (cópia da ABMES) | Avaliação nunca automática; classificação de risco; perfilização e monitoramento; uso institucional |
 | Alves e Cipriano (2025), CSEDU | A | Texto completo (versão do arXiv) | Log entregue valeu 0,5 de 20; roteiro de duas soluções; a decisão ficou na conclusão escrita, fora dos prompts |
 
 ## Perguntas para o pedagogo

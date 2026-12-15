@@ -56,7 +56,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints 13645: **Lido** (B02, seção 2.1).
 - Tessaro (2026), *Revista Docência do Ensino Superior* (aberta): **Lido** (B02, seção 2.1).
 - *Give me the code*, arXiv 2411.17855: **Lido** (publicado no CSEDU 2025; B02, seção 2.3).
-- Resolução CNE/CP nº 1/2026 (aberta). N
+- Resolução CNE/CP nº 1/2026 (aberta): **Lido** (B02, seção 3.4; Parecer CNE/CP nº 15/2026 não lido).
 
 ### B03: taxonomias e autonomia
 - Fink (2003) (livro). S

@@ -110,7 +110,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 
 - Nenhum estudo achado sobre a **percepção dos alunos** de terem os prompts registrados por uma ferramenta de IA.
 - Nenhum estudo sobre equidade na leitura de prompts.
-- Guia da ANPD para fins acadêmicos e a Resolução CNE/CP nº 1/2026 (B02): achados, não lidos.
+- Guia da ANPD para fins acadêmicos: achado, não lido. A Resolução CNE/CP nº 1/2026 foi lida no [B02, seção 3.4](bloco-02-avaliacao-processo.md#34-normas-brasileiras) (perfilização, monitoramento automatizado, classificação de risco).
 - Selwyn (2019), Pardo e Siemens (2014), Kitto e Knight (2019), Tsai e Gašević (2017): não lidos.
 
 ## Paywall a recuperar
