@@ -42,12 +42,18 @@
 
 ### 2.2 Scholl, Schiffner e Kiesler (2024): protocolos de conversa entregues pelos alunos
 
-- **Scholl, A., Schiffner, D. e Kiesler, N. (2024).** Analyzing chat protocols of novice programmers solving introductory programming tasks with ChatGPT. *DELFI 2024*, 63–79. <https://doi.org/10.18420/delfi2024_05>. **Revisado (A)**; lido verbatim até parte da seção 6.
-  - Disciplina introdutória da Universidade Goethe de Frankfurt, inverno de 2023/24; uso do ChatGPT-3.5 **voluntário**, com dois pontos extras de incentivo; 213 alunos com dados válidos e 2.335 prompts (mediana de 7 por aluno) (seções 3.1 e 4). Os alunos entregaram **prompts e respostas** (seção 3.1). **Empírico.**
-  - Análise qualitativa (Mayring), por dois autores, com contagens (seção 3.3). Pedidos de solução foram **1.232 de 2.335 prompts** (cerca de 53%); o total não aparece no texto, é a soma da tabela 1 (213 + 416 + 603).
-  - Os alunos foram divididos pelo número de prompts: entre os que fizeram poucos (0 a 5), cerca de **81%** dos prompts do grupo eram pedidos de solução (213 de 262); entre os que fizeram muitos (12 ou mais), **41%** (603 de 1.461). A parcela de correções, também em prompts do grupo, subiu de cerca de 3% (8 de 262) para 22% (319 de 1.461) (seção 4). Os autores leem o grupo de muitos prompts como quem usa a IA como **parceira de aprendizagem**. **Empírico.**
-  - Limitação (seção 6, verbatim): uma turma, uma universidade. Pelo resumo da ferramenta, os autores citam também o **paradoxo do observador**: os alunos sabiam que os protocolos seriam estudados.
-  - **Leitura para o trilha:** é o caso mais próximo do uso pretendido do trilha (o aluno entrega o registro). O achado contradiz em parte a intuição de que "muitos prompts = dependência": quem fez mais prompts pediu **menos** soluções prontas e corrigiu mais. **Número de prompts não indica, sozinho, nem dependência nem autonomia.**
+- **Scholl, A., Schiffner, D. e Kiesler, N. (2024).** Analyzing chat protocols of novice programmers solving introductory programming tasks with ChatGPT. *DELFI 2024*, 63–79. <https://doi.org/10.18420/delfi2024_05>. **Revisado (A), texto completo** (releitura de 2026-12-14, a partir do PDF aberto da GI). **Empírico.**
+  - **Contexto (seções 3.1 e 3.2):** disciplina introdutória da Universidade Goethe de Frankfurt (790 alunos), inverno de 2023/24, uma lista de exercícios de recursão. O uso do ChatGPT-3.5 era **voluntário**, com dois pontos extras; a instrução foi usar a versão gratuita e entregar "todos os prompts e respostas" **numa planilha**, sem orientação de como conversar. A segunda tarefa foi escolhida porque o ChatGPT-3.5 nunca a resolveu em dez tentativas.
+  - **Quem ficou nos dados (seção 4):** 360 alunos entregaram a lista, 305 usaram o ChatGPT, e os dados de **92 foram descartados** por não seguirem o modelo da planilha ou virem em formato ilegível. Ficaram 213 alunos e 2.335 prompts (mediana de 7 por aluno).
+  - **Análise (seção 3.3):** contagens (prompts por aluno, palavras por prompt, continuações) e análise qualitativa (Mayring) por dois autores, com quatro esquemas: pedido de solução; tipo de continuação (pergunta avulsa, continuação do próprio prompt, resposta à IA, correção da IA); passo de resolução de problemas abordado; padrões de interação criados a partir dos dados. **O texto não informa concordância entre os dois autores.**
+  - **Três grupos pelo número de prompts (seções 4 e 5):** poucos (0 a 5; 66 alunos), médio (79) e muitos (12 ou mais; 68). Pedidos de solução foram cerca de 81% dos prompts do grupo de poucos (213 de 262) e 41% do grupo de muitos (603 de 1.461); correções subiram de cerca de 3% (8 de 262) para 22% (319 de 1.461). Pedidos de solução somam 1.232 de 2.335 prompts (cerca de 53%); o total é a soma da tabela 1. Os autores leem o grupo de muitos prompts como quem usa a IA como **parceira de aprendizagem**; é interpretação deles, sem medida de aprendizagem.
+  - **Dois padrões novos (seção 4, tabelas 3 e 4):** começar **colando o enunciado** e especificar depois; ou escrever **com as próprias palavras**, mais dirigido a um aspecto do problema, às vezes **depois de já ter uma solução própria**, que o aluno cola junto com a pergunta.
+  - **Limites (seção 6):** uma turma, uma universidade, e o **paradoxo do observador** (os alunos sabiam do estudo). Não há relação com nota nem com aprendizagem.
+- **Leitura para o trilha:**
+  1. **É o caso mais próximo do uso pretendido do trilha:** o aluno entrega o registro das conversas. O achado contradiz em parte a intuição de que "muitos prompts = dependência": quem fez mais prompts pediu **menos** soluções prontas e corrigiu mais a IA. **O número de prompts não indica, sozinho, nem dependência nem autonomia.**
+  2. **A entrega manual perdeu quase um terço dos dados** (92 de 305), e uma planilha montada pelo aluno pode ser editada antes de entregar; os autores não discutem isso. Na minha leitura, é argumento a favor da captura automática do escopo ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)), não uma prova: o trilha ainda não mediu quantos registros chegam completos.
+  3. **"Colar o enunciado" × "com as próprias palavras" se lê só no texto do prompt**, como os pedidos copiados da tarefa em Kazemitabaar et al. (2023, Koli; seção 2.1). É candidato a sinal de nível 1 ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)), sem validação de que diga algo sobre aprendizagem.
+  4. Mesma ressalva do Rahe e Maalej (seção 2.3): a tarefa foi escolhida para a IA errar, o que empurra para correções e continuações.
 
 ### 2.3 Rahe e Maalej (2025): pedir a solução depois de tentar
 
@@ -199,7 +205,7 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 | Rahe e Maalej (2025), FSE | A | Texto completo (releitura) | Pedir a solução veio depois de tentar, visto nas submissões; código converge para o gerado |
 | Prather et al. (2023), TOCHI | A | Texto completo (releitura) | Iniciantes com Copilot: pastorear e derivar, vistos só por observação |
 | Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |
-| Scholl, Schiffner e Kiesler (2024), DELFI | A | Parcial | Protocolos entregues; volume de prompts × pedidos de solução |
+| Scholl, Schiffner e Kiesler (2024), DELFI | A | Texto completo (releitura) | Protocolos entregues; volume de prompts × pedidos de solução; 92 de 305 descartados na entrega manual |
 | EIT (2025), s10639-025-13337-7 | A | Só resumo | Perfis mudam com intervenção |
 
 ## Perguntas para o pedagogo
