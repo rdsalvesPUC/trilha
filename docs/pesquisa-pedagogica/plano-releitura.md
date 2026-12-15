@@ -54,7 +54,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Lodge et al. (2023), TEQSA (aberto): **Lido** (B02, seção 3.2).
 - Cheng, Lyons et al. (2024), arXiv 2401.08964: **Lido** (publicado no LAK '24; B02, seção 2.2).
 - Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints 13645: **Lido** (B02, seção 2.1).
-- Tessaro (2026), *Revista Docência do Ensino Superior* (aberta). N
+- Tessaro (2026), *Revista Docência do Ensino Superior* (aberta): **Lido** (B02, seção 2.1).
 - *Give me the code*, arXiv 2411.17855: **Lido** (publicado no CSEDU 2025; B02, seção 2.3).
 - Resolução CNE/CP nº 1/2026 (aberta). N
 

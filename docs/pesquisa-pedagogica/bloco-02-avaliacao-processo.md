@@ -78,6 +78,19 @@ O PPC declara avaliação formativa, somativa e diagnóstica, com feedback ao lo
     1. A revisão **não trata de registro de processo nem de prompts** como evidência. Confirma, para a literatura brasileira de portfólio, o que este bloco viu nos clássicos: o portfólio reúne produções e reflexões escolhidas pelo aluno.
     2. A divisão de trabalho que propõem (a IA faz a triagem e o docente julga) é a mesma do escopo: análise por IA que gera **indícios, nunca nota** ([escopo, seção 2](../escopo.md#depois-do-mvp)). O alerta de que a IA valoriza a forma vale para uma análise automática da trilha: um prompt bem escrito não é, por isso, um prompt de quem decide. É hipótese, não achado da revisão.
     3. Revisão narrativa sem critério de seleção explícito: serve como panorama, não como evidência.
+- **Tessaro, M. (2026).** Avaliação formativa mediada pelo portfólio: evidências da aprendizagem em um curso de Psicologia. *Revista Docência do Ensino Superior*, 16, e058687. <https://doi.org/10.35699/2237-5864.2026.58687>. **Revisado (A), texto completo** (releitura de 2026-12-14). **Empírico, qualitativo, documental.**
+  - **Contexto (p. 5–7):** duas turmas do 5º semestre de Psicologia numa universidade comunitária de Santa Catarina, na disciplina Psicologia e Políticas Públicas (2023/1 e 2024/1). Foram 118 alunos e **59 portfólios feitos em dupla**.
+  - **Como foi feito (p. 6–7):**
+    - os critérios de avaliação já estavam no plano de ensino e foram **ampliados com os alunos** num contrato didático;
+    - não houve modelo de portfólio;
+    - houve uma **entrega parcial** (peso 5), com comentários da professora no corpo do texto, e uma entrega final (peso 5), o "produto da aprendizagem", apresentado num seminário.
+  - **Análise (p. 7–8):** análise temática (Bardin) dos portfólios, com quatro categorias: desenvolvimento do conhecimento, engajamento, estratégias de aprendizagem e autopercepção. O texto não informa segundo codificador. A autora diz que os achados são **"manifestações discursivas dos estudantes, não mensuração objetiva de desempenho"** (p. 16).
+  - **Achados (p. 9–16):** os alunos relatam estranhamento inicial, melhora na escrita e na argumentação, e que **reviram o trabalho depois dos comentários da entrega parcial** (p. 14). O desafio recorrente foi a gestão do tempo; alguns trataram o portfólio como "mais um trabalho final" (p. 16).
+  - **Limites (p. 17):** uma disciplina, um curso. A autora sugere triangular com entrevistas ou observação. Não há IA no portfólio; a autora declara IA só na tradução do resumo.
+  - **Leitura para o trilha:**
+    1. **O portfólio mostra o que o aluno diz do processo; a trilha mostra o que ele fez.** A própria autora limita os achados ao discurso dos alunos. Na minha leitura, os dois instrumentos se completam, como na TEQSA (seção 3.2): o registro do que foi feito e a reflexão sobre ele.
+    2. **A entrega parcial com comentário é o ciclo formativo da síntese (item 6) num caso brasileiro.** Os alunos reviram o trabalho porque houve um ponto no meio do semestre para agir sobre o comentário. Se a trilha for devolvida ao aluno (pergunta 2 ao pedagogo), uma entrega parcial é o momento natural. O escopo não trata de quando devolver; fica como pergunta.
+    3. **Critérios combinados com os alunos.** Na minha leitura, o contrato didático é um jeito de dizer ao aluno o que será lido na trilha antes de começar. É próximo da transparência que o escopo já pede no setup ([escopo, seção 5](../escopo.md#setup-inicial-o-mínimo)). É hipótese, não achado do artigo.
 
 **Leitura para o trilha:** a trilha **não é um portfólio**. O portfólio reúne **trabalhos** do aluno, ou seja, resultados. A trilha não é um trabalho: é o registro dos prompts com que um trabalho foi feito, ou seja, do processo. Um prompt não é um trabalho (formulação do usuário, na revisão de 2026-12-14). A escolha e a reflexão do aluno, que a literatura de portfólio destaca, são uma diferença a mais, não a principal. A trilha se parece mais com o **dado de processo** da seção 2.2. Ela pode, porém, **alimentar** um portfólio: o aluno escolhe trechos da própria trilha que mostram um RA e comenta por quê (a ideia levantada no B01 a partir de Biggs).
 
@@ -229,6 +242,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 | Cheng, Lyons, Chen, Gašević e Swiecki (2024), LAK | A | Texto completo (versão do arXiv) | ECD: modelo do aluno, da tarefa e de evidência; sinais de aceitar e modificar dependem da resposta da IA |
 | Lodge, Howard, Bearman, Dawson e associados (2023), TEQSA | C | Texto completo | Dois princípios e cinco proposições; triangulação; processo; log avaliado como exemplo |
 | Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints | D | Texto completo | Portfólio e IA: triagem por IA, julgamento do docente; nada sobre registro de prompts |
+| Tessaro (2026), Revista Docência do Ensino Superior | A | Texto completo | Portfólio em dupla com entrega parcial comentada; achados são discurso dos alunos |
 | Alves e Cipriano (2025), CSEDU | A | Texto completo (versão do arXiv) | Log entregue valeu 0,5 de 20; roteiro de duas soluções; a decisão ficou na conclusão escrita, fora dos prompts |
 
 ## Perguntas para o pedagogo
