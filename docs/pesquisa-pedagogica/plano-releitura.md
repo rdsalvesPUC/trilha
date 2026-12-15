@@ -62,7 +62,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Fink (2003) (livro). S
 - Anderson e Krathwohl (2001) (livro). N
 - Biggs e Collis (1982), SOLO (livro). R
-- Lister et al. (2006), novatos e SOLO (ACM). N
+- Lister et al. (2006), novatos e SOLO (ACM): **Lido** (B03, seção 1.1; acesso livre na ACM).
 - Parasuraman, Sheridan e Wickens (2000), *IEEE SMC-A* (IEEE). R
 - Sheridan e Verplank (1978), relatório do MIT. N. **Sem acesso por ora:** DTIC em manutenção em 2026-12-14; tentar de novo.
 - Wood, Bruner e Ross (1976), *J Child Psychol Psychiatry* (Wiley). R
