@@ -177,9 +177,9 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C16. Autoria no grupo
 
 - **O trilha hoje:** cada aluno escreve na própria pasta, e o autor sai da conta do GitHub ([arquitetura, seção 4](../arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda)). O relatório final traz a contribuição de cada aluno ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)).
-- **Os autores:** o log único do grupo não diz quem fez o quê (B02, seção 2.3). Kitto e Knight (2019, p. 2864) descrevem o conflito de um aluno que quer os registros da interação com o grupo e outro que pede para apagá-los; a lei europeia dá prioridade ao apagamento (B07, seção 1).
-- **Veredito:** **confirma**.
-- **Certeza:** um estudo.
+- **Os autores:** o log único do grupo não diz quem fez o quê (B02, seção 2.3). Kitto e Knight (2019, p. 2864) descrevem o conflito de um aluno que quer os registros da interação com o grupo e outro que pede para apagá-los. Na leitura deles, a lei europeia daria prioridade ao apagamento, mas os juízes devem decidir caso a caso (B07, seção 1).
+- **Veredito:** **confirma** a gravação por aluno e **acrescenta** um caso que o escopo não trata: um colega pedir que se apague o que aparece na trilha de outro. Na minha leitura, a gravação por pasta evita boa parte do conflito, mas a conversa de um aluno com a IA pode citar o colega.
+- **Certeza:** um estudo e um ensaio.
 - **Leitura pendente:** nenhuma.
 
 ### C17. "Não é detector de uso de IA"
@@ -243,7 +243,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 - **O trilha hoje:** o escopo não trata de pesquisa com as trilhas.
 - **Os autores:** reusar a trilha em pesquisa muda de fim e pede novo consentimento (Drachsler e Greller, B07, seção 1; B07, cuidado 8). Pela ANPD, pesquisa tem regras próprias, e o comitê de ética pode exigir consentimento mesmo onde a LGPD não exige (B07, seção 3.3). Campbell (1979, p. 84) recomenda que a pesquisa de avaliação avalie políticas, não alunos (B07, seção 2.2). Kitto e Knight (2019, p. 2861) apontam a linha borrada entre pesquisa e prática de ensino: a aprovação ética de um piloto não garante que seja ético levá-lo adiante (B07, seção 1).
 - **Veredito:** **escopo silente**.
-- **Certeza:** lei e guia oficial.
+- **Certeza:** lei e guia oficial; ensaios.
 - **Leitura pendente:** nenhuma.
 
 ## 2. Respostas
@@ -377,7 +377,7 @@ Do B03 (seção 4), amarrada aos RA do B01. A régua sai **dos RA de cada discip
 3. Onde a disciplina proíbe IA, a régua não se aplica.
 
 **Apoio:**
-- **teoria:** andaime e *fading* (Wood, Bruner e Ross, 1976, que observaram crianças de 3 a 5 anos, p. 91 e 96; Collins, Brown e Newman, 1989) e reversão pela expertise (Kalyuga et al., 2003, B08), todos **por analogia**;
+- **teoria:** andaime e *fading* (Wood, Bruner e Ross, 1976, que observaram crianças de 3 a 5 anos, p. 91 e 95–96; Collins, Brown e Newman, 1989) e reversão pela expertise (Kalyuga et al., 2003, B08), todos **por analogia**;
 - **sem apoio empírico direto:** todos os estudos com prompts são de 1º ano (B04, B06).
 
 O 7º e o 8º período ficam fora. Dos planos, só o de DevOps (7º) foi lido; o Anexo A do PPC traz as ementas, sem RA nem indicadores (B01).

@@ -75,7 +75,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 ### B04: autorregulação
 - Nelson-Le Gall (1981), p. 231–246 (Elsevier). **Lido** na releitura.
 - Nelson-Le Gall (1985), *Review of Research in Education* (SAGE). **Sem acesso** (SAGE restrito; JSTOR pede login de biblioteca). Com acesso CAFe, em 2026-12-15, o SAGE ainda mostrou "Get access".
-- Karabenick (2004), *Journal of Educational Psychology* (APA); Karabenick (1998) (livro). N. **Sem acesso** ao artigo de 2004 (APA PsycNET pela CAPES pede compra).
+- Karabenick (2004), *Journal of Educational Psychology* (APA); Karabenick (1998) (livro). N. **Sem acesso** ao artigo de 2004 (APA PsycNET pela CAPES pede compra; de novo em 2026-12-15, com acesso CAFe).
 - Karabenick e Berger (2013): conferido; **nunca foi lido**, só citado por Rinja et al. (2026). S
 - Winne (2010), *Educational Psychologist* (T&F). R. **Sem acesso** pela CAPES (T&F mostra "Get access").
 - Winne e Hadwin (1998) (capítulo). N. Descrição secundária em Loksa et al. (2022), seção 6.2, e descrição do próprio Winne em Winne e Perry (2000), capítulo do *Handbook of Self-Regulation*, **lido** na releitura (CAPES, ScienceDirect; acréscimo ao plano).
@@ -110,7 +110,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Revisão na IJAIED, s40593-025-00524-3 (Springer). **Lido**: Nathaniel et al. (2025), acesso aberto (B05, seção 1).
 - Barke, James e Polikarpova (2023), OOPSLA (ACM, aberto). **Lido** (B05, seção 2.6).
 - Lau e Guo (2023), ICER (ACM). **Lido** (B05, seção 2.9; cópia de acesso público da NSF).
-- Ghimire e Edwards (2024), AIED (Springer), pp. 259–267. **Sem acesso** (2026-12-14): sem cópia aberta achada; o dblp pediu verificação anti-robô (não contornada) e o proxy da CAPES para a Springer voltou à página inicial do portal. Em 2026-12-15, com acesso CAFe, não tentei de novo: o capítulo de AIED 2025 (Utrecht) e o de EC-TEL 2017 (Jivet) mostraram compra, e os anais AIED são a mesma coleção.
+- Ghimire e Edwards (2024), AIED (Springer), pp. 259–267. **Sem acesso** (2026-12-14): sem cópia aberta achada; o dblp pediu verificação anti-robô (não contornada) e o proxy da CAPES para a Springer voltou à página inicial do portal. Em 2026-12-15, com acesso CAFe, a busca da Springer achou o capítulo (*Coding with AI: how are tools like ChatGPT being used by students in foundational programming courses*, doi 10.1007/978-3-031-64299-9_20), e a página mostrou "Buy Chapter".
 - Estudos brasileiros: localizar e ler na SBC OpenLib (SBIE, WEI, RBIE, SBES), com referência completa. **Lidos dois** (B05, seção 5): Branco et al. (2025), SBES; Silva Junior et al. (2023), SBIE. Na revisão, lidos também Silva et al. (2025), RENOTE, e Sousa e Silveira (2026), REIC. Os outros dois do trecho de busca original (88 alunos de ensino técnico, 2026; levantamento nacional, 2023) seguem sem referência completa; Lira et al. (2024, EduComp), achado pelo mapeamento, não foi lido.
 
 ### B06: estudos empíricos (parte B)
