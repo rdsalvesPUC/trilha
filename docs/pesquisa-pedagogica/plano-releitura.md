@@ -31,8 +31,8 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 
 ### B01: currículo e alinhamento
 - Biggs (1996), *Higher Education* 32 (Springer): **Lido** (B01, seção 4; PDF da Springer pela CAPES).
-- Biggs e Tang, *Teaching for quality learning at university* (livro). N
-- Wiggins e McTighe, *Understanding by design* (livro). N
+- Biggs e Tang, *Teaching for quality learning at university* (livro). N: a busca no portal da CAPES devolveu resenhas, não o livro (2026-12-15).
+- Wiggins e McTighe, *Understanding by design* (livro). N: a busca no portal da CAPES devolveu citações e um caderno de exercícios, não o livro (2026-12-15).
 - Krathwohl (2002), *Theory Into Practice* 41(4) (T&F). R: **Sem acesso** (a T&F não liberou pela CAPES em 2026-12-15).
 - Figuras do PPC em imagem: mapa de competências, matriz por competência, contínuo da aprendizagem ativa, relação de eletivas (arquivo local): **Lido** (B01, seções 1.1, 1.3, 1.5 e 1.6; consulta sem cópia).
 - Planos do 7º e 8º período: não estão na pasta. **Pedir ao usuário.**
@@ -64,17 +64,17 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Biggs e Collis (1982), SOLO (livro). R
 - Lister et al. (2006), novatos e SOLO (ACM): **Lido** (B03, seção 1.1; acesso livre na ACM).
 - Parasuraman, Sheridan e Wickens (2000), *IEEE SMC-A* (IEEE): **Lido** em 2026-12-15, pela CAPES (B03, seção 2.1).
-- Sheridan e Verplank (1978), relatório do MIT. N. **Sem acesso por ora:** DTIC em manutenção em 2026-12-14; tentar de novo.
+- Sheridan e Verplank (1978), relatório do MIT. N. **Sem acesso por ora:** DTIC em manutenção em 2026-12-14 e de novo em 2026-12-15.
 - Wood, Bruner e Ross (1976), *J Child Psychol Psychiatry* (Wiley): **Lido** em 2026-12-15, pela CAPES (B03, seção 3).
 - Collins, Brown e Newman (1989), aprendizagem cognitiva (capítulo; há relatório técnico): **Lido** o relatório técnico 403 (1987), no IDEALS (B03, seção 3).
 - Kalyuga et al. (2003), *Educational Psychologist* (T&F; tentar de novo). R: **Sem acesso** (a T&F não liberou pela CAPES em 2026-12-15).
-- Dreyfus e Dreyfus (1980), relatório (aberto no DTIC). N. **Sem acesso por ora:** DTIC em manutenção em 2026-12-14; tentar de novo.
+- Dreyfus e Dreyfus (1980), relatório (aberto no DTIC). N. **Sem acesso por ora:** DTIC em manutenção em 2026-12-14 e de novo em 2026-12-15.
 - Framework APCP, arXiv 2508.14825: **Lido** (B03, seção 2.3; Yan, 2025).
 - Metamodelo de autonomia, arXiv 2609.06720: **Lido** (B03, seção 2.3; Hasan et al., 2026).
 
 ### B04: autorregulação
 - Nelson-Le Gall (1981), p. 231–246 (Elsevier). **Lido** na releitura.
-- Nelson-Le Gall (1985), *Review of Research in Education* (SAGE). **Sem acesso** (SAGE restrito; JSTOR pede login de biblioteca).
+- Nelson-Le Gall (1985), *Review of Research in Education* (SAGE). **Sem acesso** (SAGE restrito; JSTOR pede login de biblioteca). Com acesso CAFe, em 2026-12-15, o SAGE ainda mostrou "Get access".
 - Karabenick (2004), *Journal of Educational Psychology* (APA); Karabenick (1998) (livro). N. **Sem acesso** ao artigo de 2004 (APA PsycNET pela CAPES pede compra).
 - Karabenick e Berger (2013): conferido; **nunca foi lido**, só citado por Rinja et al. (2026). S
 - Winne (2010), *Educational Psychologist* (T&F). R. **Sem acesso** pela CAPES (T&F mostra "Get access").
@@ -90,7 +90,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Margulieux et al. (2024), ITiCSE (ACM). **Lido** na releitura (cópia no repositório da NSF).
 - Fan et al. (2025), *BJET* (Wiley). **Lido** na releitura (CAPES).
 - Pôster do EDM 2024 sobre ações epistêmicas (aberto). **Lido** na releitura (Majumdar et al., 2024).
-- Estudo de Utrecht (Springer, 2025), 364 prompts por estratégia de autorregulação. **Sem acesso** (Springer pela CAPES pede compra; portal da Utrecht com verificação da Cloudflare). Viberg et al., AIED 2025, doi 10.1007/978-3-031-98465-5_57.
+- Estudo de Utrecht (Springer, 2025), 364 prompts por estratégia de autorregulação. **Sem acesso** (Springer pela CAPES pede compra; portal da Utrecht com verificação da Cloudflare). Viberg et al., AIED 2025, doi 10.1007/978-3-031-98465-5_57. Com acesso CAFe, em 2026-12-15, a Springer ainda mostrou "Buy Chapter".
 - *Scaffolding metacognition*, arXiv 2511.04144. **Lido** na releitura.
 
 ### B05: estudos empíricos (parte A)
@@ -110,7 +110,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Revisão na IJAIED, s40593-025-00524-3 (Springer). **Lido**: Nathaniel et al. (2025), acesso aberto (B05, seção 1).
 - Barke, James e Polikarpova (2023), OOPSLA (ACM, aberto). **Lido** (B05, seção 2.6).
 - Lau e Guo (2023), ICER (ACM). **Lido** (B05, seção 2.9; cópia de acesso público da NSF).
-- Ghimire e Edwards (2024), AIED (Springer), pp. 259–267. **Sem acesso** (2026-12-14): sem cópia aberta achada; o dblp pediu verificação anti-robô (não contornada) e o proxy da CAPES para a Springer voltou à página inicial do portal. Tentar de novo com o usuário.
+- Ghimire e Edwards (2024), AIED (Springer), pp. 259–267. **Sem acesso** (2026-12-14): sem cópia aberta achada; o dblp pediu verificação anti-robô (não contornada) e o proxy da CAPES para a Springer voltou à página inicial do portal. Em 2026-12-15, com acesso CAFe, não tentei de novo: o capítulo de AIED 2025 (Utrecht) e o de EC-TEL 2017 (Jivet) mostraram compra, e os anais AIED são a mesma coleção.
 - Estudos brasileiros: localizar e ler na SBC OpenLib (SBIE, WEI, RBIE, SBES), com referência completa. **Lidos dois** (B05, seção 5): Branco et al. (2025), SBES; Silva Junior et al. (2023), SBIE. Na revisão, lidos também Silva et al. (2025), RENOTE, e Sousa e Silveira (2026), REIC. Os outros dois do trecho de busca original (88 alunos de ensino técnico, 2026; levantamento nacional, 2023) seguem sem referência completa; Lira et al. (2024, EduComp), achado pelo mapeamento, não foi lido.
 
 ### B06: estudos empíricos (parte B)
@@ -129,7 +129,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Selwyn (2019), *Journal of Learning Analytics* (aberto): **Lido** (B07, seção 1).
 - Drachsler e Greller (2016), LAK (ACM): **Lido** (B07, seção 1).
 - McCambridge, Witton e Elbourne (2014), *J Clin Epidemiol* (Elsevier; há versão no PMC): **Lido** (B07, seção 2.1).
-- Fox, Ericsson e Best (2011), *Psychological Bulletin* (APA). R
+- Fox, Ericsson e Best (2011), *Psychological Bulletin* (APA). R: **Sem acesso** (o APA PsycNET pede compra mesmo pela CAPES, 2026-12-15).
 - Campbell (1979), *Evaluation and Program Planning* (Elsevier): **Lido** nas p. 67–68 e 84–87 (B07, seção 2.2; ScienceDirect pela CAPES).
 - Lei 13.709/2018 (LGPD) e guia da ANPD para fins acadêmicos (abertos): **Lidos** (B07, seção 3.3).
 

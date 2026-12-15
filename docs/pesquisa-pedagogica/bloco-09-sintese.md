@@ -92,7 +92,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 - **Os autores:** os princípios de transparência e agência pedem que o aluno saiba que há registro (Slade e Prinsloo, B08, seção 6.1; B07, seção 1). Todos os estudos de prompts lidos avisaram os alunos. O efeito de ser observado existe, mas é pequeno e de curto prazo, e a evidência vem quase toda da saúde (McCambridge et al., B07, seção 2.1). Na UFSM, uma ferramenta que mudava o uso de propósito mediu outra coisa (B05, seção 5).
 - **Veredito:** **confirma** "sem atrito" e **contradiz** "sem saber". Na minha leitura, a arquitetura já deixa o aluno ver a trilha no diff antes de cada commit ([arquitetura, seção 4](../arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda)), então a frase fala de atrito, não de segredo. Mostrar isso no setup ainda é sugestão a avaliar (C12).
 - **Certeza:** consenso teórico; empírico indireto.
-- **Leitura pendente:** Fox, Ericsson e Best (2011), meta-análise sobre registrar sem pedir explicação, pela CAPES.
+- **Leitura pendente:** Fox, Ericsson e Best (2011), meta-análise sobre registrar sem pedir explicação: sem acesso, porque o APA PsycNET pede compra mesmo pela CAPES (2026-12-15).
 
 ### C8. A trilha volta ao aluno
 
@@ -483,7 +483,7 @@ Esta seção registra escolhas de método feitas durante a pesquisa. **Não é p
 | 11 | B06 | As sementes TutorTrace, *Three years with classroom AI* e *From prompts to propositions* não tinham sido lidas. | Superada: as três foram lidas na releitura (B06, seções 1.3 a 1.5). |
 | 12 | B07 | Os grupos possivelmente prejudicados entram como hipótese, sem fonte. | Sem revisão; mantida nesta pesquisa (B07, cuidado 6). |
 | 13 | B07 | A seção de LGPD não interpretava a lei. | Superada: a LGPD e o guia da ANPD foram lidos; a seção confronta a lei com o escopo, sem ser parecer jurídico (B07, seção 3.3). |
-| 14 | B07 | "Registrar prompts é pouco reativo" era analogia com a meta-análise de *think-aloud*. | Em parte superada: McCambridge et al. (2014) foi lido (B07, seção 2.1). Fox et al. (2011) aguarda a CAPES. |
+| 14 | B07 | "Registrar prompts é pouco reativo" era analogia com a meta-análise de *think-aloud*. | Em parte superada: McCambridge et al. (2014) foi lido (B07, seção 2.1). Fox et al. (2011) ficou sem acesso (APA, 2026-12-15). |
 | 15 | B08 | Não houve tentativa de entrar pela CAFe. | Sem revisão; mantida nesta pesquisa: quem entra é o usuário. |
 | 16 | B08 | CAPTCHA não é resolvido. | Sem revisão; mantida nesta pesquisa. |
 | 17 | B08 | O η² de Güner e Er foi recalculado (≈ 0,08–0,09) em vez do publicado (0,81–0,87). | Sem revisão; mantida nesta pesquisa. |
@@ -496,15 +496,15 @@ Esta seção registra escolhas de método feitas durante a pesquisa. **Não é p
 
 ## 9. O que ficou sem acesso
 
-Situação em 2026-12-15. O usuário entrou na CAPES pela CAFe nesse dia. SAGE, Springer, Elsevier, Wiley e IEEE abriram; a Taylor & Francis mostrou a tela de compra para todos os DOI tentados.
+Situação em 2026-12-15. O usuário entrou na CAPES pela CAFe nesse dia. SAGE, Springer, Elsevier, Wiley e IEEE abriram. Mostraram a tela de compra: a Taylor & Francis, para todos os DOI tentados; o APA PsycNET; os capítulos de anais da Springer (AIED, EC-TEL); e, no SAGE, a *Review of Research in Education*. O DTIC seguia em manutenção. A busca de livros no portal da CAPES devolveu resenhas, não os livros.
 
 | Trabalho | Motivo | Peso para as conclusões | Confronto |
 |---|---|---|---|
 | Black e Wiliam (1998), extração ruim em quase todas as páginas; Boud (2000) | A T&F não liberou pela CAPES (2026-12-15) | Médio | C8 |
-| Fox, Ericsson e Best (2011) | CAPES | Baixo | C7 |
+| Fox, Ericsson e Best (2011) | O APA PsycNET pede compra mesmo pela CAPES (2026-12-15) | Baixo | C7 |
 | Kalyuga et al. (2003); Krathwohl (2002) | A T&F não liberou pela CAPES (2026-12-15) | Baixo | Seção 4; C4 |
 | Winne (2010) | A T&F não libera nem pela CAPES | Baixo | — |
-| Dreyfus e Dreyfus (1980); Sheridan e Verplank (1978) | DTIC em manutenção (2026-12-14 e 2026-12-15) | Baixo | Seção 4 |
-| Livros: Biggs e Tang; Wiggins e McTighe; Fink; Anderson e Krathwohl; Biggs e Collis; Moon; Perrenoud; Hoffmann; Luckesi; Villas Boas; Scriven (capítulo) | E-books da CAPES ou biblioteca da PUCPR, com login do usuário | Baixo a médio | C4, C21 |
-| Nelson-Le Gall (1985); Karabenick (2004); Veenman (2005); estudo de Utrecht (2025); Ghimire e Edwards (2024) | Sem acesso legítimo (B04, B05) | Baixo | — |
+| Dreyfus e Dreyfus (1980); Sheridan e Verplank (1978) | DTIC em manutenção (2026-12-14 e duas vezes em 2026-12-15) | Baixo | Seção 4 |
+| Livros: Biggs e Tang; Wiggins e McTighe; Fink; Anderson e Krathwohl; Biggs e Collis; Moon; Perrenoud; Hoffmann; Luckesi; Villas Boas; Scriven (capítulo) | A busca no portal da CAPES devolveu resenhas, não os livros (2026-12-15); resta a biblioteca da PUCPR, com login do usuário | Baixo a médio | C4, C21 |
+| Nelson-Le Gall (1985); Karabenick (2004); Veenman (2005); estudo de Utrecht (2025); Ghimire e Edwards (2024) | Pela CAPES, com acesso CAFe, SAGE, APA e Springer (capítulos AIED) mostraram compra em 2026-12-15; Veenman não tem cópia (B04, B05) | Baixo | — |
 | Código Humanitas da PUCPR | Texto integral só com cadastro (nome e e-mail) e aceite de termo, que esta pesquisa não faz | Baixo: não trata de avaliação | C17 |
