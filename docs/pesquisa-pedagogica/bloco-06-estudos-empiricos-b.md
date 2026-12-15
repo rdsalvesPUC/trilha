@@ -70,6 +70,22 @@
   3. **Terceiro estudo da releitura em que a nota não acompanha o processo** (com Shao et al., seção 1.1, e o TutorTrace, seção 1.3). Nota de tarefa com reenvio livre mede o acerto final, não como se chegou lá.
   4. O próprio estudo reconhece o limite que o trilha também tem: o registro mostra só o canal gravado, não os colegas, os monitores nem outras IAs.
 
+### 1.5 Alfageeh et al. (2025): a evolução entre prompts seguidos, extraída por LLM
+
+- **Alfageeh, A., Kazemi Zarkouei, S. A., Nam, D., Prol, D., Amoozadeh, M., Chattopadhyay, S., Prather, J., Denny, P., Leinonen, J., Hilton, M., Srinivasa Ragavan, S. e Alipour, M. A. (2025).** From prompts to propositions: a logic-based lens on student-LLM interactions. arXiv 2504.18691. <https://arxiv.org/abs/2504.18691>. **Preprint (D), texto completo** (18 p., releitura de 2026-12-14); o texto diz "submetido à ACM", e não conferi se foi publicado. **Empírico, mas metodológico:** propõe um método e o aplica a dados de outro estudo.
+  - **Contexto muito específico:** os dados são do Promptly (Denny et al.), 1.872 prompts de 203 alunos de CS1 em três "prompt problems", exercícios em que o aluno **só pode escrever o prompt** e não pode editar o código gerado; o prompt é o produto. As tarefas são funções de poucas linhas (contar zeros numa lista, iniciais de palavras) e a solução é conhecida (p. 7).
+  - **Método:** o GPT-4, com dois prompts de exemplo, traduz cada prompt num conjunto de restrições ("é uma função Python", "conta os zeros", "chama-se counter") e classifica a mudança de um prompt para o seguinte em **acrescentar**, **modificar**, **reformular** (texto diferente, mesmas restrições) ou **reenviar** (texto igual). Os autores conferiram à mão 234 prompts: 225 corretos; nos 9 restantes o modelo extraiu menos restrições do que um especialista (p. 9–10). **Não há segundo avaliador nem medida de concordância.**
+  - **Achados:**
+    - quem mais **acrescentou** restrições teve sessões mais curtas (r = −0,34); modificar, reformular e reenviar tiveram correlação fraca com sessões mais longas (r de 0,16 a 0,18) (p. 10, tabela 5);
+    - ao encurtar um prompt que já funcionava, 35 de 41 alunos só reescreveram, sem mudar as restrições (p. 13);
+    - **o teste direto não achou diferença** no tamanho das mudanças entre sessões bem e malsucedidas (médias de 0,83 e 0,71, Mann–Whitney p = 0,416; p. 13).
+  - **O resumo diz mais do que os resultados sustentam:** afirma que, quando os alunos falham, mudam mais os prompts e trocam de estratégia no meio. O teste da seção 6.3 não achou essa diferença; a ideia de que a mudança brusca sinaliza dificuldade vem de **um exemplo** (figura 5b, p. 12), e os autores dizem que a generalização ainda precisa ser avaliada.
+- **Leitura para o trilha:**
+  1. **É o estudo mais próximo do que o escopo chama de olhar "como o diálogo evoluiu"** no nível 1 ([escopo, seção 2](../escopo.md#dois-níveis-de-avaliação)): compara cada prompt com o anterior, usando só o texto. Reenviar o mesmo prompt e reescrever sem mudar o conteúdo são detectáveis sem a resposta da IA.
+  2. **Mas o contexto não transfere direto.** Lá o prompt especifica uma função pequena com solução conhecida, e a distância até essa solução é a medida de progresso (seção 7). Num projeto, não há solução de referência; e, **na minha leitura**, prompts para ferramentas agênticas raramente se decompõem em restrições desse tipo.
+  3. **"Mudança brusca de estratégia = dificuldade" não tem sustentação aqui.** Se vier a ser um indício do nível 1, precisa de outra evidência.
+  4. A extração por LLM foi conferida só pelos autores, sem concordância entre avaliadores. Comparado ao TutorTrace (seção 1.3), que mediu a concordância do modelo com humanos, é um precedente mais fraco para a análise assistida por IA.
+
 ## 2. Só os prompts × prompt e resposta (checkpoint 2)
 
 | Estudo | O que analisou | O que dependeu da resposta da IA |
@@ -79,6 +95,7 @@
 | Scholl et al. (2024), B05 | Prompts e respostas entregues | Códigos de "correção" se referem à resposta anterior |
 | Shao et al. (2026) | Prompts, respostas e código final | Comparar o código entregue com o código gerado (reaproveitamento de mais de 80%) |
 | Ma et al. (2026, três anos) | Prompts (tipo e sequência) e respostas | Só a qualidade da resposta (correta e útil); os tipos de pedido e as sequências vêm só dos prompts |
+| Alfageeh et al. (2025) | Só prompts, mais se a tarefa foi resolvida | Nada: as mudanças entre prompts vêm só do texto |
 | Rinja et al. (2026) | Prompts e respostas | O papel da IA; "explicação recebida" como preditor positivo |
 
 **O que se perde sem as respostas:**
@@ -90,6 +107,7 @@
 1. Os níveis de agência da HADT (feitos para isso).
 2. A função do pedido (conceitual, implementação, depuração, reflexão) de Ma et al.
 3. O sinal concreto de **colar o enunciado**, o único com associação empírica à nota encontrado.
+4. A **mudança de um prompt para o seguinte** (acrescentar, modificar, reformular, reenviar), extraída por LLM em Alfageeh et al. (2025), seção 1.5, num contexto bem mais simples que um projeto.
 
 **Conclusão para a hipótese em aberto de `decisoes.md`** ("só os prompts bastam"): para **indícios de agência e de tipo de pedido**, os prompts bastam, e há estudos que fizeram exatamente isso. Para **dizer se o aluno usou ou entendeu o que recebeu**, não bastam. O relatório do trilha precisa dizer isso ao professor.
 
@@ -116,7 +134,7 @@
 ## Decisões provisórias (a confirmar com o usuário)
 
 1. Os estudos de 2026 (Shao et al.; Rinja et al.) entram como base mesmo sendo preprints, porque são os mais próximos do trilha; a versão AIED de Shao et al. não foi conferida.
-2. As sementes TutorTrace (arXiv 2608.26184) e *Three years with classroom AI* (arXiv 2603.22672) foram lidas na releitura (seções 1.3 e 1.4). A semente *From prompts to propositions* (arXiv 2504.18691) **não foi lida**.
+2. As sementes TutorTrace (arXiv 2608.26184) e *Three years with classroom AI* (arXiv 2603.22672) foram lidas na releitura (seções 1.3 e 1.4). A semente *From prompts to propositions* (arXiv 2504.18691) também foi lida (seção 1.5).
 
 ## Lacunas
 
@@ -136,6 +154,7 @@ Nenhum: os trabalhos centrais deste bloco são abertos. Bastani et al. (2025) é
 | Rinja et al. (2026), arXiv 2604.27134 | D | Texto completo | Busca instrumental × executiva com IA; colar o enunciado prevê nota menor |
 | Barron et al. (2026), TutorTrace, arXiv 2608.26184 | D | Texto completo (releitura) | Pedido guiado × dependente classificável pelo texto; o pedido sozinho é relato incompleto; quem delega pode concluir a tarefa |
 | Ma et al. (2026, três anos), arXiv 2603.22672 | D | Texto completo (releitura) | Tipo de pedido dominante muda a cada turma; nota igual à da turma sem IA |
+| Alfageeh et al. (2025), arXiv 2504.18691 | D | Texto completo (releitura) | Mudança entre prompts seguidos extraída por LLM; o resumo afirma mais que o teste sustenta |
 | Bastani et al. (2025), PNAS | A | Texto completo (no B08) | Dano à aprendizagem sem salvaguardas (contraste) |
 | arXiv 2608.05898 (análise de programas de disciplina) | D | Só resumo | Claude Code é a ferramenta mais citada nas disciplinas |
 | arXiv 2604.17460 (currículo para Claude Code) | D | Só resumo | Mudança de escrever para revisar |
