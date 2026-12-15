@@ -110,7 +110,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Revisão na IJAIED, s40593-025-00524-3 (Springer). **Lido**: Nathaniel et al. (2025), acesso aberto (B05, seção 1).
 - Barke, James e Polikarpova (2023), OOPSLA (ACM, aberto). **Lido** (B05, seção 2.6).
 - Lau e Guo (2023), ICER (ACM). **Lido** (B05, seção 2.9; cópia de acesso público da NSF).
-- Ghimire e Edwards (2024), AIED (Springer). N
+- Ghimire e Edwards (2024), AIED (Springer), pp. 259–267. **Sem acesso** (2026-12-14): sem cópia aberta achada; o dblp pediu verificação anti-robô (não contornada) e o proxy da CAPES para a Springer voltou à página inicial do portal. Tentar de novo com o usuário.
 - Estudos brasileiros: localizar e ler na SBC OpenLib (SBIE, WEI, RBIE, SBES), com referência completa. S
 
 ### B06: estudos empíricos (parte B)
