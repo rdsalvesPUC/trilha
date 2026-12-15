@@ -294,7 +294,13 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
   4. **Se o professor exigir o trilha, é uso institucional** (verbete 88). Os deveres de governança, comunicação e registro passam a ser da PUCPR. Isso conversa com a ideia de atrelar parte da nota ao uso ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)).
   5. **Dados para terceiros.** A norma veda usar conteúdo de estudantes para treinar modelos de terceiros sem autorização específica (art. 15; art. 39, § 2º, V). Se a análise da fase de avaliação mandar a trilha para um modelo comercial, os termos desse provedor sobre treinamento entram na conta. É ponte com o B07.
   6. **A norma também dá base ao objeto do trilha.** Ela inclui a formulação de comandos no uso pedagógico (art. 8º, § 2º), pede metacognição sobre decisões mediadas por IA (art. 30, VI) e pede autoria compatível com a contribuição humana efetiva (art. 10, § 1º). Na minha leitura, a trilha é um jeito de o aluno mostrar essa contribuição. A norma não fala de registro de prompts; a ligação é minha.
-- O **Código Humanitas** da PUCPR (agosto de 2026), um código de uso responsável de IA com 12 artigos, que pelo que noticia a imprensa não trata de avaliação de alunos, **não foi lido**. A Resolução CONSUN 274/2024, citada nos planos de ensino, não foi achada na busca deste bloco. Depois o usuário achou o PDF público, lido no B01 (seção 3.3).
+- **Brasil. Conselho Nacional de Educação (2026).** Parecer CNE/CP nº 15/2026, aprovado em 1º de setembro de 2026 e homologado em 11 de novembro de 2026: Diretrizes para a Utilização da Inteligência Artificial na Educação Brasileira. <https://www.gov.br/mec/pt-br/cne/2026/setembro-2026/pcp015_26.pdf>. **Texto completo** (PDF oficial do MEC, 65 páginas; lido em 2026-12-15, com foco nas seções 6 e 8). **Institucional (E).**
+  - **Educação superior (seção 6, p. 20–23):** cada instituição faz sua política, que pode prever declaração de uso. Entre as competências, a reflexão crítica e metacognitiva sobre decisões mediadas por IA e a compreensão dos limites entre apoio tecnológico e produção intelectual própria (seção 6.2, p. 21).
+  - **O risco depende do uso, não da tecnologia (seção 8, p. 24):** aplicações tecnologicamente semelhantes podem ter riscos distintos quando usadas para apoio pedagógico ou para processos avaliativos.
+  - **Exemplos de cada nível (seção 8, p. 25–28):** feedback formativo e acompanhamento de aprendizagem **sem repercussão direta e automática sobre a nota** são risco moderado. As mesmas ferramentas, se passam a influenciar a nota, são alto risco, e pedem avaliação de impacto, rastreabilidade, contestação e "alternativas menos invasivas". O monitoramento permanente dos estudantes é incompatível com as diretrizes.
+  - **A classificação é orientativa e não exaustiva** (seção 8, p. 28).
+  - **Leitura para o trilha:** o parecer confirma o que a resolução já dizia (itens 1 a 3 acima) e acrescenta o argumento de que o mesmo instrumento muda de risco conforme o uso. Na minha leitura, isso pesa a favor de declarar o uso da trilha antes do semestre (B07, cuidado 5). Como na resolução, o enquadramento é da PUCPR, e a captura do MVP não é sistema de IA.
+- O **Código Humanitas** da PUCPR (agosto de 2026): o site oficial (nuncaparedepensar.com.br, consultado em 2026-12-15) descreve um texto com 12 artigos e 5 cláusulas para o usuário **colar no início de uma conversa com uma IA**, para que ela devolva a decisão a quem pergunta, cite fontes e aponte vieses. O artigo 1 é público: "A decisão final é minha". O texto integral só é liberado depois de preencher nome e e-mail e aceitar um termo, o que esta pesquisa não faz; **não foi lido**. Na minha leitura, ele não trata de avaliação, mas conversa com o escopo, que quer o aluno com "a IA sob controle" ([escopo, seção 1](../escopo.md#premissa-abraçar-a-ia-não-lutar-contra-ela)). Se um aluno colar o código numa sessão gravada, ele aparece na trilha como um prompt longo. A Resolução CONSUN 274/2024, citada nos planos de ensino, não foi achada na busca deste bloco. Depois o usuário achou o PDF público, lido no B01 (seção 3.3).
 
 ## Síntese do bloco
 
@@ -310,7 +316,8 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 ## Lacunas
 
 - Resolução CONSUN 274/2024 e Diretrizes para uso de IA da PUCPR: lidas depois, no B01 (seção 3.3).
-- Parecer CNE/CP nº 15/2026, que fundamenta a resolução: não lido.
+- Parecer CNE/CP nº 15/2026: lido (seção 3.4).
+- Código Humanitas: texto integral atrás de cadastro e aceite de termo; não lido (seção 3.4).
 - Clássicos de portfólio e diário de bordo (Moon, autores brasileiros): livros, não lidos. Paulson et al. (1991) foi lido. A distinção entre trilha e portfólio (seção 2.1) não depende deles.
 - Hattie e Timperley (2007) e Sadler (1989) entram de segunda mão até a nova sessão da CAPES.
 - Nenhum estudo encontrado dá nota pelo **conteúdo** do registro de prompts. Dois dão um pouco de nota pela **entrega** do registro (Alves e Cipriano, 2025; Scholl et al., 2024), mas usam o registro para pesquisa.
@@ -344,6 +351,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 | Paulson, Paulson e Meyer (1991), Educational Leadership | C | Texto completo (ASCD) | Portfólio exige escolha e reflexão do aluno; no fim, só o que ele aceita tornar público |
 | Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints | D | Texto completo | Portfólio e IA: triagem por IA, julgamento do docente; nada sobre registro de prompts |
 | Tessaro (2026), Revista Docência do Ensino Superior | A | Texto completo | Portfólio em dupla com entrega parcial comentada; achados são discurso dos alunos |
+| Parecer CNE/CP nº 15/2026 | Norma | Texto completo (PDF do MEC) | Risco muda com o uso; exemplos de risco moderado e alto |
 | Resolução CNE/CP nº 1/2026 | Norma | Texto completo (cópia da ABMES) | Avaliação nunca automática; classificação de risco; perfilização e monitoramento; uso institucional |
 | Alves e Cipriano (2025), CSEDU | A | Texto completo (versão do arXiv) | Log entregue valeu 0,5 de 20; roteiro de duas soluções; a decisão ficou na conclusão escrita, fora dos prompts |
 

@@ -273,7 +273,7 @@ O que Biggs (2014) diz, em paráfrase:
 
 ## Lacunas
 
-- **A Resolução CONSUN 274/2024**, com as Diretrizes de IA da PUCPR em anexo, foi lida depois, no PDF público (seção 3.3). Falta o **Código Humanitas** (agosto de 2026), citado no B02, que pode ter mudado a política.
+- **A Resolução CONSUN 274/2024**, com as Diretrizes de IA da PUCPR em anexo, foi lida depois, no PDF público (seção 3.3). O **Código Humanitas** (agosto de 2026) não foi lido: o texto integral exige cadastro e aceite de termo, e a página pública mostra um texto para colar numa IA, não uma política de avaliação (B02, seção 3.4).
 - **Planos do 7º e 8º período:** continuam faltando. O Anexo A do PPC traz as ementas, mas sem RA nem indicadores. Os Projetos Finais (Desenvolvimento Ágil de Produto I e II), que são certificadores e o caso mais provável de uso do trilha, ficaram sem análise de RA.
 - **Figuras do PPC em imagem** (mapa de competências, matriz por competência, contínuo da aprendizagem ativa, relação de eletivas): não lidas. O mapa de competências diria **onde cada EC é internalizado e onde é mobilizado**, o que é essencial para a régua. Pedir o mapa ao pedagogo ou à coordenação.
 - **Fink (2003) e Krathwohl (2002):** só citados pelo PPC; a leitura fica para o B03. A referência de Krathwohl foi conferida: *Theory Into Practice*, 41(4), 212–218, <https://doi.org/10.1207/s15430421tip4104_2>.

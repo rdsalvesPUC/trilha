@@ -22,7 +22,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C1. Ler como o diálogo evoluiu, não contar
 
 - **O trilha hoje:** o nível 1 analisa "quantas sessões abriu, como o diálogo evoluiu, como o trabalho foi escopado [...], executado e revisado" ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)). O cabeçalho do relatório traz o número de sessões e de prompts ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)).
-- **Os autores:** a contagem diz pouco. Nos estudos, ela só serviu para achar onde olhar, e o sentido veio de ler o conteúdo (Blikstein, B02, seção 2.2). Quem fez mais prompts pediu menos soluções prontas (Scholl et al., B05, seção 2.2). Prompt longo não foi prompt melhor (estudo da UFPI, B05, seção 5). Biggs pede julgamento holístico contra rubrica (B01, seção 4). Alfageeh et al. (2025) mostram que dá para seguir a evolução entre prompts seguidos só pelo texto (B06, seção 1.5).
+- **Os autores:** a contagem diz pouco. Nos estudos, ela só serviu para achar onde olhar, e o sentido veio de ler o conteúdo (Blikstein, B02, seção 2.2). Quem fez mais prompts pediu menos soluções prontas (Scholl et al., B05, seção 2.2). Prompt longo não foi prompt melhor (estudo da UFPI, B05, seção 5). Biggs pede julgamento holístico contra rubrica (B01, seção 4). Alfageeh et al. (2025) mostram que dá para seguir a evolução entre prompts seguidos só pelo texto (B06, seção 1.5). Junus e Brophy (2026) distinguem os alunos pelos movimentos de avaliação escritos na conversa ("testei e ainda falha", "volta à versão anterior"), não pelo tamanho do prompt (B06, seção 1.6).
 - **Veredito:** **confirma** a leitura de como o diálogo evoluiu e **acrescenta** um limite para a contagem. Na minha leitura, números no cabeçalho servem para orientar a leitura, não como indício.
 - **Certeza:** fraca, mas consistente em vários estudos.
 - **Leitura pendente:** nenhuma que mude o ponto.
@@ -74,7 +74,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
   - o *evidence-centered design* dá nome ao que falta entre a trilha e a nota (B02, seção 2.2).
 - **Veredito:** **confirma**. **Acrescenta** que a norma pede mais que "indícios": validação, contestação e rastreabilidade.
 - **Certeza:** norma e teoria.
-- **Leitura pendente:** Parecer CNE/CP nº 15/2026, que fundamenta a resolução.
+- **Leitura pendente:** nenhuma. O Parecer CNE/CP nº 15/2026 foi lido e acrescenta que o mesmo instrumento muda de risco conforme o uso: acompanhamento sem efeito na nota é risco moderado; se influir na nota, alto (B02, seção 3.4).
 
 ### C6. O relatório não ranqueia nem dá pontuação
 
@@ -181,7 +181,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 - **Os autores:** na PUCPR, o professor libera, limita ou proíbe a IA por disciplina, e várias disciplinas proíbem (B01, seção 3.3). O uso indevido é passível de sanção disciplinar (Resolução CONSUN 274/2024; B07, seção 3.4). Nessas disciplinas, a trilha vira prova de infração, e o aluno tem todo incentivo a desligar a gravação (B07, seção 5).
 - **Veredito:** **escopo silente** sobre disciplinas que proíbem a IA. Na minha leitura, a premissa do escopo vale onde a IA é permitida; onde é proibida, o uso da trilha é outro, e cabe dizer qual antes do semestre (B07, cuidado 5).
 - **Certeza:** documento institucional.
-- **Leitura pendente:** Código Humanitas da PUCPR.
+- **Leitura pendente:** o Código Humanitas da PUCPR. O texto integral exige cadastro e aceite de termo; a parte pública é um texto para o aluno colar numa IA, não uma política de avaliação (B02, seção 3.4).
 
 ### C18. A declaração de uso
 
@@ -197,7 +197,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 - **Os autores:** nenhum estudo lido tem alunos usando ferramentas agênticas (B06, seção 3). Com desenvolvedores, a contestação aparece nas mensagens da pessoa, e a coleta por hook é muito próxima da do trilha (B06, seção 3). Com um agente que decompõe a tarefa sozinho, o prompt mostra menos da decisão (B03, seção 2.3). Num estudo de PRs feitos com o Claude Code, o PR não trazia a justificativa da implementação, e os autores pedem registrar o fluxo desde os prompts (Watanabe et al., B06, seção 3).
 - **Veredito:** **acrescenta**. O trilha grava o terreno que a literatura ainda não estudou. Na minha leitura, isso pesa a favor de testar a hipótese 6 (C2) justamente com ferramentas agênticas.
 - **Certeza:** lacuna.
-- **Leitura pendente:** o trabalho em andamento da ASEE sobre padrões de interação, sem acesso na releitura (plano da releitura, seção 4).
+- **Leitura pendente:** nenhuma acessível sem login.
 
 ### C20. Alunos de todos os períodos
 
@@ -452,11 +452,7 @@ O 7º e o 8º período ficam fora. Dos planos, só o de DevOps (7º) foi lido; o
 1. **Nenhum estudo com alunos usando ferramentas agênticas**, e quase nenhum com alunos de períodos avançados. É a maior lacuna (B05, B06; C19 e C20).
 2. **Nenhum estudo avalia o conteúdo do registro de prompts com nota.** Em dois, a **entrega** do registro valeu pontos, para pesquisa (B02, seção 2.3; B05, seção 2.2). Nenhum estuda a percepção dos alunos de terem os prompts registrados por uma ferramenta (B07).
 3. **Produção brasileira:** quatro estudos lidos (B05, seção 5), nenhum com registro automático nem com nota.
-4. **Documentos institucionais não lidos:**
-   - Código Humanitas da PUCPR;
-   - Parecer CNE/CP nº 15/2026, que fundamenta a Resolução CNE/CP nº 1/2026.
-
-   (B01, B02.)
+4. **Documento institucional não lido:** o Código Humanitas da PUCPR, cujo texto integral exige cadastro e aceite de termo (B02, seção 3.4).
 5. **Planos do 7º e 8º período**, salvo DevOps, e o mapa de competências em imagem (B01).
 6. **Equidade:** nenhum estudo sobre quem a leitura de prompts prejudica (B07, seção 3.2).
 7. **Textos não lidos que dependem da CAPES ou da biblioteca** (seção 9).
@@ -509,3 +505,4 @@ Situação em 2026-12-15. A CAPES estava sem login na última tentativa; os iten
 | Dreyfus e Dreyfus (1980); Sheridan e Verplank (1978) | DTIC em manutenção (2026-12-14 e 2026-12-15) | Baixo | Seção 4 |
 | Livros: Biggs e Tang; Wiggins e McTighe; Fink; Anderson e Krathwohl; Biggs e Collis; Moon; Perrenoud; Hoffmann; Luckesi; Villas Boas; Scriven (capítulo) | E-books da CAPES ou biblioteca da PUCPR, com login do usuário | Baixo a médio | C4, C21 |
 | Nelson-Le Gall (1985); Karabenick (2004); Veenman (2005); estudo de Utrecht (2025); Ghimire e Edwards (2024) | Sem acesso legítimo (B04, B05) | Baixo | — |
+| Código Humanitas da PUCPR | Texto integral só com cadastro (nome e e-mail) e aceite de termo, que esta pesquisa não faz | Baixo: não trata de avaliação | C17 |

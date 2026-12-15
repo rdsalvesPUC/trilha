@@ -86,6 +86,20 @@
   3. **"Mudança brusca de estratégia = dificuldade" não tem sustentação aqui.** Se vier a ser um indício do nível 1, precisa de outra evidência.
   4. A extração por LLM foi conferida só pelos autores, sem concordância entre avaliadores. Comparado ao TutorTrace (seção 1.3), que mediu a concordância do modelo com humanos, é um precedente mais fraco para a análise assistida por IA.
 
+### 1.6 Junus e Brophy (2026): os registros de conversa entregues em aula
+
+- **Junus, F. B. e Brophy, S. P. (2026).** Work-in-progress: investigating novice end-user programmers' problem-solving through student–GenAI interaction patterns. *2026 ASEE Annual Conference & Exposition*, artigo nº 53823. <https://peer.asee.org/61057>. **Texto completo** (PDF do ASEE PEER, 11 páginas; lido em 2026-12-15, depois de duas falhas na releitura). **Trabalho em andamento, estudo piloto (D):** não conferi o tipo de revisão da conferência. **Empírico.**
+  - **Contexto (p. 5):** disciplina de primeiro ano de engenharia, 90 alunos, uma tarefa em aula com MicroPython. Cada aluno usou a IA que preferia e entregou o **link da conversa**. Para impedir que colassem o enunciado, o professor deu as instruções **oralmente**.
+  - **Quem ficou nos dados (p. 5):** 78 entregas, 61 sem duplicatas, 41 analisáveis; 16 links não abriam.
+  - **Análise (p. 5–6):** contagens por aluno e codificação dedutiva de cada episódio em baixo, moderado ou alto, só pelo texto do prompt, olhando os turnos vizinhos quando o prompt era ambíguo. No nível moderado, "pastorear" (dirigir a IA até convergir: voltar atrás, mudar restrições, verificar) × "derivar" (aceitar e pedir outra coisa, sem crítica). O texto não informa concordância entre codificadores.
+  - **Achados (p. 6, tabela I):** 40,7% de interação baixa, 53,7% moderada e 5,6% alta; no moderado, 68,3% de derivar.
+  - **Conclusão dos autores (p. 8):** o que distingue os alunos "pode não ser" o tamanho ou a especificidade do prompt, e sim se o aluno **externaliza** os movimentos de avaliação (interpretar o erro, conferir o requisito) na conversa. Exemplo de derivar: três pedidos seguidos de "gera o código", sem diagnóstico. Exemplo de pastorear: "vamos voltar ao código abaixo porque...".
+  - **Leitura para o trilha:**
+    1. **É mais um apoio para ler a sequência, não o tamanho.** Converge com Scholl et al. e com o estudo da UFPI (B05): o prompt longo não é, sozinho, o bom prompt. Os indícios que os autores usam ("testei e ainda falha", "volta à versão anterior", "confere se...") estão no texto da pessoa, que é o que o trilha grava ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)).
+    2. **A entrega manual perdeu dados de novo:** 16 de 61 links não abriam. É o terceiro caso, depois de Blikstein (B02) e Scholl et al. (B05).
+    3. **Dar o enunciado oralmente muda o sinal de "colou o enunciado".** Na minha leitura, o indício 1 do B09 depende de como a tarefa chega ao aluno.
+    4. **Não transfere direto:** piloto, uma tarefa curta, alunos de engenharia de primeiro ano e chat, sem ferramenta agêntica nem nota.
+
 ## 2. Só os prompts × prompt e resposta (checkpoint 2)
 
 | Estudo | O que analisou | O que dependeu da resposta da IA |
@@ -214,6 +228,7 @@ Nenhum: os trabalhos centrais deste bloco são abertos. Bastani et al. (2025) é
 | Baumann et al. (2026), SWE-chat, COLM 2026, arXiv 2604.20779 | A | Texto completo (releitura) | Sessões reais com agentes de código: delegar a escrita convive com contestar o agente; coleta por hook ligada aos commits, com remoção de dados pessoais |
 | Murphy-Hill, Butler e Savelieva (2026), arXiv 2607.01418 | D | Texto completo | Adoção de agentes de linha de comando pelos colegas; dúvida sobre iniciantes (opinião) |
 | Watanabe et al. (2025), TOSEM (aceito), arXiv 2509.14745 | A | Texto completo | PRs feitos com o Claude Code: o PR não mostra a justificativa; os autores pedem registrar desde os prompts |
+| Junus e Brophy (2026), ASEE (trabalho em andamento) | D | Texto completo | Distinção pelos movimentos de avaliação escritos na conversa, não pelo tamanho; entrega manual perde dados |
 | Bastani et al. (2025), PNAS | A | Texto completo (no B08) | Dano à aprendizagem sem salvaguardas (contraste) |
 | Geng et al. (2026), arXiv 2608.05898 (análise de programas de disciplina) | D | Texto completo (releitura) | Claude Code é a ferramenta mais citada; nota apoiada em trabalho com IA e quase sem prova presencial; registro do processo sugerido, não testado |
 | Gordon et al. (2026), relatório da ACM Task Force on GenAI and Programming Assessment | D | Texto completo (releitura) | Professores mudam a avaliação mais por controle do ambiente (prova presencial, oral) que por processo; pedir prompts e transcrições é minoria |
