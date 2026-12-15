@@ -147,6 +147,20 @@
   3. **O critério dos alunos ("como" e "quanto") é parcialmente o que o nível 1 tenta ler**: pedir partes ou a solução inteira aparece na mensagem; copiar com ou sem entendimento, não ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)).
   4. Os três textos são de 2022–2023 e escritos em grande parte pelo mesmo grupo de autores; contam como uma voz, não três.
 
+### 2.9 Lau e Guo (2023): o que os professores planejavam no começo de 2023
+
+- **Lau, S. e Guo, P. J. (2023).** From "ban it till we understand it" to "resistance is futile": how university programming instructors plan to adapt as more students use AI code generation and explanation tools such as ChatGPT and GitHub Copilot. *ICER '23*. <https://doi.org/10.1145/3568813.3600138>. **Revisado (A), texto completo** (releitura de 2026-12-14; cópia de acesso público da NSF). Entrevistas com 20 professores de programação introdutória de 9 países, no começo de 2023, como exercício de imaginar o futuro (seções 4 e 4.4).
+  - **Todos começaram pela fraude** sem que a pergunta tocasse nisso; a preocupação era tirar boa nota sem aprender (seção 5.2).
+  - **Uma professora já pedia a conversa entregue:** um exercício opcional em que o aluno resolve um problema com o ChatGPT e entrega a **transcrição anotada com reflexões** (seção 5.2).
+  - **Avaliar o processo, como em engenharia de software (seção 5.3):** um professor lembra que nessas disciplinas já se avalia o processo (ramos, pull requests, revisão de código dos colegas) e pergunta se dá para levar isso ao CS1; ele mesmo ressalva que uma IA futura pode inventar explicações convincentes do processo.
+  - **Avaliar projetos abertos pela história do trabalho com a IA (seção 5.4):** "me conte o que você tentou fazer com a IA e não deu certo, e por quê"; quem só apertou o botão não tem história para contar.
+  - **Cinco professores contrários à IA no início do curso queriam usá-la em disciplinas avançadas**, como laboratórios de engenharia de software (seção 7).
+  - **Limites (seção 4.4):** maioria dos Estados Unidos, entrevistas só em inglês, respostas ancoradas nas ferramentas de 2023.
+- **Leitura para o trilha:**
+  1. **O desenho do trilha já aparece como ideia de professor**, em duas peças: a avaliação do processo pelo pull request, como em engenharia de software, e a conversa entregue com reflexão. O escopo junta as duas: a trajetória vai junto com o PR ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)). Em 2023 era ideia, não prática avaliada.
+  2. **A ressalva do próprio professor vale para o trilha:** uma explicação do processo pode ser fabricada. O registro gravado a cada prompt é mais difícil de fabricar do que uma narrativa, mas, na minha leitura, só se o aluno não puder editá-lo antes de entregar, e o escopo também quer que o aluno leia o relatório antes ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)). As duas coisas precisam conviver.
+  3. **Disciplinas avançadas de engenharia de software são onde até os professores resistentes aceitavam a IA.** Aproxima o público do trilha (projetos com PR) do lugar onde a IA era mais aceita em 2023.
+
 ## 3. Catálogo de métodos e categorias (checkpoint 3)
 
 ### 3.1 Tabela comparativa
@@ -224,6 +238,7 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 | Prather et al. (2023), *The robots are here*, ITiCSE | B | Em parte (releitura) | Avaliar o processo sem registro de prompts; alunos julgam pelo "como" e "quanto" |
 | Scholl e Kiesler (2024), FIE | A | Texto completo (releitura) | Mesma turma do DELFI, por questionário; autorrelato a cruzar com os protocolos |
 | Hak et al. (2025), Koli Calling | A | Texto completo (releitura) | Pedido "me ensine" voltou com código pronto; autorrelato × tela; pseudoaprendizado |
+| Lau e Guo (2023), ICER | A | Texto completo (releitura) | Professores: fraude primeiro; avaliar o processo pelo PR; transcrição com reflexão; IA aceita em disciplinas avançadas |
 | Rahe e Maalej (2025), FSE | A | Texto completo (releitura) | Pedir a solução veio depois de tentar, visto nas submissões; código converge para o gerado |
 | Prather et al. (2023), TOCHI | A | Texto completo (releitura) | Iniciantes com Copilot: pastorear e derivar, vistos só por observação |
 | Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |

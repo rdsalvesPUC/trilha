@@ -106,10 +106,10 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Denny et al. (2024), *Communications of the ACM*. **Lido** (B05, seção 2.8).
 - Scholl, Schiffner e Kiesler (2024): **Lido** inteiro (B05, seção 2.2); Scholl e Kiesler (2024), FIE (IEEE): **Lido** (B05, seção 2.2; versão do arXiv 2407.20792).
 - Rahe e Maalej (2025), arXiv 2501.10091. **Lido** (B05, seção 2.3).
-- *AI in the classroom*, EIT (2025), s10639-025-13337-7 (Springer). R
+- *AI in the classroom*, EIT (2025), s10639-025-13337-7 (Springer). **Lido** no B08 (seção 4, Güner e Er); o B05, seção 2.4, aponta para lá.
 - Revisão na IJAIED, s40593-025-00524-3 (Springer). N
 - Barke, James e Polikarpova (2023), OOPSLA (ACM, aberto). **Lido** (B05, seção 2.6).
-- Lau e Guo (2023), ICER (ACM). N
+- Lau e Guo (2023), ICER (ACM). **Lido** (B05, seção 2.9; cópia de acesso público da NSF).
 - Ghimire e Edwards (2024), AIED (Springer). N
 - Estudos brasileiros: localizar e ler na SBC OpenLib (SBIE, WEI, RBIE, SBES), com referência completa. S
 
