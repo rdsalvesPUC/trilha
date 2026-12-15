@@ -69,8 +69,8 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Collins, Brown e Newman (1989), aprendizagem cognitiva (capítulo; há relatório técnico). S
 - Kalyuga et al. (2003), *Educational Psychologist* (T&F; tentar de novo). R
 - Dreyfus e Dreyfus (1980), relatório (aberto no DTIC). N
-- Framework APCP, arXiv 2508.14825. N
-- Metamodelo de autonomia, arXiv 2609.06720. N
+- Framework APCP, arXiv 2508.14825: **Lido** (B03, seção 2.3; Yan, 2025).
+- Metamodelo de autonomia, arXiv 2609.06720: **Lido** (B03, seção 2.3; Hasan et al., 2026).
 
 ### B04: autorregulação
 - Nelson-Le Gall (1981), p. 231–246 (Elsevier). **Lido** na releitura.

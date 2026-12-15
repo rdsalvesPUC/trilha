@@ -32,7 +32,7 @@
 - **Parasuraman, R., Sheridan, T. B. e Wickens, C. D. (2000).** A model for types and levels of human interaction with automation. *IEEE Transactions on Systems, Man, and Cybernetics, Part A*, 30(3), 286–297. <https://doi.org/10.1109/3468.844354>. **Só resumo.**
   - Dividem o que pode ser automatizado em quatro funções: **aquisição** de informação, **análise** de informação, **seleção de decisão e de ação**, e **implementação** da ação. Cada função pode ser automatizada num nível diferente, do manual ao automático. **Teórico.**
   - **Leitura para o trilha:** o modelo separa o que o usuário mistura quando diz "a IA fez". Um aluno do 6º período pode deixar a IA **implementar** (escrever o código) e manter consigo a **seleção da decisão** (qual arquitetura, qual padrão). O eixo "quem decide" é a terceira função do modelo, não as outras. Assim, "a IA escreveu todo o código" não implica, por si, falta de autonomia.
-- Sheridan e Verplank (1978), a escala original de dez níveis, não foi lida.
+- Sheridan e Verplank (1978), a escala original de dez níveis, não foi lida; há uma descrição dela de segunda mão no metamodelo da seção 2.3.
 
 ### 2.2 Uma taxonomia de agência no prompt
 
@@ -55,6 +55,25 @@
   1. É a escala mais próxima do eixo "quem decide" que a pesquisa achou, e foi feita com prompts de alunos, sem a resposta da IA, que é o que o trilha grava.
   2. **A agência depende da fase do trabalho.** Uma régua que dê um número por aluno no semestre lê errado. A leitura tem que ser por fase (levantar requisitos, projetar, implementar, verificar).
   3. É um preprint, com uma turma, numa disciplina, com prompts declarados pelo aluno (não gravados automaticamente). Os números não se transferem; a estrutura da escala sim, como ponto de partida a validar.
+
+### 2.3 Escalas de autonomia para IA agêntica (releitura)
+
+Duas sementes do plano, lidas inteiras na releitura (2026-12-14). As duas descrevem **a autonomia da IA**, não a do aluno.
+
+- **Yan, L. (2025).** From passive tool to socio-cognitive teammate: a conceptual framework for agentic AI in human-AI collaborative learning. arXiv 2508.14825. <https://arxiv.org/abs/2508.14825>. **Preprint (D), texto completo**; ensaio conceitual, sem dados próprios.
+  - **O que propõe (seção 4):** o modelo APCP, com quatro níveis de agência **da IA** na aprendizagem colaborativa: instrumento adaptativo (a pessoa planeja e decide tudo; a IA executa o comando), assistente proativo (a IA sugere sem ser chamada; a pessoa tem o veto), colega de aprendizagem (agência dividida e negociada) e par colaborador (persona própria, discorda de propósito). A base é Vygotsky e a aprendizagem colaborativa com computador (CSCL), não a computação.
+  - **IA agêntica × generativa (seção 3, tabela 1):** na generativa, o controle é da pessoa, pelo prompt; na agêntica, é "compartilhado ou da IA", porque o agente quebra o objetivo em subtarefas e age sozinho.
+  - **Agenda (seção 6.3, p. 10–11):** pede interfaces que tornem explícita a divisão do trabalho cognitivo, para atribuir autoria quando um time humano–IA produz algo errado ou plagiado. É pedido de pesquisa, não achado.
+  - Os exemplos de cada nível são estudos citados, alguns preprints; nenhum foi conferido aqui.
+- **Hasan, M. M., Hasan, M. T., Zhang, Z., Kulonen, K., Kalliokoski, K., Christophe, F., Mikkonen, T. e Abrahamsson, P. (2026).** An autonomy-aware metamodel for human–AI collaboration in software engineering. arXiv 2609.06720. <https://arxiv.org/abs/2609.06720>. **Preprint (D), texto completo**; artigo de visão, de engenharia de software, sem alunos.
+  - **O que propõe (seção 3.2):** a autonomia de um ator, humano ou IA, é **função da tarefa, do contexto e do padrão de colaboração**, não uma propriedade fixa. Ela se divide em quatro autoridades: **executar** a tarefa, **decompor** em subtarefas, **iniciar** tarefas sem gatilho externo e **reconfigurar** a colaboração. Daí cinco níveis, de AL0 (ferramenta passiva) a AL4 (orquestrador autônomo), alinhados por faixas à escala de Sheridan e Verplank (tabela 1).
+  - **Validação:** só uma instanciação analítica numa ferramenta de requisitos com vários agentes (seção 4). Os próprios autores chamam o trabalho de visão.
+  - **De segunda mão:** descreve a escala de Sheridan e Verplank (1978) de LA1, a pessoa decide e executa tudo, a LA10, o computador age sozinho e só informa se quiser (seção 3.2.2). É a única descrição da escala original que este bloco tem.
+- **Leitura para o trilha:**
+  1. **Nenhuma das duas mede o aluno.** O APCP serve ao professor que desenha o papel da IA na atividade; o metamodelo serve a quem desenha um processo de engenharia. O eixo "quem decide" do trilha olha o aluno, então nenhuma substitui a HADT (seção 2.2).
+  2. **As quatro autoridades do metamodelo refinam a separação de Parasuraman (seção 2.1).** Na minha leitura, com um agente de código a pergunta deixa de ser só "quem decidiu e quem implementou" e passa a incluir **quem quebrou a tarefa** e **quem tomou a iniciativa**. Um aluno do 6º período pode delegar a execução e guardar a decomposição. Isso é hipótese a validar com o pedagogo, não achado.
+  3. **Com IA agêntica, o prompt mostra menos da decisão.** Se o agente decompõe e inicia subtarefas sozinho (APCP, seção 3; metamodelo, AL3), a mensagem do aluno não diz o que o agente decidiu depois. Na minha leitura, isso reforça o que o B05 achou: a resposta e as ações da IA pesam para o nível 1 ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)), e o MVP grava só a mensagem da pessoa ([escopo, seção 2](../escopo.md#mvp-010)).
+  4. **"Autonomia depende da situação"** aparece aqui como tese e na HADT como dado (a agência varia mais dentro do aluno que entre alunos). As duas apontam para ler por fase, não dar um número por aluno.
 
 ## 3. Ajuda que diminui com a experiência (checkpoint 3)
 
@@ -94,7 +113,7 @@ Três regras de leitura que saem do bloco:
 
 ## Lacunas
 
-- Nenhuma escala de automação **adaptada para educação** foi achada além da HADT. As sementes APCP (arXiv 2508.14825) e o metamodelo de autonomia (arXiv 2609.06720) não foram lidos.
+- Nenhuma escala de autonomia **do aluno** foi achada além da HADT. As duas sementes lidas na releitura (APCP e o metamodelo, seção 2.3) descrevem a autonomia da IA.
 - Nenhum estudo testou a inversão da régua com IA (mais perguntas no início, mais decisão no fim) em alunos de períodos diferentes.
 - A HADT foi aplicada só no primeiro semestre; não se sabe como ela se distribui no 4º ou no 6º período.
 
@@ -117,6 +136,8 @@ Três regras de leitura que saem do bloco:
 | Wood, Bruner e Ross (1976) | C | Registro | Andaime |
 | Collins, Brown e Newman (1989) | C | Fontes secundárias | Retirada gradual da ajuda |
 | Kalyuga et al. (2003) | B | Só resumo | Reversão da expertise |
+| Yan (2025), arXiv 2508.14825 | D | Texto completo (releitura) | APCP: quatro níveis de agência da IA; controle na IA agêntica é compartilhado |
+| Hasan et al. (2026), arXiv 2609.06720 | D | Texto completo (releitura) | Autonomia = executar, decompor, iniciar, reconfigurar; depende da situação |
 
 ## Perguntas para o pedagogo
 
