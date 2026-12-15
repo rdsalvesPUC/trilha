@@ -16,7 +16,7 @@
   1. **A proposta mais próxima do trilha nesta revisão é uma frase:** avaliar a qualidade do prompt ao lado da correção do código, o que lembra os dois níveis do escopo ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)). Mas é implicação dos autores, apoiada num único estudo, sem rubrica nem validação.
   2. **A revisão trata o prompt como habilidade a ensinar, não como registro do processo a ler.** Nenhum dos achados resumidos usa o histórico de prompts para avaliar o aluno.
   3. "Dependência excessiva" em dois terços dos estudos é **preocupação relatada**, não medida; não serve de prevalência.
-- **Prather, J. et al. (2023).** The robots are here: navigating the generative AI revolution in computing education. *ITiCSE Working Group Reports*. arXiv 2310.00658. **Não lido** neste bloco (só o registro da calibração).
+- **Prather, J. et al. (2023).** The robots are here: navigating the generative AI revolution in computing education. *ITiCSE Working Group Reports*. arXiv 2310.00658. Lido na releitura: ver seção 2.7.
 
 **Leitura:** as revisões confirmam que o campo é grande e recente, mas que a evidência é sobretudo descritiva. "Dependência excessiva" aparece como preocupação na maioria dos estudos, sem medida comum.
 
@@ -93,6 +93,24 @@
   2. **O mesmo pedido pode ser aceleração ou exploração** conforme o que a pessoa já sabe. Converge com Kazemitabaar et al. (2023, CHI, seção 2.1): o significado do uso depende do conhecimento prévio.
   3. Os dois são de 2022, antes do chat e dos agentes; o modo de interação dominante mudou desde então (SWE-chat, B06, seção 3).
 
+### 2.7 Textos de posição e o grupo de trabalho do ITiCSE (Becker et al.; Denny et al.; Prather et al.)
+
+- **Becker, B. A., Denny, P., Finnie-Ansley, J., Luxton-Reilly, A., Prather, J. e Santos, E. A. (2023).** Programming is hard – or at least it used to be: educational opportunities and challenges of AI code generation. *SIGCSE 2023*. arXiv 2212.01020. **Revisado (A, texto de posição), texto completo** (releitura de 2026-12-14; seções 4 a 6 com atenção).
+  - **Autoria (seção 5.1.2):** é difícil distinguir a sugestão do Copilot do autocompletar comum do editor; se o aluno não consegue distinguir, seria injusto tratar o uso como fraude, e fica em aberto quanto conteúdo pode ser gerado por máquina sem tirar a autoria da pessoa.
+  - **Conclusão (seção 6):** a ênfase deve passar de escrever código para ler e avaliar código.
+- **Denny, P., Prather, J., Becker, B. A., Finnie-Ansley, J., Hellas, A., Leinonen, J., Luxton-Reilly, A., Reeves, B. N., Santos, E. A. e Sarsa, S. (2024).** Computing education in the era of generative AI. *Communications of the ACM*. arXiv 2306.02608 (versão aceita em junho de 2023). **Revisado (B, ensaio), texto completo.**
+  - Soluções geradas por IA "não deixam rastro" de comunicação com outra pessoa, ao contrário de encomendar o trabalho a terceiros (seção 2.2.1).
+  - Propõe tarefas de especificação e de descrever passos computacionais em linguagem natural; isso seria uma habilidade nova a ensinar (seções 3.4.2 e 3.4.3). Conclui com "adotar ou perecer" (seção 4).
+- **Prather, J., Denny, P., Leinonen, J., Becker, B. A. et al. (2023).** The robots are here: navigating the generative AI revolution in computing education. *ITiCSE Working Group Reports*. arXiv 2310.00658. **Revisado (B, relatório de grupo de trabalho), lido em parte** (seções 4.2, 4.4.5, 5.1, 5.4 e 8.1 com atenção; o resto por alto). Revisão de literatura, questionário com 57 professores e 171 alunos (recrutados por listas e bola de neve), entrevistas com 22 educadores escolhidos por terem planos concretos de mudança, e testes de desempenho de modelos.
+  - **Avaliação (seção 5.4):** os entrevistados relatam provas presenciais e orais, menos peso no trabalho de casa e, como alternativa, **avaliar o processo**: entrega em etapas, reflexão, entrevistas, portfólios ou diários, apresentações. Um entrevistado diz que a entrega escrita deixou de ser evidência de que houve trabalho intelectual; outro, que corrigir o processo vai dar muito mais trabalho ao professor.
+  - **Alunos (seção 4.4.5):** a maioria acha que a IA deve ser permitida conforme a situação (nível da disciplina, peso da avaliação, objetivo e tamanho da tarefa) ou conforme o **como** (com entendimento, não copiar e colar às cegas) e o **quanto** (partes, não a solução inteira).
+  - **Dados (seção 8.1):** poucos conjuntos de dados públicos têm conversas de alunos com a IA.
+- **Leitura para o trilha:**
+  1. **A falta de rastro é o ponto de partida do trilha.** Denny et al. veem a ausência de rastro como risco de fraude; o escopo cria o rastro, mas com outra premissa: abraçar a IA, não detectar o uso ([escopo, seção 1](../escopo.md#premissa-abraçar-a-ia-não-lutar-contra-ela)). Becker et al. dão um argumento a favor dessa premissa: a fronteira entre sugestão da IA e autocompletar já é difusa.
+  2. **Na lista de formas de avaliar o processo do grupo de trabalho não aparece o registro de prompts.** Aparecem diário, entrevista, entrega em etapas. Na minha leitura, o trilha seria mais uma forma nessa lista, que precisa responder à objeção do custo para o professor.
+  3. **O critério dos alunos ("como" e "quanto") é parcialmente o que o nível 1 tenta ler**: pedir partes ou a solução inteira aparece na mensagem; copiar com ou sem entendimento, não ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)).
+  4. Os três textos são de 2022–2023 e escritos em grande parte pelo mesmo grupo de autores; contam como uma voz, não três.
+
 ## 3. Catálogo de métodos e categorias (checkpoint 3)
 
 ### 3.1 Tabela comparativa
@@ -143,7 +161,6 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 ## Decisões provisórias (a confirmar com o usuário)
 
 1. Os estudos brasileiros ficaram **só no trecho de busca**, sem leitura e sem referência completa; entram como sinal de lacuna, não como fonte.
-2. Prather et al. (2023, *The robots are here*), Becker et al. (2023), Denny et al. (2024), CodeHelp e CodeAid **não foram lidos**: o bloco priorizou estudos com dados de interação dos alunos.
 
 ## Lacunas
 
@@ -166,6 +183,9 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 | Liffiton et al. (2023), CodeHelp, Koli Calling | A | Texto completo (releitura) | O professor lê os pedidos de cada aluno; visão "sem filtro", usada para ensinar, não para dar nota |
 | Kazemitabaar et al. (2024), CodeAid, CHI | A | Texto completo (releitura) | Dados escondidos dos professores; 57% usaram também o ChatGPT; professores pedem painel, mas citam GDPR e o aluno observado |
 | Barke, James e Polikarpova (2023), OOPSLA | A | Texto completo (releitura) | Aceleração × exploração; comentários como prompt; quase nada passa por mensagem |
+| Becker et al. (2023), SIGCSE | A | Texto completo (releitura) | Autoria difusa entre sugestão da IA e autocompletar; ler e avaliar código |
+| Denny et al. (2024), CACM | B | Texto completo (releitura) | Gerar com IA "não deixa rastro"; especificação como habilidade |
+| Prather et al. (2023), *The robots are here*, ITiCSE | B | Em parte (releitura) | Avaliar o processo sem registro de prompts; alunos julgam pelo "como" e "quanto" |
 | Prather et al. (2023), TOCHI | A | Texto completo (releitura) | Iniciantes com Copilot: pastorear e derivar, vistos só por observação |
 | Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |
 | Scholl, Schiffner e Kiesler (2024), DELFI | A | Parcial | Protocolos entregues; volume de prompts × pedidos de solução |
