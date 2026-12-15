@@ -16,7 +16,7 @@
   1. **A proposta mais próxima do trilha nesta revisão é uma frase:** avaliar a qualidade do prompt ao lado da correção do código, o que lembra os dois níveis do escopo ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)). Mas é implicação dos autores, apoiada num único estudo, sem rubrica nem validação.
   2. **A revisão trata o prompt como habilidade a ensinar, não como registro do processo a ler.** Nenhum dos achados resumidos usa o histórico de prompts para avaliar o aluno.
   3. "Dependência excessiva" em dois terços dos estudos é **preocupação relatada**, não medida; não serve de prevalência.
-- **Prather, J. et al. (2023).** The robots are here: navigating the generative AI revolution in computing education. *ITiCSE Working Group Reports*. arXiv 2310.00658. Lido na releitura: ver seção 2.7.
+- **Prather, J. et al. (2023).** The robots are here: navigating the generative AI revolution in computing education. *ITiCSE Working Group Reports*. arXiv 2310.00658. Lido na releitura: ver seção 2.8.
 
 **Leitura:** as revisões confirmam que o campo é grande e recente, mas que a evidência é sobretudo descritiva. "Dependência excessiva" aparece como preocupação na maioria dos estudos, sem medida comum.
 
@@ -114,7 +114,22 @@
   2. **O mesmo pedido pode ser aceleração ou exploração** conforme o que a pessoa já sabe. Converge com Kazemitabaar et al. (2023, CHI, seção 2.1): o significado do uso depende do conhecimento prévio.
   3. Os dois são de 2022, antes do chat e dos agentes; o modo de interação dominante mudou desde então (SWE-chat, B06, seção 3).
 
-### 2.7 Textos de posição e o grupo de trabalho do ITiCSE (Becker et al.; Denny et al.; Prather et al.)
+### 2.7 Hak et al. (2025): a intenção do prompt não é o que acontece depois
+
+- **Hak, J., Johnson, N. L., Amoozadeh, M., Alipour, A. e Chattopadhyay, S. (2025).** Observing without doing: pseudo-apprenticeship patterns in student LLM use. *Koli Calling '25*. <https://doi.org/10.1145/3769994.3770027>. arXiv 2510.04986. **Revisado (A), texto completo** (releitura de 2026-12-14; lido na versão do arXiv). Estudo misto com observação.
+  - **Desenho (seções 3.1 a 3.3):** 14 alunos de CS0 e CS1 da University of Southern California, escolhidos por já usarem IA nos trabalhos (20 elegíveis entre 57 que responderam ao convite), pagos, numa sessão de uma hora por Zoom com tela gravada e pensar em voz alta; três atividades em C++ com qualquer recurso permitido; questionários antes e depois, e entrevista.
+  - **Pedido de solução nem sempre é explícito (seção 5.2.4):** 79% pediram a solução completa ao menos uma vez, muitas vezes **colando o enunciado sem nenhuma instrução**, o que os autores tratam como equivalente a pedir a solução.
+  - **A intenção do prompt não decide o resultado (seções 5.2.2 e 5.3.1):** pedidos de ideias ou de planejamento muitas vezes voltaram com código completo, que o aluno adotou. Um aluno mandou o enunciado inteiro pedindo "não me dê a resposta, me ensine", recebeu o código pronto e passou a só entender a solução.
+  - **O que dizem × o que fazem (seções 5.1.2 e 5.4.4):** muitos disseram usar a IA só como "último recurso", mas a tela mostrou uso logo depois do erro de compilação; 43% disseram usar o depurador e ninguém usou.
+  - **Pseudoaprendizado (seção 6.1):** o aluno estuda com atenção a solução "de especialista" que a IA deu, mas não passa às etapas em que pratica sozinho; quase não pede refinamentos e cede à IA a condução do problema. Os autores sugerem, entre outras coisas, **mostrar ao aluno quanto do código veio da IA**, porque os alunos tinham pouca noção disso (seção 6.2.1).
+  - **Limites (seção 7):** 14 pessoas, uma universidade, atividades que não eram trabalho de verdade, uma sessão, sem medida de aprendizagem.
+- **Leitura para o trilha:**
+  1. **Ler só a mensagem da pessoa pode dar crédito a uma boa intenção que não se cumpriu.** O pedido "me ensine, não me dê a resposta" é exatamente o tipo de prompt que o nível 1 leria como bom ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)); o que aconteceu depois (código pronto, adotado) estava na resposta da IA e no editor. O MVP grava só as mensagens da pessoa ([escopo, seção 2](../escopo.md#mvp-010)). Na minha leitura, é o argumento mais direto até aqui de que a resposta da IA importa para o nível 1.
+  2. **Colar o enunciado sem instrução aparece pela terceira vez** (Kazemitabaar et al., 2023, Koli; Scholl et al., 2024; aqui), sempre lido no texto do prompt. É o candidato a sinal de nível 1 mais repetido no bloco, ainda sem relação medida com aprendizagem.
+  3. **O autorrelato diverge do comportamento**, como no par Scholl (seção 2.2). Reforça o registro como fonte, mas este estudo viu a divergência na tela, não nos prompts.
+  4. **Mostrar ao aluno a própria dependência** converge com o uso do relatório pelo próprio aluno, que o lê antes de entregar ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)). É sugestão dos autores, não testada.
+
+### 2.8 Textos de posição e o grupo de trabalho do ITiCSE (Becker et al.; Denny et al.; Prather et al.)
 
 - **Becker, B. A., Denny, P., Finnie-Ansley, J., Luxton-Reilly, A., Prather, J. e Santos, E. A. (2023).** Programming is hard – or at least it used to be: educational opportunities and challenges of AI code generation. *SIGCSE 2023*. arXiv 2212.01020. **Revisado (A, texto de posição), texto completo** (releitura de 2026-12-14; seções 4 a 6 com atenção).
   - **Autoria (seção 5.1.2):** é difícil distinguir a sugestão do Copilot do autocompletar comum do editor; se o aluno não consegue distinguir, seria injusto tratar o uso como fraude, e fica em aberto quanto conteúdo pode ser gerado por máquina sem tirar a autoria da pessoa.
@@ -208,6 +223,7 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 | Denny et al. (2024), CACM | B | Texto completo (releitura) | Gerar com IA "não deixa rastro"; especificação como habilidade |
 | Prather et al. (2023), *The robots are here*, ITiCSE | B | Em parte (releitura) | Avaliar o processo sem registro de prompts; alunos julgam pelo "como" e "quanto" |
 | Scholl e Kiesler (2024), FIE | A | Texto completo (releitura) | Mesma turma do DELFI, por questionário; autorrelato a cruzar com os protocolos |
+| Hak et al. (2025), Koli Calling | A | Texto completo (releitura) | Pedido "me ensine" voltou com código pronto; autorrelato × tela; pseudoaprendizado |
 | Rahe e Maalej (2025), FSE | A | Texto completo (releitura) | Pedir a solução veio depois de tentar, visto nas submissões; código converge para o gerado |
 | Prather et al. (2023), TOCHI | A | Texto completo (releitura) | Iniciantes com Copilot: pastorear e derivar, vistos só por observação |
 | Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |

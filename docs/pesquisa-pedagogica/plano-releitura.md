@@ -98,12 +98,12 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Akçapınar e Sidan (2024), agente próprio que registra e analisa as interações dos alunos (citado por Elnaffar et al. como base para avaliar a qualidade do prompt): localizar. N
 - Kazemitabaar et al. (2023), Koli Calling, e Kazemitabaar et al. (2023), CHI: **lidos** inteiros (B05, seção 2.1).
 - Kazemitabaar et al. (2024), CodeAid, CHI (ACM). **Lido** (B05, seção 2.5).
-- *Observing without doing: pseudo-apprenticeship patterns in student LLM use*, arXiv 2510.04986 (achado na releitura do B06; divisão do trabalho cognitivo e posse da solução). N
+- *Observing without doing: pseudo-apprenticeship patterns in student LLM use*, arXiv 2510.04986 (achado na releitura do B06; divisão do trabalho cognitivo e posse da solução). **Lido**: Hak et al. (2025), Koli Calling (B05, seção 2.7).
 - Liffiton et al. (2023), CodeHelp, Koli Calling (ACM). **Lido** (B05, seção 2.5).
-- Prather et al. (2023), *The robots are here*, arXiv 2310.00658. **Lido em parte** (B05, seção 2.7).
+- Prather et al. (2023), *The robots are here*, arXiv 2310.00658. **Lido em parte** (B05, seção 2.8).
 - Prather et al. (2023), *It's weird that it knows what I want*, TOCHI (ACM). **Lido** (B05, seção 2.6).
-- Becker et al. (2023), SIGCSE (ACM). **Lido** (B05, seção 2.7).
-- Denny et al. (2024), *Communications of the ACM*. **Lido** (B05, seção 2.7).
+- Becker et al. (2023), SIGCSE (ACM). **Lido** (B05, seção 2.8).
+- Denny et al. (2024), *Communications of the ACM*. **Lido** (B05, seção 2.8).
 - Scholl, Schiffner e Kiesler (2024): **Lido** inteiro (B05, seção 2.2); Scholl e Kiesler (2024), FIE (IEEE): **Lido** (B05, seção 2.2; versão do arXiv 2407.20792).
 - Rahe e Maalej (2025), arXiv 2501.10091. **Lido** (B05, seção 2.3).
 - *AI in the classroom*, EIT (2025), s10639-025-13337-7 (Springer). R
