@@ -60,6 +60,25 @@
   - Cinco perfis pelo comportamento de prompt, do mais ao menos dependente: geradores de código dependentes da IA; geradores e refinadores dependentes; programadores colaborativos; refinadores assistidos pela IA; programadores independentes. A distribuição dos perfis **mudou com as intervenções** do professor, e houve diferença de pós-teste entre perfis (resumo). **Empírico.**
   - **Leitura para o trilha:** o perfil não é traço fixo do aluno; muda com o desenho da atividade. Combina com o achado da HADT de que a agência depende da fase (B03).
 
+### 2.5 Assistentes com salvaguardas: o professor lê os pedidos (CodeHelp e CodeAid)
+
+- **Liffiton, M., Sheese, B., Savelka, J. e Denny, P. (2023).** CodeHelp: using large language models with guardrails for scalable support in programming classes. *Koli Calling 2023*. arXiv 2308.06921. <https://arxiv.org/abs/2308.06921>. **Revisado (A), texto completo** (releitura de 2026-12-14). Relato de experiência com dados de uso e questionário.
+  - Assistente que não entrega a solução, usado por 52 alunos de primeiro ano (Python) durante 12 semanas; cada pedido é avulso, sem conversa (seções 3 e 4).
+  - **O professor vê tudo, aluno por aluno (seção 3.3):** uma tela lista os alunos com o número de pedidos e todos os pedidos, filtráveis por aluno, com busca e exportação.
+  - **Reflexão do professor (seção 5.3), que é também autor:** os pedidos deram "um tipo inteiramente novo" de visão da aprendizagem, "mais direta e sem filtro" que o trabalho entregue, e levaram a mudar tarefas e aulas no meio do semestre. A recomendação (seção 6) é ler os pedidos com regularidade e **procurar os alunos** cujo uso não é eficaz (pedidos ineficazes repetidos, dependência excessiva).
+  - Os autores dizem que ainda faltam medidas de efeito na aprendizagem (seção 7).
+- **Kazemitabaar, M., Ye, R., Wang, X., Henley, A. Z., Denny, P., Craig, M. e Grossman, T. (2024).** CodeAid: evaluating a classroom deployment of an LLM-based programming assistant that balances student and educator needs. *CHI '24*. arXiv 2401.11314. **Revisado (A), texto completo** (releitura; seções 1–7 com atenção, 8 por alto). Implantação real com análise de registros, questionários e entrevistas.
+  - Disciplina de **segundo ano** (C e sistemas), cerca de 700 alunos, 12 semanas; 8.132 pedidos, dos quais 7.003 de quem consentiu; codificação temática de uma amostra (κ = 0,85 para o tipo de pedido) (seções 4 e 6.1).
+  - **Pedidos:** perguntas de programação (36%), depuração (32%), escrever código e explicar código (seção 6.1).
+  - **Privacidade (seção 4.2):** uso, questionários e entrevistas eram **confidenciais para os professores da disciplina**; os pesquisadores só informaram, no fim, quem respondeu os questionários (valiam 1% da nota), sem dizer quem consentiu com o uso dos dados.
+  - **O canal oficial não pegou todo o uso (seção 6.3.6):** num questionário anônimo, 57% dos 200 que responderam usaram o ChatGPT, embora a disciplina proibisse código gerado por IA (38% usaram os dois, 19% só o ChatGPT).
+  - **O que os professores entrevistados disseram sobre ver os pedidos (seção 7.1.6):** vários queriam um painel; um lembrou que o acesso a dados individuais pode ser restrito pela GDPR e sugeriu dados agregados; outra disse que os alunos "não deveriam sentir que alguém os observa".
+- **Leitura para o trilha:**
+  1. **O professor ler os pedidos já foi feito e foi útil, segundo o próprio professor:** o CodeHelp é o precedente mais direto do que o escopo diz que o professor recebe ([escopo, seção 1](../escopo.md#o-que-o-professor-recebe)). Mas a avaliação é a impressão de um professor que também é autor, e o uso foi para ajustar o ensino e orientar alunos, **não para dar nota**.
+  2. **Os dois projetos fizeram escolhas de privacidade opostas.** O CodeHelp mostra tudo ao professor; o CodeAid escondeu os dados dos professores da disciplina. A fala de que o aluno "não deveria sentir que alguém o observa" é quase a frase do escopo ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)), mas lá ela pesa **contra** o professor ver os dados individuais, e no trilha o professor vê. É uma tensão para o B07.
+  3. **O registro de um canal não é o registro do uso.** Com a IA oficial disponível, mais da metade dos que responderam usou também o ChatGPT. O trilha tem o mesmo limite: o chat no navegador fica fora ([escopo, seção 2](../escopo.md#restrições-do-uso-real-e-unidade-de-trabalho)).
+  4. O CodeAid é de segundo ano, um pouco acima dos outros estudos deste bloco; ainda não é o aluno avançado que falta.
+
 ## 3. Catálogo de métodos e categorias (checkpoint 3)
 
 ### 3.1 Tabela comparativa
@@ -130,6 +149,8 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 |---|---|---|---|
 | Elnaffar, Rashidi e Abualkishik (2026), *IJLTER* 25(1); arXiv 2510.03884 | B (revisão) | Texto completo, versão publicada (releitura) | Mapa do campo; dependência como preocupação relatada, não medida; avaliar prompt e código aparece só como sugestão |
 | Kazemitabaar et al. (2023), Koli Calling | A | Texto completo (releitura) | Quatro abordagens; 52% dos prompts copiados do enunciado; autorregulação visível no editor, não no prompt |
+| Liffiton et al. (2023), CodeHelp, Koli Calling | A | Texto completo (releitura) | O professor lê os pedidos de cada aluno; visão "sem filtro", usada para ensinar, não para dar nota |
+| Kazemitabaar et al. (2024), CodeAid, CHI | A | Texto completo (releitura) | Dados escondidos dos professores; 57% usaram também o ChatGPT; professores pedem painel, mas citam GDPR e o aluno observado |
 | Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |
 | Scholl, Schiffner e Kiesler (2024), DELFI | A | Parcial | Protocolos entregues; volume de prompts × pedidos de solução |
 | Rahe e Maalej (2025), FSE | A | Só resumo | Perda de agência; seguir a IA |
