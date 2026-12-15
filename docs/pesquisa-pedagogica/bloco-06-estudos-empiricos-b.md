@@ -158,6 +158,9 @@
 2. **Colar o enunciado** é o sinal do nível 1 com melhor evidência: associado a nota menor e observável só pelo prompt (Rinja et al., 2026).
 3. **Sem as respostas, perde-se** se o aluno copiou, se entendeu e que explicações recebeu. O trilha deve dizer isso no relatório.
 4. **Não há estudo com alunos usando ferramentas agênticas nem com alunos avançados.** É a maior lacuna para o trilha, que grava justamente essas ferramentas. Com desenvolvedores, o SWE-chat (seção 3) mostra que delegar a escrita ao agente convive com contestá-lo em quase metade dos turnos.
+5. **O pedido sozinho é relato incompleto** (TutorTrace, seção 1.3): o que o aluno fez entre um pedido e outro, no editor e no terminal, o trilha não vê. Tipos de pedido como "verificação" não dizem o que o aluno fez com a resposta (seções 1.3 e 1.4).
+6. **A nota não acompanhou o processo em três estudos** (Shao et al.; TutorTrace; Ma et al., três anos): quem mais delegou concluiu a tarefa, e uma turma sem IA teve a mesma nota que três turmas com IA.
+7. **Classificar prompts com LLM é viável, com limites conhecidos:** concordância razoável com humanos quando foi medida (TutorTrace; SWE-chat), nenhuma medida em Alfageeh et al. e nenhuma validação no hook de Naboulsi. O padrão de pedidos muda de um ano para outro (Ma et al., três anos), então referências fixas envelhecem.
 
 ## Decisões provisórias (a confirmar com o usuário)
 
@@ -166,7 +169,9 @@
 
 ## Lacunas
 
-- Nenhum estudo empírico com ferramentas agênticas em sala de aula.
+- Nenhum estudo empírico com ferramentas agênticas em sala de aula (com desenvolvedores, só o SWE-chat).
+- O trabalho em andamento da ASEE (Junus, 2026) foi localizado, mas o site estava fora do ar na releitura.
+- Nenhum estudo testou se a contestação ao agente, ou a evolução entre prompts, se reconhece pelo prompt sozinho, sem a resposta.
 - Nenhum estudo com alunos de períodos avançados; a régua do 4º ao 6º período não tem apoio empírico direto.
 - Como ler prompts curtos de ferramentas agênticas que apontam para arquivos de plano escritos pelo aluno (o trilha grava os anexos, mas não o conteúdo do repositório).
 
