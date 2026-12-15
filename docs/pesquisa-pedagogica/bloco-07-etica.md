@@ -107,7 +107,11 @@
 ### 2.2 *Gaming* e a lei de Campbell
 
 - **Baker, R. S., Corbett, A. T., Koedinger, K. R. e Wagner, A. Z. (2004).** Off-task behavior in the cognitive tutor classroom: when students "game the system". *CHI 2004*, 383–390. <https://doi.org/10.1145/985692.985741>. **Texto completo** na segunda repescagem ([B08, seção 6.8](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Com 70 alunos de 12 a 14 anos, explorar as propriedades do sistema para avançar sem aprender (**gaming**) foi o único comportamento fora da tarefa correlacionado com aprender menos (r = −0,38), mais do que conversar ou navegar na web. **Empírico.** **O estudo não testa** se dar nota ao registro provoca *gaming*: o registro não valia nota.
-- **Campbell, D. T. (1979).** Assessing the impact of planned social change. *Evaluation and Program Planning*, 2(1), 67–90. **Registro.** Origem da "lei de Campbell": quanto mais um indicador quantitativo é usado para decisões, mais ele fica sujeito a pressões que o corrompem e distorcem o processo que deveria medir. **Teórico.**
+- **Campbell, D. T. (1979).** Assessing the impact of planned social change. *Evaluation and Program Planning*, 2(1), 67–90. <https://doi.org/10.1016/0149-7189(79)90048-X>. **Lido nas p. 67–68 e 84–87** em 2026-12-15, no PDF do ScienceDirect pela CAPES (acesso CAFe): introdução, problemas políticos, efeito corruptor dos indicadores e comentário final. As seções de estatística e desenho experimental (p. 69–84) não foram lidas. **Clássico (C).**
+  - **A lei (p. 85):** quanto mais um indicador social quantitativo é usado para decidir, mais pressão sofre para ser corrompido e mais tende a distorcer o processo que deveria acompanhar. O próprio Campbell diz que a evidência que apresenta é sobretudo anedótica. **Teórico**, com exemplos.
+  - **Exemplos (p. 85):** numa agência de emprego, avaliar os funcionários pelo número de atendimentos levou a entrevistas rápidas e ineficazes; pelo número de colocações, a atender só os casos fáceis. No experimento de Texarkana, as empresas pagas pelo ganho nas provas ensinaram as respostas dos itens. Quando a nota da prova vira meta do ensino, perde valor como indicador e distorce o ensino.
+  - **Saídas sugeridas (p. 86):** um avaliador de fora e vários indicadores imperfeitos usados juntos, embora ele registre que outro autor duvida que isso resolva.
+  - **Avaliar políticas, não pessoas (p. 84):** recomenda que a pesquisa de avaliação não sirva para avaliar pessoas, inclusive os atendidos: avaliam-se as alternativas de política, não os alunos. **Opinião do autor**, sobre avaliação de programas.
 - **Corbin, Dawson e Liu (2025)**, do B02: mudanças só de discurso criam uma "ilusão de fiscalização". **Opinião dos autores.**
 - **Evidência dos próprios estudos de prompts:**
   - no diário de IA analisado pela HADT, os alunos foram avisados de que o diário **nunca reduziria a nota**, justamente para estimular a declaração honesta (Shakiba e Chaffey, 2026, p. 3; B03);
@@ -236,7 +240,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 | McCambridge, Witton e Elbourne (2014), J Clin Epidemiol | B | Texto completo (PMC) | Efeito existe, depende da tarefa, costuma passar; quase só saúde |
 | Fox, Ericsson e Best (2011), Psychological Bulletin | B | Só resumo | Pensar em voz alta não é reativo; explicar é |
 | Baker et al. (2004), CHI | A | Texto completo (no B08) | *Gaming* associado a aprender menos; não testa a nota como causa |
-| Campbell (1979) | C | Registro | Lei de Campbell |
+| Campbell (1979) | C | p. 67–68 e 84–87 (ScienceDirect, pela CAPES) | Lei de Campbell, com exemplos; avaliar políticas, não pessoas |
 | Lei 13.709/2018 (LGPD) | E | Arts. 4º–11, 15, 16, 18, 20, 38 | Finalidade, necessidade, duração, direito de saber o que se perde |
 | ANPD (2023), guia para fins acadêmicos | E | Texto completo | Nota de avaliação segue a LGPD inteira; pesquisa passa pelo CEP |
 | PUCPR, Resolução nº 274/2024 – CONSUN (Diretrizes para uso da IA na PUCPR), <https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf> | E | Completo | Uso indevido como infração disciplinar; consequências no plano; declaração de uso |

@@ -49,7 +49,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Blikstein (2011), LAK (ACM): **Lido** (B02, seção 2.2).
 - Blikstein et al. (2014), *Journal of the Learning Sciences* (T&F): **Lido** (cópia no site de um dos autores; B02, seção 2.2).
 - Ihantola et al. (2015), ITiCSE WG (ACM): **Lido** (B02, seção 2.2).
-- Jivet et al. (2018), LAK: **Lido** (versão dos autores; B02, seção 3.3). Jivet et al. (2017), EC-TEL (Springer): N.
+- Jivet et al. (2018), LAK: **Lido** (versão dos autores; B02, seção 3.3). Jivet et al. (2017), EC-TEL (Springer): N. **Sem acesso** (capítulo à venda na Springer; a CAPES não cobre, 2026-12-15).
 - Teasley (2017), painéis e comparação social (Springer): **Lido** (B02, seção 3.3; PDF da Springer pela CAPES).
 - Lodge et al. (2023), TEQSA (aberto): **Lido** (B02, seção 3.2).
 - Cheng, Lyons et al. (2024), arXiv 2401.08964: **Lido** (publicado no LAK '24; B02, seção 2.2).
@@ -130,7 +130,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Drachsler e Greller (2016), LAK (ACM): **Lido** (B07, seção 1).
 - McCambridge, Witton e Elbourne (2014), *J Clin Epidemiol* (Elsevier; há versão no PMC): **Lido** (B07, seção 2.1).
 - Fox, Ericsson e Best (2011), *Psychological Bulletin* (APA). R
-- Campbell (1979), *Evaluation and Program Planning* (Elsevier). R
+- Campbell (1979), *Evaluation and Program Planning* (Elsevier): **Lido** nas p. 67–68 e 84–87 (B07, seção 2.2; ScienceDirect pela CAPES).
 - Lei 13.709/2018 (LGPD) e guia da ANPD para fins acadêmicos (abertos): **Lidos** (B07, seção 3.3).
 
 ## 5. Ordem de execução

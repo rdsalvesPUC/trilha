@@ -136,10 +136,11 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
   - com nota, pedir ajuda fica mais caro, e o aluno pode pedir menos (Nelson-Le Gall, B04, seção 2.1);
   - dois estudos deram pontos pela **entrega** do registro, não pelo conteúdo (B02, seção 2.3; Scholl et al., B05);
   - quando cada trabalho vale ponto e os pontos se somam, o aluno passa a achar que o que não conta não vale a pena fazer, e a avaliação deixa de ser formativa (Sadler, p. 141–142; B02, seção 1.2);
-  - recompensa externa e feedback controlador reduzem a motivação intrínseca (Deci et al., por Hattie e Timperley, p. 84).
+  - recompensa externa e feedback controlador reduzem a motivação intrínseca (Deci et al., por Hattie e Timperley, p. 84);
+  - quanto mais um indicador quantitativo pesa numa decisão, mais é corrompido e mais distorce o processo que mede; quando a nota da prova vira meta, o ensino se volta para a prova (Campbell, 1979, p. 85; B07, seção 2.2). Ele mesmo chama sua evidência de sobretudo anedótica.
 - **Veredito:** **acrescenta**. O escopo já trata a ideia com cautela. Na minha leitura, se ela for levada aos professores, a pergunta é o que o aluno perde ao não usar, dito antes do semestre (B07, cuidado 10).
 - **Certeza:** políticas, lei e teoria.
-- **Leitura pendente:** Campbell (1979), pela CAPES.
+- **Leitura pendente:** nenhuma. Campbell (1979) foi lido nas p. 67–68 e 84–87.
 
 ### C12. Transparência na instalação
 
@@ -240,7 +241,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C24. Pesquisa com as trilhas
 
 - **O trilha hoje:** o escopo não trata de pesquisa com as trilhas.
-- **Os autores:** reusar a trilha em pesquisa muda de fim e pede novo consentimento (Drachsler e Greller, B07, seção 1; B07, cuidado 8). Pela ANPD, pesquisa tem regras próprias, e o comitê de ética pode exigir consentimento mesmo onde a LGPD não exige (B07, seção 3.3).
+- **Os autores:** reusar a trilha em pesquisa muda de fim e pede novo consentimento (Drachsler e Greller, B07, seção 1; B07, cuidado 8). Pela ANPD, pesquisa tem regras próprias, e o comitê de ética pode exigir consentimento mesmo onde a LGPD não exige (B07, seção 3.3). Campbell (1979, p. 84) recomenda que a pesquisa de avaliação avalie políticas, não alunos (B07, seção 2.2).
 - **Veredito:** **escopo silente**.
 - **Certeza:** lei e guia oficial.
 - **Leitura pendente:** nenhuma.
@@ -501,7 +502,6 @@ Situação em 2026-12-15. O usuário entrou na CAPES pela CAFe nesse dia. SAGE, 
 |---|---|---|---|
 | Black e Wiliam (1998), extração ruim em quase todas as páginas; Boud (2000) | A T&F não liberou pela CAPES (2026-12-15) | Médio | C8 |
 | Fox, Ericsson e Best (2011) | CAPES | Baixo | C7 |
-| Campbell (1979) | CAPES | Baixo: conhecido por fontes secundárias | C11 |
 | Pardo e Siemens (2014) | CAPES; sem cópia aberta | Baixo | C9 |
 | Kitto e Knight (2019) | Só resumo; o manuscrito na UTS devolveu 403 | Baixo | C15 |
 | Parasuraman, Sheridan e Wickens (2000); Wood, Bruner e Ross (1976) | CAPES; só resumo | Baixo: uso por analogia | Seção 4 |
