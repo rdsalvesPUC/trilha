@@ -194,6 +194,7 @@
 | CodeAid (Kazemitabaar et al., 2024) | ~700 alunos de 2º ano, C | Assistente próprio | 7.003 pedidos e respostas, questionários, entrevistas | Codificação temática, κ = 0,85 | Tipos de pedido (pergunta, depuração, escrever, explicar) |
 | Hak et al. (2025) | 14 alunos de CS0 e CS1, C++ | Qualquer LLM | Tela, voz, prompts, entrevistas | Codificação indutiva conjunta | Intenções do prompt × ações depois; pseudoaprendizado |
 | Akçapınar e Sidan (2024) | 45 alunos de 1º ano, C# | Assistente próprio | Prompts, respostas, notas | Pré e pós-teste; leitura dos registros de uma questão | Copiou a resposta errada / usou / ignorou |
+| Silva et al. (2025), RENOTE | 13 alunos de 2º semestre, C++ (UFSM) | ChatGPT | Conversas exportadas pelos alunos | Análise de conteúdo (Bardin) | Solução pronta, metacomunicação, explicação, código próprio, dicas, ajustes |
 | Branco et al. (2025) | 28 alunos de 5º período, eng. de software (UFPI) | Assistente próprio (GPT-4o) | Prompts, respostas, curtidas | Contagens, nuvens de palavras, bigramas | Experiência profissional × estilo do prompt |
 | Ma et al. (2026), B04 | 71 alunos, Python, Japão | GPT-4o | Prompts e submissões | Codificação indutiva, kappa 0,88; sequências | 10 códigos em 4 categorias (conceitual, implementação, depuração, reflexiva) |
 | Shakiba e Chaffey (2026), B03 | 105 alunos, eng. de software, Austrália | Várias | Prompts dos diários de IA | Codificação dedutiva, kappa ponderado 0,88; modelos mistos | HADT, T0 a T5 |
@@ -225,13 +226,13 @@
 
 ## 5. Estudos brasileiros (subpergunta 8)
 
-A busca achou, só por trechos de busca (nenhum foi lido):
+A primeira busca achou, só por trechos de busca, quatro estudos; dois deles foram lidos na releitura (marcados abaixo):
 - um estudo exploratório de 2026 com 88 alunos de ensino **técnico** em lógica de programação, com IA mediada pelo professor;
-- um estudo com 37 alunos de Programação e Estrutura de Dados II comparando duplas aluno+IA com aluno+aluno (RENOTE);
+- um estudo com 37 alunos de Programação e Estrutura de Dados II comparando duplas aluno+IA com aluno+aluno (RENOTE) — **lido**, abaixo;
 - um levantamento nacional de 2023 sobre a percepção dos alunos (produtividade, mas medo de dependência);
-- um mapeamento sistemático na REIC (2025) sobre IA generativa no ensino de programação.
+- um mapeamento sistemático na REIC sobre IA generativa no ensino de programação — **lido**, abaixo.
 
-Na releitura (2026-12-14), uma nova busca na SBC OpenLib achou dois estudos que foram lidos inteiros (pelo visualizador de PDF do próprio site):
+Na releitura (2026-12-14), uma nova busca na SBC OpenLib achou mais dois estudos. Os quatro abaixo foram lidos inteiros, pelo visualizador de PDF do próprio site:
 
 - **Branco, B. M. C. C., Melo Neto, A. L., Avelino, G. A. e Machado, V. P. (2025).** Avaliando o papel do GPT-4o na aprendizagem de engenharia de software: um relato de experiência. *SBES 2025* (Trilha de Educação), 470–481. <https://doi.org/10.5753/sbes.2025.10716>. **Revisado (A), texto completo.** Relato de experiência estruturado.
   - **Contexto (seção 4):** Engenharia de Software II, **5º período** de Ciência da Computação da UFPI, projeto completo em grupos. Uma ferramenta própria (GPT-4o) foi liberada em duas etapas, requisitos e testes, com aula de treino em padrões de prompt. Cada uso gastava uma de dez "vidas", que voltavam uma a cada cinco minutos, **para incentivar prompts cuidadosos**. O banco guardava **prompt, resposta, matrícula e curtir/não curtir** (seções 4.1 e 4.4).
@@ -240,15 +241,23 @@ Na releitura (2026-12-14), uma nova busca na SBC OpenLib achou dois estudos que 
   - **Proposta (seção 6):** usar **o conteúdo dos prompts como métrica de avaliação formativa**: "ao observar a evolução da linguagem de um aluno, o professor pode entender como está a assimilação do conteúdo".
   - **Limites (seção 7, dos autores):** curtida opcional e somada à ausência de avaliação; só 7 com experiência; uso voluntário. Na minha leitura, falta também teste estatístico nas comparações de conteúdo (são nuvens de palavras e contagens), e a curtida mede satisfação, não aprendizagem.
 - **Silva Junior, S. M., Freitas, R. A. B., Morais, M. A. C. e Costa, D. L. V. (2023).** ChatGPT no auxílio da aprendizagem de programação: um estudo de caso. *SBIE 2023*, 1375–1384. <https://doi.org/10.5753/sbie.2023.234873>. **Revisado (A), texto completo.** 60 alunos do ensino médio integrado ao técnico (IFPI); pré-teste sem IA e pós-teste de mesmo nível com o ChatGPT liberado, e questionário de percepção (seção 3). Os autores dizem que o acerto subiu de forma "significativa", mas não há teste estatístico, e as conversas não foram gravadas nem analisadas (seções 3.3 e 4).
+- **Silva, T. L., Vidotto, K. N. S., Tarouco, L. M. R. e Silva, P. F. (2025).** AI pair programming: estudo sobre o uso do ChatGPT como par de programação. *RENOTE*, 24(2), 231–242. <https://seer.ufrgs.br/index.php/renote/article/view/153547>. **Revisado (A), texto completo**; o PDF não traz DOI.
+  - **Contexto (seção 4):** Sistemas de Informação da UFSM, **2º semestre**, C++. 13 alunos usaram o ChatGPT como "navegador" e 24 trabalharam em 12 duplas; os grupos foram equilibrados pela nota da disciplina anterior. Os alunos foram orientados a **não pedir a solução completa**.
+  - **Dados:** os próprios alunos **exportaram a conversa e a mandaram por e-mail** ao fim de cada atividade. As mensagens foram classificadas por análise de conteúdo (Bardin), sem concordância entre codificadores relatada.
+  - **Achados (seção 5.2):** de 2 a 31 interações por aluno (média 13,1). A categoria mais frequente foi **pedir a solução pronta (37,65%)**, quase sempre colando o enunciado; depois metacomunicação (22,35%), explicação (13,53%), envio de código próprio (9,41%), dicas passo a passo (8,82%) e ajustes no código gerado (8,24%). O artigo não diz quantas mensagens são.
+  - **Motivação (seção 5.3):** o grupo com IA deu nota maior à utilidade (U = 33; p = 0,04). Na seção 5.3.7, porém, os autores dizem que não aplicaram testes de significância; o texto se contradiz. Não há medida de aprendizagem.
+- **Sousa, J. F. e Silveira, F. R. V. (2026).** Mapeamento sistemático sobre o uso de IAs generativas no ensino de programação. *Revista Eletrônica de Iniciação Científica em Computação*, 24, 1. <https://doi.org/10.5753/reic.2026.7169>. **Revisão (B), texto completo.** 66 estudos de 1.048, em ACM, IEEE, ScienceDirect e SOL SBC, com busca até fevereiro de 2025. As seis perguntas tratam de usos, benefícios, desafios, ferramentas, níveis de ensino e linguagens; **nenhuma trata de registro das conversas nem de avaliação**. Só quatro estudos vêm da SOL SBC: Silva Junior et al. (2023, acima), Lira et al. (2024, EduComp, uso de geradores de código por alunos, não lido), Santos e Pereira (2024, alunos cegos) e o mapeamento de Silva et al. (2024, RENOTE). Os estudos da UFPI e da UFSM saíram depois do fim da busca.
 
 **Leitura para o trilha (estudos brasileiros):**
 
 1. **O estudo da UFPI é o mais próximo do trilha achado no Brasil:** disciplina avançada de engenharia de software, projeto em grupo, prompts gravados e a proposta explícita de ler os prompts para acompanhar o aluno. É também, entre os lidos, o caso que mais se aproxima do aluno avançado que falta na literatura, embora sem ferramenta agêntica.
 2. **A evidência para a proposta é fraca:** curtida opcional, nuvens de palavras, sete pessoas no grupo com experiência. Serve de precedente e de contato, não de validação.
 3. **Prompt longo não foi prompt melhor:** quem não tinha experiência escrevia mais. Junta-se a Scholl et al. (seção 2.2): contagens simples (número ou tamanho de prompts) não indicam qualidade.
-4. **A ferramenta mudou o comportamento de propósito** (as "vidas" para forçar prompts cuidadosos). Na minha leitura, é o oposto do "liso e invisível" do escopo ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)), e lembra que um registro que interfere no uso mede outra coisa.
+4. **No estudo da UFSM, pedir a solução pronta colando o enunciado foi o uso mais comum mesmo com a orientação contrária.** É a quarta contagem desse sinal neste bloco, com iniciantes; o estudo não o liga à aprendizagem.
+5. **A entrega foi manual nos dois estudos de sala de aula sem ferramenta própria** (UFSM por e-mail; Scholl et al., seção 2.2, por planilha). Na UFSM a perda não foi relatada; em Scholl et al. foi grande.
+6. **A ferramenta mudou o comportamento de propósito** (as "vidas" para forçar prompts cuidadosos). Na minha leitura, é o oposto do "liso e invisível" do escopo ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)), e lembra que um registro que interfere no uso mede outra coisa.
 
-**Lacuna, revista:** há um estudo brasileiro que grava e lê prompts de alunos de graduação (UFPI, 2025), mas como relato de experiência com evidência fraca; nenhum usa o registro para avaliar com nota.
+**Lacuna, revista:** há dois estudos brasileiros que leem as conversas de alunos de graduação com a IA (UFPI, 5º período, e UFSM, 2º semestre, ambos de 2025), com evidência fraca; nenhum liga o padrão à aprendizagem nem usa o registro para avaliar com nota. O mapeamento da REIC não pergunta por registros nem por avaliação e não alcança os dois. Lira et al. (2024, EduComp) não foi lido.
 
 ## Lacunas
 
@@ -281,6 +290,8 @@ Na releitura (2026-12-14), uma nova busca na SBC OpenLib achou dois estudos que 
 | Akçapınar e Sidan (2024), Discover AI | A | Texto completo (aberto) | Assistente próprio grava prompt e resposta; 22 de 36 colaram a resposta errada; não propõe rubrica |
 | Nathaniel et al. (2025), IJAIED | B | Texto completo (aberto) | Revisão de 40 estudos; um só analisa conversas; quadro propõe registros de conversa na avaliação, sem validação |
 | Branco et al. (2025), SBES | A | Texto completo | UFPI, 5º período, engenharia de software; prompts gravados; propõe o conteúdo dos prompts como avaliação formativa; evidência fraca |
+| Silva et al. (2025), RENOTE | A | Texto completo | UFSM, 2º semestre; conversas mandadas por e-mail; solução pronta em 37,65% mesmo com orientação contrária; estatística contraditória |
+| Sousa e Silveira (2026), REIC | B | Texto completo | Mapeamento de 66 estudos até fev. 2025; não pergunta por registros nem avaliação |
 | Silva Junior et al. (2023), SBIE | A | Texto completo | Ensino técnico; pré e pós-teste sem estatística; conversas não gravadas |
 | Rahe e Maalej (2025), FSE | A | Texto completo (releitura) | Pedir a solução veio depois de tentar, visto nas submissões; código converge para o gerado |
 | Prather et al. (2023), TOCHI | A | Texto completo (releitura) | Iniciantes com Copilot: pastorear e derivar, vistos só por observação |
