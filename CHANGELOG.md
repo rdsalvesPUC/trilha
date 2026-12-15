@@ -24,9 +24,11 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 - `docs/escopo.md` com o escopo do projeto: objetivo, features do MVP, critérios de sucesso, uso, setup, entrega e fontes.
 - `docs/referencias/bsi-pucpr/README.md` com o índice do PPC e dos planos de ensino do BSI (PUCPR), base da futura análise de código por período. Os originais ficam fora do repositório.
 - `docs/arquitetura.md` com a arquitetura do trilha: runtime em Python, captura por hook com núcleo e adaptador por plataforma, registro em JSON Lines na pasta `trilha/`, ocultação programática de dados sensíveis, entrega por hook `pre-commit` do Git, comandos, relatórios em Markdown e HTML e o caminho até o `0.1.0`.
+- `docs/pesquisa-pedagogica/` com a pesquisa pedagógica que fundamenta a leitura das trilhas: plano, plano da releitura, oito blocos de leitura (currículo e alinhamento construtivo, avaliação de processo, taxonomias e autonomia, autorregulação, estudos empíricos, ética e repescagem) e uma síntese com 24 confrontos entre a literatura e a proposta do trilha. Os vereditos são leitura da pesquisa, não decisões de projeto, e ainda serão revistos. Os planos de ensino do 7º e do 8º período ficam registrados como lacuna a rever a partir de março de 2027.
 
 ### Modificado
 
+- `docs/referencias/bsi-pucpr/README.md`: DevOps é do 7º período do BSI (cursada adiantada numa turma de Ciência da Computação); Governança de Cibersegurança e Computação Forense são eletivas do BSI; a eletiva de Python com IA está na pasta do 6º período por engano; os planos do 7º e do 8º período só estarão acessíveis a partir de março de 2027.
 - `docs/distribuicao.md`: resultado do teste do plugin real nos apps do Claude e do Codex, instalado a partir do GitHub.
 - `docs/arquitetura.md`: o usuário do GitHub vem da configuração do `gh`, sem internet; no Codex e no clone de um colega quem o guarda é o hook, no primeiro prompt.
 - `docs/arquitetura.md`: a versão mínima do Python é a 3.11.
