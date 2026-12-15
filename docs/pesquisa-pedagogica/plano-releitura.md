@@ -44,7 +44,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Wiliam (2011), *Studies in Educational Evaluation* (Elsevier). N
 - Boud (2000), *Studies in Continuing Education* (T&F). N
 - Scriven (1967), capítulo de livro. N
-- Paulson, Paulson e Meyer (1991), *Educational Leadership*. N
+- Paulson, Paulson e Meyer (1991), *Educational Leadership*: **Lido** (B02, seção 2.1; aberto no site da ASCD).
 - Moon (2006); Perrenoud (1999); Hoffmann; Luckesi; Villas Boas (livros). N
 - Blikstein (2011), LAK (ACM): **Lido** (B02, seção 2.2).
 - Blikstein et al. (2014), *Journal of the Learning Sciences* (T&F): **Lido** (cópia no site de um dos autores; B02, seção 2.2).

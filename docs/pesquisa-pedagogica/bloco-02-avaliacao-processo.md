@@ -68,7 +68,20 @@ O PPC declara avaliação formativa, somativa e diagnóstica, com feedback ao lo
 ### 2.1 Portfólio e diário de bordo
 
 - **Biggs (2014)**, lido no B01, conta que o alinhamento construtivo nasceu de uma disciplina avaliada por **portfólio**, com diário reflexivo, e defende tarefas em que o aluno apresenta a própria evidência de que atingiu os critérios ([bloco 01, seção 4](bloco-01-curriculo-alinhamento.md#4-alinhamento-construtivo-segundo-biggs)). **Relato e opinião do autor.**
-- **Sementes não lidas:** Paulson, Paulson e Meyer (1991), Moon (2006), Villas Boas, Hoffmann, Luckesi, Perrenoud. A literatura de portfólio tem um traço comum, que aparece até no relato de Biggs: no portfólio **o aluno escolhe** o que entra e escreve uma reflexão sobre a escolha. Este bloco não leu os clássicos de portfólio. *Revisão de 2026-12-14:* a diferença entre trilha e portfólio não depende deles (ver a leitura abaixo).
+- **Paulson, F. L., Paulson, P. R. e Meyer, C. A. (1991).** What makes a portfolio a portfolio? *Educational Leadership*, 48(5), 60–63. <https://www.ascd.org/el/articles/what-makes-a-portfolio-a-portfolio>. **Texto completo** (releitura de 2026-12-15, no site da editora, a ASCD; cito páginas da revista). **Clássico (C):** artigo para professores, nascido de discussões em conferências da Northwest Evaluation Association. Não é estudo empírico.
+  - **Definição (p. 60):** o portfólio é uma coleção **com propósito** de trabalhos do aluno, que mostra esforço, progresso e resultados. Tem de incluir a **participação do aluno** na escolha do conteúdo, os critérios de escolha, os critérios de julgamento e evidência de **autorreflexão**.
+  - **Oito diretrizes (p. 61–63), entre elas:**
+    - o portfólio é feito **pelo** aluno, não **ao** aluno (2);
+    - notas e registros do arquivo escolar só entram se ganham sentido novo junto do resto (3);
+    - durante o ano, o portfólio pode guardar material de trabalho; no fim, pode conter só o que o aluno **aceita tornar público** (5);
+    - pode ter vários propósitos, desde que **não conflitem** (6);
+    - deve mostrar crescimento (7).
+  - **Conclusão (p. 63):** é portfólio quando o aluno **participa** da avaliação, em vez de ser o objeto dela.
+  - **Leitura para o trilha (Paulson et al.):**
+    1. **Confirma a distinção da revisão de 2026-12-14.** A definição exige trabalhos escolhidos pelo aluno, com reflexão. A trilha não é trabalho e registra tudo, sem escolha. A ideia de a trilha **alimentar** um portfólio (o aluno escolhe trechos e comenta) cumpre a definição.
+    2. **Material de trabalho × material público (diretriz 5).** Na minha leitura, a trilha é material de trabalho. O escopo a entrega inteira no PR, e o aluno a vê antes de entregar ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). Os autores separariam o que serve ao processo do que vai a público. É pergunta, não conflito, porque a trilha não é portfólio.
+    3. **Propósitos que não conflitem (diretriz 6).** É o mesmo cuidado do B07 (cuidado 5): dizer antes se a trilha é formativa, avaliativa ou as duas coisas.
+- **Sementes não lidas:** Moon (2006), Villas Boas, Hoffmann, Luckesi, Perrenoud (livros). A literatura de portfólio tem um traço comum, que aparece até no relato de Biggs e é explícito na definição de Paulson et al.: no portfólio **o aluno escolhe** o que entra e escreve uma reflexão sobre a escolha. *Revisão de 2026-12-14:* a diferença entre trilha e portfólio não depende deles (ver a leitura abaixo).
 - **Lopes, L. C., Lemos, A. P. C. e Toledo Jr., A. (2025).** Uso de portfólios na era da inteligência artificial: uma revisão narrativa. *SciELO Preprints*. <https://doi.org/10.1590/SciELOPreprints.13645>. **Preprint (D), texto completo** (releitura de 2026-12-14; páginas do PDF do servidor). Não foi publicado em outro meio (p. 1). **Revisão narrativa.**
   - **Método (p. 4–5):** busca entre abril e junho de 2025 em cinco bases, com seleção "pela pertinência ao escopo". O texto não diz quantos artigos entraram nem como foram escolhidos. A maior parte das fontes é de educação médica.
   - **O que diz do portfólio (p. 4–6):** promove autorreflexão, autonomia e acompanhamento contínuo, e exige feedback para cumprir o papel formativo. Os desafios são resistência, tempo de correção e **subjetividade**: docentes diferentes interpretam os critérios de forma diferente. **Opinião dos autores, apoiada na literatura que citam.**
@@ -298,7 +311,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 
 - Resolução CONSUN 274/2024 e Diretrizes para uso de IA da PUCPR: lidas depois, no B01 (seção 3.3).
 - Parecer CNE/CP nº 15/2026, que fundamenta a resolução: não lido.
-- Clássicos de portfólio e diário de bordo (Paulson et al., Moon, autores brasileiros): livros, não lidos. A distinção entre trilha e portfólio (seção 2.1) não depende deles.
+- Clássicos de portfólio e diário de bordo (Moon, autores brasileiros): livros, não lidos. Paulson et al. (1991) foi lido. A distinção entre trilha e portfólio (seção 2.1) não depende deles.
 - Hattie e Timperley (2007) e Sadler (1989) entram de segunda mão até a nova sessão da CAPES.
 - Nenhum estudo encontrado dá nota pelo **conteúdo** do registro de prompts. Dois dão um pouco de nota pela **entrega** do registro (Alves e Cipriano, 2025; Scholl et al., 2024), mas usam o registro para pesquisa.
 - Produção brasileira: a busca na SBC achou relatos sobre ensinar engenharia de prompt e um estudo do SBES sobre como alunos com e sem experiência escrevem prompts, mas nada sobre avaliar pelo registro de prompts.
@@ -328,6 +341,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 | Jivet et al. (2018), LAK | B | Texto completo (versão dos autores) | Avaliação guiada pelo dado disponível; quase ninguém pergunta se o aluno concorda; comparação com colegas tem efeito misto |
 | Cheng, Lyons, Chen, Gašević e Swiecki (2024), LAK | A | Texto completo (versão do arXiv) | ECD: modelo do aluno, da tarefa e de evidência; sinais de aceitar e modificar dependem da resposta da IA |
 | Lodge, Howard, Bearman, Dawson e associados (2023), TEQSA | C | Texto completo | Dois princípios e cinco proposições; triangulação; processo; log avaliado como exemplo |
+| Paulson, Paulson e Meyer (1991), Educational Leadership | C | Texto completo (ASCD) | Portfólio exige escolha e reflexão do aluno; no fim, só o que ele aceita tornar público |
 | Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints | D | Texto completo | Portfólio e IA: triagem por IA, julgamento do docente; nada sobre registro de prompts |
 | Tessaro (2026), Revista Docência do Ensino Superior | A | Texto completo | Portfólio em dupla com entrega parcial comentada; achados são discurso dos alunos |
 | Resolução CNE/CP nº 1/2026 | Norma | Texto completo (cópia da ABMES) | Avaliação nunca automática; classificação de risco; perfilização e monitoramento; uso institucional |
