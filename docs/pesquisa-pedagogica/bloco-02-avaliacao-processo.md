@@ -99,8 +99,24 @@ O PPC declara avaliação formativa, somativa e diagnóstica, com feedback ao lo
 - **Blikstein, P. (2011).** Using learning analytics to assess students' behavior in open-ended programming tasks. *LAK '11*, 110–116. <https://doi.org/10.1145/2090116.2090132>. **Só resumo.**
   - Gravou centenas de *snapshots* do código de alunos durante uma tarefa aberta e usou técnicas quantitativas para agrupar comportamentos por experiência em programação. **Empírico, amostra pequena** (um relato fala em 158 arquivos de log de 9 alunos de engenharia; número não conferido no texto).
   - A continuação, com 154 mil *snapshots* de código de cerca de 370 alunos, é Blikstein et al. (2014), *Programming pluralism*, *Journal of the Learning Sciences*, 23(4), <https://doi.org/10.1080/10508406.2014.954750> (só resumo, conferido na auditoria de números).
-- **Ihantola, P. et al. (2015).** Educational data mining and learning analytics in programming: literature review and case studies. *ITiCSE Working Group Reports*, 41–63. <https://doi.org/10.1145/2858796.2858798>. **Só resumo.**
-  - Revisão do campo: a maioria dos estudos usa **métricas simples** e é feita numa única instituição e numa única disciplina; os estudos de caso mostram dificuldades de **replicação**. **Revisão (B).**
+- **Ihantola, P. et al. (2015).** Educational data mining and learning analytics in programming: literature review and case studies. *ITiCSE Working Group Reports*, 41–63. <https://doi.org/10.1145/2858796.2858798>. **Texto completo** (releitura de 2026-12-14, no ACM DL; cito seções). Relatório de grupo de trabalho com 16 autores. **Revisão (B)** com três estudos de caso.
+  - **Corpus (seção 2.1):** busca manual em 11 periódicos e conferências de 2005 a 2015, com 3.571 artigos olhados e 76 incluídos. O critério exige tarefa aberta e coleta **automática** do processo de programação.
+  - **O que o campo faz (seção 2.2):**
+    - 81% dos estudos são de uma única instituição;
+    - só 11% usam formalmente uma teoria ou modelo pedagógico;
+    - só 7% replicam trabalho anterior;
+    - a nota média de qualidade é 7,4 de 15. Os critérios menos atendidos são fatores de confusão discutidos (25%), ameaças à validade (22%) e **questões éticas discutidas (3%)**.
+
+    Só 32% dizem ter avisado os alunos de que os dados seriam analisados; só 4 dos 76 tratam de privacidade (seção 4.3.1).
+  - **Granularidade (seção 4.1):** o dado vai de tecla a entrega final, passando por salvamento, compilação e *commit*. Coletar no ambiente do aluno ("instrumentar a IDE") foi o caminho de 62% dos estudos.
+  - **Privacidade (seção 4.3.1):** tirar nome e matrícula não basta. O aluno pode ser identificado pelo conteúdo, como comentários e nomes de variáveis, e até pelo ritmo de digitação.
+  - **Ética (seção 4.3.2):** "a avaliação objetiva não pode ser comprometida". Os autores citam um caso em que usar os logs só para ensino local dispensou a aprovação de ética, e usá-los em pesquisa a exigiu. Dizem que pode ser difícil equilibrar o uso dos dados para apoiar o aluno com o uso para **avaliá-lo**. **Opinião dos autores.**
+  - **Os estudos de caso (seção 5):**
+    - **reanálise** com os mesmos dados confirmou o original;
+    - **replicação** com outros dados inverteu o achado. A explicação provável era um detalhe omitido no artigo original: se o código-modelo dado pelo professor compilava ou não;
+    - **reprodução** do *Error Quotient* de Jadud, métrica de dificuldade com erros de sintaxe, em Python e outra universidade: o índice **não se correlacionou** com as notas de trabalhos nem de prova (p < 0,05).
+
+    Conclusão dos autores: o contexto pesa nos resultados, e métricas não se transferem sem ajuste (seção 6).
 - **Cheng, Y., Lyons, K., Chen, G., Gašević, D. e Swiecki, Z. (2024).** Evidence-centered assessment for writing with generative AI. *LAK '24* (ACM). <https://doi.org/10.1145/3636555.3636866>. **Revisado (A), texto completo** (releitura de 2026-12-14, na versão do arXiv 2401.08964, cujas páginas cito). **Empírico, prova de conceito.** É escrita, não programação; entra aqui porque é o exemplo mais explícito de como ligar um registro de interação com IA a uma afirmação sobre o aluno.
   - **O quadro (seções 2 a 2.3):** o *evidence-centered design* (ECD, de Mislevy) separa três modelos. O **modelo do aluno** diz o que se quer afirmar sobre ele; o **modelo da tarefa** diz que atividade gera os dados; o **modelo de evidência** diz como os dados sustentam cada afirmação. Os autores querem avaliar o **processo**, não o texto final, para deixar claro "quem (o aluno ou a IA) produziu quais ações" (p. 2).
   - **As afirmações (seção 2.1):** usar a resposta da IA como veio (*knowledge telling*); modificá-la para os próprios fins (*knowledge transformation*); pedir, comparar e chegar a um produto que siga a intenção do autor (fases da presença cognitiva de Garrison).
@@ -116,6 +132,8 @@ O PPC declara avaliação formativa, somativa e diagnóstica, com feedback ao lo
   3. **Cuidado com medida circular.** A "autoria" é a parcela de caracteres da pessoa no texto final, e o achado é que quem tem menos autoria aceita mais sugestões. Na minha leitura, parte disso vem quase por construção; os autores não discutem. Vale para o trilha: se a régua de autonomia for calculada do mesmo registro que ela pretende explicar, o resultado confirma a si mesmo.
   4. Os efeitos são pequenos, a amostra não é de alunos e não há nota de qualidade. O artigo serve como **modelo de raciocínio**, não como evidência de que avaliar pelo processo funciona.
 - **Leitura para o trilha (tradição de dados de processo):** existe uma tradição de quase 15 anos de avaliar programação pelo processo gravado, não só pelo produto. Ela avisa duas coisas que valem para a trilha: métricas simples (contagens) dizem pouco, e um achado de uma turma não se generaliza sem replicação. Isso reforça a regra do usuário de que contagem de prompts não mede debate.
+  - Na minha leitura, o *Error Quotient* é o exemplo mais claro: uma métrica de processo validada numa turma perdeu a relação com a nota em outra. Uma métrica tirada dos prompts de uma disciplina da PUCPR precisaria ser conferida de novo em outra disciplina antes de servir de indício.
+  - **Ponte com o B07 (Ihantola et al.):** o aluno pode ser identificado pelo conteúdo do que escreve. O escopo já pede detectar e ocultar dados sensíveis (chaves, senhas, dados pessoais) antes de a trilha subir ao repositório ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). Ihantola et al. apontam outra coisa: mesmo sem dado sensível, o conteúdo identifica (nome de projeto, colegas, código). Na minha leitura, isso não pesa na entrega ao professor, que já sabe quem é o aluno; pesa em qualquer uso da trilha fora da sala, como pesquisa ou relatório agregado.
 
 ### 2.3 Alunos que entregam o registro da conversa com a IA
 
@@ -196,7 +214,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
   1. Devolver ao aluno a leitura da própria trilha no meio do semestre é um painel voltado ao aluno. A literatura **não garante** que isso ajude; o efeito depende do desenho, e poucos painéis foram avaliados direito.
   2. **Não comparar com os colegas.** O referencial deve ser o próprio aluno (a trilha dele em semanas anteriores) ou os critérios do RA, não a turma. Jivet et al. mostram que a evidência é mista, não uniformemente negativa. O dano aparece sobretudo em quem está abaixo da média, e é esse aluno que a leitura formativa mais quer ajudar.
   3. Ponte com o B07: um painel formativo que depois vira nota muda o incentivo (o aluno passa a escrever para o painel).
-  4. **Medir o que o dado facilita é o risco do trilha.** O dado que o trilha tem é o prompt. Na minha leitura, a tentação é avaliar o que o prompt dá de graça (contagens, tamanho, frequência), não o que o RA pede. Converge com o aviso da seção 2.2 contra métricas simples (Ihantola et al., por ora só no resumo).
+  4. **Medir o que o dado facilita é o risco do trilha.** O dado que o trilha tem é o prompt. Na minha leitura, a tentação é avaliar o que o prompt dá de graça (contagens, tamanho, frequência), não o que o RA pede. Converge com o aviso da seção 2.2 contra métricas simples (Ihantola et al.).
   5. **Perguntar ao aluno se ele concorda com a leitura.** Quase nenhum painel fez isso. O escopo já mostra ao aluno tudo o que é gravado antes da entrega ([escopo, seção 5](../escopo.md#setup-inicial-o-mínimo)); a recomendação vai além, para a **leitura** da trilha. Na minha leitura, conversa com o canal de contestação que a Resolução CNE/CP nº 1/2026 pede (seção 3.4).
 
 ### 3.4 Normas brasileiras
@@ -269,7 +287,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 | Nicol e Macfarlane-Dick (2006), Studies in Higher Education | C | Texto completo (manuscrito aceito) | Sete princípios; momento de devolver; nota atrapalha o comentário |
 | Carless e Boud (2018), AEHE | C | Texto completo (manuscrito aceito) | Feedback só existe se o aluno agir; letramento em feedback |
 | Blikstein (2011), LAK | A | Só resumo | Dados de processo em programação |
-| Ihantola et al. (2015), ITiCSE WG | B | Só resumo | Limites das métricas simples e da replicação |
+| Ihantola et al. (2015), ITiCSE WG | B | Texto completo | Métricas simples e de uma turma; replicação falhou; ética discutida em 3%; identificação pelo conteúdo |
 | Perkins, Furze, Roe e MacVaugh (2024), JUTLP | C | Texto completo | Escala de uso permitido de IA |
 | Corbin, Dawson e Liu (2025), AEHE | C | Só resumo | Mudança discursiva × estrutural |
 | Bodily e Verbert (2017), IEEE TLT | B | Texto completo (no B08) | Painéis voltados ao aluno: efeitos mistos, pouco uso |
