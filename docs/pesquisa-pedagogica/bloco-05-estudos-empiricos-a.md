@@ -17,6 +17,13 @@
   2. **A revisão trata o prompt como habilidade a ensinar, não como registro do processo a ler.** Nenhum dos achados resumidos usa o histórico de prompts para avaliar o aluno.
   3. "Dependência excessiva" em dois terços dos estudos é **preocupação relatada**, não medida; não serve de prevalência.
 - **Prather, J. et al. (2023).** The robots are here: navigating the generative AI revolution in computing education. *ITiCSE Working Group Reports*. arXiv 2310.00658. Lido na releitura: ver seção 2.8.
+- **Nathaniel, J., Oyelere, S. S., Suhonen, J. e Tedre, M. (2025).** Literature review on the integration of generative AI in programming education. *International Journal of Artificial Intelligence in Education*, 35, 2724–2755. <https://doi.org/10.1007/s40593-025-00524-3>. **Revisado (B), texto completo, acesso aberto** (releitura de 2026-12-14). Revisão sistemática (PRISMA e Kitchenham) de 40 estudos, de 2010 a fevereiro de 2024, 33 deles da ACM; 22 vieram da busca e 18 das referências dos selecionados (seções Methods e Results).
+  - **Avaliação (seção de métodos de avaliação):** os métodos variam muito, e falta um modo padronizado de medir o efeito da IA na aprendizagem. Entre os 40, o único citado por **analisar conversas** dos alunos é Kazemitabaar et al. (2023).
+  - **Quadro GenAI-Ped (proposta dos autores):** inclui, na avaliação formativa, diários de reflexão e **registros de conversa com a IA**, e, na somativa, **registros de interação "selecionados"** (*curated*), ao lado de provas e projetos; e um módulo de treino de prompts no ciclo planejar, monitorar, refletir. Os autores dizem que o quadro **ainda precisa de validação empírica** (conclusão).
+  - **Qualidade:** a janela começa em 2010, antes da IA generativa atual, e os resultados da lista de qualidade não aparecem no texto.
+- **Leitura para o trilha (Nathaniel et al.):**
+  1. **É a única revisão lida que põe o registro de conversa na avaliação**, inclusive na somativa. É proposta, não prática testada, e fala em registros **selecionados**, o que, na minha leitura, é outra coisa que o registro completo e automático do escopo ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)): quem seleciona, o aluno ou o professor, o texto não diz.
+  2. **Um estudo em 40 analisou conversas.** Confirma a lacuna que o B09 já aponta: o registro é raro até como dado de pesquisa.
 
 **Leitura:** as revisões confirmam que o campo é grande e recente, mas que a evidência é sobretudo descritiva. "Dependência excessiva" aparece como preocupação na maioria dos estudos, sem medida comum.
 
@@ -252,6 +259,7 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 | Hak et al. (2025), Koli Calling | A | Texto completo (releitura) | Pedido "me ensine" voltou com código pronto; autorrelato × tela; pseudoaprendizado |
 | Lau e Guo (2023), ICER | A | Texto completo (releitura) | Professores: fraude primeiro; avaliar o processo pelo PR; transcrição com reflexão; IA aceita em disciplinas avançadas |
 | Akçapınar e Sidan (2024), Discover AI | A | Texto completo (aberto) | Assistente próprio grava prompt e resposta; 22 de 36 colaram a resposta errada; não propõe rubrica |
+| Nathaniel et al. (2025), IJAIED | B | Texto completo (aberto) | Revisão de 40 estudos; um só analisa conversas; quadro propõe registros de conversa na avaliação, sem validação |
 | Rahe e Maalej (2025), FSE | A | Texto completo (releitura) | Pedir a solução veio depois de tentar, visto nas submissões; código converge para o gerado |
 | Prather et al. (2023), TOCHI | A | Texto completo (releitura) | Iniciantes com Copilot: pastorear e derivar, vistos só por observação |
 | Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |
