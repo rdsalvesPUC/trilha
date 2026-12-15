@@ -49,10 +49,20 @@
   - Limitação (seção 6, verbatim): uma turma, uma universidade. Pelo resumo da ferramenta, os autores citam também o **paradoxo do observador**: os alunos sabiam que os protocolos seriam estudados.
   - **Leitura para o trilha:** é o caso mais próximo do uso pretendido do trilha (o aluno entrega o registro). O achado contradiz em parte a intuição de que "muitos prompts = dependência": quem fez mais prompts pediu **menos** soluções prontas e corrigiu mais. **Número de prompts não indica, sozinho, nem dependência nem autonomia.**
 
-### 2.3 Rahe e Maalej (2025)
+### 2.3 Rahe e Maalej (2025): pedir a solução depois de tentar
 
-- **Rahe, C. e Maalej, W. (2025).** How do programming students use generative AI? *Proceedings of the ACM on Software Engineering*, 2(FSE), FSE045. arXiv 2501.10091. **Só resumo.**
-  - Experimento exploratório com 37 alunos, com acesso monitorado ao ChatGPT numa tarefa de escrever código. Quem dizia usar IA com frequência pediu mais a **solução inteira**; quem dependia da IA tendia a seguir a sugestão dela **mesmo quando era uma abordagem completamente diferente** da sua. Os autores concluem que a preocupação com perda de **agência** é justificada. **Empírico.**
+- **Rahe, C. e Maalej, W. (2025).** How do programming students use generative AI? *Proceedings of the ACM on Software Engineering*, 2(FSE), FSE045. arXiv 2501.10091v2. **Revisado (A), texto completo** (releitura de 2026-12-14). Experimento exploratório presencial na Universidade de Hamburgo (disciplina introdutória de engenharia de software, em alemão), novembro e dezembro de 2023 (seções 2.1.2 e 2.2.2).
+  - **Desenho:** 37 alunos, uma tarefa de ler código e provocar um erro de `null`, escolhida **porque o GPT-3.5 não a resolvia bem** (só 8,8% das 80 soluções geradas para o primeiro problema estavam certas). Sem outros materiais nem internet. Foram gravados código, conversas, eventos de copiar e colar e submissões (seções 2.1.2, 2.2.2 e 3.2.4).
+  - **Uso:** 23 dos 37 usaram o chat, com 177 prompts. Rótulos: Solve, Fix, Hint, Inform, Explain; dois autores rotularam, com concordância inicial de 72% (κ = 0,65), e as divergências foram resolvidas em discussão (seção 2.1.2). Pedidos de código foram 62% e de apoio 38%; 74% dos que usaram pediram a solução ao menos uma vez; pedidos de explicação foram só 6,8% (seção 3.2.3).
+  - **Pedidos sem contexto (seção 3.2.3):** alguns começaram sem dizer qual era a tarefa, como se o chat já soubesse; outros pediram "não funciona, tenta de novo" sem descrever o erro, ou repetiram o enunciado.
+  - **Quem diz usar IA com frequência pediu mais código do que apoio** (τ = 0,45, p = 0,03; seção 3.2.3, tabela 4). O uso do chat **não** se associou ao acerto nem, entre quem acertou, ao tempo (seção 3.2.2).
+  - **Pedir a solução veio depois de tentar (seções 3.3.2 e 4.1.2):** ninguém submeteu código gerado na primeira tentativa, e a maioria fez pelo menos duas tentativas antes do primeiro pedido de código. O padrão mais comum foi submeter algo próprio, colar o próprio código no chat e pedir código. Os autores não veem intenção prévia de "colar"; leem como delegar o resto depois de falhar.
+  - **Alinhamento com a IA (seções 3.3.1 e 4.1.2):** depois de um pedido de código, a submissão seguinte mudou mais e, em 62% dos casos, ficou mais parecida com o código gerado do que com a tentativa anterior; 54% das submissões feitas depois de conversar com o chat eram iguais, no sentido, ao código gerado. Vários ficaram em ciclos de erro, pedido de correção e novo erro (seção 4.1.3).
+  - **O resumo conclui** que a preocupação com perda de agência "é justificada". Na minha leitura, é forte para o desenho: uma tarefa feita para o modelo errar produz ciclos de correção, e a análise de agência se apoia em 23 pessoas. Os próprios autores notam que a gravação pode ter influenciado o uso (seção 4.3.1).
+- **Leitura para o trilha:**
+  1. **"Tentou antes de pedir" foi lido nas submissões, não nos prompts.** O que separou delegar depois de falhar de pedir a solução logo de início foram as tentativas e os eventos de copiar e colar. O trilha, que grava mensagens ([escopo, seção 2](../escopo.md#mvp-010)), veria só uma parte: **na minha leitura**, um prompt que traz o código do próprio aluno é um sinal parcial de que houve tentativa, sem dizer quanto.
+  2. **Pedido sem contexto e "tenta de novo" são visíveis na mensagem.** São candidatos a sinal de nível 1 que só dependem do texto ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)); ninguém validou que digam algo sobre aprendizagem.
+  3. **Mais um vocabulário de tipos de pedido**, com concordância moderada (κ = 0,65), parecido com os de Kazemitabaar et al. (2023) e do CodeAid (seções 2.1 e 2.5).
 
 ### 2.4 Perfis de interação e efeito de intervenções
 
@@ -120,7 +130,7 @@
 | Kazemitabaar et al. (2023) | 33 alunos de 10 a 17 anos, Python | Codex | Logs do ambiente | Análise temática | Prompt único, passo a passo, híbrida, manual |
 | Scholl et al. (2024) | 213 alunos de CS1, Alemanha | ChatGPT-3.5 | Prompts e respostas entregues | Codificação qualitativa (Mayring) e contagem | Tipos de pedido (solução, correção…); grupos por volume |
 | Prather et al. (2024) | 21 alunos de CS1, C++ | Copilot e ChatGPT | Observação, entrevista, tela, olhar | Qualitativo | Dificuldades metacognitivas (5 antigas, 3 novas) |
-| Rahe e Maalej (2025) | 37 alunos | ChatGPT monitorado | Conversas | Exploratório | Grau de delegação |
+| Rahe e Maalej (2025) | 37 alunos (23 usaram o chat) | ChatGPT monitorado | Conversas, código, copiar e colar, submissões | Exploratório | Grau de delegação; pedir depois de tentar |
 | EIT (2025) | 158 alunos (conferido no B08) | ChatGPT | Prompts | Perfis | Cinco perfis de dependência |
 | Ma et al. (2026), B04 | 71 alunos, Python, Japão | GPT-4o | Prompts e submissões | Codificação indutiva, kappa 0,88; sequências | 10 códigos em 4 categorias (conceitual, implementação, depuração, reflexiva) |
 | Shakiba e Chaffey (2026), B03 | 105 alunos, eng. de software, Austrália | Várias | Prompts dos diários de IA | Codificação dedutiva, kappa ponderado 0,88; modelos mistos | HADT, T0 a T5 |
@@ -186,10 +196,10 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 | Becker et al. (2023), SIGCSE | A | Texto completo (releitura) | Autoria difusa entre sugestão da IA e autocompletar; ler e avaliar código |
 | Denny et al. (2024), CACM | B | Texto completo (releitura) | Gerar com IA "não deixa rastro"; especificação como habilidade |
 | Prather et al. (2023), *The robots are here*, ITiCSE | B | Em parte (releitura) | Avaliar o processo sem registro de prompts; alunos julgam pelo "como" e "quanto" |
+| Rahe e Maalej (2025), FSE | A | Texto completo (releitura) | Pedir a solução veio depois de tentar, visto nas submissões; código converge para o gerado |
 | Prather et al. (2023), TOCHI | A | Texto completo (releitura) | Iniciantes com Copilot: pastorear e derivar, vistos só por observação |
 | Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |
 | Scholl, Schiffner e Kiesler (2024), DELFI | A | Parcial | Protocolos entregues; volume de prompts × pedidos de solução |
-| Rahe e Maalej (2025), FSE | A | Só resumo | Perda de agência; seguir a IA |
 | EIT (2025), s10639-025-13337-7 | A | Só resumo | Perfis mudam com intervenção |
 
 ## Perguntas para o pedagogo
