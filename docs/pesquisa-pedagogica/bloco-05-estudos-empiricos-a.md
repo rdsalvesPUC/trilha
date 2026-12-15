@@ -7,10 +7,15 @@
 
 ## 1. Revisões (checkpoint 1)
 
-- **Elnaffar, S., Rashidi, F. e Abualkishik, A. Z. (2025).** Teaching with AI: a systematic review of chatbots, generative tools, and tutoring systems in programming education. arXiv 2510.03884. <https://arxiv.org/abs/2510.03884>. **Preprint (D)**; segundo a busca, saiu depois no *IJLTER*, 25(1), 2026 (versão publicada não conferida). Lidos verbatim: resumo e seções 1 a 4.2.
-  - PRISMA 2020; cinco bases; artigos revisados de 2022 a 2025; última busca em 3 de agosto de 2025; **58 estudos** incluídos de 514 registros (seções 3 e 3.4 da v2). A avaliação de qualidade (MMAT) cobre 52 dos 58, os elegíveis para esse instrumento; não é inconsistência, como este bloco dizia antes. A data da última busca vem da v1; a v2 (dezembro de 2025) não a repete.
-  - Benefícios relatados: feedback personalizado, melhora de resultados, economia de tempo. Riscos: **dependência excessiva com aprendizagem superficial em 65,5%** dos estudos (38 de 58), erros da IA e integridade acadêmica (resumo). **Revisão (B), mas a porcentagem conta estudos que mencionam o risco, não estudos que o mediram.**
-  - A revisão **não informa** quantos estudos são experimentais ou controlados, nem a proporção de iniciantes e avançados; não menciona ferramentas agênticas (pelo que foi lido).
+- **Elnaffar, S., Rashidi, F. e Abualkishik, A. Z. (2026).** Teaching with AI: a systematic review of chatbots, generative tools, and tutoring systems in programming education. *International Journal of Learning, Teaching and Educational Research*, 25(1), 1–28. <https://doi.org/10.26803/ijlter.25.1.1>. Preprint: arXiv 2510.03884. **Revisão sistemática (B), texto completo na versão publicada** (releitura de 2026-12-14; apêndices com a tabela dos 58 estudos lidos por alto).
+  - **Método (seção 3):** PRISMA 2020; Google Scholar, IEEE, Springer, ACM e Scopus; só trabalhos revisados por pares e com dados empíricos; 514 registros, **58 estudos** incluídos (2022 a 2025), seleção feita de forma independente por três revisores. Qualidade pelo MMAT: dos 52 avaliáveis, 18 cumprem os cinco critérios e 34 cumprem quatro (p. 7).
+  - **As porcentagens contam estudos que mencionam algo, não efeitos medidos (seção 5.3):** "ganho de aprendizagem" em 32,8% dos estudos (19 de 58), feedback personalizado em 44,8%; **dependência excessiva com aprendizagem superficial em 65,5%** (38 de 58), erros da IA em 32,8%, integridade acadêmica em 15,5% e barreiras de implantação (currículo, avaliação, custo) em 93,1%.
+  - **A revisão não informa** quantos estudos são experimentais ou controlados, nem a proporção de iniciantes e avançados, e não trata de ferramentas agênticas.
+  - **Sobre avaliação (p. 13):** entre as implicações, os autores dizem que novas rubricas "devem avaliar a qualidade do prompt e a correção do código" e que professores podem usar agentes próprios para registrar e analisar as interações dos alunos, citando **um** estudo (Akçapınar e Sidan, 2024). Na conclusão (seção 6.5), dizem que o estudo "demonstra" que a engenharia de prompt revolucionou o ensino de programação; a revisão contou menções, não mediu isso.
+- **Leitura para o trilha:**
+  1. **A proposta mais próxima do trilha nesta revisão é uma frase:** avaliar a qualidade do prompt ao lado da correção do código, o que lembra os dois níveis do escopo ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)). Mas é implicação dos autores, apoiada num único estudo, sem rubrica nem validação.
+  2. **A revisão trata o prompt como habilidade a ensinar, não como registro do processo a ler.** Nenhum dos achados resumidos usa o histórico de prompts para avaliar o aluno.
+  3. "Dependência excessiva" em dois terços dos estudos é **preocupação relatada**, não medida; não serve de prevalência.
 - **Prather, J. et al. (2023).** The robots are here: navigating the generative AI revolution in computing education. *ITiCSE Working Group Reports*. arXiv 2310.00658. **Não lido** neste bloco (só o registro da calibração).
 
 **Leitura:** as revisões confirmam que o campo é grande e recente, mas que a evidência é sobretudo descritiva. "Dependência excessiva" aparece como preocupação na maioria dos estudos, sem medida comum.
@@ -113,7 +118,7 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 
 | Referência | Nível | Acesso | O que serviu |
 |---|---|---|---|
-| Elnaffar, Rashidi e Abualkishik (2025), arXiv 2510.03884 | D (revisão) | Parcial | Mapa do campo; dependência como preocupação dominante |
+| Elnaffar, Rashidi e Abualkishik (2026), *IJLTER* 25(1); arXiv 2510.03884 | B (revisão) | Texto completo, versão publicada (releitura) | Mapa do campo; dependência como preocupação relatada, não medida; avaliar prompt e código aparece só como sugestão |
 | Kazemitabaar et al. (2023), Koli Calling | A | Parcial | Quatro abordagens; prompt único e tarefa seguinte |
 | Scholl, Schiffner e Kiesler (2024), DELFI | A | Parcial | Protocolos entregues; volume de prompts × pedidos de solução |
 | Rahe e Maalej (2025), FSE | A | Só resumo | Perda de agência; seguir a IA |
