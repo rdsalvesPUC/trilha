@@ -11,7 +11,7 @@
   - **Método (seção 3):** PRISMA 2020; Google Scholar, IEEE, Springer, ACM e Scopus; só trabalhos revisados por pares e com dados empíricos; 514 registros, **58 estudos** incluídos (2022 a 2025), seleção feita de forma independente por três revisores. Qualidade pelo MMAT: dos 52 avaliáveis, 18 cumprem os cinco critérios e 34 cumprem quatro (p. 7).
   - **As porcentagens contam estudos que mencionam algo, não efeitos medidos (seção 5.3):** "ganho de aprendizagem" em 32,8% dos estudos (19 de 58), feedback personalizado em 44,8%; **dependência excessiva com aprendizagem superficial em 65,5%** (38 de 58), erros da IA em 32,8%, integridade acadêmica em 15,5% e barreiras de implantação (currículo, avaliação, custo) em 93,1%.
   - **A revisão não informa** quantos estudos são experimentais ou controlados, nem a proporção de iniciantes e avançados, e não trata de ferramentas agênticas.
-  - **Sobre avaliação (p. 13):** entre as implicações, os autores dizem que novas rubricas "devem avaliar a qualidade do prompt e a correção do código" e que professores podem usar agentes próprios para registrar e analisar as interações dos alunos, e só a segunda frase traz citação (Akçapınar e Sidan, 2024), que apoia o registro das interações, **não** a rubrica (conferido na releitura do estudo citado, seção 2.10). Na conclusão (seção 6.5), dizem que o estudo "demonstra" que a engenharia de prompt revolucionou o ensino de programação; a revisão contou menções, não mediu isso.
+  - **Sobre avaliação (p. 13):** entre as implicações, os autores dizem que novas rubricas "devem avaliar a qualidade do prompt e a correção do código" e que professores podem usar agentes próprios para registrar e analisar as interações dos alunos, e o único estudo citado no item é Akçapınar e Sidan (2024), que **não propõe rubrica** nem avalia prompts; apoia só o registro das interações (conferido na releitura, seção 2.10). Na conclusão (seção 6.5), dizem que o estudo "demonstra" que a engenharia de prompt revolucionou o ensino de programação; a revisão contou menções, não mediu isso.
 - **Leitura para o trilha:**
   1. **A proposta mais próxima do trilha nesta revisão é uma frase:** avaliar a qualidade do prompt ao lado da correção do código, o que lembra os dois níveis do escopo ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)). Mas é implicação dos autores, sem estudo citado para a rubrica, sem rubrica proposta nem validação.
   2. **A revisão trata o prompt como habilidade a ensinar, não como registro do processo a ler.** Nenhum dos achados resumidos usa o histórico de prompts para avaliar o aluno.
@@ -59,13 +59,13 @@
 - **Leitura para o trilha:**
   1. **É o caso mais próximo do uso pretendido do trilha:** o aluno entrega o registro das conversas. O achado contradiz em parte a intuição de que "muitos prompts = dependência": quem fez mais prompts pediu **menos** soluções prontas e corrigiu mais a IA. **O número de prompts não indica, sozinho, nem dependência nem autonomia.**
   2. **A entrega manual perdeu quase um terço dos dados** (92 de 305), e uma planilha montada pelo aluno pode ser editada antes de entregar; os autores não discutem isso. Na minha leitura, é argumento a favor da captura automática do escopo ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)), não uma prova: o trilha ainda não mediu quantos registros chegam completos.
-  3. **"Colar o enunciado" × "com as próprias palavras" se lê só no texto do prompt**, como os pedidos copiados da tarefa em Kazemitabaar et al. (2023, Koli; seção 2.1). É candidato a sinal de nível 1 ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)), sem validação de que diga algo sobre aprendizagem.
+  3. **"Colar o enunciado" × "com as próprias palavras" se lê só no texto do prompt**, como os pedidos copiados da tarefa em Kazemitabaar et al. (2023, Koli; seção 2.1). É candidato a sinal de nível 1 ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)). A evidência sobre o que esse sinal diz é mista: Rinja et al. (B06) o ligam a nota menor; em Kazemitabaar et al. (2023, Koli) não houve associação com o pós-teste; Güner e Er (B08, seção 4) mostram quanto é comum (cerca de 19% dos prompts, com cópia parcial), não o efeito.
   4. Mesma ressalva do Rahe e Maalej (seção 2.3): a tarefa foi escolhida para a IA errar, o que empurra para correções e continuações.
 - **Scholl, A. e Kiesler, N. (2024).** How novice programmers use and experience ChatGPT when solving programming exercises in an introductory course. *IEEE Frontiers in Education (FIE) 2024*. arXiv 2407.20792. **Revisado (A), texto completo** (releitura de 2026-12-14; lido na versão do arXiv). **Mesma disciplina e mesma lista de exercícios**, agora por questionário respondido por 298 alunos depois da entrega (seções III.C a III.E).
   - **Autorrelato (seção IV.A):** 84% já tinham usado o ChatGPT em trabalhos; 52% dizem usar toda semana e 18% todo dia. Para que usaram nesta lista (várias respostas): entender o problema (223), entender conceitos (178), gerar código (176), depurar (134), documentação e testes (102 cada).
   - **Limites (seção VI):** os do autorrelato (desejabilidade social, exagero, omissão) e o paradoxo do observador. Como trabalho futuro, os autores propõem **cruzar o questionário com os protocolos de conversa** para contornar o autorrelato (seção VII); os dois artigos não fazem esse cruzamento.
 - **Leitura para o trilha (os dois juntos):**
-  1. **Dá para pôr lado a lado, mas não comparar número com número.** No questionário, "entender o problema" é o uso mais marcado; nos protocolos, cerca de metade dos prompts pede a solução. As unidades diferem (alunos que marcaram um uso × parcela de prompts), e as amostras também (298 × 213). Na minha leitura, a diferença sugere que o autorrelato e o registro contam histórias diferentes, e os próprios autores tratam o registro como o que corrige o autorrelato.
+  1. **Os dois artigos não se contradizem como parece.** No questionário, "entender o problema" é o uso mais marcado; nos protocolos, cerca de metade dos prompts pede a solução. Mas, no artigo do DELFI, a categoria "entender o problema" **inclui os pedidos de solução** (seção 4, tabela 2), e as unidades e amostras diferem (alunos que marcaram um uso × parcela de prompts; 298 × 213). A diferença pode ser em parte o mesmo comportamento com dois rótulos. O que fica é que os próprios autores tratam o registro como o que corrige o autorrelato, sem ter feito o cruzamento.
 
 ### 2.3 Rahe e Maalej (2025): pedir a solução depois de tentar
 
@@ -132,8 +132,8 @@
   - **Limites (seção 7):** 14 pessoas, uma universidade, atividades que não eram trabalho de verdade, uma sessão, sem medida de aprendizagem.
 - **Leitura para o trilha:**
   1. **Ler só a mensagem da pessoa pode dar crédito a uma boa intenção que não se cumpriu.** O pedido "me ensine, não me dê a resposta" é exatamente o tipo de prompt que o nível 1 leria como bom ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)); o que aconteceu depois (código pronto, adotado) estava na resposta da IA e no editor. O MVP grava só as mensagens da pessoa ([escopo, seção 2](../escopo.md#mvp-010)). Na minha leitura, é o argumento mais direto até aqui de que a resposta da IA importa para o nível 1.
-  2. **Colar o enunciado sem instrução aparece pela terceira vez** (Kazemitabaar et al., 2023, Koli; Scholl et al., 2024; aqui), sempre lido no texto do prompt. É o candidato a sinal de nível 1 mais repetido no bloco, ainda sem relação medida com aprendizagem.
-  3. **O autorrelato diverge do comportamento**, como no par Scholl (seção 2.2). Reforça o registro como fonte, mas este estudo viu a divergência na tela, não nos prompts.
+  2. **Colar o enunciado sem instrução aparece pela terceira vez neste bloco** (Kazemitabaar et al., 2023, Koli; Scholl et al., 2024; aqui), sempre lido no texto do prompt. É o candidato a sinal de nível 1 mais repetido. A evidência sobre o que esse sinal diz é mista: Rinja et al. (B06) o ligam a nota menor; em Kazemitabaar et al. (2023, Koli) não houve associação com o pós-teste; Güner e Er (B08, seção 4) mostram quanto é comum (cerca de 19% dos prompts, com cópia parcial), não o efeito.
+  3. **O autorrelato diverge do comportamento** ("último recurso" × uso logo depois do erro; depurador declarado e não usado). Reforça o registro como fonte, mas a divergência foi vista na tela, não nos prompts.
   4. **Mostrar ao aluno a própria dependência** converge com o uso do relatório pelo próprio aluno, que o lê antes de entregar ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)). É sugestão dos autores, não testada.
 
 ### 2.8 Textos de posição e o grupo de trabalho do ITiCSE (Becker et al.; Denny et al.; Prather et al.)
@@ -178,7 +178,7 @@
 - **Leitura para o trilha:**
   1. **O achado sobre a resposta errada só existe porque o registro tinha a resposta da IA.** Pelo prompt sozinho, não se sabe que a IA errou nem que o aluno copiou. Converge com Hak et al. (2025, seção 2.7): para julgar o uso, a resposta pesa tanto quanto o pedido. O MVP grava só a mensagem da pessoa ([escopo, seção 2](../escopo.md#mvp-010)).
   2. **A forma de perguntar mudou o que a IA respondeu**: seis acertaram porque o prompt foi outro. Na minha leitura, é um indício pequeno de que a formulação do prompt tem efeito no resultado, que é a premissa do nível 1 ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)); o estudo não analisa o que diferenciava esses prompts.
-  3. **Não é a base da "rubrica de qualidade do prompt"** que Elnaffar et al. lhe atribuem por proximidade (seção 1): o estudo não propõe rubrica nem avalia prompts.
+  3. **Não sustenta a "rubrica de qualidade do prompt"** do item de Elnaffar et al. em que é o único estudo citado (seção 1): o estudo não propõe rubrica nem avalia prompts.
 
 ## 3. Catálogo de métodos e categorias (checkpoint 3)
 
@@ -200,7 +200,7 @@
 
 ### 3.2 Categorias que se repetem
 
-1. **Delegação total** aparece em todos: prompt único (Kazemitabaar), pedido de solução (Scholl; Rahe e Maalej), gerador dependente (EIT), T0 (HADT). É o "colou o enunciado e mandou resolver". **Colar o enunciado** sem instrução foi contado em Kazemitabaar et al. (Koli), Scholl et al. e Hak et al.: é o sinal mais repetido que se lê só no texto do prompt.
+1. **Delegação total** aparece em todos: prompt único (Kazemitabaar), pedido de solução (Scholl; Rahe e Maalej), gerador dependente (EIT), T0 (HADT). É o "colou o enunciado e mandou resolver". **Colar o enunciado** sem instrução foi contado em Kazemitabaar et al. (Koli), Scholl et al. e Hak et al.: é o sinal mais repetido que se lê só no texto do prompt. A evidência sobre o que esse sinal diz é mista: Rinja et al. (B06) o ligam a nota menor; em Kazemitabaar et al. (2023, Koli) não houve associação com o pós-teste; Güner e Er (B08, seção 4) mostram quanto é comum (cerca de 19% dos prompts, com cópia parcial), não o efeito.
 2. **Divisão do problema pelo aluno**: passo a passo, híbrida (Kazemitabaar); pedir componente, especificar restrições (HADT T2, T3).
 3. **Correção e depuração**: correções (Scholl), depuração (Ma), análise do sistema com evidência (HADT T4).
 4. **Pedidos de conceito ou explicação**: conceitual (Ma), consultar conhecimento (HADT T1).
@@ -208,7 +208,7 @@
 
 ### 3.3 Métodos
 
-- Quase todos usam **codificação qualitativa feita por pessoas**, com concordância entre dois codificadores quando é relatada (kappa de cerca de 0,88 em Ma et al. e na HADT). Nenhum dos estudos lidos usou LLM para codificar.
+- Quase todos usam **codificação qualitativa feita por pessoas**, com concordância entre codificadores quando é relatada: κ de cerca de 0,88 em Ma et al. e na HADT, 0,85 no CodeAid, 0,65 em Rahe e Maalej; Scholl et al. e Hak et al. não relatam concordância. Nenhum dos estudos lidos usou LLM para codificar.
 - Os estudos de trajetória (Ma et al.) acrescentam **análise de sequência** e agrupamento.
 - A maioria analisa **prompts**. Tinham também as respostas Scholl et al., CodeAid, Akçapınar e Sidan e Branco et al.; Rahe e Maalej tinham código, submissões e copiar e colar; Prather et al. e Hak et al. tinham tela e entrevista.
 - **Os achados mais fortes sobre o que o aluno fez com a IA vieram de fora do prompt:** a resposta errada copiada (Akçapınar e Sidan), o pedido "me ensine" que voltou com código pronto (Hak et al.), a tentativa antes de pedir (Rahe e Maalej). Na minha leitura, é o ponto metodológico do bloco que mais pesa para o MVP, que grava só a mensagem da pessoa.
@@ -249,10 +249,6 @@ Na releitura (2026-12-14), uma nova busca na SBC OpenLib achou dois estudos que 
 4. **A ferramenta mudou o comportamento de propósito** (as "vidas" para forçar prompts cuidadosos). Na minha leitura, é o oposto do "liso e invisível" do escopo ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)), e lembra que um registro que interfere no uso mede outra coisa.
 
 **Lacuna, revista:** há um estudo brasileiro que grava e lê prompts de alunos de graduação (UFPI, 2025), mas como relato de experiência com evidência fraca; nenhum usa o registro para avaliar com nota.
-
-## Decisões provisórias (a confirmar com o usuário)
-
-1. Dos estudos brasileiros, dois foram lidos (seção 5); os quatro achados antes ficaram só no trecho de busca, sem referência completa, e entram como sinal, não como fonte.
 
 ## Lacunas
 
