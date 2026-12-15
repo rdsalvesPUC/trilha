@@ -11,9 +11,9 @@
   - **Método (seção 3):** PRISMA 2020; Google Scholar, IEEE, Springer, ACM e Scopus; só trabalhos revisados por pares e com dados empíricos; 514 registros, **58 estudos** incluídos (2022 a 2025), seleção feita de forma independente por três revisores. Qualidade pelo MMAT: dos 52 avaliáveis, 18 cumprem os cinco critérios e 34 cumprem quatro (p. 7).
   - **As porcentagens contam estudos que mencionam algo, não efeitos medidos (seção 5.3):** "ganho de aprendizagem" em 32,8% dos estudos (19 de 58), feedback personalizado em 44,8%; **dependência excessiva com aprendizagem superficial em 65,5%** (38 de 58), erros da IA em 32,8%, integridade acadêmica em 15,5% e barreiras de implantação (currículo, avaliação, custo) em 93,1%.
   - **A revisão não informa** quantos estudos são experimentais ou controlados, nem a proporção de iniciantes e avançados, e não trata de ferramentas agênticas.
-  - **Sobre avaliação (p. 13):** entre as implicações, os autores dizem que novas rubricas "devem avaliar a qualidade do prompt e a correção do código" e que professores podem usar agentes próprios para registrar e analisar as interações dos alunos, citando **um** estudo (Akçapınar e Sidan, 2024). Na conclusão (seção 6.5), dizem que o estudo "demonstra" que a engenharia de prompt revolucionou o ensino de programação; a revisão contou menções, não mediu isso.
+  - **Sobre avaliação (p. 13):** entre as implicações, os autores dizem que novas rubricas "devem avaliar a qualidade do prompt e a correção do código" e que professores podem usar agentes próprios para registrar e analisar as interações dos alunos, e só a segunda frase traz citação (Akçapınar e Sidan, 2024), que apoia o registro das interações, **não** a rubrica (conferido na releitura do estudo citado, seção 2.10). Na conclusão (seção 6.5), dizem que o estudo "demonstra" que a engenharia de prompt revolucionou o ensino de programação; a revisão contou menções, não mediu isso.
 - **Leitura para o trilha:**
-  1. **A proposta mais próxima do trilha nesta revisão é uma frase:** avaliar a qualidade do prompt ao lado da correção do código, o que lembra os dois níveis do escopo ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)). Mas é implicação dos autores, apoiada num único estudo, sem rubrica nem validação.
+  1. **A proposta mais próxima do trilha nesta revisão é uma frase:** avaliar a qualidade do prompt ao lado da correção do código, o que lembra os dois níveis do escopo ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)). Mas é implicação dos autores, sem estudo citado para a rubrica, sem rubrica proposta nem validação.
   2. **A revisão trata o prompt como habilidade a ensinar, não como registro do processo a ler.** Nenhum dos achados resumidos usa o histórico de prompts para avaliar o aluno.
   3. "Dependência excessiva" em dois terços dos estudos é **preocupação relatada**, não medida; não serve de prevalência.
 - **Prather, J. et al. (2023).** The robots are here: navigating the generative AI revolution in computing education. *ITiCSE Working Group Reports*. arXiv 2310.00658. Lido na releitura: ver seção 2.8.
@@ -161,6 +161,18 @@
   2. **A ressalva do próprio professor vale para o trilha:** uma explicação do processo pode ser fabricada. O registro gravado a cada prompt é mais difícil de fabricar do que uma narrativa, mas, na minha leitura, só se o aluno não puder editá-lo antes de entregar, e o escopo também quer que o aluno leia o relatório antes ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)). As duas coisas precisam conviver.
   3. **Disciplinas avançadas de engenharia de software são onde até os professores resistentes aceitavam a IA.** Aproxima o público do trilha (projetos com PR) do lugar onde a IA era mais aceita em 2023.
 
+### 2.10 Akçapınar e Sidan (2024): o registro mostrou a resposta errada copiada
+
+- **Akçapınar, G. e Sidan, E. (2024).** AI chatbots in programming education: guiding success or encouraging plagiarism. *Discover Artificial Intelligence*, 4, 87. <https://doi.org/10.1007/s44163-024-00203-7>. **Revisado (A), texto completo, acesso aberto** (releitura de 2026-12-14). Quase-experimento de um grupo, com pré e pós-teste.
+  - **Contexto (seções 3.1 a 3.3):** 45 alunos de primeiro ano de Tecnologias Educacionais da Universidade Hacettepe (Turquia), introdução à programação em C#. Os autores fizeram um **assistente próprio** (GPT-3.5 Turbo) que grava num banco de dados **prompt, resposta, horário e identificação do aluno**; os alunos foram avisados da gravação e consentiram.
+  - **Desenho (seção 3.2):** na prova intermediária, a mesma prova duas vezes em 30 minutos cada, a primeira sem IA e a segunda com o assistente liberado; a nota foi a média das duas. A nota subiu de 48,3 para 74,5 (d = 1,56) (seção 4.1).
+  - **Uma questão em que o modelo erra (seções 3.4 e 4.2):** 42 dos 45 usaram o assistente nela; 36 receberam a resposta errada; desses, **22 colaram a resposta errada no campo de resposta**, 11 responderam errado com base nela e só 3 a ignoraram e acertaram. Outros 6 acertaram porque **perguntaram de outro jeito** e o modelo não errou.
+  - **Limites:** um grupo só, sem controle; a segunda prova repete as questões da primeira, então a subida da nota mistura a ajuda da IA com o efeito de refazer a mesma prova (os autores não discutem isso). Os próprios autores chamam o trabalho de investigação preliminar com poucos alunos (seção 6).
+- **Leitura para o trilha:**
+  1. **O achado sobre a resposta errada só existe porque o registro tinha a resposta da IA.** Pelo prompt sozinho, não se sabe que a IA errou nem que o aluno copiou. Converge com Hak et al. (2025, seção 2.7): para julgar o uso, a resposta pesa tanto quanto o pedido. O MVP grava só a mensagem da pessoa ([escopo, seção 2](../escopo.md#mvp-010)).
+  2. **A forma de perguntar mudou o que a IA respondeu**: seis acertaram porque o prompt foi outro. Na minha leitura, é um indício pequeno de que a formulação do prompt tem efeito no resultado, que é a premissa do nível 1 ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)); o estudo não analisa o que diferenciava esses prompts.
+  3. **Não é a base da "rubrica de qualidade do prompt"** que Elnaffar et al. lhe atribuem por proximidade (seção 1): o estudo não propõe rubrica nem avalia prompts.
+
 ## 3. Catálogo de métodos e categorias (checkpoint 3)
 
 ### 3.1 Tabela comparativa
@@ -239,6 +251,7 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 | Scholl e Kiesler (2024), FIE | A | Texto completo (releitura) | Mesma turma do DELFI, por questionário; autorrelato a cruzar com os protocolos |
 | Hak et al. (2025), Koli Calling | A | Texto completo (releitura) | Pedido "me ensine" voltou com código pronto; autorrelato × tela; pseudoaprendizado |
 | Lau e Guo (2023), ICER | A | Texto completo (releitura) | Professores: fraude primeiro; avaliar o processo pelo PR; transcrição com reflexão; IA aceita em disciplinas avançadas |
+| Akçapınar e Sidan (2024), Discover AI | A | Texto completo (aberto) | Assistente próprio grava prompt e resposta; 22 de 36 colaram a resposta errada; não propõe rubrica |
 | Rahe e Maalej (2025), FSE | A | Texto completo (releitura) | Pedir a solução veio depois de tentar, visto nas submissões; código converge para o gerado |
 | Prather et al. (2023), TOCHI | A | Texto completo (releitura) | Iniciantes com Copilot: pastorear e derivar, vistos só por observação |
 | Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |
