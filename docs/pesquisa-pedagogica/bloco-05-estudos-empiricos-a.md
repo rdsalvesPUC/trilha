@@ -24,11 +24,21 @@
 
 ### 2.1 Kazemitabaar et al. (2023): quatro jeitos de usar o gerador de código
 
-- **Kazemitabaar, M. et al. (2023).** How novices use LLM-based code generators to solve CS1 coding tasks in a self-paced learning environment. *Koli Calling 2023*. arXiv 2309.14049. <https://arxiv.org/abs/2309.14049>. **Revisado (A)**; lido verbatim até a seção 4.4; o resto por resumo da ferramenta.
-  - 33 alunos de **10 a 17 anos** (não universitários; o subconjunto com Codex de um estudo com 69), 45 tarefas de Python com o Codex num ambiente autoguiado; cada tarefa tinha uma parte de modificação feita **sem IA** (seções 3.1 e 3.2). **Empírico.**
-  - Quatro abordagens (resumo): **um único prompt** (a IA gera a solução inteira), **passo a passo** (o aluno divide o problema e pede cada parte), **híbrida** (o aluno escreve parte e a IA o resto) e **manual**. Pelo resumo da ferramenta, o prompt único foi a mais frequente (cerca de 46%, n ≈ 628; o texto não nomeia o denominador, que parece ser as 1.379 tarefas entregues; não conferido verbatim).
-  - O **prompt único** deu a maior taxa de acerto na tarefa feita com IA e a **menor** na modificação seguinte, feita sem IA (resumo). **Empírico.** Pelo resumo da ferramenta, nenhuma abordagem se associou de forma significativa ao pós-teste; os autores tratam as tendências (híbrida positiva, prompt único negativo) como provisórias.
-  - Sinais codificados verbatim: pedir à IA código parecido com o que já estava no editor (135 usos), "o que pode indicar dependência excessiva" (seção 4.2); tentar manualmente antes de pedir, lido como **autorregulação** (seção 4.1.3); comparar a própria solução com a da IA e editar a própria (seção 4.1.5).
+- **Kazemitabaar, M., Chow, J., Ma, C. K. T., Ericson, B. J., Weintrop, D. e Grossman, T. (2023).** Studying the effect of AI code generators on supporting novice learners in introductory programming. *CHI '23*. <https://doi.org/10.1145/3544548.3580919>. arXiv 2302.07427. **Revisado (A), texto completo** na releitura de 2026-12-14 (seções 1–5 com atenção, 6–7 por alto). **Experimento controlado.**
+  - 69 jovens de **10 a 17 anos** em acampamentos de programação, dez sessões em três semanas, 45 tarefas de Python num ambiente próprio; metade com o Codex nas tarefas de escrita, ninguém com IA nas de modificação nem nos testes (seção 4).
+  - **Resultados (seção 5):** com o Codex, a nota nas tarefas de escrita foi muito maior (80,1% × 44,4%, d = 1,67) e a nota nas tarefas de modificação, sem IA, **não caiu** (66,2% × 58,4%, p = 0,20). No pós-teste imediato os grupos empataram; no de retenção, uma semana depois, o grupo do Codex foi um pouco melhor, **sem significância**. Quem tinha mais conhecimento prévio (pré-teste alto) se saiu significativamente melhor na retenção se teve o Codex; entre os de pré-teste baixo, quase não houve diferença (seção 5.3).
+  - Do uso: 32% dos prompts eram **cópia exata do enunciado**; em 49% das tarefas feitas com IA o código gerado foi entregue sem mudança (seção 5.1.3).
+- **Kazemitabaar, M., Hou, X., Henley, A., Ericson, B. J., Weintrop, D. e Grossman, T. (2023).** How novices use LLM-based code generators to solve CS1 coding tasks in a self-paced learning environment. *Koli Calling 2023*. arXiv 2309.14049. <https://arxiv.org/abs/2309.14049>. **Revisado (A), texto completo** na releitura (antes, só até a seção 4.4). Reanálise dos **registros** dos 33 jovens do grupo com Codex do estudo acima: edições de código, execuções, pedidos ao Codex (prompt e código gerado) e submissões, todos com hora (seção 3.1). Codificação temática de 1.666 pedidos, concordância de 0,87 entre dois codificadores (seção 3.3).
+  - **Quatro abordagens por tarefa (seção 4.6):** **um único prompt** para a solução inteira (46%, n = 628; a tabela 2 dá 630), **passo a passo** (6%), **híbrida**, parte à mão e parte pela IA (19%), e **manual** (29%). O prompt único teve a maior nota na escrita (96%) e uma das menores na modificação sem IA (62%, contra 73% da híbrida e da manual; tabela 2).
+  - **Relação com o pós-teste:** nenhuma abordagem se associou **de forma significativa** às notas dos pós-testes; os autores apontam tendência negativa do prompt único e positiva da híbrida e pedem estudos mais aprofundados (seção 4.6.2).
+  - **Prompts (seção 4.3):** 52% foram **copiados do enunciado** (n = 864); 28% tinham sinais de vagueza; entre pedidos repetidos na mesma tarefa, 7% eram repetições exatas e 3% reformulações leves, e só 13 acrescentaram detalhe relevante. 86 prompts tinham forma de pseudocódigo, lidos pelos autores como sinal de pensamento algorítmico.
+  - **Sinais de autorregulação e de dependência (seções 4.1, 4.5 e 5.1):** tentar à mão antes de pedir; acrescentar código para verificar o que a IA gerou; mexer no código gerado para entendê-lo; usar o código da IA como exemplo para consertar o próprio (26 casos). Do outro lado, pedir código parecido com o que já estava no editor (135 usos) e aceitar sem verificar.
+  - **Limites declarados (seção 6):** sem acesso ao que os alunos pensavam; 33 jovens, ambiente informal e online; parte dos comportamentos depende da interface.
+- **Leitura para o trilha:**
+  1. **Colar o enunciado foi frequente (52% dos prompts) e, neste experimento, a IA não prejudicou o teste sem IA.** Não contradiz Rinja et al. (B06), que acharam associação com nota menor em universitários, mas mostra que a frequência do sinal sozinha não diz se houve dano. Populações diferentes (jovens de 10 a 17 anos, ambiente informal).
+  2. **Os sinais de autorregulação estão quase todos fora do prompt:** verificar, mexer no código, usar como exemplo acontecem no editor, que o trilha não grava ([escopo, seção 2](../escopo.md#mvp-010)). O estudo usou quatro registros; o trilha teria um. É o mesmo limite apontado pelo TutorTrace (B06, seção 1.3).
+  3. **O que aparece só nos prompts:** cópia do enunciado, vagueza, repetição sem mudança, pseudocódigo. São candidatos a indício do nível 1 com descrição operacional pronta.
+  4. **O mesmo uso teve efeito diferente conforme o conhecimento prévio.** **Na minha leitura**, isso aproxima o nível 1 do nível 2 do escopo ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)): o que um padrão de prompts significa depende do que o aluno já sabe.
 
 ### 2.2 Scholl, Schiffner e Kiesler (2024): protocolos de conversa entregues pelos alunos
 
@@ -80,7 +90,7 @@
 
 ## 4. Relação entre padrão de uso e aprendizagem
 
-- **Delegar tudo ajuda na tarefa e pode atrapalhar a seguinte, feita sem IA** (Kazemitabaar et al., 2023). **Empírico, mas com adolescentes e sem efeito significativo no pós-teste.**
+- **Delegar tudo ajuda na tarefa e pode atrapalhar a seguinte, feita sem IA** (Kazemitabaar et al., 2023, Koli). **Empírico, mas com jovens de 10 a 17 anos e sem efeito significativo no pós-teste.** No experimento controlado com os mesmos jovens (Kazemitabaar et al., 2023, CHI), ter a IA **não piorou** o desempenho sem IA, e quem sabia mais antes ganhou na retenção.
 - **O padrão não se associou à nota da tarefa** em Ma et al. (2026), só ao número de submissões (seção 4.3.3, lida na releitura).
 - **Ilusão de competência** em quem já tinha dificuldade (Prather et al., 2024). **Qualitativo, n = 21.**
 - **Experimentos controlados** com IA só foram vistos fora da programação universitária. Bastani et al. (2025), em matemática no ensino médio, acharam **dano** à aprendizagem sem salvaguardas (B08, seção 6.7). Fan et al. (2025), em escrita, acharam nota maior **sem ganho** de conhecimento nem de transferência, o que não é dano medido (B04, lido completo na releitura).
@@ -119,7 +129,8 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 | Referência | Nível | Acesso | O que serviu |
 |---|---|---|---|
 | Elnaffar, Rashidi e Abualkishik (2026), *IJLTER* 25(1); arXiv 2510.03884 | B (revisão) | Texto completo, versão publicada (releitura) | Mapa do campo; dependência como preocupação relatada, não medida; avaliar prompt e código aparece só como sugestão |
-| Kazemitabaar et al. (2023), Koli Calling | A | Parcial | Quatro abordagens; prompt único e tarefa seguinte |
+| Kazemitabaar et al. (2023), Koli Calling | A | Texto completo (releitura) | Quatro abordagens; 52% dos prompts copiados do enunciado; autorregulação visível no editor, não no prompt |
+| Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |
 | Scholl, Schiffner e Kiesler (2024), DELFI | A | Parcial | Protocolos entregues; volume de prompts × pedidos de solução |
 | Rahe e Maalej (2025), FSE | A | Só resumo | Perda de agência; seguir a IA |
 | EIT (2025), s10639-025-13337-7 | A | Só resumo | Perfis mudam com intervenção |

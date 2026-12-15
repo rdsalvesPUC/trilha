@@ -96,7 +96,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 ### B05: estudos empíricos (parte A)
 - Elnaffar et al. (2025), arXiv 2510.03884: **lido** inteiro, na versão publicada no *IJLTER* (B05, seção 1).
 - Akçapınar e Sidan (2024), agente próprio que registra e analisa as interações dos alunos (citado por Elnaffar et al. como base para avaliar a qualidade do prompt): localizar. N
-- Kazemitabaar et al. (2023), Koli Calling: ler inteiro; Kazemitabaar et al. (2023), CHI. P / N
+- Kazemitabaar et al. (2023), Koli Calling, e Kazemitabaar et al. (2023), CHI: **lidos** inteiros (B05, seção 2.1).
 - Kazemitabaar et al. (2024), CodeAid, CHI (ACM). N
 - *Observing without doing: pseudo-apprenticeship patterns in student LLM use*, arXiv 2510.04986 (achado na releitura do B06; divisão do trabalho cognitivo e posse da solução). N
 - Liffiton et al. (2023), CodeHelp, Koli Calling (ACM). N
