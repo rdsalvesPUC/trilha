@@ -111,10 +111,10 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C9. Quando o professor lê a trilha
 
 - **O trilha hoje:** a trilha é entregue no PR ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). Como o pre-commit a commita a cada commit, quem tem acesso ao repositório pode lê-la durante o semestre ([arquitetura, seção 3](../arquitetura.md#3-como-a-trilha-entra-no-pr-hook-pre-commit-do-git)).
-- **Os autores:** saber cria o dever de agir (Prinsloo e Slade, 2017, B07, seção 1). Uma universidade deixou o dever de agir explícito, e outra disse que não há obrigação (Tsai e Gašević, B07, seção 1). Dar o dado não garante que alguém o leia: no piloto da OU, o engajamento semanal dos tutores ficou em até 25% (Prinsloo e Slade, 2017). O Parecer CNE/CP nº 15/2026 pede formação e tempo institucional para a revisão humana (seção 4.4; B02, seção 3.4). Numa metanálise com alunos da educação básica, o efeito quase dobrou quando havia regra combinada para revisar os dados e agir (Fuchs e Fuchs, por Wiliam, 2011, p. 4–5; B02, seção 1.2). Professores tendem a ler a avaliação como algo sobre os alunos, não sobre o próprio ensino (Hattie e Timperley, p. 101).
+- **Os autores:** saber cria o dever de agir (Prinsloo e Slade, 2017, B07, seção 1). Uma universidade deixou o dever de agir explícito, e outra disse que não há obrigação (Tsai e Gašević, B07, seção 1). Dar o dado não garante que alguém o leia: no piloto da OU, o engajamento semanal dos tutores ficou em até 25% (Prinsloo e Slade, 2017). O Parecer CNE/CP nº 15/2026 pede formação e tempo institucional para a revisão humana (seção 4.4; B02, seção 3.4). Numa metanálise com alunos da educação básica, o efeito quase dobrou quando havia regra combinada para revisar os dados e agir (Fuchs e Fuchs, por Wiliam, 2011, p. 4–5; B02, seção 1.2). Professores tendem a ler a avaliação como algo sobre os alunos, não sobre o próprio ensino (Hattie e Timperley, p. 101). Pardo e Siemens (2014, p. 447) pedem que os relatórios para tutores sejam confidenciais, mas não tratam de quando ler (B07, seção 1).
 - **Veredito:** **escopo silente**. Na minha leitura, se o professor ler só na entrega, a questão não aparece; se ler durante o semestre e vir um aluno travado, aparece.
 - **Certeza:** estudo de caso e políticas.
-- **Leitura pendente:** Pardo e Siemens (2014), pela CAPES.
+- **Leitura pendente:** nenhuma. Pardo e Siemens (2014) foram lidos.
 
 ### C10. Gravação por projeto e pausa
 
@@ -169,15 +169,15 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C15. Integridade e voz do aluno
 
 - **O trilha hoje:** alteração do log precisa ser detectável ([escopo, seção 2](../escopo.md#mvp-010)). O aluno só pode ocultar um trecho, e a ocultação fica registrada ([arquitetura, seção 5](../arquitetura.md#5-dados-sensíveis-detecção-programática)).
-- **Os autores:** em Scholl et al., a entrega manual por planilha perdeu quase um terço dos dados, e a planilha podia ser editada antes de entregar (B05, seção 2.2). Selwyn pede curadoria pelo aluno do que o sistema diz sobre ele (B07, seção 1). Prinsloo e Slade (2016) querem que o aluno possa acrescentar contexto ao que se lê dele (B07, seção 1). Biggs sugere que o aluno aponte a própria evidência (B01, seção 4). Quase nenhum painel perguntou ao aluno se concordava com a leitura (B02, seção 3.3).
+- **Os autores:** em Scholl et al., a entrega manual por planilha perdeu quase um terço dos dados, e a planilha podia ser editada antes de entregar (B05, seção 2.2). Selwyn pede curadoria pelo aluno do que o sistema diz sobre ele (B07, seção 1). Prinsloo e Slade (2016) querem que o aluno possa acrescentar contexto ao que se lê dele (B07, seção 1). Biggs sugere que o aluno aponte a própria evidência (B01, seção 4). Quase nenhum painel perguntou ao aluno se concordava com a leitura (B02, seção 3.3). Pardo e Siemens acham que o aluno deve poder corrigir os dados, salvo os que vêm da simples observação de um evento (2014, p. 446). Kitto e Knight lembram que apagar ou anonimizar tira do aluno o meio de contestar uma decisão (2019, p. 2859 e 2865; B07, seção 1).
 - **Veredito:** **confirma** a integridade. **Escopo silente** sobre a voz do aluno. Na minha leitura, a pergunta é se o aluno pode comentar ao lado da trilha sem editar o registro.
 - **Certeza:** empírico fraco e ensaios.
-- **Leitura pendente:** Kitto e Knight (2019), sem acesso.
+- **Leitura pendente:** nenhuma. Kitto e Knight (2019) foram lidos.
 
 ### C16. Autoria no grupo
 
 - **O trilha hoje:** cada aluno escreve na própria pasta, e o autor sai da conta do GitHub ([arquitetura, seção 4](../arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda)). O relatório final traz a contribuição de cada aluno ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)).
-- **Os autores:** o log único do grupo não diz quem fez o quê (B02, seção 2.3).
+- **Os autores:** o log único do grupo não diz quem fez o quê (B02, seção 2.3). Kitto e Knight (2019, p. 2864) descrevem o conflito de um aluno que quer os registros da interação com o grupo e outro que pede para apagá-los; a lei europeia dá prioridade ao apagamento (B07, seção 1).
 - **Veredito:** **confirma**.
 - **Certeza:** um estudo.
 - **Leitura pendente:** nenhuma.
@@ -241,7 +241,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C24. Pesquisa com as trilhas
 
 - **O trilha hoje:** o escopo não trata de pesquisa com as trilhas.
-- **Os autores:** reusar a trilha em pesquisa muda de fim e pede novo consentimento (Drachsler e Greller, B07, seção 1; B07, cuidado 8). Pela ANPD, pesquisa tem regras próprias, e o comitê de ética pode exigir consentimento mesmo onde a LGPD não exige (B07, seção 3.3). Campbell (1979, p. 84) recomenda que a pesquisa de avaliação avalie políticas, não alunos (B07, seção 2.2).
+- **Os autores:** reusar a trilha em pesquisa muda de fim e pede novo consentimento (Drachsler e Greller, B07, seção 1; B07, cuidado 8). Pela ANPD, pesquisa tem regras próprias, e o comitê de ética pode exigir consentimento mesmo onde a LGPD não exige (B07, seção 3.3). Campbell (1979, p. 84) recomenda que a pesquisa de avaliação avalie políticas, não alunos (B07, seção 2.2). Kitto e Knight (2019, p. 2861) apontam a linha borrada entre pesquisa e prática de ensino: a aprovação ética de um piloto não garante que seja ético levá-lo adiante (B07, seção 1).
 - **Veredito:** **escopo silente**.
 - **Certeza:** lei e guia oficial.
 - **Leitura pendente:** nenhuma.
@@ -496,14 +496,12 @@ Esta seção registra escolhas de método feitas durante a pesquisa. **Não é p
 
 ## 9. O que ficou sem acesso
 
-Situação em 2026-12-15. O usuário entrou na CAPES pela CAFe nesse dia. SAGE, Springer e Elsevier abriram; a Taylor & Francis mostrou a tela de compra para todos os DOI tentados.
+Situação em 2026-12-15. O usuário entrou na CAPES pela CAFe nesse dia. SAGE, Springer, Elsevier e Wiley abriram; a Taylor & Francis mostrou a tela de compra para todos os DOI tentados.
 
 | Trabalho | Motivo | Peso para as conclusões | Confronto |
 |---|---|---|---|
 | Black e Wiliam (1998), extração ruim em quase todas as páginas; Boud (2000) | A T&F não liberou pela CAPES (2026-12-15) | Médio | C8 |
 | Fox, Ericsson e Best (2011) | CAPES | Baixo | C7 |
-| Pardo e Siemens (2014) | CAPES; sem cópia aberta | Baixo | C9 |
-| Kitto e Knight (2019) | Só resumo; o manuscrito na UTS devolveu 403 | Baixo | C15 |
 | Parasuraman, Sheridan e Wickens (2000); Wood, Bruner e Ross (1976) | CAPES; só resumo | Baixo: uso por analogia | Seção 4 |
 | Kalyuga et al. (2003); Krathwohl (2002) | A T&F não liberou pela CAPES (2026-12-15) | Baixo | Seção 4; C4 |
 | Winne (2010) | A T&F não libera nem pela CAPES | Baixo | — |
