@@ -60,10 +60,11 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 - **Os autores:**
   - o planejamento acontece em boa parte fora da ferramenta: só 1,6% dos prompts foram reflexivos em Ma et al. (B04);
   - o alinhamento construtivo pede que o critério seja um verbo que já está num RA da disciplina (Biggs; B01, seção 4);
-  - "trazer o material do professor" não aparece na literatura (seção 3 deste bloco, indício 7).
+  - "trazer o material do professor" não aparece na literatura (seção 3 deste bloco, indício 7);
+  - acrescentar um componente bom não muda um sistema cuja avaliação cobra outra coisa, e somar pontos por item premia listar (Biggs, 1996, p. 350 e 356–357; B01, seção 4).
 - **Veredito:** **acrescenta**. O escopo não fala de alinhamento com os RA. Na minha leitura, as práticas do mantenedor viram indício **positivo** quando aparecem, e nunca falta quando não aparecem, salvo onde um RA da disciplina pede aquilo.
 - **Certeza:** teoria (Biggs) e fraca (Ma et al., preprint).
-- **Leitura pendente:** Biggs (1996) e Biggs e Tang (livro), pela CAPES ou pela biblioteca.
+- **Leitura pendente:** Biggs e Tang (livro), pela biblioteca. Biggs (1996) foi lido.
 
 ### C5. Indícios, nunca nota
 
@@ -80,10 +81,10 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C6. O relatório não ranqueia nem dá pontuação
 
 - **O trilha hoje:** o relatório do MVP organiza, sem análise ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)). Na fase de avaliação, a análise consolidada é "nunca nota" ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)).
-- **Os autores:** o indicador vira medida, e o aluno passa a "agradar o indicador" (Selwyn, B07, seção 1). Um relatório que ordena ou classifica alunos se aproxima de "triagem e ranqueamento" na Resolução CNE/CP nº 1/2026 (B02, seção 3.4). A comparação com colegas prejudica sobretudo quem está abaixo da média (Jivet et al., B02, seção 3.3). Sadler (1989, p. 127) considera irrelevante para o formativo todo método que compara alunos entre si, e Wiliam (2011, p. 8) relata que alunos aprendem mais quando o professor compara cada um consigo mesmo (B02, seção 1.2).
+- **Os autores:** o indicador vira medida, e o aluno passa a "agradar o indicador" (Selwyn, B07, seção 1). Um relatório que ordena ou classifica alunos se aproxima de "triagem e ranqueamento" na Resolução CNE/CP nº 1/2026 (B02, seção 3.4). A comparação com colegas prejudica sobretudo quem está abaixo da média (Jivet et al., B02, seção 3.3). Teasley (2017, p. 382) propõe mostrar a quem está abaixo do esperado como melhorar, em vez de compará-lo com quem está acima. Sadler (1989, p. 127) considera irrelevante para o formativo todo método que compara alunos entre si, e Wiliam (2011, p. 8) relata que alunos aprendem mais quando o professor compara cada um consigo mesmo (B02, seção 1.2).
 - **Veredito:** **confirma** para o MVP. Para a fase de avaliação, **escopo silente** sobre a forma de apresentar a análise. Na minha leitura, o risco está em semáforos, notas-resumo e ordenação (B07, cuidado 11).
 - **Certeza:** ensaio, norma e revisão.
-- **Leitura pendente:** Teasley (2017), sobre painéis e comparação social, pela CAPES.
+- **Leitura pendente:** nenhuma. Teasley (2017) foi lido.
 
 ### C7. "Liso e invisível"
 
@@ -499,12 +500,10 @@ Situação em 2026-12-15. O usuário entrou na CAPES pela CAFe nesse dia. SAGE, 
 | Trabalho | Motivo | Peso para as conclusões | Confronto |
 |---|---|---|---|
 | Black e Wiliam (1998), extração ruim em quase todas as páginas; Boud (2000) | A T&F não liberou pela CAPES (2026-12-15) | Médio | C8 |
-| Teasley (2017) | CAPES | Baixo | C6 |
 | Fox, Ericsson e Best (2011) | CAPES | Baixo | C7 |
 | Campbell (1979) | CAPES | Baixo: conhecido por fontes secundárias | C11 |
 | Pardo e Siemens (2014) | CAPES; sem cópia aberta | Baixo | C9 |
 | Kitto e Knight (2019) | Só resumo; o manuscrito na UTS devolveu 403 | Baixo | C15 |
-| Biggs (1996) | CAPES | Baixo | C4 |
 | Parasuraman, Sheridan e Wickens (2000); Wood, Bruner e Ross (1976) | CAPES; só resumo | Baixo: uso por analogia | Seção 4 |
 | Kalyuga et al. (2003); Krathwohl (2002) | A T&F não liberou pela CAPES (2026-12-15) | Baixo | Seção 4; C4 |
 | Winne (2010) | A T&F não libera nem pela CAPES | Baixo | — |

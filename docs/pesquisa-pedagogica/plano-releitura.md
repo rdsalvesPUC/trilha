@@ -30,7 +30,7 @@ Este plano corrige isso. Cada fonte abaixo é lida **inteira**, com página, ant
 Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto; **S** fonte secundária.
 
 ### B01: currículo e alinhamento
-- Biggs (1996), *Higher Education* 32 (Springer). N
+- Biggs (1996), *Higher Education* 32 (Springer): **Lido** (B01, seção 4; PDF da Springer pela CAPES).
 - Biggs e Tang, *Teaching for quality learning at university* (livro). N
 - Wiggins e McTighe, *Understanding by design* (livro). N
 - Krathwohl (2002), *Theory Into Practice* 41(4) (T&F). R: **Sem acesso** (a T&F não liberou pela CAPES em 2026-12-15).
@@ -50,7 +50,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Blikstein et al. (2014), *Journal of the Learning Sciences* (T&F): **Lido** (cópia no site de um dos autores; B02, seção 2.2).
 - Ihantola et al. (2015), ITiCSE WG (ACM): **Lido** (B02, seção 2.2).
 - Jivet et al. (2018), LAK: **Lido** (versão dos autores; B02, seção 3.3). Jivet et al. (2017), EC-TEL (Springer): N.
-- Teasley (2017), painéis e comparação social (Springer). N
+- Teasley (2017), painéis e comparação social (Springer): **Lido** (B02, seção 3.3; PDF da Springer pela CAPES).
 - Lodge et al. (2023), TEQSA (aberto): **Lido** (B02, seção 3.2).
 - Cheng, Lyons et al. (2024), arXiv 2401.08964: **Lido** (publicado no LAK '24; B02, seção 2.2).
 - Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints 13645: **Lido** (B02, seção 2.1).

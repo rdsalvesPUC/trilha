@@ -248,7 +248,15 @@ Os planos do 1º ao 4º período, mais antigos (2024 e 2025), não têm a seçã
 
 **Fonte lida:** Biggs, J. (2014). *Constructive alignment in university teaching*. HERDSA Review of Higher Education, 1 (julho de 2014), 5–22. <https://herdsa.org.au/herdsa-review-higher-education-vol-1/5-22>. Texto completo lido no PDF de acesso aberto em <https://www.tru.ca/__shared/assets/herdsa33493.pdf>. As páginas citadas são as do rodapé do PDF. Revisão do próprio autor do conceito: **teórico**, com um resumo de estudos empíricos de outros autores (evidência de **segunda mão**, não conferida na fonte original).
 
-**Fonte do plano, não lida:** Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education*, 32, 347–364. <https://doi.org/10.1007/BF00138871>. **Paywall** (Springer pede login). O próprio Biggs (2014) cita esse artigo com outra paginação (32: 1–18); vale a do registro da Springer e do JSTOR (347–364). O texto de 2014 cobre o que o B01 precisava; recuperar o de 1996 é opcional.
+**Fonte lida na releitura:** Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education*, 32, 347–364. <https://doi.org/10.1007/BF00138871>. **Texto completo**, lido em 2026-12-15 no PDF da Springer pela CAPES (acesso CAFe). Artigo original do conceito: **teórico**, com o relato de uma disciplina do próprio autor (**C**).
+
+- **O sistema inteiro, não um componente bom (p. 350):** ensino é um sistema; se a avaliação cobra nível cognitivo mais baixo que os objetivos, o sistema se equilibra embaixo, puxado pela avaliação. Melhorar o ensino pede mexer no sistema, não só acrescentar componentes "bons".
+- **SOLO (p. 351–352):** cinco níveis de entendimento, do pré-estrutural ao abstrato estendido, que inclui voltar o conhecimento para si mesmo (metacognição). Os objetivos da disciplina viram uma hierarquia de "desempenhos de entendimento" com verbos, e a hierarquia vira a escala de notas: a nota é o nível mais alto que o aluno demonstra (p. 352–353).
+- **Diário como atividade e como avaliação (p. 355):** na disciplina do relato, o diário registrava incidentes críticos e a reflexão sobre eles, e entrava na avaliação.
+- **Somar pontos premia listar (p. 356–357):** correção analítica, que soma pontos por item mencionado, deu a maior nota a uma aluna que listou fatos sem responder à pergunta. Tratar o conhecimento como unidades certas ou erradas que se somam é, nas palavras dele, uma epistemologia bizarra.
+- **O professor não prevê tudo o que o aluno constrói (p. 357–358):** daí o portfólio, em que o aluno escolhe parte da evidência e justifica a escolha, com autoavaliação e avaliação por colegas.
+- **Resultado relatado (p. 359):** de 82 alunos, 37% atingiram o critério do nível mais alto e 40% o seguinte. **Relato do autor**, numa disciplina dele, sem grupo de comparação.
+- **Pressão institucional (p. 361):** o modelo gerencial, com turmas maiores, notas em porcentagem e curva normal, desestimula a avaliação qualitativa por critério.
 
 O que Biggs (2014) diz, em paráfrase:
 
@@ -261,7 +269,8 @@ O que Biggs (2014) diz, em paráfrase:
 **Para o trilha:**
 1. **Um critério de leitura da trilha alinhado é um verbo que já está num RA da disciplina.** Os verbos que o B01 encontrou e que um registro de prompts pode evidenciar em parte são: delimitar escopo, verificar (se a solução atende ao problema ou aos requisitos), monitorar a execução do projeto, selecionar a alternativa mais adequada e justificar decisões técnicas. "Usar bem a IA" não é verbo de nenhum RA obrigatório até o 6º período.
 2. **Biggs pede julgamento holístico contra rubrica, não contagem.** Isso sustenta, com uma fonte, a regra que o usuário já tinha: contagem de prompts não mede debate.
-3. **A ideia de o aluno apresentar a própria evidência** sugere um uso que o trilha ainda não prevê: o aluno apontar, na própria trilha, os trechos que mostram um RA (por exemplo, onde justificou uma decisão). A ideia fica registrada para a síntese (B09), sem decisão.
+3. **A ideia de o aluno apresentar a própria evidência** sugere um uso que o trilha ainda não prevê: o aluno apontar, na própria trilha, os trechos que mostram um RA (por exemplo, onde justificou uma decisão). A ideia fica registrada para a síntese (B09), sem decisão. Biggs (1996, p. 358–359) mostra o mesmo mecanismo no portfólio: o aluno escolhe a evidência e justifica a escolha.
+4. **Um componente bom não muda o sistema sozinho.** Pela lógica de Biggs (1996, p. 350), uma ferramenta acrescentada a uma disciplina cuja avaliação não cobra aquilo tende a ser ignorada. Na minha leitura, o trilha pesa mais onde um RA da disciplina já pede o que a trilha mostra. **Interpretação.**
 
 ## 5. Síntese do bloco
 
@@ -284,7 +293,7 @@ O que Biggs (2014) diz, em paráfrase:
 
 | Trabalho | Por que importa | Prioridade |
 |---|---|---|
-| Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education*, 32, 347–364. <https://doi.org/10.1007/BF00138871> | Artigo original do conceito | Baixa: Biggs (2014), aberto, cobre o necessário |
+| Nenhum pendente neste bloco | Biggs (1996) foi lido em 2026-12-15 pela CAPES | — |
 
 ## Fontes lidas
 
@@ -294,7 +303,8 @@ O que Biggs (2014) diz, em paráfrase:
 | PUCPR. Planos de ensino das pastas do 1º ao 6º período (2024 a 2026), sem as versões antigas e sem as eletivas. Arquivos locais; lidas as seções de RA, indicadores e avaliação | E | Completo (texto extraído) | RA e indicadores por período; autonomia, decisão, autoria, uso de IA |
 | PUCPR, Conselho Universitário. **Resolução nº 274/2024 – CONSUN**: aprova, *ad referendum*, as Diretrizes para uso da Inteligência Artificial – IA na PUCPR, a partir do 2º semestre de 2024. Curitiba, 21 ago. 2024. 8 p. <https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf> | E | Completo | Política de uso de IA: deveres do professor e do aluno, declaração padrão, sanção |
 | Biggs, J. (2014). Constructive alignment in university teaching. *HERDSA Review of Higher Education*, 1, 5–22 | C (revisão do autor, com resumo de estudos empíricos) | Completo | Definição, papel do verbo, avaliação holística, portfólio |
-| Krathwohl, D. R. (2002). A revision of Bloom's taxonomy: an overview. *Theory Into Practice*, 41(4), 212–218 | C | Só a referência conferida | Citada pelo PPC; leitura no B03 |
+| Biggs, J. (1996). Enhancing teaching through constructive alignment. *Higher Education*, 32, 347–364 | C (teórico, com relato do autor) | Completo (Springer, pela CAPES) | Sistema inteiro; SOLO e escala de notas; somar pontos premia listar; portfólio com evidência escolhida pelo aluno |
+| Krathwohl, D. R. (2002). A revision of Bloom's taxonomy: an overview. *Theory Into Practice*, 41(4), 212–218 | C | Só a referência conferida; a T&F não liberou o texto pela CAPES (2026-12-15) | Citada pelo PPC |
 
 ## Perguntas para o pedagogo
 

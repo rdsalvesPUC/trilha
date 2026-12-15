@@ -289,6 +289,11 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
   3. Ponte com o B07: um painel formativo que depois vira nota muda o incentivo (o aluno passa a escrever para o painel).
   4. **Medir o que o dado facilita é o risco do trilha.** O dado que o trilha tem é o prompt. Na minha leitura, a tentação é avaliar o que o prompt dá de graça (contagens, tamanho, frequência), não o que o RA pede. Converge com o aviso da seção 2.2 contra métricas simples (Ihantola et al.).
   5. **Perguntar ao aluno se ele concorda com a leitura.** Quase nenhum painel fez isso. O escopo já mostra ao aluno tudo o que é gravado antes da entrega ([escopo, seção 5](../escopo.md#setup-inicial-o-mínimo)); a recomendação vai além, para a **leitura** da trilha. Na minha leitura, conversa com o canal de contestação que a Resolução CNE/CP nº 1/2026 pede (seção 3.4).
+- **Teasley, S. D. (2017).** Student facing dashboards: one size fits all? *Technology, Knowledge and Learning*, 22(3), 377–384. <https://doi.org/10.1007/s10758-017-9314-3>. **Texto completo**, lido em 2026-12-15 no PDF da Springer pela CAPES (acesso CAFe). **Opinião da autora (C)**: relatório curto sobre tecnologia emergente, apoiado em estudos citados.
+  - **O que os painéis mostram (p. 378–379):** em geral, a atividade e as notas do aluno ao lado da média da turma. Os painéis nasceram para professores e orientadores, que se supõe saberem interpretar o dado; não se sabe se o aluno sabe, e decidir com dados pode funcionar melhor com a mediação de alguém experiente (Khan e Pardo, citados na p. 379).
+  - **Evidência citada (p. 379–381):** placares (*leaderboards*) não melhoraram resultados e podem prejudicar a motivação (Hanus e Fox); muitos alunos discordaram de querer se comparar aos colegas (Reimers e Neovesky); a comparação pode ter acelerado a queda da orientação para o domínio (Lonn et al.); o uso do painel não teve relação significativa com o desempenho (Khan e Pardo). **Empírico de segunda mão.**
+  - **Proposta (p. 382):** abandonar o painel igual para todos. A quem está abaixo do esperado, mostrar como melhorar em vez de compará-lo com quem está acima. Em disciplinas introdutórias de exatas, a comparação pode agravar a ameaça de estereótipo para mulheres e minorias. **Opinião.**
+  - **Leitura para o trilha:** reforça o item 2 acima (sem comparação com colegas) e o item 5 da seção 1.2 (leitura com alguém, para quem se avalia mal). Na minha leitura, o relatório do trilha não deveria trazer médias da turma. **Interpretação.**
 
 ### 3.4 Normas brasileiras
 
@@ -360,13 +365,13 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 | Corbin, Dawson e Liu (2025), *Talk is cheap*, AEHE, <https://doi.org/10.1080/02602938.2025.2503964> | Argumento de que declarações e escalas não bastam; pesa na decisão sobre o que o trilha é | Média |
 | Black e Wiliam (1998), Assessment in Education, <https://doi.org/10.1080/0969595980050102> | Reler o texto inteiro, hoje com extração ruim | Média (a T&F não liberou pela CAPES em 2026-12-15) |
 | Boud (2000), Studies in Continuing Education, <https://doi.org/10.1080/713695728> | Avaliação sustentável | Média (a T&F não liberou pela CAPES em 2026-12-15) |
-| Teasley (2017), *Technology, Knowledge and Learning*, <https://doi.org/10.1007/s10758-017-9314-3> | Painéis personalizados e efeito da comparação com colegas | Média (aguarda nova sessão da CAPES) |
 
 ## Fontes lidas
 
 | Referência | Nível | Acesso | O que serviu |
 |---|---|---|---|
 | Black e Wiliam (1998), Assessment in Education | B | Texto completo, com extração ruim em quase todas as páginas | Definição de avaliação formativa |
+| Teasley (2017), Technology, Knowledge and Learning | C | Texto completo (Springer, pela CAPES) | Painel igual para todos; comparação com colegas; mediação de alguém experiente |
 | Hattie e Timperley (2007), Review of Educational Research | B | Texto completo (SAGE, pela CAPES) | Três perguntas e quatro níveis; comentário em vez de nota; quem busca feedback; cautela com as médias |
 | Sadler (1989), Instructional Science | C | Texto completo (Springer, pela CAPES) | Três condições; "dados pendurados"; o andaime desmontado; ranking não serve ao formativo; limite para a automação; avaliação cumulativa |
 | Wiliam (2011), Studies in Educational Evaluation | B | Texto completo (ScienceDirect, pela CAPES) | Regra para agir sobre os dados; Nyquist com universitários; comparar o aluno consigo mesmo; duas condições |
