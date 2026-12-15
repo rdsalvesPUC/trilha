@@ -49,7 +49,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Blikstein (2011), LAK (ACM). R
 - Blikstein et al. (2014), *Journal of the Learning Sciences* (T&F). R
 - Ihantola et al. (2015), ITiCSE WG (ACM). R
-- Jivet et al. (2018), LAK (ACM, aberto); Jivet et al. (2017), EC-TEL (Springer). R / N
+- Jivet et al. (2018), LAK: **Lido** (versão dos autores; B02, seção 3.3). Jivet et al. (2017), EC-TEL (Springer): N.
 - Teasley (2017), painéis e comparação social (Springer). N
 - Lodge et al. (2023), TEQSA (aberto): **Lido** (B02, seção 3.2).
 - Cheng, Lyons et al. (2024), arXiv 2401.08964: **Lido** (publicado no LAK '24; B02, seção 2.2).

@@ -186,12 +186,18 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 
 - **Bodily, R. e Verbert, K. (2017).** Review of research on student-facing learning analytics dashboards and educational recommender systems. *IEEE Transactions on Learning Technologies*, 10(4), 405–418. <https://doi.org/10.1109/TLT.2017.2740172>. **Texto completo** na segunda repescagem ([B08, seção 6.6](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Dos 93 artigos, só 15 mediram efeito no comportamento e 14 no desempenho, com resultados mistos. Em média, cerca de 30% dos alunos usavam os sistemas.
   - Revisão de 93 artigos sobre sistemas que devolvem ao aluno dados de clique como visualização, feedback ou recomendação. Pedem mais pesquisa sobre o **processo de desenho** desses sistemas e sobre seus efeitos no comportamento e no desempenho. **Revisão (B).**
-- **Jivet, I., Scheffel, M., Specht, M. e Drachsler, H. (2018).** License to evaluate: preparing learning analytics dashboards for educational practice. *LAK '18*, 31–40. <https://doi.org/10.1145/3170358.3170421>. **Só resumo.**
-  - Revisão sistemática: poucos painéis para alunos são avaliados com base nos conceitos educacionais que os fundamentam, e a **comparação com os colegas**, o referencial mais comum nesses painéis, **não foi bem recebida por todos os alunos**. **Revisão (B).**
+- **Jivet, I., Scheffel, M., Specht, M. e Drachsler, H. (2018).** License to evaluate: preparing learning analytics dashboards for educational practice. *LAK '18*, 31–40. <https://doi.org/10.1145/3170358.3170421>. **Texto completo** (releitura de 2026-12-14, na versão revisada depositada pelos autores no portal da Open Universiteit; cito seções). **Revisão sistemática (B).**
+  - **Corpus (seção 2):** busca em fevereiro de 2017, 1.439 resultados e 97 painéis para alunos. Desses, 50 citam alguma teoria de aprendizagem e 54 têm avaliação; 26 têm as duas coisas e entram na análise.
+  - **Avaliação guiada pelo dado disponível (seções 3.1 e 4.1):** dos 13 painéis que dizem apoiar a autorregulação, **só um mediu** autorregulação. Dos 20 que querem promover consciência e reflexão, 11 avaliaram isso. Ao contrário, comportamento e desempenho foram avaliados mais vezes do que eram objetivo, porque o log já os dava. Os autores concluem que a avaliação, como o desenho, segue "a disponibilidade de dados" e não um foco pedagógico.
+  - **Concordância do aluno (seção 4.1, recomendação E2):** só 3 dos 26 perguntaram se o aluno **concorda** com o que o painel mostra. Os autores recomendam avaliar se o aluno entende os dados, se concorda com eles e como os interpreta.
+  - **Referenciais (seções 3.3 e 4.3):** há três referenciais: colegas (social), metas (critério) e o próprio aluno antes (progresso). A comparação com colegas é o mais comum e tem **resultado misto**. Motivou alguns, inclusive alunos de baixo desempenho em um estudo. Distraiu alunos acima da média de suas metas. **Desmotivou e estressou alunos abaixo da média**, que preferiram referência a critérios ou ao próprio progresso. Os autores recomendam usá-la "com cautela" e não presumir o mesmo efeito para todos (D3, D4).
+  - **Triangulação (E3):** validar o que o aluno relata com dados de log e de avaliação.
 - **Leitura para o trilha:**
   1. Devolver ao aluno a leitura da própria trilha no meio do semestre é um painel voltado ao aluno. A literatura **não garante** que isso ajude; o efeito depende do desenho, e poucos painéis foram avaliados direito.
-  2. **Não comparar com os colegas.** O referencial deve ser o próprio aluno (a trilha dele em semanas anteriores) ou os critérios do RA, não a turma.
+  2. **Não comparar com os colegas.** O referencial deve ser o próprio aluno (a trilha dele em semanas anteriores) ou os critérios do RA, não a turma. Jivet et al. mostram que a evidência é mista, não uniformemente negativa. O dano aparece sobretudo em quem está abaixo da média, e é esse aluno que a leitura formativa mais quer ajudar.
   3. Ponte com o B07: um painel formativo que depois vira nota muda o incentivo (o aluno passa a escrever para o painel).
+  4. **Medir o que o dado facilita é o risco do trilha.** O dado que o trilha tem é o prompt. Na minha leitura, a tentação é avaliar o que o prompt dá de graça (contagens, tamanho, frequência), não o que o RA pede. Converge com o aviso da seção 2.2 contra métricas simples (Ihantola et al., por ora só no resumo).
+  5. **Perguntar ao aluno se ele concorda com a leitura.** Quase nenhum painel fez isso. O escopo já mostra ao aluno tudo o que é gravado antes da entrega ([escopo, seção 5](../escopo.md#setup-inicial-o-mínimo)); a recomendação vai além, para a **leitura** da trilha. Na minha leitura, conversa com o canal de contestação que a Resolução CNE/CP nº 1/2026 pede (seção 3.4).
 
 ### 3.4 Normas brasileiras
 
@@ -267,7 +273,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 | Perkins, Furze, Roe e MacVaugh (2024), JUTLP | C | Texto completo | Escala de uso permitido de IA |
 | Corbin, Dawson e Liu (2025), AEHE | C | Só resumo | Mudança discursiva × estrutural |
 | Bodily e Verbert (2017), IEEE TLT | B | Texto completo (no B08) | Painéis voltados ao aluno: efeitos mistos, pouco uso |
-| Jivet et al. (2018), LAK | B | Só resumo | Comparação social em painéis |
+| Jivet et al. (2018), LAK | B | Texto completo (versão dos autores) | Avaliação guiada pelo dado disponível; quase ninguém pergunta se o aluno concorda; comparação com colegas tem efeito misto |
 | Cheng, Lyons, Chen, Gašević e Swiecki (2024), LAK | A | Texto completo (versão do arXiv) | ECD: modelo do aluno, da tarefa e de evidência; sinais de aceitar e modificar dependem da resposta da IA |
 | Lodge, Howard, Bearman, Dawson e associados (2023), TEQSA | C | Texto completo | Dois princípios e cinco proposições; triangulação; processo; log avaliado como exemplo |
 | Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints | D | Texto completo | Portfólio e IA: triagem por IA, julgamento do docente; nada sobre registro de prompts |
