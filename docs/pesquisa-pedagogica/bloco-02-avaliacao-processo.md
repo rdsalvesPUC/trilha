@@ -69,6 +69,15 @@ O PPC declara avaliação formativa, somativa e diagnóstica, com feedback ao lo
 
 - **Biggs (2014)**, lido no B01, conta que o alinhamento construtivo nasceu de uma disciplina avaliada por **portfólio**, com diário reflexivo, e defende tarefas em que o aluno apresenta a própria evidência de que atingiu os critérios ([bloco 01, seção 4](bloco-01-curriculo-alinhamento.md#4-alinhamento-construtivo-segundo-biggs)). **Relato e opinião do autor.**
 - **Sementes não lidas:** Paulson, Paulson e Meyer (1991), Moon (2006), Villas Boas, Hoffmann, Luckesi, Perrenoud. A literatura de portfólio tem um traço comum, que aparece até no relato de Biggs: no portfólio **o aluno escolhe** o que entra e escreve uma reflexão sobre a escolha. Este bloco não leu os clássicos de portfólio. *Revisão de 2026-12-14:* a diferença entre trilha e portfólio não depende deles (ver a leitura abaixo).
+- **Lopes, L. C., Lemos, A. P. C. e Toledo Jr., A. (2025).** Uso de portfólios na era da inteligência artificial: uma revisão narrativa. *SciELO Preprints*. <https://doi.org/10.1590/SciELOPreprints.13645>. **Preprint (D), texto completo** (releitura de 2026-12-14; páginas do PDF do servidor). Não foi publicado em outro meio (p. 1). **Revisão narrativa.**
+  - **Método (p. 4–5):** busca entre abril e junho de 2025 em cinco bases, com seleção "pela pertinência ao escopo". O texto não diz quantos artigos entraram nem como foram escolhidos. A maior parte das fontes é de educação médica.
+  - **O que diz do portfólio (p. 4–6):** promove autorreflexão, autonomia e acompanhamento contínuo, e exige feedback para cumprir o papel formativo. Os desafios são resistência, tempo de correção e **subjetividade**: docentes diferentes interpretam os critérios de forma diferente. **Opinião dos autores, apoiada na literatura que citam.**
+  - **O que diz da IA (p. 7):** ela pode fazer a **triagem inicial** dos portfólios, identificar padrões e organizar as evidências em relatórios, liberando o docente para o que é subjetivo. Mas tende a valorizar a forma do texto mais que o conteúdo, e delegar a ela a correção e o feedback esvazia a dimensão formativa.
+  - **Recomendações (p. 9–10):** política institucional clara sobre quando a IA é permitida, equidade de acesso, proteção de dados conforme a LGPD, capacitação (incluindo engenharia de prompt, porque prompts incompletos e pouca interação são erros comuns) e avaliação sistemática do impacto.
+  - **Leitura para o trilha:**
+    1. A revisão **não trata de registro de processo nem de prompts** como evidência. Confirma, para a literatura brasileira de portfólio, o que este bloco viu nos clássicos: o portfólio reúne produções e reflexões escolhidas pelo aluno.
+    2. A divisão de trabalho que propõem (a IA faz a triagem e o docente julga) é a mesma do escopo: análise por IA que gera **indícios, nunca nota** ([escopo, seção 2](../escopo.md#depois-do-mvp)). O alerta de que a IA valoriza a forma vale para uma análise automática da trilha: um prompt bem escrito não é, por isso, um prompt de quem decide. É hipótese, não achado da revisão.
+    3. Revisão narrativa sem critério de seleção explícito: serve como panorama, não como evidência.
 
 **Leitura para o trilha:** a trilha **não é um portfólio**. O portfólio reúne **trabalhos** do aluno, ou seja, resultados. A trilha não é um trabalho: é o registro dos prompts com que um trabalho foi feito, ou seja, do processo. Um prompt não é um trabalho (formulação do usuário, na revisão de 2026-12-14). A escolha e a reflexão do aluno, que a literatura de portfólio destaca, são uma diferença a mais, não a principal. A trilha se parece mais com o **dado de processo** da seção 2.2. Ela pode, porém, **alimentar** um portfólio: o aluno escolhe trechos da própria trilha que mostram um RA e comenta por quê (a ideia levantada no B01 a partir de Biggs).
 
@@ -219,6 +228,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 | Jivet et al. (2018), LAK | B | Só resumo | Comparação social em painéis |
 | Cheng, Lyons, Chen, Gašević e Swiecki (2024), LAK | A | Texto completo (versão do arXiv) | ECD: modelo do aluno, da tarefa e de evidência; sinais de aceitar e modificar dependem da resposta da IA |
 | Lodge, Howard, Bearman, Dawson e associados (2023), TEQSA | C | Texto completo | Dois princípios e cinco proposições; triangulação; processo; log avaliado como exemplo |
+| Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints | D | Texto completo | Portfólio e IA: triagem por IA, julgamento do docente; nada sobre registro de prompts |
 | Alves e Cipriano (2025), CSEDU | A | Texto completo (versão do arXiv) | Log entregue valeu 0,5 de 20; roteiro de duas soluções; a decisão ficou na conclusão escrita, fora dos prompts |
 
 ## Perguntas para o pedagogo
