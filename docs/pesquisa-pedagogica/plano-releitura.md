@@ -111,7 +111,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Barke, James e Polikarpova (2023), OOPSLA (ACM, aberto). **Lido** (B05, seção 2.6).
 - Lau e Guo (2023), ICER (ACM). **Lido** (B05, seção 2.9; cópia de acesso público da NSF).
 - Ghimire e Edwards (2024), AIED (Springer), pp. 259–267. **Sem acesso** (2026-12-14): sem cópia aberta achada; o dblp pediu verificação anti-robô (não contornada) e o proxy da CAPES para a Springer voltou à página inicial do portal. Tentar de novo com o usuário.
-- Estudos brasileiros: localizar e ler na SBC OpenLib (SBIE, WEI, RBIE, SBES), com referência completa. S
+- Estudos brasileiros: localizar e ler na SBC OpenLib (SBIE, WEI, RBIE, SBES), com referência completa. **Lidos dois** (B05, seção 5): Branco et al. (2025), SBES; Silva Junior et al. (2023), SBIE. Os quatro do trecho de busca original seguem sem referência completa.
 
 ### B06: estudos empíricos (parte B)
 - TutorTrace, arXiv 2608.26184. **Lido** na releitura (B06, seção 1.3).

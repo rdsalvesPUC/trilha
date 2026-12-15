@@ -225,11 +225,28 @@ A busca achou, só por trechos de busca (nenhum foi lido):
 - um levantamento nacional de 2023 sobre a percepção dos alunos (produtividade, mas medo de dependência);
 - um mapeamento sistemático na REIC (2025) sobre IA generativa no ensino de programação.
 
-Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirmada:** não há, no que foi achado, estudo brasileiro do tipo que o trilha faria.
+Na releitura (2026-12-14), uma nova busca na SBC OpenLib achou dois estudos que foram lidos inteiros (pelo visualizador de PDF do próprio site):
+
+- **Branco, B. M. C. C., Melo Neto, A. L., Avelino, G. A. e Machado, V. P. (2025).** Avaliando o papel do GPT-4o na aprendizagem de engenharia de software: um relato de experiência. *SBES 2025* (Trilha de Educação), 470–481. <https://doi.org/10.5753/sbes.2025.10716>. **Revisado (A), texto completo.** Relato de experiência estruturado.
+  - **Contexto (seção 4):** Engenharia de Software II, **5º período** de Ciência da Computação da UFPI, projeto completo em grupos. Uma ferramenta própria (GPT-4o) foi liberada em duas etapas, requisitos e testes, com aula de treino em padrões de prompt. Cada uso gastava uma de dez "vidas", que voltavam uma a cada cinco minutos, **para incentivar prompts cuidadosos**. O banco guardava **prompt, resposta, matrícula e curtir/não curtir** (seções 4.1 e 4.4).
+  - **Dados:** 28 alunos, 168 interações; 7 disseram ter experiência profissional (4 estagiários, 3 profissionais). Só 66 interações foram curtidas e 14 reprovadas; as 88 sem avaliação foram somadas às reprovadas (seções 4.4 e 5).
+  - **Achados (seção 5):** tamanho do prompt e da resposta sem correlação com a curtida; nas nuvens de palavras e bigramas, prompts curtidos tinham mais código e mais contexto do domínio. Quem não tinha experiência escreveu prompts **mais longos** e mais genéricos; quem tinha, prompts curtos e cheios de código, com mais curtidas (52% × 36%).
+  - **Proposta (seção 6):** usar **o conteúdo dos prompts como métrica de avaliação formativa**: "ao observar a evolução da linguagem de um aluno, o professor pode entender como está a assimilação do conteúdo".
+  - **Limites (seção 7, dos autores):** curtida opcional e somada à ausência de avaliação; só 7 com experiência; uso voluntário. Na minha leitura, falta também teste estatístico nas comparações de conteúdo (são nuvens de palavras e contagens), e a curtida mede satisfação, não aprendizagem.
+- **Silva Junior, S. M., Freitas, R. A. B., Morais, M. A. C. e Costa, D. L. V. (2023).** ChatGPT no auxílio da aprendizagem de programação: um estudo de caso. *SBIE 2023*, 1375–1384. <https://doi.org/10.5753/sbie.2023.234873>. **Revisado (A), texto completo.** 60 alunos do ensino médio integrado ao técnico (IFPI); pré-teste sem IA e pós-teste de mesmo nível com o ChatGPT liberado, e questionário de percepção (seção 3). Os autores dizem que o acerto subiu de forma "significativa", mas não há teste estatístico, e as conversas não foram gravadas nem analisadas (seções 3.3 e 4).
+
+**Leitura para o trilha (estudos brasileiros):**
+
+1. **O estudo da UFPI é o mais próximo do trilha achado no Brasil:** disciplina avançada de engenharia de software, projeto em grupo, prompts gravados e a proposta explícita de ler os prompts para acompanhar o aluno. É também, entre os lidos, o caso que mais se aproxima do aluno avançado que falta na literatura, embora sem ferramenta agêntica.
+2. **A evidência para a proposta é fraca:** curtida opcional, nuvens de palavras, sete pessoas no grupo com experiência. Serve de precedente e de contato, não de validação.
+3. **Prompt longo não foi prompt melhor:** quem não tinha experiência escrevia mais. Junta-se a Scholl et al. (seção 2.2): contagens simples (número ou tamanho de prompts) não indicam qualidade.
+4. **A ferramenta mudou o comportamento de propósito** (as "vidas" para forçar prompts cuidadosos). Na minha leitura, é o oposto do "liso e invisível" do escopo ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)), e lembra que um registro que interfere no uso mede outra coisa.
+
+**Lacuna, revista:** há um estudo brasileiro que grava e lê prompts de alunos de graduação (UFPI, 2025), mas como relato de experiência com evidência fraca; nenhum usa o registro para avaliar com nota.
 
 ## Decisões provisórias (a confirmar com o usuário)
 
-1. Os estudos brasileiros ficaram **só no trecho de busca**, sem leitura e sem referência completa; entram como sinal de lacuna, não como fonte.
+1. Dos estudos brasileiros, dois foram lidos (seção 5); os quatro achados antes ficaram só no trecho de busca, sem referência completa, e entram como sinal, não como fonte.
 
 ## Lacunas
 
@@ -260,6 +277,8 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 | Lau e Guo (2023), ICER | A | Texto completo (releitura) | Professores: fraude primeiro; avaliar o processo pelo PR; transcrição com reflexão; IA aceita em disciplinas avançadas |
 | Akçapınar e Sidan (2024), Discover AI | A | Texto completo (aberto) | Assistente próprio grava prompt e resposta; 22 de 36 colaram a resposta errada; não propõe rubrica |
 | Nathaniel et al. (2025), IJAIED | B | Texto completo (aberto) | Revisão de 40 estudos; um só analisa conversas; quadro propõe registros de conversa na avaliação, sem validação |
+| Branco et al. (2025), SBES | A | Texto completo | UFPI, 5º período, engenharia de software; prompts gravados; propõe o conteúdo dos prompts como avaliação formativa; evidência fraca |
+| Silva Junior et al. (2023), SBIE | A | Texto completo | Ensino técnico; pré e pós-teste sem estatística; conversas não gravadas |
 | Rahe e Maalej (2025), FSE | A | Texto completo (releitura) | Pedir a solução veio depois de tentar, visto nas submissões; código converge para o gerado |
 | Prather et al. (2023), TOCHI | A | Texto completo (releitura) | Iniciantes com Copilot: pastorear e derivar, vistos só por observação |
 | Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |
