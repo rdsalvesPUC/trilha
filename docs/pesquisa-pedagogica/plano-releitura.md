@@ -52,7 +52,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Jivet et al. (2018), LAK (ACM, aberto); Jivet et al. (2017), EC-TEL (Springer). R / N
 - Teasley (2017), painéis e comparação social (Springer). N
 - Lodge et al. (2023), TEQSA (aberto). N
-- Cheng e Lyons (2024), arXiv 2401.08964. N
+- Cheng, Lyons et al. (2024), arXiv 2401.08964: **Lido** (publicado no LAK '24; B02, seção 2.2).
 - Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints 13645. N
 - Tessaro (2026), *Revista Docência do Ensino Superior* (aberta). N
 - *Give me the code*, arXiv 2411.17855: **Lido** (publicado no CSEDU 2025; B02, seção 2.3).
