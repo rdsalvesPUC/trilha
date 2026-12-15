@@ -96,8 +96,22 @@ O PPC declara avaliação formativa, somativa e diagnóstica, com feedback ao lo
 
 ### 2.2 Dados de processo em programação
 
-- **Blikstein, P. (2011).** Using learning analytics to assess students' behavior in open-ended programming tasks. *LAK '11*, 110–116. <https://doi.org/10.1145/2090116.2090132>. **Só resumo.**
-  - Gravou centenas de *snapshots* do código de alunos durante uma tarefa aberta e usou técnicas quantitativas para agrupar comportamentos por experiência em programação. **Empírico, amostra pequena** (um relato fala em 158 arquivos de log de 9 alunos de engenharia; número não conferido no texto).
+- **Blikstein, P. (2011).** Using learning analytics to assess students' behavior in open-ended programming tasks. *LAK '11*, 110–116. <https://doi.org/10.1145/2090116.2090132>. **Texto completo** (releitura de 2026-12-15, no ACM DL; cito seções). **Empírico, estudo de caso exploratório** com nove alunos; o autor não faz afirmação estatística.
+  - **O que foi gravado (seção 3):** nove alunos do segundo ano de engenharia fizeram um modelo científico em NetLogo, numa tarefa de três semanas. O ambiente gravava cada ação. **Os próprios alunos ligavam a gravação e mandavam os arquivos**: foram 158 arquivos. Quase tudo eram eventos de execução do modelo, descartados; ficaram as versões do código.
+  - **Como leu (seção 3):** contou caracteres, compilações e erros ao longo do tempo. Usou os gráficos só para achar pontos estranhos (saltos, platôs, quedas) e então **voltou ao código** naquele ponto, numa ferramenta para navegar versão a versão.
+  - **O que achou (seções 4.1 e 4.1.3):**
+    - sete estratégias, como partir de um programa pronto, colar código de exemplos, platôs sem escrever e tentativa e erro incremental;
+    - três perfis, ligados à experiência prévia declarada em questionário: quem copia e cola, o misto e o autossuficiente;
+    - a taxa de erro de compilação sobe até o meio do projeto e cai depois. A maior dificuldade estava **no meio**, não perto do prazo, ao contrário do que o autor esperava.
+  - **O que propõe (seção 5):** usar essas métricas como avaliação formativa e acompanhar em tempo real, oferecendo ajuda quando o aluno entra numa "zona crítica". Os estilos são tratados como **plurais**, cada um pedindo um apoio diferente, não como melhores ou piores.
+  - **Limites (seção 6):** amostra pequena. Alguns alunos **perderam parte dos logs** guardados no próprio computador; o autor planeja um repositório central. Como só o ambiente de programação era gravado, **uma pausa longa para pensar pode ser lida como inatividade**.
+  - Detalhe: a tabela 1 soma cerca de 38 mil versões de código, e o texto fala em 1.187 eventos depois do filtro. Os dois números não batem.
+  - **Leitura para o trilha (Blikstein, 2011):**
+    1. **Entrega manual perde dados de novo.** Aqui os logs se perderam no computador do aluno; em Scholl et al. (seção 2.3), a planilha veio fora do formato. Na minha leitura, os dois casos pesam a favor da captura automática e da entrega embarcada no PR ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). Não são prova.
+    2. **A contagem só serviu para achar onde olhar.** O sentido veio de voltar ao código. Na minha leitura, um relatório do trilha pode usar números do mesmo jeito: apontar o trecho da trilha que o professor deve ler, não substituir a leitura.
+    3. **O silêncio entre prompts não é ausência de trabalho.** É o limite que o próprio autor reconhece. Converge com o [B07, seção 3.1](bloco-07-etica.md#31-ausência-de-rastro-não-é-ausência-de-raciocínio).
+    4. **Estilos diferentes, não melhores.** O autor liga o estilo à experiência prévia e pede apoios diferentes. Na minha leitura, uma leitura da trilha que classifique "quem cola" como pior arrisca medir experiência anterior, não aprendizagem na disciplina. Isso conversa com o nível 2 do escopo, que compara com o período ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)).
+    5. **Tempo real não está no escopo.** A "zona crítica" do autor é acompanhamento contínuo. O escopo entrega a trilha no PR, não durante o trabalho. Se um dia houver alerta em tempo real, a Resolução CNE/CP nº 1/2026 (seção 3.4) o trata como acompanhamento de aprendizagem, de risco moderado sem efeito na nota.
   - A continuação, com 154 mil *snapshots* de código de cerca de 370 alunos, é Blikstein et al. (2014), *Programming pluralism*, *Journal of the Learning Sciences*, 23(4), <https://doi.org/10.1080/10508406.2014.954750> (só resumo, conferido na auditoria de números).
 - **Ihantola, P. et al. (2015).** Educational data mining and learning analytics in programming: literature review and case studies. *ITiCSE Working Group Reports*, 41–63. <https://doi.org/10.1145/2858796.2858798>. **Texto completo** (releitura de 2026-12-14, no ACM DL; cito seções). Relatório de grupo de trabalho com 16 autores. **Revisão (B)** com três estudos de caso.
   - **Corpus (seção 2.1):** busca manual em 11 periódicos e conferências de 2005 a 2015, com 3.571 artigos olhados e 76 incluídos. O critério exige tarefa aberta e coleta **automática** do processo de programação.
@@ -254,7 +268,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 
 1. **Avaliação formativa é uso, não registro.** Pela definição de Black e Wiliam (1998), a trilha só é formativa se a leitura dela voltar ao aluno ou ao professor e mudar algo durante o semestre.
 2. **A trilha é dado de processo, não portfólio.** O portfólio reúne trabalhos; a trilha registra como um trabalho foi feito, e um prompt não é um trabalho. A trilha pode alimentar um portfólio se o aluno escolher trechos e comentar.
-3. **Contagem diz pouco.** A tradição de dados de processo em programação (Blikstein, 2011; Ihantola et al., 2015) avisa contra métricas simples e contra generalizar de uma turma.
+3. **Contagem diz pouco.** Ihantola et al. (2015) avisam contra métricas simples e contra generalizar de uma turma. Blikstein (2011) usou contagens, mas só para achar onde ler o código.
 4. **O trilha cabe na lógica das escalas de uso permitido.** Ele faz sentido onde a IA é liberada e o aluno precisa avaliar e decidir (níveis 4 e 5 da AIAS). Onde a IA é proibida, vira prova de infração.
 5. **Painel para o aluno, sem comparação com colegas.** O uso formativo é promissor, mas a evidência sobre painéis é fraca e a comparação social tem efeito negativo para parte dos alunos.
 6. **Devolver a trilha só ajuda se o aluno agir sobre ela.** Tem de ser durante o trabalho, sem nota e com um passo em que o aluno decide o que mudar (Nicol e Macfarlane-Dick, 2006; Carless e Boud, 2018).
@@ -286,7 +300,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 | Black e Wiliam (1998), Assessment in Education | B | Texto completo (extração parcial) | Definição de avaliação formativa |
 | Nicol e Macfarlane-Dick (2006), Studies in Higher Education | C | Texto completo (manuscrito aceito) | Sete princípios; momento de devolver; nota atrapalha o comentário |
 | Carless e Boud (2018), AEHE | C | Texto completo (manuscrito aceito) | Feedback só existe se o aluno agir; letramento em feedback |
-| Blikstein (2011), LAK | A | Só resumo | Dados de processo em programação |
+| Blikstein (2011), LAK | A | Texto completo | Nove alunos; contagem para achar onde ler; logs perdidos na entrega manual; pausa lida como inatividade |
 | Ihantola et al. (2015), ITiCSE WG | B | Texto completo | Métricas simples e de uma turma; replicação falhou; ética discutida em 3%; identificação pelo conteúdo |
 | Perkins, Furze, Roe e MacVaugh (2024), JUTLP | C | Texto completo | Escala de uso permitido de IA |
 | Corbin, Dawson e Liu (2025), AEHE | C | Só resumo | Mudança discursiva × estrutural |
