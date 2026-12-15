@@ -28,6 +28,18 @@
     4. **A trilha não deve mudar de fim sem novo consentimento.** Uma trilha gravada para a disciplina e reusada em pesquisa, em análise institucional ou para treinar um modelo muda de fim. Converge com a Resolução CNE/CP nº 1/2026 sobre dados para modelos de terceiros ([B02, seção 3.4](bloco-02-avaliacao-processo.md#34-normas-brasileiras)).
     5. ***External* entra na fase de avaliação.** Se a análise por IA rodar num provedor comercial, o contrato precisa dizer que a trilha só serve àquela análise.
     6. **Devolver ao aluno em vez de cobrar.** O argumento do escopo para os alunos ("o trilha é para você se avaliar") é a mesma recomendação dos autores. Converge com o B02 (seções 1.2 e 3.3).
+- **Tsai, Y.-S. e Gašević, D. (2017).** Learning analytics in higher education: challenges and policies. A review of eight learning analytics policies. *LAK '17*, 233–242. <https://doi.org/10.1145/3027385.3027400>. **Texto completo** (releitura de 2026-12-15, no ACM DL; cito seções). **Revisão (B)** de 23 estudos empíricos sobre adoção e de oito políticas: quatro de organizações (Jisc, LACE, LEA's Box e a união nacional de estudantes britânica) e quatro de universidades (Nottingham Trent, Open University, Charles Sturt e Sydney).
+  - **Seis desafios (seção 4.2):** falta de liderança; pouca participação de alunos e outros interessados; pouca abordagem pedagógica; pouca formação; pouca evidência de impacto; poucas políticas específicas.
+  - **Uma política separa painel de avaliação (seção 5.3.1, tabela 5):** em Nottingham Trent, o painel do aluno deve abrir conversas, não substituí-las, e **não deve ser usado para avaliar**.
+  - **Dever de agir (seção 5.3.1):** as políticas divergem. Na Open University, se os dados indicam que o aluno pode ser ajudado, a universidade **tem a responsabilidade de agir**. Em Charles Sturt, os dados **não são registro oficial nem criam obrigação de agir**.
+  - **Sair da coleta (seção 5.5.3, tabela 13):** seis das oito políticas permitem sair. O LACE quer saída sem consequências. O Jisc exige que as consequências de sair sejam **explicadas antes**. Nottingham Trent não permite sair, porque o uso dos dados faz parte da matrícula.
+  - **Limite do dado (seção 5.3.4, tabela 7):** seis das oito dizem que a análise não capta o processo de aprendizagem inteiro.
+  - **O que falta (seções 6.2 e 6.3):** a comunicação é só de cima para baixo, sem canal de mão dupla. **Nenhuma** política diz o que o professor deve fazer, pedagogicamente, com o resultado da análise. Só uma (Sydney) prevê avaliar se a análise atinge o objetivo.
+  - **Leitura para o trilha (Tsai e Gašević):**
+    1. **Uma universidade já separou o painel da avaliação.** É um precedente institucional para o cuidado 5: dizer antes do semestre se a trilha é formativa, avaliativa ou as duas coisas. Uma política não é evidência de efeito.
+    2. **Sair da coleta: o Jisc dá a posição do meio.** Se a ideia de nota pelo uso for adiante ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)), na minha leitura o mínimo é dizer **antes** quanto o aluno perde se não usar. Isso fica entre o "sem consequências" do LACE (Drachsler e Greller) e o "sem saída" de Nottingham Trent.
+    3. **Se o professor lê a trilha e vê um aluno travado, ele tem de agir?** As políticas divergem, e o escopo não trata disso. É pergunta para o pedagogo e para a PUCPR.
+    4. **Falta o passo pedagógico.** O escopo diz o que o professor recebe (relatório, indícios, nunca nota; [escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)), não o que ele faz depois. Na minha leitura, é a lacuna que os autores apontam em todas as políticas, e a que o B02 (seção 1.2) também aponta.
 - **Ifenthaler, D. e Schumacher, C. (2016).** Student perceptions of privacy principles for learning analytics. *Educational Technology Research and Development*, 64(5), 923–938. <https://doi.org/10.1007/s11423-016-9477-y>. **Texto completo** na segunda repescagem ([B08, seção 6.5](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Estudo com 330 alunos de uma universidade alemã, diante de sistemas hipotéticos. Os alunos **não se dispunham a compartilhar todos** os dados, e em especial o **rastro de navegação dentro do sistema de aprendizagem** (caminho, horários online, downloads), que os autores chamam de "comportamento online". Não se trata de redes sociais, que são outro item, nem de uso de IA, que o estudo não pergunta. Os textos que o aluno escreve na disciplina, o item mais próximo de uma trilha de prompts, dividiram os alunos mais ou menos ao meio (B08, seção 6.5). Quanto mais controle sobre os dados esperavam ter, mais aceitavam o sistema. Os autores recomendam transparência, consentimento a cada mudança e envolver alunos, professores e gestores na decisão de implantar. **Empírico**, por autorrelato.
 
 **Cuidado 1, transparência e agência:** a literatura de ética de *learning analytics* converge em que o aluno deve **saber** o que é registrado, para quê e por quem, e ter alguma voz nisso. **Certeza:** consenso teórico; evidência empírica só de que os alunos não aceitam compartilhar tudo, e em especial o rastro de navegação dentro do sistema (Ifenthaler e Schumacher, 2016). Slade e Prinsloo pedem acesso do aluno aos próprios dados e prazo de guarda. O projeto já responde aos dois: o aluno vê a trilha no diff antes de qualquer entrega, e a trilha fica no repositório dele enquanto ele não a apagar (B08, seção 6.1).
@@ -121,6 +133,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 | 7 | Base legal (LGPD) definida pela instituição, com parecer jurídico | Lei 13.709/2018 | Não lida |
 | 8 | A trilha serve ao fim declarado; outro uso (pesquisa, análise institucional, treino de modelo) pede novo consentimento | Drachsler e Greller (2016); Resolução CNE/CP nº 1/2026 | Consenso de especialistas e norma |
 | 9 | Dizer por quanto tempo a trilha fica e quem a lê, inclusive se o repositório for público | Drachsler e Greller (2016) | Consenso de especialistas |
+| 10 | Se não usar o trilha tiver consequência (nota), dizer qual antes do semestre | Tsai e Gašević (2017), política do Jisc; Drachsler e Greller (2016) | Políticas institucionais; sem estudo de efeito |
 
 ## Decisões provisórias (a confirmar com o usuário)
 
@@ -133,7 +146,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 - Nenhum estudo achado sobre a **percepção dos alunos** de terem os prompts registrados por uma ferramenta de IA.
 - Nenhum estudo sobre equidade na leitura de prompts.
 - Guia da ANPD para fins acadêmicos: achado, não lido. A Resolução CNE/CP nº 1/2026 foi lida no [B02, seção 3.4](bloco-02-avaliacao-processo.md#34-normas-brasileiras) (perfilização, monitoramento automatizado, classificação de risco).
-- Selwyn (2019), Pardo e Siemens (2014), Kitto e Knight (2019), Tsai e Gašević (2017): não lidos.
+- Selwyn (2019), Pardo e Siemens (2014), Kitto e Knight (2019): não lidos.
 
 ## Paywall a recuperar
 
@@ -146,6 +159,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 |---|---|---|---|
 | Slade e Prinsloo (2013) | C | Texto completo (no B08) | Seis princípios; acesso do aluno e prazo de guarda, já resolvidos no projeto |
 | Drachsler e Greller (2016), LAK | C | Texto completo | DELICATE: fim, prazo e acesso; sair sem consequências; novo consentimento se a análise mudar; fornecedor externo |
+| Tsai e Gašević (2017), LAK | B | Texto completo | Oito políticas: painel fora da avaliação; dever de agir divergente; saída da coleta; nenhuma diz o que o professor faz |
 | Ifenthaler e Schumacher (2016), ETR&D | A | Texto completo (no B08) | Alunos não aceitam compartilhar o rastro de navegação no sistema; não trata de IA |
 | McCambridge, Witton e Elbourne (2014), J Clin Epidemiol | B | Só resumo | Efeito Hawthorne existe, mal conhecido |
 | Fox, Ericsson e Best (2011), Psychological Bulletin | B | Só resumo | Pensar em voz alta não é reativo; explicar é |

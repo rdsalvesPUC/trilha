@@ -125,7 +125,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Prinsloo e Slade (2016/2017), vulnerabilidade, agência e consentimento. N
 - Pardo e Siemens (2014), *BJET* (Wiley). N
 - Kitto e Knight (2019), *BJET* (Wiley). N
-- Tsai e Gašević (2017), SHEILA, LAK (ACM). N
+- Tsai e Gašević (2017), SHEILA, LAK (ACM): **Lido** (B07, seção 1).
 - Selwyn (2019), *Journal of Learning Analytics* (aberto). N
 - Drachsler e Greller (2016), LAK (ACM): **Lido** (B07, seção 1).
 - McCambridge, Witton e Elbourne (2014), *J Clin Epidemiol* (Elsevier; há versão no PMC). R
