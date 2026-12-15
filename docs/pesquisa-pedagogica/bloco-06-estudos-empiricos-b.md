@@ -55,6 +55,21 @@
   3. **Concluir a tarefa não diz nada sobre o processo:** o grupo que mais delegou completou 97%. Converge com Fan et al. (2025; B04) e Shao et al. (2026; seção 1.1): o produto de uma tarefa com IA diz pouco.
   4. **O efeito aparece quando o registro volta para o tutor em tempo real**, não quando fica guardado. O trilha registra para leitura posterior; o TutorTrace não diz nada sobre esse uso.
 
+### 1.4 Ma et al. (2026, três anos): o padrão de pedidos muda de turma para turma, a nota não
+
+- **Ma, B., Li, H., Li, G., Chen, L., Tang, C., Shimada, A. e Konomi, S. (2026).** Three years with classroom AI in introductory programming: shifts in student awareness, interaction, and performance. arXiv 2603.22672. <https://arxiv.org/abs/2603.22672>. **Preprint (D), texto completo** (13 p., releitura de 2026-12-14; material suplementar com o livro de códigos não lido). Mesmo grupo da Universidade de Kyushu de Ma et al. (2026) e Ma et al. (2025), lidos no B04. **Empírico, observacional.**
+  - **Dados:** a mesma disciplina introdutória de Python, com o mesmo currículo, em três turmas com IA (2023, 2024 e 2025; 248 alunos no total) e uma turma de referência sem IA no início de 2023 (39 alunos). Questionário no início, conversas com um assistente GPT numa interface própria (10.632 interações, das quais 2.782 codificadas por duas pessoas, κ médio de 0,88 para os prompts) e notas (p. 3–5).
+  - **Achados:**
+    - o uso declarado de IA antes da disciplina subiu de 36,8% (2023) para 91,7% (2025) (p. 6);
+    - o tipo de pedido mais comum mudou a cada ano: **implementação** em 2023 (42,67% dos prompts), **verificação** em 2024 (52,25%), **interpretação de mensagem de erro** em 2025 (36,18%) (p. 9). As redes de transição entre tipos de pedido ficaram mais densas a cada ano (p. 10–11);
+    - a nota das tarefas semanais e a nota final **não mudaram** entre as turmas, nem em relação à turma sem IA (Kruskal–Wallis H = 3,23, p = 0,357; p. 12). Os autores lembram que a tarefa aceitava várias submissões e media só o acerto final, e que a turma sem IA tinha monitores, colegas e internet.
+  - **Interpretação dos autores:** o uso "amadureceu", de gerador de código para parceiro de verificação (p. 12–13). A explicação para 2023 (alunos ainda sem saber escrever prompts) é apresentada como "plausível", não testada (p. 8 e 10). **Limites declarados (p. 13):** uma instituição, desenho observacional sem causalidade (o modelo de IA também melhorou entre os anos), e o registro mostra só o uso dentro da plataforma.
+- **Leitura para o trilha:**
+  1. **O mesmo curso produziu padrões de pedido muito diferentes em três anos seguidos.** **Na minha leitura**, isso pesa contra fixar critérios do nível 1 como proporções esperadas ("x% de pedidos de implementação é sinal de…"): o que é comum muda com a familiaridade dos alunos e com a ferramenta. Se o nível 1 ([escopo, seção 2](../escopo.md#dois-níveis-de-avaliação)) vier a comparar o aluno com uma referência, essa referência envelhece de um ano para outro.
+  2. **Pedido de verificação não é, por si, sinal de autonomia.** Aqui ele virou o centro do fluxo e os autores o leem como maturidade; no estudo anterior do mesmo grupo (Ma et al., 2025, B04), a IA respondia a pedidos de verificação entregando código. O tipo do pedido sozinho não diz o que o aluno fez com a resposta, o mesmo limite apontado pelo TutorTrace (seção 1.3).
+  3. **Terceiro estudo da releitura em que a nota não acompanha o processo** (com Shao et al., seção 1.1, e o TutorTrace, seção 1.3). Nota de tarefa com reenvio livre mede o acerto final, não como se chegou lá.
+  4. O próprio estudo reconhece o limite que o trilha também tem: o registro mostra só o canal gravado, não os colegas, os monitores nem outras IAs.
+
 ## 2. Só os prompts × prompt e resposta (checkpoint 2)
 
 | Estudo | O que analisou | O que dependeu da resposta da IA |
@@ -63,6 +78,7 @@
 | Ma et al. (2026), B04 | Prompts e submissões de código | Pouco (respostas só em exemplos) |
 | Scholl et al. (2024), B05 | Prompts e respostas entregues | Códigos de "correção" se referem à resposta anterior |
 | Shao et al. (2026) | Prompts, respostas e código final | Comparar o código entregue com o código gerado (reaproveitamento de mais de 80%) |
+| Ma et al. (2026, três anos) | Prompts (tipo e sequência) e respostas | Só a qualidade da resposta (correta e útil); os tipos de pedido e as sequências vêm só dos prompts |
 | Rinja et al. (2026) | Prompts e respostas | O papel da IA; "explicação recebida" como preditor positivo |
 
 **O que se perde sem as respostas:**
@@ -100,7 +116,7 @@
 ## Decisões provisórias (a confirmar com o usuário)
 
 1. Os estudos de 2026 (Shao et al.; Rinja et al.) entram como base mesmo sendo preprints, porque são os mais próximos do trilha; a versão AIED de Shao et al. não foi conferida.
-2. A semente TutorTrace (arXiv 2608.26184) foi lida na releitura (seção 1.3). As sementes *Three years with classroom AI* (arXiv 2603.22672) e *From prompts to propositions* (arXiv 2504.18691) **não foram lidas**.
+2. As sementes TutorTrace (arXiv 2608.26184) e *Three years with classroom AI* (arXiv 2603.22672) foram lidas na releitura (seções 1.3 e 1.4). A semente *From prompts to propositions* (arXiv 2504.18691) **não foi lida**.
 
 ## Lacunas
 
@@ -119,6 +135,7 @@ Nenhum: os trabalhos centrais deste bloco são abertos. Bastani et al. (2025) é
 | Shao et al. (2026), arXiv 2604.10400 | D | Texto completo | Tipos de trajetória; reaproveitamento do código da IA |
 | Rinja et al. (2026), arXiv 2604.27134 | D | Texto completo | Busca instrumental × executiva com IA; colar o enunciado prevê nota menor |
 | Barron et al. (2026), TutorTrace, arXiv 2608.26184 | D | Texto completo (releitura) | Pedido guiado × dependente classificável pelo texto; o pedido sozinho é relato incompleto; quem delega pode concluir a tarefa |
+| Ma et al. (2026, três anos), arXiv 2603.22672 | D | Texto completo (releitura) | Tipo de pedido dominante muda a cada turma; nota igual à da turma sem IA |
 | Bastani et al. (2025), PNAS | A | Texto completo (no B08) | Dano à aprendizagem sem salvaguardas (contraste) |
 | arXiv 2608.05898 (análise de programas de disciplina) | D | Só resumo | Claude Code é a ferramenta mais citada nas disciplinas |
 | arXiv 2604.17460 (currículo para Claude Code) | D | Só resumo | Mudança de escrever para revisar |
