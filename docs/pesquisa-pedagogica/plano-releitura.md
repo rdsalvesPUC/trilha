@@ -117,7 +117,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - *From prompts to propositions*, arXiv 2504.18691. **Lido** na releitura (B06, seção 1.5).
 - Trabalho em andamento da ASEE sobre padrões de interação. N
 - Estudos com desenvolvedores profissionais e ferramentas agênticas (2025–2026): localizar. N
-- arXiv 2608.05898 (programas de disciplina) e arXiv 2604.17460 (currículo para Claude Code). R
+- arXiv 2608.05898 (programas de disciplina) e arXiv 2604.17460 (currículo para Claude Code). **Lidos** em texto completo na releitura (B06, seção 3).
 
 ### B07: ética
 - Prinsloo e Slade (2016/2017), vulnerabilidade, agência e consentimento. N
