@@ -1,8 +1,10 @@
 # Bloco 01: currículo e alinhamento construtivo
 
 - **Cobre:** Ponto A do [plano](plano.md#ponto-a-alinhamento-construtivo-cobrar-na-trilha-só-o-que-a-disciplina-ensina) (alinhamento construtivo) e o vocabulário de avaliação do PPC, que serve de base para a P1 e a P2.
-- **Datas:** 09/12/2026.
-- **Situação:** completo (checkpoints 1, 2 e 3).
+- **Datas:** 09/12/2026; seção 1.8 (TCC) lida em 15/12/2026.
+- **Situação:** completo (checkpoints 1, 2 e 3), com uma lacuna: os planos do 7º e do 8º período (ver [Lacunas](#lacunas)).
+
+> **Lacuna de informação, a rever:** os planos de ensino do 7º e do 8º período não estão disponíveis. O usuário só terá acesso a eles a partir de março de 2027. Sem eles, esta pesquisa não conhece os RA nem os indicadores de desempenho de nenhuma disciplina desses dois períodos, exceto DevOps (7º), cujo plano é de uma turma de Ciência da Computação. Tudo o que se diz aqui sobre o 7º e o 8º período vem só do PPC (ementas do Anexo A e seção 1.11, sobre o TCC). Quando os planos chegarem, rever este bloco e os confrontos C16 e C21 do [B09](bloco-09-sintese.md).
 
 ## Fontes locais e como são citadas
 
@@ -109,9 +111,25 @@ Seção 1.19, "Procedimentos de acompanhamento e de avaliação dos processos de
 
 ### 1.7 Achados sobre os arquivos locais
 
-- **O Anexo A do PPC ("Planos de ensino") traz ementa, temas de estudo e bibliografia de todas as disciplinas, inclusive as do 7º e 8º período.** Não traz os RA nem os quadros de alinhamento. Isso cobre em parte a falta dos planos do 7º e 8º apontada no [índice](../referencias/bsi-pucpr/README.md): há ementa, mas não RA. O Anexo A também traz o nome dos professores, que esta pesquisa não reproduz.
+- **O Anexo A do PPC ("Planos de ensino") traz ementa, temas de estudo e bibliografia de todas as disciplinas, inclusive as do 7º e 8º período.** Não traz os RA nem os quadros de alinhamento. Isso cobre em parte a falta dos planos do 7º e 8º apontada no [índice](../referencias/bsi-pucpr/README.md): há ementa, mas não RA. Os planos só estarão acessíveis a partir de março de 2027 (ver [Lacunas](#lacunas)). O Anexo A também traz o nome dos professores, que esta pesquisa não reproduz.
 - **DevOps está no 7º período na matriz 2023** (Quadro 8 e seção 1.4, "Relação entre teoria e prática"), mas o plano "Plano de Ensino DevOps 2026.2T8B.pdf" está na pasta do 6º período. *Atualização (revisão de 2026-12-09):* DevOps é disciplina do BSI, do 7º período. O usuário a cursou adiantada, no 6º período, numa turma de Ciência da Computação; por isso o plano traz o cabeçalho desse curso.
 - A pasta do 6º período tem ainda "PLANO DE ENSINO - 2026-2.pdf", sem disciplina no nome. É o plano 2026/2 da **eletiva de LGPD** (o cabeçalho diz "Período: Eletiva").
+
+### 1.8 O TCC: Projetos Finais (seção 1.11 do PPC)
+
+Lida em 2026-12-15, no arquivo local (seção 1.11, p. 103–107 pelo sumário). Paráfrase; os trechos entre aspas têm até uma frase.
+
+- **O que é:** o TCC do BSI são as duas disciplinas de Desenvolvimento Ágil de Produto, I no 7º e II no 8º período, com 90 horas-relógio cada. Juntas, consolidam as competências do curso, e o aluno deve demonstrar "autonomia, ética e precisão na condução de projetos".
+- **Equipes:** de preferência em duplas; individual ou em trio só por exceção, com acordo do colegiado de orientadores.
+- **Acompanhamento semanal:** cada equipe tem ao menos um encontro por semana com um orientador. O orientador registra a orientação e valida as evidências do progresso, contra um cronograma semestral de entregas combinado entre professores e alunos.
+- **Processo:** Scrum, com requisitos escritos como histórias de usuário e critérios de aceite (Quadros 10 e 11). O PPC diz de quem é cada etapa:
+  - do aluno: o *product backlog* (validado pelos professores), o *sprint backlog*, o quadro kanban, a reunião diária fora da sala e o versionamento em repositório remoto (acompanhado pelo professor);
+  - do professor: o papel de *Product Owner* no planejamento da sprint, feito durante a orientação;
+  - em conjunto: a revisão da sprint, que é uma defesa para os professores, em que a banca avalia os critérios de aceite combinados.
+- **Avaliação:** as regras estão num **Manual do TCC do BSI**, aprovado em colegiado, e na Resolução nº 594/2023 – CONSUN. O PPC resume: entrega de artefatos de especificação, defesa perante a banca de orientadores e **prova de autoria feita individualmente com cada membro da equipe**, para validar a participação efetiva de cada um no sistema. O manual e a resolução não foram lidos (ver [Lacunas](#lacunas)).
+- **Ementa (Anexo A):** Desenvolvimento Ágil de Produto I é certificadora, com ênfase em análise e design; o tema é escolhido pelo aluno, e o trabalho é feito "de forma autônoma, colaborativa e autorregulada". A ementa do II repete a estrutura, com ênfase no desenvolvimento ágil; o título que ela usa é "Projeto Final: implementação".
+
+**Para o trilha:** na minha leitura, o TCC já tem os dois usos que o usuário descreveu, como no 1º período (seção 2.2), só que formalizados no PPC: o encontro semanal registrado e validado pelo orientador é acompanhamento de processo, e a prova de autoria individual é comprovação de quem fez o quê dentro da equipe. O versionamento em repositório remoto já é responsabilidade do aluno e já é acompanhado pelo professor, o que é o ambiente onde o trilha grava. É, das disciplinas do curso, a que tem mais pontos de encaixe com o trilha. **Interpretação**, a levar ao pedagogo; como os planos do 7º e do 8º não foram lidos, não se sabe se algum RA fala de uso de IA ou de decisão.
 
 ## 2. Os planos de ensino do 1º ao 3º período
 
@@ -278,12 +296,13 @@ O que Biggs (2014) diz, em paráfrase:
 2. **O alinhamento construtivo limita o que a trilha pode cobrar.** O que vale é o verbo do RA e os indicadores de cada disciplina. Até o 6º período, nenhum RA obrigatório ensina a trabalhar com IA; o que existe é uma **política de uso** (Resolução CONSUN 274/2024), com declaração obrigatória, que o professor completa e que em várias disciplinas proíbe a IA, inclusive no código de um projeto integrador (seção 3.3). Os indicadores que um registro de prompts pode evidenciar já existem: delimitar escopo, verificar, monitorar, selecionar a alternativa adequada e justificar decisões.
 3. **Autonomia e autorregulação são declaradas desde o 1º período, mas quase nunca operacionalizadas.** São qualificadores de RA, sem indicador que diga como observá-las. É a lacuna que a régua "quem decide" ocuparia, e também um risco: cobrar autonomia que nenhuma disciplina ensina ou mede explicitamente fere o alinhamento.
 4. **A progressão de decisão existe por disciplina, não por período.** Executar e verificar (1º ao 3º), escolher entre alternativas (4º e 5º), justificar decisões arquiteturais (Design Patterns, 6º). Disciplinas do mesmo período variam muito. A régua deve ser lida por disciplina e RA, começando pelos projetos integradores (Experiências Criativas e Projetos Finais).
-5. **Acompanhamento de processo e comprovação de autoria já existem nos projetos integradores** (acompanhamento semanal, prova de autoria, defesa). São os dois usos que o usuário descreveu para o trilha; o trilha daria evidência a instrumentos que hoje dependem de observação e defesa oral.
+5. **Acompanhamento de processo e comprovação de autoria já existem nos projetos integradores** (acompanhamento semanal, prova de autoria, defesa), e no TCC estão escritos no próprio PPC (seção 1.8). São os dois usos que o usuário descreveu para o trilha; o trilha daria evidência a instrumentos que hoje dependem de observação e defesa oral.
 
 ## Lacunas
 
 - **A Resolução CONSUN 274/2024**, com as Diretrizes de IA da PUCPR em anexo, foi lida depois, no PDF público (seção 3.3). O **Código Humanitas** (agosto de 2026) não foi lido: o texto integral exige cadastro e aceite de termo, e a página pública mostra um texto para colar numa IA, não uma política de avaliação (B02, seção 3.4).
-- **Planos do 7º e 8º período:** continuam faltando. O Anexo A do PPC traz as ementas, mas sem RA nem indicadores. Os Projetos Finais (Desenvolvimento Ágil de Produto I e II), que são certificadores e o caso mais provável de uso do trilha, ficaram sem análise de RA.
+- **Planos do 7º e 8º período (lacuna aberta, a rever a partir de março de 2027).** Não estão disponíveis; o usuário só terá acesso a eles a partir de março de 2027. O Anexo A do PPC traz as ementas, e a seção 1.11 descreve o TCC (seção 1.8 deste bloco), mas nenhum dos dois traz RA nem indicadores de desempenho. Por isso, os Projetos Finais (Desenvolvimento Ágil de Produto I e II), que são certificadores e o caso mais provável de uso do trilha, continuam sem análise de RA, e as demais disciplinas do 7º e do 8º também. Quando os planos chegarem: ler RA, indicadores e avaliação, como nas seções 2 e 3, e rever a seção 1.8 deste bloco e os confrontos C16 e C21 do [B09](bloco-09-sintese.md).
+- **Manual do TCC do BSI e Resolução nº 594/2023 – CONSUN:** citados pelo PPC (seção 1.11) como onde estão as regras de avaliação do TCC, inclusive a prova de autoria. Não estão na pasta e não foram lidos.
 - **Figuras do PPC em imagem** (mapa de competências, matriz por competência, contínuo da aprendizagem ativa, relação de eletivas): não lidas. O mapa de competências diria **onde cada EC é internalizado e onde é mobilizado**, o que é essencial para a régua. Pedir o mapa ao pedagogo ou à coordenação.
 - **Fink (2003) e Krathwohl (2002):** só citados pelo PPC; a leitura fica para o B03. A referência de Krathwohl foi conferida: *Theory Into Practice*, 41(4), 212–218, <https://doi.org/10.1207/s15430421tip4104_2>.
 - **Os estudos empíricos que Biggs (2014) resume** não foram conferidos na fonte original. Se a síntese precisar de evidência de que alinhamento construtivo funciona, conferir Wang et al. (2013) no B02.
@@ -299,7 +318,7 @@ O que Biggs (2014) diz, em paráfrase:
 
 | Referência | Nível | Acesso | O que serviu |
 |---|---|---|---|
-| PUCPR. Projeto Pedagógico do Curso de Bacharelado em Sistemas de Informação, matriz 2023 (versão de 02/08/2024). Arquivo local | E | Completo (texto; figuras não) | Modelo de competências, RA, alinhamento construtivo, avaliação formativa e somativa, matriz curricular |
+| PUCPR. Projeto Pedagógico do Curso de Bacharelado em Sistemas de Informação, matriz 2023 (versão de 02/08/2024). Arquivo local | E | Completo (texto; figuras não) | Modelo de competências, RA, alinhamento construtivo, avaliação formativa e somativa, matriz curricular, TCC (seção 1.11) |
 | PUCPR. Planos de ensino das pastas do 1º ao 6º período (2024 a 2026), sem as versões antigas e sem as eletivas. Arquivos locais; lidas as seções de RA, indicadores e avaliação | E | Completo (texto extraído) | RA e indicadores por período; autonomia, decisão, autoria, uso de IA |
 | PUCPR, Conselho Universitário. **Resolução nº 274/2024 – CONSUN**: aprova, *ad referendum*, as Diretrizes para uso da Inteligência Artificial – IA na PUCPR, a partir do 2º semestre de 2024. Curitiba, 21 ago. 2024. 8 p. <https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf> | E | Completo | Política de uso de IA: deveres do professor e do aluno, declaração padrão, sanção |
 | Biggs, J. (2014). Constructive alignment in university teaching. *HERDSA Review of Higher Education*, 1, 5–22 | C (revisão do autor, com resumo de estudos empíricos) | Completo | Definição, papel do verbo, avaliação holística, portfólio |
@@ -317,6 +336,7 @@ O que Biggs (2014) diz, em paráfrase:
 7. O "acompanhamento semanal da equipe" e a "comprovação de autoria" das Experiências Criativas são feitos como? Que evidência o professor usa hoje?
 8. Existe o mapa de competências do BSI com a marcação de onde cada elemento é internalizado e onde é mobilizado? (No PPC ele está só em imagem.)
 9. "Selecionar a alternativa mais adequada" (4º e 5º) e "justificar decisões arquiteturais" (Design Patterns, 6º) são vistos pelo NDE como uma progressão planejada de autonomia de decisão, ou são RA independentes de cada disciplina?
-10. Os planos do 7º e 8º período, principalmente dos Projetos Finais, estão disponíveis? Eles têm RA sobre decisão e autonomia?
+10. Os planos do 7º e 8º período, principalmente dos Projetos Finais, têm RA sobre decisão e autonomia? (O usuário só terá acesso a eles a partir de março de 2027.)
 11. Em disciplinas que proíbem IA (por exemplo, Desenvolvimento Ágil, ou o código em Experiência Criativa: Projetando), o trilha faz sentido? Ou o trilha só cabe onde o professor libera a IA?
 12. A trilha de prompts poderia acompanhar ou substituir a declaração de uso de IA pedida pela Resolução CONSUN 274/2024?
+13. No TCC, como é feita a prova de autoria individual, e o que o orientador registra no encontro semanal? O Manual do TCC do BSI pode ser compartilhado?

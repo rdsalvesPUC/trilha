@@ -80,7 +80,7 @@ Todos **sem link público**.
 
 ## Observações para quem for analisar
 
-- **Faltam o 7º e o 8º período.**
+- **Faltam o 7º e o 8º período.** O usuário só terá acesso a esses planos a partir de março de 2027. Até lá, a pesquisa pedagógica usa só o que o PPC traz sobre eles (ementas do Anexo A e seção 1.11, sobre o TCC) e registra a falta como lacuna a rever ([B01, Lacunas](../../pesquisa-pedagogica/bloco-01-curriculo-alinhamento.md#lacunas)).
 - Onde há várias versões de um plano, na análise vale a mais recente.
 - Os planos são de semestres diferentes (2023 a 2026). Alguns foram escritos para turmas de outros cursos, mas as disciplinas fazem parte do BSI, como obrigatórias ou eletivas, como indicado acima.
 - Nada disso foi analisado ainda.

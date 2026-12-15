@@ -7,6 +7,7 @@
   - **fraca**: evidência empírica preliminar, de um estudo, de preprint ou com amostra pequena;
   - **teoria**: modelo ou argumento conceitual, sem teste direto no caso do trilha;
   - **opinião**: posição de autores ou instituições, ou inferência desta pesquisa.
+- **Lacuna de informação, a rever:** os planos de ensino do 7º e do 8º período não estão disponíveis. O usuário só terá acesso a eles a partir de março de 2027. Sem eles, esta pesquisa não conhece os RA nem os indicadores de desempenho de nenhuma disciplina desses dois períodos, exceto DevOps (7º), cujo plano é de uma turma de Ciência da Computação. Tudo o que se diz aqui sobre o 7º e o 8º período vem só do PPC (ementas do Anexo A e seção 1.11, sobre o TCC). Quando os planos chegarem, rever o B01 e os confrontos C16 e C21.
 - **Lembrete do que o trilha grava** ([plano, seção 1](plano.md#o-que-o-trilha-consegue-observar)): o texto do prompt, hora, sessão, autor, branch, modo e arquivos anexados. **A resposta da IA não é gravada.**
 
 ## 1. Confrontos (pauta da revisão com o usuário)
@@ -177,10 +178,10 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C16. Autoria no grupo
 
 - **O trilha hoje:** cada aluno escreve na própria pasta, e o autor sai da conta do GitHub ([arquitetura, seção 4](../arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda)). O relatório final traz a contribuição de cada aluno ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)).
-- **Os autores:** o log único do grupo não diz quem fez o quê (B02, seção 2.3). Kitto e Knight (2019, p. 2864) descrevem o conflito de um aluno que quer os registros da interação com o grupo e outro que pede para apagá-los. Na leitura deles, a lei europeia daria prioridade ao apagamento, mas os juízes devem decidir caso a caso (B07, seção 1).
-- **Veredito:** **confirma** a gravação por aluno e **acrescenta** um caso que o escopo não trata: um colega pedir que se apague o que aparece na trilha de outro. Na minha leitura, a gravação por pasta evita boa parte do conflito, mas a conversa de um aluno com a IA pode citar o colega.
-- **Certeza:** um estudo e um ensaio.
-- **Leitura pendente:** nenhuma.
+- **Os autores:** o log único do grupo não diz quem fez o quê (B02, seção 2.3). Kitto e Knight (2019, p. 2864) descrevem o conflito de um aluno que quer os registros da interação com o grupo e outro que pede para apagá-los. Na leitura deles, a lei europeia daria prioridade ao apagamento, mas os juízes devem decidir caso a caso (B07, seção 1). Na PUCPR, o TCC já tem prova de autoria feita individualmente com cada membro da equipe (PPC, seção 1.11; B01, seção 1.8).
+- **Veredito:** **confirma** a gravação por aluno e **acrescenta** um caso que o escopo não trata: um colega pedir que se apague o que aparece na trilha de outro. Na minha leitura, a gravação por pasta evita boa parte do conflito, mas a conversa de um aluno com a IA pode citar o colega. Também na minha leitura, a gravação por aluno daria evidência à prova de autoria do TCC, que hoje se apoia na defesa.
+- **Certeza:** um estudo, um ensaio e documento institucional.
+- **Leitura pendente:** o Manual do TCC do BSI, que traz as regras da prova de autoria (B01, seção 1.8). **Lacuna a rever a partir de março de 2027:** os planos de Desenvolvimento Ágil de Produto I e II (7º e 8º).
 
 ### C17. "Não é detector de uso de IA"
 
@@ -220,7 +221,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 - **Os autores:** a progressão existe por disciplina, não por período, e não é contínua: disciplinas do mesmo período variam muito (B01, seção 3.1). Os autores da SOLO recusam usar os níveis como sequência (B03, seção 1.1). O nível 2 precisaria saber quanto do código é do aluno (B06, seção 3).
 - **Veredito:** **contradiz em parte**. Na minha leitura, a escada vale para conteúdos, como lógica booleana no 1º, e não para a autonomia esperada, que depende do RA de cada disciplina. Esta pesquisa não estudou o nível 2 a fundo.
 - **Certeza:** documento institucional.
-- **Leitura pendente:** planos do 7º e 8º período (pedir ao usuário); Biggs e Collis (1982).
+- **Leitura pendente:** Biggs e Collis (1982). **Lacuna a rever a partir de março de 2027:** os planos do 7º e do 8º período, a que o usuário só terá acesso nessa data. Até lá, este confronto não cobre esses dois períodos.
 
 ### C22. Pontos de virada
 
@@ -380,7 +381,7 @@ Do B03 (seção 4), amarrada aos RA do B01. A régua sai **dos RA de cada discip
 - **teoria:** andaime e *fading* (Wood, Bruner e Ross, 1976, que observaram crianças de 3 a 5 anos, p. 91 e 95–96; Collins, Brown e Newman, 1989) e reversão pela expertise (Kalyuga et al., 2003, B08), todos **por analogia**;
 - **sem apoio empírico direto:** todos os estudos com prompts são de 1º ano (B04, B06).
 
-O 7º e o 8º período ficam fora. Dos planos, só o de DevOps (7º) foi lido; o Anexo A do PPC traz as ementas, sem RA nem indicadores (B01).
+**O 7º e o 8º período ficam fora, por falta de informação.** Dos planos, só o de DevOps (7º) foi lido; o Anexo A do PPC traz as ementas, e a seção 1.11 descreve o TCC, sem RA nem indicadores (B01, seções 1.7 e 1.8). Os planos só estarão acessíveis a partir de março de 2027; esta régua precisa ser revista então.
 
 ## 5. Uso formativo: recomendação
 
@@ -389,7 +390,7 @@ O 7º e o 8º período ficam fora. Dos planos, só o de DevOps (7º) foi lido; o
 2. **Devolver ao aluno a leitura da própria trilha**, de preferência com a rubrica da disciplina, como autoavaliação. O PPC já recomenda autoavaliação por rubrica (B01, pergunta 4). A literatura de feedback acrescenta três condições: devolver durante o trabalho, não no fim; sem nota; e com um passo em que o aluno escreve o que vai mudar. Devolver a trilha sem esse passo é só informação (B02, seção 1.2).
 3. **Sem comparação com colegas** e sem nota por contagem (B02; B07, cuidado 2).
 4. **Combinar com ensino explícito de como pedir ajuda à IA** (Güner e Er, 2025). É o que tem efeito medido, ainda que misturado com a troca de tarefa e o passar do semestre; o trilha mostra o antes e o depois.
-5. **Para avaliar, usar a trilha como roteiro de conversa** (defesa, acompanhamento semanal), não como veredito. É a forma "estrutural" (Corbin et al., 2025) e já existe nos projetos integradores (B01, seção 5).
+5. **Para avaliar, usar a trilha como roteiro de conversa** (defesa, acompanhamento semanal), não como veredito. É a forma "estrutural" (Corbin et al., 2025) e já existe nos projetos integradores (B01, seção 5) e no TCC, com encontro semanal registrado pelo orientador e prova de autoria individual (B01, seção 1.8).
 6. **O relatório diz o que não vê:** uso fora da ferramenta, respostas da IA, raciocínio não escrito (B06, seção 2; B07, cuidado 3).
 
 **Grau de certeza:** teoria e prática de pesquisa; nenhum estudo testou o uso formativo de uma trilha de prompts.
@@ -408,13 +409,14 @@ O 7º e o 8º período ficam fora. Dos planos, só o de DevOps (7º) foi lido; o
 - O mapa de competências mostra onde cada elemento é internalizado e onde é só mobilizado? Ele existe fora da imagem do PPC? (B01, 5 e 8)
 - "Com autonomia" e "com autorregulação" têm indicador em alguma disciplina? Há orientação do NDE ou do CrEAre? (B01, 2 e 6; B04, 1)
 - "Selecionar a alternativa" (4º e 5º) e "justificar decisões arquiteturais" (6º) são uma progressão planejada? (B01, 9; B03, 1)
-- Os planos do 7º e 8º período, sobretudo dos Projetos Finais, estão disponíveis? (B01, 10)
+- Os planos do 7º e 8º período, sobretudo dos Projetos Finais, têm RA sobre decisão e autonomia? (B01, 10; o usuário só terá acesso a eles a partir de março de 2027)
 - O contínuo da aprendizagem ativa (Figura 10 do PPC) é usado para planejar autonomia? (B01, 1)
 
 **A trilha como evidência**
 - A trilha pode ser lida contra os indicadores que o professor já tem, em vez de critérios novos? Em que disciplinas? (B01, 3)
 - Um registro que o aluno não escolheu pode entrar como evidência, ou só o que ele entrega? (B02, 1)
 - Como hoje são feitos o "acompanhamento semanal" e a "comprovação de autoria" nas Experiências Criativas? A trilha serviria de roteiro? (B01, 7; B08, 2)
+- No TCC, como é feita a prova de autoria individual, e o que o orientador registra no encontro semanal? O Manual do TCC pode ser compartilhado? (B01, 13)
 - O professor já pediu a conversa com a IA? O que leu nela? (B05, 1)
 - O relatório precisa mostrar as respostas da IA, ou bastam os pedidos? (B06, 2)
 - Em ferramentas agênticas, o plano escrito pelo aluno conta como evidência de decisão? (B06, 3)
@@ -460,7 +462,7 @@ O 7º e o 8º período ficam fora. Dos planos, só o de DevOps (7º) foi lido; o
 2. **Nenhum estudo avalia o conteúdo do registro de prompts com nota.** Em dois, a **entrega** do registro valeu pontos, para pesquisa (B02, seção 2.3; B05, seção 2.2). Nenhum estuda a percepção dos alunos de terem os prompts registrados por uma ferramenta (B07).
 3. **Produção brasileira:** quatro estudos lidos (B05, seção 5), nenhum com registro automático nem com nota.
 4. **Documento institucional não lido:** o Código Humanitas da PUCPR, cujo texto integral exige cadastro e aceite de termo (B02, seção 3.4).
-5. **Planos do 7º e 8º período**, salvo DevOps, e o mapa de competências em imagem (B01).
+5. **Planos do 7º e 8º período (lacuna de informação, a rever a partir de março de 2027).** Salvo DevOps, nenhum foi lido, porque o usuário só terá acesso a eles nessa data. Sem eles, não se conhecem os RA nem os indicadores dos Projetos Finais, o caso mais provável de uso do trilha. Rever então o B01 (seções 1.8 e Lacunas) e os confrontos C16 e C21. Também não lidos: o Manual do TCC do BSI e o mapa de competências em imagem (B01).
 6. **Equidade:** nenhum estudo sobre quem a leitura de prompts prejudica (B07, seção 3.2).
 7. **Textos não lidos que dependem da CAPES ou da biblioteca** (seção 9).
 
