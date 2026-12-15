@@ -35,7 +35,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
   - o papel que a IA assumiu e as explicações que o aluno recebeu, que em Rinja et al. foram o preditor positivo mais forte;
   - o contexto de prompts curtos como "tenta de novo" (B06, seção 2).
 
-  A boa intenção do prompt nem sempre se cumpre depois (Hak et al., B05, seção 2.7). O erro copiado da IA só apareceu porque o registro tinha a resposta (Akçapınar e Sidan, B05, seção 2.10). A escolha entre opções ficou fora dos prompts num estudo, enquanto a contestação apareceu neles (B02, seção 2.3).
+  A boa intenção do prompt nem sempre se cumpre depois (Hak et al., B05, seção 2.7). O erro copiado da IA só apareceu porque o registro tinha a resposta (Akçapınar e Sidan, B05, seção 2.10). A escolha entre opções ficou fora dos prompts num estudo, enquanto a contestação apareceu neles (B02, seção 2.3). Junus e Brophy (2026) codificaram pelo texto do prompt, mas precisaram olhar os turnos vizinhos, que incluem a resposta da IA, quando o prompt era ambíguo (B06, seção 1.6).
 - **Veredito:** **acrescenta**. A hipótese continua aberta, e a literatura diz onde ela tende a falhar: na escolha e no que o aluno fez com a resposta. Na minha leitura, os prompts mostram o debate quando ele acontece na conversa.
 - **Certeza:** fraca; nenhum estudo testou só prompts contra prompt e resposta.
 - **Leitura pendente:** nenhuma; o teste é do próprio projeto.
@@ -74,7 +74,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
   - o *evidence-centered design* dá nome ao que falta entre a trilha e a nota (B02, seção 2.2).
 - **Veredito:** **confirma**. **Acrescenta** que a norma pede mais que "indícios": validação, contestação e rastreabilidade.
 - **Certeza:** norma e teoria.
-- **Leitura pendente:** nenhuma. O Parecer CNE/CP nº 15/2026 foi lido e acrescenta que o mesmo instrumento muda de risco conforme o uso: acompanhamento sem efeito na nota é risco moderado; se influir na nota, alto (B02, seção 3.4).
+- **Leitura pendente:** nenhuma. O Parecer CNE/CP nº 15/2026, lido nas seções 3, 4, 6 e 8, acrescenta que o mesmo instrumento muda de risco conforme o uso: acompanhamento sem efeito na nota é risco moderado; se influir na nota, alto (B02, seção 3.4).
 
 ### C6. O relatório não ranqueia nem dá pontuação
 
@@ -107,7 +107,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C9. Quando o professor lê a trilha
 
 - **O trilha hoje:** a trilha é entregue no PR ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). Como o pre-commit a commita a cada commit, quem tem acesso ao repositório pode lê-la durante o semestre ([arquitetura, seção 3](../arquitetura.md#3-como-a-trilha-entra-no-pr-hook-pre-commit-do-git)).
-- **Os autores:** saber cria o dever de agir (Prinsloo e Slade, 2017, B07, seção 1). Uma universidade deixou o dever de agir explícito, e outra disse que não há obrigação (Tsai e Gašević, B07, seção 1). Dar o dado não garante que alguém o leia: no piloto da OU, o engajamento semanal dos tutores ficou em até 25% (Prinsloo e Slade, 2017).
+- **Os autores:** saber cria o dever de agir (Prinsloo e Slade, 2017, B07, seção 1). Uma universidade deixou o dever de agir explícito, e outra disse que não há obrigação (Tsai e Gašević, B07, seção 1). Dar o dado não garante que alguém o leia: no piloto da OU, o engajamento semanal dos tutores ficou em até 25% (Prinsloo e Slade, 2017). O Parecer CNE/CP nº 15/2026 pede formação e tempo institucional para a revisão humana (seção 4.4; B02, seção 3.4).
 - **Veredito:** **escopo silente**. Na minha leitura, se o professor ler só na entrega, a questão não aparece; se ler durante o semestre e vir um aluno travado, aparece.
 - **Certeza:** estudo de caso e políticas.
 - **Leitura pendente:** Pardo e Siemens (2014), pela CAPES.
@@ -138,8 +138,8 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C12. Transparência na instalação
 
 - **O trilha hoje:** sugestão a avaliar: mostrar no setup o que é gravado e o que não é, e que o aluno vê tudo antes de entregar ([escopo, seção 5](../escopo.md#setup-inicial-o-mínimo)).
-- **Os autores:** o aluno deve saber que dados, para que fim, por quanto tempo e quem tem acesso (DELICATE, *Explain*, B07, seção 1; Slade e Prinsloo, B08, seção 6.1). A LGPD pede finalidade, forma, duração, controlador e compartilhamento (art. 9º, B07, seção 3.3). Consentir não é prever o que se fará com os dados (Prinsloo e Slade, 2016, B07, seção 1).
-- **Veredito:** **confirma** a sugestão e **acrescenta** o que ela não diz: que a trilha fica sem prazo, até o aluno apagar (decidido, B08, seção 6.1), quem lê e quem é o controlador.
+- **Os autores:** o aluno deve saber que dados, para que fim, por quanto tempo e quem tem acesso (DELICATE, *Explain*, B07, seção 1; Slade e Prinsloo, B08, seção 6.1). A LGPD pede finalidade, forma, duração, controlador e compartilhamento (art. 9º, B07, seção 3.3). Consentir não é prever o que se fará com os dados (Prinsloo e Slade, 2016, B07, seção 1). O Parecer CNE/CP nº 15/2026 pede comunicar o uso com clareza aos estudantes e, sempre que aplicável, reter os dados só pelo tempo necessário (seção 4.4; princípio III, p. 7; B02, seção 3.4).
+- **Veredito:** **confirma** a sugestão e **acrescenta** o que ela não diz: que a trilha fica sem prazo, até o aluno apagar (decidido, B08, seção 6.1), quem lê e quem é o controlador. Na minha leitura, o parecer tensiona a decisão de não ter prazo se a PUCPR tratar a trilha como dado institucional.
 - **Certeza:** consenso teórico e lei.
 - **Leitura pendente:** nenhuma.
 
