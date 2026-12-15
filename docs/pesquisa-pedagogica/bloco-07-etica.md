@@ -2,7 +2,7 @@
 
 - **Pergunta:** P5 (e a subpergunta 4 do Ponto B).
 - **Data:** 09/12/2026.
-- **Situação:** completo. Na primeira rodada, quase tudo foi lido **só pelo resumo**. Na segunda repescagem, com a CAPES ativa, Slade e Prinsloo e Ifenthaler e Schumacher foram lidos completos ([B08, seções 6.1 e 6.5](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Os cuidados abaixo dizem o grau de certeza de cada um.
+- **Situação:** completo. Na primeira rodada, quase tudo foi lido **só pelo resumo**. Na segunda repescagem, com a CAPES ativa, Slade e Prinsloo e Ifenthaler e Schumacher foram lidos completos ([B08, seções 6.1 e 6.5](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Na releitura de 2026-12-15, foram lidos completos Drachsler e Greller, Tsai e Gašević, Selwyn, Prinsloo e Slade (2016 e 2017), McCambridge et al., a LGPD e o guia da ANPD. Fox et al., Pardo e Siemens e Kitto e Knight dependem da CAPES. Os cuidados abaixo dizem o grau de certeza de cada um.
 
 ## 1. *Frameworks* de ética em *learning analytics* e percepção dos estudantes (checkpoint 1)
 
@@ -140,8 +140,28 @@ Os estudos lidos dizem isso sobre os próprios dados:
 
 ### 3.3 LGPD
 
-- **Lei nº 13.709/2018 (LGPD).** **Institucional (E); não lida neste bloco.** A busca não achou guia da ANPD específico para dados de estudantes de ensino superior; achou um guia da ANPD sobre tratamento para fins acadêmicos e de pesquisa e guias da CAPES sobre compartilhamento de dados, nenhum lido.
-- O que o bloco consegue dizer com segurança: os alunos de graduação são em geral **maiores de idade**, e a instituição é quem define a finalidade e a base legal do tratamento. O trilha já oculta dados sensíveis antes de gravar ([arquitetura.md](../arquitetura.md)).
+Esta seção descreve o que a lei e o guia dizem e onde tocam o escopo. **Não é parecer jurídico** e não escolhe base legal.
+
+- **Lei nº 13.709/2018 (LGPD).** <https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm>. **Institucional (E).** Lidos, no texto compilado do Planalto (releitura de 2026-12-15), os arts. 4º a 11, 15, 16, 18, 20 e 38. O texto compilado já traz a Lei nº 15.352/2026, que renomeou a ANPD para **Agência** Nacional de Proteção de Dados (art. 5º, VIII).
+  - **Dado sensível (art. 5º, II):** origem racial ou étnica, religião, opinião política, filiação sindical, saúde, vida sexual, dado genético ou biométrico. O tratamento tem regras mais estritas (art. 11).
+  - **Princípios (art. 6º):** finalidade (propósitos "específicos, explícitos e informados ao titular", sem uso posterior incompatível), necessidade (o mínimo necessário), livre acesso, transparência, prevenção, não discriminação.
+  - **Bases legais (art. 7º):** entre outras, consentimento, obrigação legal, estudos por órgão de pesquisa, execução de contrato e legítimo interesse. Consentimento genérico é nulo (art. 8º, § 4º) e pode ser revogado a qualquer momento (art. 8º, § 5º).
+  - **O que o titular tem de saber (art. 9º):** finalidade, forma e **duração** do tratamento, quem é o controlador, com quem os dados são compartilhados e seus direitos. Se o tratamento é condição para um serviço ou direito, isso tem de ser dito com destaque (art. 9º, § 3º).
+  - **Fim do tratamento (arts. 15 e 16):** quando a finalidade é alcançada, os dados são eliminados, salvo exceções (obrigação legal, estudo por órgão de pesquisa, uso exclusivo do controlador com anonimização).
+  - **Direitos (art. 18):** acesso, correção, eliminação e, no inciso VIII, "informação sobre a possibilidade de não fornecer consentimento e sobre as consequências da negativa".
+  - **Decisão automatizada (art. 20):** o titular pode pedir revisão de decisões tomadas **unicamente** por tratamento automatizado que afetem seus interesses.
+- **ANPD (2023).** *Guia orientativo: tratamento de dados pessoais para fins acadêmicos e para a realização de estudos e pesquisas*, versão 1.0. <https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-tratamento-de-dados-pessoais-para-fins-academicos-e-para-a-realizacao-de-estudos-e-pesquisas>. **Texto completo** (releitura de 2026-12-15; cito páginas do guia). **Institucional (E).**
+  - **A exceção acadêmica é estreita (p. 18–22):** o art. 4º, II, *b* afasta só em parte a LGPD, e só para o que estiver "estritamente vinculado ao exercício da liberdade acadêmica" (expor e debater ideias). Na dúvida, o guia recomenda cumprir a lei.
+  - **Nota de avaliação não é exceção (p. 20, exemplo 2):** dados de alunos tratados por instituições de ensino para "registros de presença e notas de avaliação" seguem a LGPD **integralmente**.
+  - **Pesquisa (p. 11–13 e 26–29):** usar dados depois para pesquisa tem presunção de compatibilidade com a finalidade original, mas não é autorização irrestrita. Pesam a natureza dos dados, as expectativas legítimas dos titulares e os princípios. Instituições de ensino superior privadas **sem fins lucrativos** podem ser "órgão de pesquisa" se a pesquisa estiver no estatuto.
+  - **Ética além da lei (p. 44–48):** pesquisa com seres humanos passa pelo sistema CEP/Conep. O consentimento pode ser dispensável para a LGPD e **necessário** do ponto de vista ético (p. 45).
+- **Leitura para o trilha (LGPD e guia da ANPD):**
+  1. **Usar a trilha para avaliar não cai na exceção acadêmica.** Na minha leitura, a trilha usada em nota se parece com o exemplo 2 do guia (notas de avaliação) e, por isso, seguiria a LGPD inteira. A base legal (consentimento, contrato ou outra) continua sendo escolha da PUCPR, com parecer jurídico (cuidado 7).
+  2. **O art. 9º pede o que os cuidados 1, 8 e 9 já pedem.** Finalidade, duração, quem lê e com quem se compartilha. O escopo cobre parte disso na instalação, ao mostrar o que é gravado e o que não é ([escopo, seção 5](../escopo.md#setup-inicial-o-mínimo)). Duração e controlador ficam em aberto, porque o escopo não fala deles.
+  3. **O art. 18, VIII dá base legal ao cuidado 10**, se a base escolhida for o consentimento: o aluno tem de saber o que perde se não usar o trilha.
+  4. **Gravar só as mensagens da pessoa é coerente com o princípio da necessidade** (art. 6º, III), na mesma linha do item 2 de Drachsler e Greller.
+  5. **O dado sensível da lei é mais largo que o que um detector de padrões pega.** O escopo detecta chaves, tokens, senhas e dados pessoais ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). Na minha leitura, um aluno que conta à IA um problema de saúde para pedir mais prazo escreve dado sensível em texto livre, que um detector de padrões dificilmente pega. O escopo já prevê que o aluno veja tudo antes de entregar, o que cobre parte do risco.
+  6. **Pesquisa com trilhas de alunos é outro fim.** Se as trilhas um dia forem usadas em pesquisa (pelo próprio projeto ou pela PUCPR), o guia indica que isso pode ser compatível com a LGPD, mas passa pelo CEP e pode exigir consentimento ético. Na minha leitura, reforça o cuidado 8.
 - **Lacuna:** a base legal do uso da trilha em avaliação precisa de parecer jurídico da PUCPR; não é algo que esta pesquisa resolve.
 
 ### 3.4 A política de IA da PUCPR
@@ -182,23 +202,19 @@ Sim, pelo que os estudos mais próximos fizeram:
 | 4 | "Invisível" é sem atrito, nunca sem conhecimento | Fox et al. (2011); Slade e Prinsloo (2013) | Meta-análise (reatividade) + teoria |
 | 5 | Uso declarado antes do semestre: formativo, avaliativo ou prova de infração | Shakiba e Chaffey (2026); B01; Resolução CONSUN 274/2024, seção 3.2, V | Prática de pesquisa; sem estudo direto; a resolução já exige que as consequências estejam no plano |
 | 6 | Grupos que a leitura pode prejudicar ficam como pergunta ao pedagogo | Nenhuma | Hipótese |
-| 7 | Base legal (LGPD) definida pela instituição, com parecer jurídico | Lei 13.709/2018 | Não lida |
+| 7 | Base legal (LGPD) definida pela instituição, com parecer jurídico; uso em nota não cai na exceção acadêmica | Lei 13.709/2018; ANPD (2023), exemplo 2 | Lei e guia oficial; sem parecer |
 | 8 | A trilha serve ao fim declarado; outro uso (pesquisa, análise institucional, treino de modelo) pede novo consentimento | Drachsler e Greller (2016); Resolução CNE/CP nº 1/2026 | Consenso de especialistas e norma |
 | 9 | Dizer por quanto tempo a trilha fica e quem a lê, inclusive se o repositório for público | Drachsler e Greller (2016) | Consenso de especialistas |
 | 10 | Se não usar o trilha tiver consequência (nota), dizer qual antes do semestre | Tsai e Gašević (2017), política do Jisc; Drachsler e Greller (2016) | Políticas institucionais; sem estudo de efeito |
 | 11 | O relatório apresenta indício como indício: sem semáforo, pontuação-resumo ou ordenação que o leitor tome por medida | Selwyn (2019); Resolução CNE/CP nº 1/2026 (ranqueamento) | Ensaio crítico e norma |
 
-## Decisões provisórias (a confirmar com o usuário)
-
-1. Os grupos possivelmente prejudicados (seção 3.2) entram como hipótese, sem fonte.
-2. A seção de LGPD não traz interpretação jurídica; só registra que a questão existe.
-3. A leitura de que registrar prompts é pouco reativo é uma **analogia** com a meta-análise de *think-aloud*, não um achado sobre prompts.
-
 ## Lacunas
 
 - Nenhum estudo achado sobre a **percepção dos alunos** de terem os prompts registrados por uma ferramenta de IA.
 - Nenhum estudo sobre equidade na leitura de prompts.
-- Guia da ANPD para fins acadêmicos: achado, não lido. A Resolução CNE/CP nº 1/2026 foi lida no [B02, seção 3.4](bloco-02-avaliacao-processo.md#34-normas-brasileiras) (perfilização, monitoramento automatizado, classificação de risco).
+- Os grupos possivelmente prejudicados (seção 3.2) são hipótese, sem fonte.
+- Nenhum estudo sobre a reatividade de registrar prompts. A leitura da seção 2.1 é **analogia** com a meta-análise de *think-aloud* e com a revisão de McCambridge et al., que vem quase toda da saúde.
+- A seção 3.3 descreve a LGPD e o guia da ANPD, mas não é parecer jurídico. A Resolução CNE/CP nº 1/2026 foi lida no [B02, seção 3.4](bloco-02-avaliacao-processo.md#34-normas-brasileiras) (perfilização, monitoramento automatizado, classificação de risco).
 - Pardo e Siemens (2014), Kitto e Knight (2019): não lidos.
 
 ## Paywall a recuperar
@@ -221,7 +237,8 @@ Sim, pelo que os estudos mais próximos fizeram:
 | Fox, Ericsson e Best (2011), Psychological Bulletin | B | Só resumo | Pensar em voz alta não é reativo; explicar é |
 | Baker et al. (2004), CHI | A | Texto completo (no B08) | *Gaming* associado a aprender menos; não testa a nota como causa |
 | Campbell (1979) | C | Registro | Lei de Campbell |
-| Lei 13.709/2018 (LGPD) | E | Não lida | Marco legal |
+| Lei 13.709/2018 (LGPD) | E | Arts. 4º–11, 15, 16, 18, 20, 38 | Finalidade, necessidade, duração, direito de saber o que se perde |
+| ANPD (2023), guia para fins acadêmicos | E | Texto completo | Nota de avaliação segue a LGPD inteira; pesquisa passa pelo CEP |
 | PUCPR, Resolução nº 274/2024 – CONSUN (Diretrizes para uso da IA na PUCPR), <https://static.pucpr.br/pucpr/2024/08/consun_diretrizes-para-uso-da-ia-na-pucpr-docx.pdf> | E | Completo | Uso indevido como infração disciplinar; consequências no plano; declaração de uso |
 
 ## Perguntas para o pedagogo
