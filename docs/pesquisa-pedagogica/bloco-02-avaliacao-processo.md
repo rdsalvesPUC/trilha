@@ -85,10 +85,30 @@ O PPC declara avaliação formativa, somativa e diagnóstica, com feedback ao lo
 
 Já há estudos em que o aluno entrega o **registro da conversa com a IA** como parte do trabalho. Eles são do B05; aqui só se registra que o instrumento existe:
 
-- Scholl, Schiffner e Kiesler (2024), arXiv 2405.19132: 213 alunos de uma disciplina introdutória na Alemanha resolveram exercícios semanais com o ChatGPT-3.5 e **entregaram os protocolos de conversa**. **Só resumo; preprint (D)** neste bloco; o B05 confere se há versão publicada.
-- "*Give me the code*", arXiv 2411.17855: análise de logs entregues por 69 alunos de primeiro ano, num exercício de projeto. **Só resumo; preprint (D).**
+- Scholl, Schiffner e Kiesler (2024): 213 alunos de uma disciplina introdutória na Alemanha entregaram os protocolos de conversa com o ChatGPT-3.5. Saiu revisado (DELFI 2024) e foi lido inteiro no [B05, seção 2.2](bloco-05-estudos-empiricos-a.md#22-scholl-schiffner-e-kiesler-2024-protocolos-de-conversa-entregues-pelos-alunos). Ali a entrega valia **dois pontos extras**, era voluntária, e 92 de 305 entregas foram descartadas por formato.
+- **Alves, P. e Cipriano, B. P. (2025).** "Give me the code": log analysis of first-year CS students' interactions with GPT. *CSEDU 2025*, vol. 2, 198–207 (SCITEPRESS), <https://www.scitepress.org/PublishedPapers/2025/131944>. **Revisado (A), texto completo** (releitura de 2026-12-14, na versão do arXiv 2411.17855). **Empírico, descritivo.**
+  - **Contexto (seções 4 e 4.1):** Estruturas de Dados e Algoritmos, 2º semestre do 1º ano de Engenharia Informática, Universidade Lusófona (Portugal), 2022/23. O projeto dura cerca de três meses, em dupla ou individual. A disciplina permite e incentiva o GPT, mas avisa que ele não pode ser usado na **defesa do projeto**, no fim do semestre. Na primeira parte, um exercício pedia o GPT para ler e interpretar um arquivo CSV de artistas.
+  - **O registro valeu nota (seção 4.1):** o arquivo de log era **opcional** e valia **0,5 ponto numa escala de 0 a 20**. O texto não diz se a nota dependia do conteúdo do log ou só da entrega.
+  - **Um roteiro imposto (seção 3):** pedir a solução, analisá-la, pedir uma alternativa, comparar e decidir. O log, montado pelo aluno, traz prompts e respostas copiados e uma **"conclusão do grupo"** escrita no fim, que justifica a escolha. Um modelo de log foi dado (listagem 1).
+  - **Quem entregou (seção 6):** 65 grupos (122 alunos) passaram em pelo menos metade dos testes; **37 grupos (69 alunos) entregaram o log**. A unidade de análise é o log do grupo, não o aluno. A análise foi manual, por categorias definidas pelos autores (seção 5.1); o texto **não informa quantos codificaram nem a concordância**. Os logs estão num repositório público (Zenodo).
+  - **Resultados (seção 6.1, tabelas 1 a 4):**
+    - O primeiro prompt pediu código na maioria dos logs: 72,2% no texto, 69,4% na tabela 2; os dois números não batem.
+    - 81,8% não deram contexto e 71,9% não deram exemplos.
+    - **Mesmo com a instrução explícita, 27,8% não fizeram o segundo prompt**, e só 61,1% pediram uma alternativa; desses, 71,4% pediram "outra" sem orientar.
+    - 47,2% decidiram por uma solução, 25% acharam útil sem usar e 11,1% não acharam útil.
+    - 72,2% usaram, inteira ou em parte, uma solução do GPT. Isso foi conferido **comparando o código do projeto** com as soluções, não pelo log.
+  - **Casos (seção 6.2):** num grupo, a IA insistiu numa duplicação de código que não existia. Os alunos contestaram em vários prompts ("tem certeza?") e, pela leitura dos autores, não conseguiram conceber que o ChatGPT estivesse errado. Noutro, o grupo escreveu a função sozinho e só recorreu à IA quando os testes automáticos falharam.
+  - **Questionário (seção 6.3):** 52 de 154 alunos responderam; 73% acharam o exercício útil.
+  - **Limites:** não há medida de aprendizagem nem relação com a nota da defesa. Os autores chamam o exercício de bem-sucedido porque **72,2% incorporaram** a solução (seção 9). O critério é o uso do código, não o que o aluno aprendeu. Reconhecem que não sabem qual versão do GPT cada aluno usou (seção 8).
+- **Leitura para o trilha:**
+  1. **Existe registro que valeu nota**, ao contrário do que este bloco dizia: aqui (0,5 de 20, opcional) e em Scholl et al. (dois pontos extras, voluntário). Nos dois casos, a nota premiava a entrega de um registro **para pesquisa**. Nenhum dos dois diz como o conteúdo foi avaliado. Com um prêmio pequeno e opcional, 37 de 65 grupos entregaram. O escopo registra a ideia de atrelar parte da nota ao uso do trilha, fora do escopo de desenvolvimento ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)). Os dois casos são números de adesão a uma entrega manual, não a uma captura automática; não servem para prever a adesão ao trilha.
+  2. **A decisão ficou fora dos prompts.** O que os autores leem como julgamento ("metade escolheu entre duas soluções") está na **conclusão escrita**, um texto que o grupo redige depois e que não é prompt. O uso real foi conferido no **código do projeto**. Os prompts mostram sobretudo "me dá o código" e "outra alternativa". Na minha leitura, isso pesa contra a hipótese "só prompts bastam" ([escopo, seção 3, item 6](../escopo.md#3-expectativas-e-critérios-de-sucesso)) **no ponto da escolha entre opções**. Se o aluno não escreve para a IA por que escolheu, a trilha não mostra a escolha. É exatamente a parte "revisado" do nível 1 ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)).
+  3. **A contestação, ao contrário, aparece nos prompts.** No caso da duplicação inexistente, os prompts do aluno bastam para ver que ele discutiu com a IA e não soube concluir. Na minha leitura, os prompts mostram o debate quando ele acontece na conversa, e não mostram a decisão quando ela acontece fora dela. É hipótese a testar, não achado do artigo.
+  4. **Roteiro prescrito não garante processo seguido.** Mesmo com instrução e modelo de log, cerca de um terço não pediu a alternativa. Se um professor prescrever um roteiro assim, a trilha mostraria quem seguiu. O escopo não trata de roteiros prescritos pelo professor; fica como uso possível, não previsto.
+  5. **Log de grupo apaga o aluno.** A "conclusão do grupo" e o log único não dizem quem fez o quê. O escopo resolve a autoria pela conta do GitHub e prevê a contribuição de cada aluno no relatório final ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)).
+  6. **A checagem externa existia e não foi usada na análise.** A defesa sem GPT é o tipo de prova que ligaria o padrão do log ao que o aluno sabe, mas o artigo não a cruza com os logs. É o mesmo vazio do B05 (seção 4).
 
-Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do registro como instrumento de avaliação, e não de pesquisa, segue sem evidência neste bloco.
+O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue sem evidência neste bloco. Branco et al. (2025, B05, seção 5) propõem esse uso, sem avaliá-lo.
 
 ## 3. Avaliação na era da IA generativa e uso formativo (checkpoint 3)
 
@@ -145,7 +165,7 @@ Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do regist
 - O documento da TEQSA (Lodge et al., 2023) é aberto, mas o site não respondeu. Reler numa próxima sessão.
 - Resolução CONSUN 274/2024 e Diretrizes para uso de IA da PUCPR: lidas depois, no B01 (seção 3.3).
 - Resolução CNE/CP nº 1/2026: achada, não lida.
-- Nenhum estudo encontrado usa o registro de prompts como **instrumento de avaliação com nota**; os estudos usam o registro para pesquisa.
+- Nenhum estudo encontrado dá nota pelo **conteúdo** do registro de prompts. Dois dão um pouco de nota pela **entrega** do registro (Alves e Cipriano, 2025; Scholl et al., 2024), mas usam o registro para pesquisa.
 - Produção brasileira: a busca na SBC achou relatos sobre ensinar engenharia de prompt e um estudo do SBES sobre como alunos com e sem experiência escrevem prompts, mas nada sobre avaliar pelo registro de prompts.
 
 ## Paywall a recuperar
@@ -169,6 +189,7 @@ Nenhum dos resultados de busca diz se o registro **valeu nota**. O uso do regist
 | Corbin, Dawson e Liu (2025), AEHE | C | Só resumo | Mudança discursiva × estrutural |
 | Bodily e Verbert (2017), IEEE TLT | B | Texto completo (no B08) | Painéis voltados ao aluno: efeitos mistos, pouco uso |
 | Jivet et al. (2018), LAK | B | Só resumo | Comparação social em painéis |
+| Alves e Cipriano (2025), CSEDU | A | Texto completo (versão do arXiv) | Log entregue valeu 0,5 de 20; roteiro de duas soluções; a decisão ficou na conclusão escrita, fora dos prompts |
 
 ## Perguntas para o pedagogo
 

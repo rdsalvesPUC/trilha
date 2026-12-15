@@ -55,7 +55,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Cheng e Lyons (2024), arXiv 2401.08964. N
 - Lopes, Lemos e Toledo Jr. (2025), SciELO Preprints 13645. N
 - Tessaro (2026), *Revista Docência do Ensino Superior* (aberta). N
-- *Give me the code*, arXiv 2411.17855. R
+- *Give me the code*, arXiv 2411.17855: **Lido** (publicado no CSEDU 2025; B02, seção 2.3).
 - Resolução CNE/CP nº 1/2026 (aberta). N
 
 ### B03: taxonomias e autonomia
