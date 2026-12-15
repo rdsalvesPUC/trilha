@@ -41,7 +41,7 @@
 
 ### 1.3 Barron et al. (2026): TutorTrace, o que o aluno fez antes de pedir
 
-- **Barron, D., Tang, X., Dwisantika, R., Kim, M., Smith IV, D. H., Cui, J. e Chen, Y. (2026).** TutorTrace: a dataset and taxonomy for classifying learner behavioral states during AI-assisted programming education. arXiv 2608.26184. <https://arxiv.org/abs/2608.26184>. **Texto completo** (releitura de 2026-12-14; p. 1–10 e referências; apêndices não lidos). O preprint diz ter sido aceito no UIST '26 (<https://doi.org/10.1145/3830398.3830712>); a versão publicada não foi conferida. **Empírico (D).**
+- **Barron, D., Tang, X., Dwisantika, R., Kim, M., Smith IV, D. H., Cui, J. e Chen, Y. (2026).** TutorTrace: a dataset and taxonomy for classifying learner behavioral states during AI-assisted programming education. arXiv 2608.26184. <https://arxiv.org/abs/2608.26184>. **Texto completo** (releitura de 2026-12-14; p. 1–10 e referências; apêndices não lidos). O preprint diz ter sido aceito no UIST '26 (<https://doi.org/10.1145/3830398.3830712>); a versão publicada não foi conferida. **Revisado por pares (A), segundo o próprio preprint; lido na versão do arXiv. Empírico.**
   - **Dados:** 480 alunos em quatro aplicações em duas disciplinas introdutórias de Python de uma universidade, em tarefas curtas (10 ou 15 minutos) numa plataforma própria com editor, terminal, testes e chat com GPT-4o instruído a não dar a solução. Capturam cerca de 180 mil eventos de interface, 1.386 interações com a IA e classificam o comportamento por regras derivadas de anotação de especialistas (concordância geral de 78% a 87%, κ de 0,73 a 0,83; p. 3–5).
   - **Pedido guiado e pedido dependente (p. 7):** guiado é o que **articula** uma necessidade, pergunta ou dúvida específica; dependente é o que **transfere à IA** identificar o problema ou decidir o próximo passo (pedido vago, ordem de completar, ou código sem pergunta). Os autores ligam a distinção à de busca de ajuda adaptativa e improdutiva (Aleven et al., 2016; Marwan et al., 2020). Rótulos dados pelo GPT-4o a partir do texto do pedido, do código e do histórico do chat; dois avaliadores humanos concordaram entre si com κ = 0,897 em 97 pedidos, e o GPT-4o concordou com eles com κ = 0,709 e 0,690.
   - **Achados (p. 6–8):**
@@ -67,7 +67,7 @@
 - **Leitura para o trilha:**
   1. **O mesmo curso produziu padrões de pedido muito diferentes em três anos seguidos.** **Na minha leitura**, isso pesa contra fixar critérios do nível 1 como proporções esperadas ("x% de pedidos de implementação é sinal de…"): o que é comum muda com a familiaridade dos alunos e com a ferramenta. Se o nível 1 ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)) vier a comparar o aluno com uma referência, essa referência envelhece de um ano para outro.
   2. **Pedido de verificação não é, por si, sinal de autonomia.** Aqui ele virou o centro do fluxo e os autores o leem como maturidade; no estudo anterior do mesmo grupo (Ma et al., 2025, B04), a IA respondia a pedidos de verificação entregando código. O tipo do pedido sozinho não diz o que o aluno fez com a resposta, o mesmo limite apontado pelo TutorTrace (seção 1.3).
-  3. **Terceiro estudo da releitura em que a nota não acompanha o processo** (com Shao et al., seção 1.1, e o TutorTrace, seção 1.3). Nota de tarefa com reenvio livre mede o acerto final, não como se chegou lá.
+  3. **Segundo estudo da releitura em que a nota não acompanha o processo** (o outro é Shao et al., seção 1.1); no TutorTrace (seção 1.3), o mesmo vale para a conclusão da tarefa, não para a nota. Nota de tarefa com reenvio livre mede o acerto final, não como se chegou lá.
   4. O próprio estudo reconhece o limite que o trilha também tem: o registro mostra só o canal gravado, não os colegas, os monitores nem outras IAs.
 
 ### 1.5 Alfageeh et al. (2025): a evolução entre prompts seguidos, extraída por LLM
@@ -130,9 +130,9 @@
       3. **Na minha leitura, a "aceitação passiva" não transfere para ferramentas agênticas:** numa sessão com agente, mensagens curtas como "ok" ou "pode seguir" costumam aprovar um plano que a pessoa leu, e contariam como passividade. É o mesmo risco de ler a agência para baixo apontado logo abaixo.
       4. O arquivo local que não sai da máquina é uma escolha de privacidade a comparar com o B07.
   - a página de uma disciplina da Carnegie Mellon (15-113, 2026), **não revisada por pares**: no início do semestre de outono, 19 de 55 alunos já diziam usar um agente no editor ou no terminal como fluxo habitual. **Número não conferido:** veio de um resumo de busca, e a auditoria não o achou nas páginas atuais da disciplina (<https://www.cs.cmu.edu/~113/>, <https://www.cs.cmu.edu/~113/bestPractices.html>). Serve só como sinal de que o uso já é comum.
-- **Com desenvolvedores, não alunos, há agora um estudo grande com ferramentas agênticas (achado na releitura):** Baumann, J., Padmakumar, V., Li, X., Yang, J., Yang, D. e Koyejo, S. (2026). SWE-chat: coding agent interactions from real users in the wild. COLM 2026. arXiv 2604.20779v2. <https://arxiv.org/abs/2604.20779>. **Revisado por pares (A), lido na versão do arXiv**, texto principal (p. 1–11) e apêndices A, B, C e F.1 (concordância); os demais apêndices por alto. **Empírico, observacional.**
+- **Com desenvolvedores, não alunos, há agora um estudo grande com ferramentas agênticas (achado na releitura):** Baumann, J., Padmakumar, V., Li, X., Yang, J., Yang, D. e Koyejo, S. (2026). SWE-chat: coding agent interactions from real users in the wild. COLM 2026. arXiv 2604.20779v2. <https://arxiv.org/abs/2604.20779>. **Revisado por pares (A), segundo o cabeçalho do próprio PDF; lido na versão do arXiv**, texto principal (p. 1–11) e apêndices A, B, C e F.1 (concordância); os demais apêndices por alto. **Empírico, observacional.**
   - **Como os dados foram coletados:** desenvolvedores de repositórios públicos que **optaram** por instalar o Entire.io, uma ferramenta aberta que usa hooks do git para gravar a sessão inteira do agente (prompts, respostas, chamadas de ferramenta) num ramo próprio do repositório, ligada a cada commit com a autoria de cada linha (pessoa ou agente). Cerca de 18 mil sessões, 229 mil prompts, 589 pessoas, 707 repositórios; 69% das sessões são do Claude Code (p. 3–5). Antes de publicar, os autores removem dados pessoais (Presidio) e credenciais (TruffleHog) (p. 11).
-  - **Como classificaram:** rótulos dados por LLM, escolhidos contra 100 rótulos humanos de referência. A concordância entre os dois humanos foi κ = 0,71 para a intenção do prompt, 0,83 para "a pessoa contestou o agente" e 0,66 para o perfil da sessão; para a nota de sucesso da sessão, só ICC = 0,50 (apêndice F.1, tabelas 6 e 7). A intenção foi classificada **só pelo texto do prompt**; a contestação, pelo prompt com a conversa anterior (tabela 2).
+  - **Como classificaram:** rótulos dados por LLM, escolhidos contra 100 rótulos humanos de referência. A concordância entre os dois humanos foi κ = 0,71 para a intenção do prompt, 0,83 para "a pessoa contestou o agente" e 0,66 para o perfil da sessão; para a nota de sucesso da sessão, só ICC = 0,50 (apêndice F.1, tabelas 6 e 7). Os modelos acertaram entre cerca de 0,6 e 0,8 dos rótulos de referência, conforme a tarefa e o modelo (tabela 8). A intenção foi classificada **só pelo texto do prompt**; a contestação, pelo prompt com a conversa anterior (tabela 2).
   - **Achados (p. 6–9):**
     - a intenção mais comum é **entender** código existente (18,2% dos prompts), não escrever; criar código, depurar e operar o git ficam perto de 12% cada; 31,5% caem em "outro";
     - a autoria é bimodal: em **41% das sessões o agente escreveu mais de 99%** do código commitado, e em 25% a pessoa escreveu tudo; a fatia de sessões com o agente escrevendo quase tudo mais que dobrou em oito meses;
@@ -154,18 +154,17 @@
 
 ## Síntese do bloco
 
-1. **Trajetórias são visíveis nos prompts e variam muito**, da delegação simples à depuração colaborativa (Shao et al., 2026; Ma et al., 2026).
+1. **Trajetórias são visíveis nos prompts e variam muito**, da delegação simples à depuração colaborativa (Shao et al., 2026; Ma et al., 2026, arXiv 2606.22809, no B04).
 2. **Colar o enunciado** é o sinal do nível 1 com melhor evidência: associado a nota menor e observável só pelo prompt (Rinja et al., 2026).
 3. **Sem as respostas, perde-se** se o aluno copiou, se entendeu e que explicações recebeu. O trilha deve dizer isso no relatório.
 4. **Não há estudo com alunos usando ferramentas agênticas nem com alunos avançados.** É a maior lacuna para o trilha, que grava justamente essas ferramentas. Com desenvolvedores, o SWE-chat (seção 3) mostra que delegar a escrita ao agente convive com contestá-lo em quase metade dos turnos.
 5. **O pedido sozinho é relato incompleto** (TutorTrace, seção 1.3): o que o aluno fez entre um pedido e outro, no editor e no terminal, o trilha não vê. Tipos de pedido como "verificação" não dizem o que o aluno fez com a resposta (seções 1.3 e 1.4).
-6. **A nota não acompanhou o processo em três estudos** (Shao et al.; TutorTrace; Ma et al., três anos): quem mais delegou concluiu a tarefa, e uma turma sem IA teve a mesma nota que três turmas com IA.
+6. **O resultado não acompanhou o processo:** a nota, em dois estudos (Shao et al.; Ma et al., três anos, em que uma turma sem IA teve a mesma nota que três turmas com IA), e a conclusão da tarefa no TutorTrace, em que o grupo que mais delegou concluiu 97% das sessões.
 7. **Classificar prompts com LLM é viável, com limites conhecidos:** concordância razoável com humanos quando foi medida (TutorTrace; SWE-chat), nenhuma medida em Alfageeh et al. e nenhuma validação no hook de Naboulsi. O padrão de pedidos muda de um ano para outro (Ma et al., três anos), então referências fixas envelhecem.
 
 ## Decisões provisórias (a confirmar com o usuário)
 
 1. Os estudos de 2026 (Shao et al.; Rinja et al.) entram como base mesmo sendo preprints, porque são os mais próximos do trilha; a versão AIED de Shao et al. não foi conferida.
-2. As sementes TutorTrace (arXiv 2608.26184) e *Three years with classroom AI* (arXiv 2603.22672) foram lidas na releitura (seções 1.3 e 1.4). A semente *From prompts to propositions* (arXiv 2504.18691) também foi lida (seção 1.5).
 
 ## Lacunas
 
@@ -185,7 +184,7 @@ Nenhum: os trabalhos centrais deste bloco são abertos. Bastani et al. (2025) é
 |---|---|---|---|
 | Shao et al. (2026), arXiv 2604.10400 | D | Texto completo | Tipos de trajetória; reaproveitamento do código da IA |
 | Rinja et al. (2026), arXiv 2604.27134 | D | Texto completo | Busca instrumental × executiva com IA; colar o enunciado prevê nota menor |
-| Barron et al. (2026), TutorTrace, arXiv 2608.26184 | D | Texto completo (releitura) | Pedido guiado × dependente classificável pelo texto; o pedido sozinho é relato incompleto; quem delega pode concluir a tarefa |
+| Barron et al. (2026), TutorTrace, UIST '26, arXiv 2608.26184 | A | Texto completo (releitura) | Pedido guiado × dependente classificável pelo texto; o pedido sozinho é relato incompleto; quem delega pode concluir a tarefa |
 | Ma et al. (2026, três anos), arXiv 2603.22672 | D | Texto completo (releitura) | Tipo de pedido dominante muda a cada turma; nota igual à da turma sem IA |
 | Alfageeh et al. (2025), arXiv 2504.18691 | D | Texto completo (releitura) | Mudança entre prompts seguidos extraída por LLM; o resumo afirma mais que o teste sustenta |
 | Baumann et al. (2026), SWE-chat, COLM 2026, arXiv 2604.20779 | A | Texto completo (releitura) | Sessões reais com agentes de código: delegar a escrita convive com contestar o agente; coleta por hook ligada aos commits, com remoção de dados pessoais |
