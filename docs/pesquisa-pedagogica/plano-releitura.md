@@ -123,8 +123,8 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 
 ### B07: ética
 - Prinsloo e Slade (2016/2017), vulnerabilidade, agência e consentimento: **Lidos** os dois (B07, seção 1).
-- Pardo e Siemens (2014), *BJET* (Wiley). N
-- Kitto e Knight (2019), *BJET* (Wiley). N
+- Pardo e Siemens (2014), *BJET* (Wiley). N: **Sem acesso** (sem cópia aberta; depende da CAPES).
+- Kitto e Knight (2019), *BJET* (Wiley). N: só resumo; manuscrito aceito na UTS devolveu 403 (B07, Lacunas).
 - Tsai e Gašević (2017), SHEILA, LAK (ACM): **Lido** (B07, seção 1).
 - Selwyn (2019), *Journal of Learning Analytics* (aberto): **Lido** (B07, seção 1).
 - Drachsler e Greller (2016), LAK (ACM): **Lido** (B07, seção 1).

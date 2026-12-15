@@ -2,7 +2,7 @@
 
 - **Pergunta:** P5 (e a subpergunta 4 do Ponto B).
 - **Data:** 09/12/2026.
-- **Situação:** completo. Na primeira rodada, quase tudo foi lido **só pelo resumo**. Na segunda repescagem, com a CAPES ativa, Slade e Prinsloo e Ifenthaler e Schumacher foram lidos completos ([B08, seções 6.1 e 6.5](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Na releitura de 2026-12-15, foram lidos completos Drachsler e Greller, Tsai e Gašević, Selwyn, Prinsloo e Slade (2016 e 2017), McCambridge et al., a LGPD e o guia da ANPD. Fox et al., Pardo e Siemens e Kitto e Knight dependem da CAPES. Os cuidados abaixo dizem o grau de certeza de cada um.
+- **Situação:** completo. Na primeira rodada, quase tudo foi lido **só pelo resumo**. Na segunda repescagem, com a CAPES ativa, Slade e Prinsloo e Ifenthaler e Schumacher foram lidos completos ([B08, seções 6.1 e 6.5](bloco-08-repescagem.md#6-segunda-repescagem-com-a-capes-ativa)). Na releitura de 2026-12-15, foram lidos completos Drachsler e Greller, Tsai e Gašević, Selwyn, Prinsloo e Slade (2016 e 2017), McCambridge et al., a LGPD e o guia da ANPD. Fox et al., Campbell, Pardo e Siemens e Kitto e Knight dependem da CAPES. Os cuidados abaixo dizem o grau de certeza de cada um.
 
 ## 1. *Frameworks* de ética em *learning analytics* e percepção dos estudantes (checkpoint 1)
 
@@ -215,7 +215,7 @@ Sim, pelo que os estudos mais próximos fizeram:
 - Os grupos possivelmente prejudicados (seção 3.2) são hipótese, sem fonte.
 - Nenhum estudo sobre a reatividade de registrar prompts. A leitura da seção 2.1 é **analogia** com a meta-análise de *think-aloud* e com a revisão de McCambridge et al., que vem quase toda da saúde.
 - A seção 3.3 descreve a LGPD e o guia da ANPD, mas não é parecer jurídico. A Resolução CNE/CP nº 1/2026 foi lida no [B02, seção 3.4](bloco-02-avaliacao-processo.md#34-normas-brasileiras) (perfilização, monitoramento automatizado, classificação de risco).
-- Pardo e Siemens (2014), Kitto e Knight (2019): não lidos.
+- Pardo e Siemens (2014): não lido; sem cópia aberta achada (depende da CAPES). Kitto e Knight (2019, *BJET*, doi 10.1111/bjet.12868): só o resumo, na página do repositório da UTS. O manuscrito aceito está listado lá como acesso aberto, mas o download devolveu erro 403 em 2026-12-15. O resumo diz que os *checklists* de ética deixam o construtor de sistemas sem orientação nos casos-limite e propõe uma ética prática, inspirada na ética das virtudes.
 
 ## Paywall a recuperar
 
