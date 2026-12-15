@@ -2,7 +2,7 @@
 
 - **Pergunta:** P2 (taxonomia para descrever a autonomia de decisão por período, no eixo "quem decide, o aluno ou a IA").
 - **Data:** 09/12/2026.
-- **Situação:** completo. Leitura enxuta: dois textos completos (Shakiba e Chaffey, 2026; Fuller et al., 2007); o resto pelo resumo ou pelo registro, marcado em cada item.
+- **Situação:** completo. Leitura enxuta: dois textos completos (Shakiba e Chaffey, 2026; Fuller et al., 2007); o resto pelo resumo ou pelo registro, marcado em cada item. Em 2026-12-15, pela CAPES (acesso CAFe), foram lidos completos Parasuraman et al. (2000, IEEE) e Wood, Bruner e Ross (1976, Wiley).
 
 ## 1. Taxonomias cognitivas: Bloom revisada, Fink, SOLO e a de computação (checkpoint 1)
 
@@ -40,10 +40,15 @@
 
 ### 2.1 Níveis de automação
 
-- **Parasuraman, R., Sheridan, T. B. e Wickens, C. D. (2000).** A model for types and levels of human interaction with automation. *IEEE Transactions on Systems, Man, and Cybernetics, Part A*, 30(3), 286–297. <https://doi.org/10.1109/3468.844354>. **Só resumo.**
-  - Dividem o que pode ser automatizado em quatro funções: **aquisição** de informação, **análise** de informação, **seleção de decisão e de ação**, e **implementação** da ação. Cada função pode ser automatizada num nível diferente, do manual ao automático. **Teórico.**
+- **Parasuraman, R., Sheridan, T. B. e Wickens, C. D. (2000).** A model for types and levels of human interaction with automation. *IEEE Transactions on Systems, Man, and Cybernetics, Part A*, 30(3), 286–297. <https://doi.org/10.1109/3468.844354>. **Texto completo** em 2026-12-15, no IEEE Xplore pela CAPES (acesso CAFe).
+  - Dividem o que pode ser automatizado em quatro funções: **aquisição** de informação, **análise** de informação, **seleção de decisão e de ação**, e **implementação** da ação. Cada função pode ser automatizada num nível diferente, do manual ao automático (p. 287–289). **Teórico**, com exemplos de aviação e controle de tráfego aéreo; os autores dizem que o modelo é um guia qualitativo, não um método quantitativo (p. 294).
+  - **Escala de decisão (p. 287 e 289):** a tabela de dez níveis vem de Sheridan. No nível 2, o sistema oferece opções e o humano escolhe; no 4, sugere uma e o humano decide; no 6, executa se o humano não vetar a tempo; no 7, assume o controle se o humano não agir.
+  - **Custos da automação alta (p. 290–291):** perder a noção do que mudou quando outro agente faz a mudança; confiar demais e deixar de checar uma automação quase sempre certa; e perder a habilidade que a máquina passou a exercer. Os autores resumem isso como ficar "fora do circuito".
+  - **Destacar sem filtrar (p. 288 e 292):** organizar e destacar a informação preserva o dado bruto; filtrar não preserva. Com automação imperfeita, recomendam que o operador continue vendo o dado bruto.
+  - **A última chance de pegar o erro (p. 293):** se a decisão é muito automatizada, exigir uma ação consciente do humano para executá-la ajuda a pegar erros. Em estudos citados, aceitar com um único botão deixou passar mais erros do que digitar os dados.
   - **Leitura para o trilha:** o modelo separa o que o usuário mistura quando diz "a IA fez". Um aluno do 6º período pode deixar a IA **implementar** (escrever o código) e manter consigo a **seleção da decisão** (qual arquitetura, qual padrão). O eixo "quem decide" é a terceira função do modelo, não as outras. Assim, "a IA escreveu todo o código" não implica, por si, falta de autonomia.
-- Sheridan e Verplank (1978), a escala original de dez níveis, não foi lida: o DTIC (ADA057655) estava em manutenção na releitura. Há uma descrição dela de segunda mão no metamodelo da seção 2.3.
+  - **Mais leitura para o trilha (texto completo):** na minha leitura, a recomendação de destacar sem filtrar vale para o relatório do trilha, que pode apontar trechos da trilha sem esconder o resto. O custo de perder a habilidade é análogo ao receio do professor com a delegação total, mas o artigo trata de operadores de sistemas, não de aprendizes; a transferência é **analogia**. A última chance de pegar o erro lembra o aluno que aprova as edições de um agente sem lê-las, mas o trilha grava só as mensagens do aluno e não vê a aprovação.
+- Sheridan e Verplank (1978), a escala original de dez níveis, não foi lida: o DTIC (ADA057655) estava em manutenção na releitura. Há uma descrição dela de segunda mão no metamodelo da seção 2.3 e em Parasuraman et al. (p. 287 e 289).
 
 ### 2.2 Uma taxonomia de agência no prompt
 
@@ -88,7 +93,15 @@ Duas sementes do plano, lidas inteiras na releitura (2026-12-14). As duas descre
 
 ## 3. Ajuda que diminui com a experiência (checkpoint 3)
 
-- **Andaime.** Wood, D., Bruner, J. S. e Ross, G. (1976). The role of tutoring in problem solving. *Journal of Child Psychology and Psychiatry*, 17(2), 89–100. <https://doi.org/10.1111/j.1469-7610.1976.tb00381.x>. **Registro.** Introduz o andaime: a ajuda do tutor que permite ao novato atingir um objetivo que não atingiria sozinho. **Teórico com observação** (tutoria de crianças num quebra-cabeça).
+- **Andaime.** Wood, D., Bruner, J. S. e Ross, G. (1976). The role of tutoring in problem solving. *Journal of Child Psychology and Psychiatry*, 17(2), 89–100. <https://doi.org/10.1111/j.1469-7610.1976.tb00381.x>. **Texto completo** em 2026-12-15, no PDF da Wiley pela CAPES (acesso CAFe). **Clássico (C):** observação de 30 crianças de 3, 4 e 5 anos, tutoradas por uma pesquisadora na montagem de uma pirâmide de blocos. Os autores dizem que descrevem, não testam hipótese (p. 91).
+  - **Andaime (p. 90):** o tutor controla as partes da tarefa que o aprendiz ainda não alcança, para que ele se concentre nas que alcança. Condição: o aprendiz precisa **reconhecer** a solução antes de conseguir **produzi-la**; sem isso, não aproveita o feedback.
+  - **Regra da tutora (p. 92):** deixar a criança fazer o máximo sozinha; instruir por palavras antes de intervir com a mão; o sucesso ou o fracasso define o próximo nível de ajuda.
+  - **Reconhecer vem antes de produzir (p. 94):** as crianças de 3 anos montavam muito menos, mas distinguiam uma peça bem montada de uma mal montada tão bem quanto as de 4.
+  - **A ajuda se retira (p. 96):** a tutora passa de atrair a criança para a tarefa (3 anos) a corrigir por palavras (4 anos) e a só confirmar (5 anos). As operações por intervenção sobem de 1,3 para 1,8 e 2,5.
+  - **O meio do aprendizado é o mais difícil de ler (p. 96–97):** a tutora fugiu mais das regras com as crianças de 4 anos, cuja tentativa e erro era difícil de interpretar. Os autores conjecturam que o ensino individualizado, humano ou por máquina, seja mais difícil justamente nessa fase.
+  - **Duas teorias (p. 97):** o tutor precisa de uma teoria da tarefa e de uma teoria do aprendiz.
+  - **Seis funções (p. 98):** recrutar, reduzir os graus de liberdade, manter a direção, marcar o que é crítico, controlar a frustração e demonstrar. O maior risco é criar dependência do tutor.
+  - **Leitura para o trilha (Wood, Bruner e Ross):** na minha leitura, tudo vale só por **analogia**: crianças pequenas, uma tarefa física e uma tutora humana. Três pontos tocam o trilha. A retirada da ajuda aparece como mais ação do aprendiz por intervenção, o que lembra o intervalo entre prompts (B09, C23), sem o trilha ver o que o aluno faz nesse intervalo. Aceitar a resposta da IA mostra, no máximo, que o aluno reconheceu uma solução, não que a produziria. E a fase do meio, a mais difícil de interpretar, reforça ler a trilha por fase, com um humano (B09, C5).
 - **Aprendizagem cognitiva.** Collins, A., Brown, J. S. e Newman, S. E. (1987). *Cognitive apprenticeship: teaching the craft of reading, writing, and mathematics* (Technical Report n. 403). Center for the Study of Reading, University of Illinois. <https://www.ideals.illinois.edu/items/18043>. **Texto completo na releitura** (versão de relatório do capítulo publicado depois em Resnick, Org., 1989, *Knowing, learning, and instruction*, Erlbaum; as páginas abaixo são as do relatório). **Teórico**, construído a partir de três casos de ensino (ensino recíproco de leitura, facilitação da escrita, resolução de problemas de Schoenfeld).
   - **Tornar visível o que é interno (p. 4):** nas habilidades cognitivas, o professor "não tem acesso" aos processos do aluno, e o aluno não vê os do especialista; o método existe para trazer esses processos tácitos para fora.
   - **Seis métodos (p. 16–18):** modelagem, *coaching* e andaime são o núcleo; articulação e reflexão dão ao aluno acesso consciente às próprias estratégias; exploração visa a autonomia também em **formular os problemas**. O andaime é o professor **executar as partes da tarefa que o aluno ainda não dá conta**, com a intenção de que o aluno assuma o máximo possível o quanto antes; exige **diagnóstico preciso** do nível atual. A retirada (*fading*) remove o apoio aos poucos.
@@ -147,7 +160,6 @@ Três regras de leitura que saem do bloco:
 | Trabalho | Por que importa | Prioridade |
 |---|---|---|
 | Kalyuga et al. (2003), Educational Psychologist, <https://doi.org/10.1207/S15326985EP3801_4> | Sustenta a inversão da régua | Média |
-| Parasuraman et al. (2000), IEEE SMC-A, <https://doi.org/10.1109/3468.844354> | Separação entre decidir e implementar | Baixa (o resumo basta) |
 
 ## Fontes lidas
 
@@ -158,8 +170,8 @@ Três regras de leitura que saem do bloco:
 | Fuller et al. (2007), SIGCSE Bulletin | C | Texto completo | Taxonomia matricial (interpretar × produzir) |
 | Krathwohl (2002), Theory Into Practice | C | Registro (descrição via Fuller et al.) | Bloom revisada, que o PPC usa |
 | Fink (2003) | C | Fontes secundárias | Dimensão "aprender a aprender" |
-| Parasuraman, Sheridan e Wickens (2000) | C | Só resumo | Quatro funções; decidir × implementar |
-| Wood, Bruner e Ross (1976) | C | Registro | Andaime |
+| Parasuraman, Sheridan e Wickens (2000) | C | Texto completo (IEEE, pela CAPES) | Quatro funções; decidir × implementar; custos da automação alta; destacar sem filtrar |
+| Wood, Bruner e Ross (1976) | C | Texto completo (Wiley, pela CAPES) | Andaime; reconhecer antes de produzir; retirada da ajuda; a fase do meio é a mais difícil de ler |
 | Collins, Brown e Newman (1987), relatório técnico 403 | C | Texto completo (releitura) | Tornar visível o processo; andaime exige diagnóstico e retirada; exploração inclui formular o problema; comparar processos |
 | Kalyuga et al. (2003) | B | Só resumo | Reversão da expertise |
 | Yan (2025), arXiv 2508.14825 | D | Texto completo (releitura) | APCP: quatro níveis de agência da IA; controle na IA agêntica é compartilhado |

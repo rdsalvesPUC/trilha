@@ -63,9 +63,9 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Anderson e Krathwohl (2001) (livro). N
 - Biggs e Collis (1982), SOLO (livro). R
 - Lister et al. (2006), novatos e SOLO (ACM): **Lido** (B03, seção 1.1; acesso livre na ACM).
-- Parasuraman, Sheridan e Wickens (2000), *IEEE SMC-A* (IEEE). R
+- Parasuraman, Sheridan e Wickens (2000), *IEEE SMC-A* (IEEE): **Lido** em 2026-12-15, pela CAPES (B03, seção 2.1).
 - Sheridan e Verplank (1978), relatório do MIT. N. **Sem acesso por ora:** DTIC em manutenção em 2026-12-14; tentar de novo.
-- Wood, Bruner e Ross (1976), *J Child Psychol Psychiatry* (Wiley). R
+- Wood, Bruner e Ross (1976), *J Child Psychol Psychiatry* (Wiley): **Lido** em 2026-12-15, pela CAPES (B03, seção 3).
 - Collins, Brown e Newman (1989), aprendizagem cognitiva (capítulo; há relatório técnico): **Lido** o relatório técnico 403 (1987), no IDEALS (B03, seção 3).
 - Kalyuga et al. (2003), *Educational Psychologist* (T&F; tentar de novo). R: **Sem acesso** (a T&F não liberou pela CAPES em 2026-12-15).
 - Dreyfus e Dreyfus (1980), relatório (aberto no DTIC). N. **Sem acesso por ora:** DTIC em manutenção em 2026-12-14; tentar de novo.

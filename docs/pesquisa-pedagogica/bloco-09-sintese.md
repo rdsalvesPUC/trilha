@@ -265,7 +265,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
   - **68% da variação está dentro do mesmo aluno**: a agência acompanha a fase do projeto.
 
   **Fraca** (preprint, uma turma de 1º semestre).
-- **Separar decidir de implementar** (Parasuraman et al., 2000): a IA escrever o código não é, sozinho, falta de autonomia (B03, seção 2.1). **Teoria.**
+- **Separar decidir de implementar** (Parasuraman et al., 2000, p. 287–289): a IA escrever o código não é, sozinho, falta de autonomia (B03, seção 2.1). **Teoria**, de sistemas automatizados, não de aprendizes.
 
 ### P3. O que um registro de prompts mostra sobre autorregulação
 
@@ -377,7 +377,7 @@ Do B03 (seção 4), amarrada aos RA do B01. A régua sai **dos RA de cada discip
 3. Onde a disciplina proíbe IA, a régua não se aplica.
 
 **Apoio:**
-- **teoria:** andaime e *fading* (Wood, Bruner e Ross, 1976; Collins, Brown e Newman, 1989) e reversão pela expertise (Kalyuga et al., 2003, B08), todos **por analogia**;
+- **teoria:** andaime e *fading* (Wood, Bruner e Ross, 1976, que observaram crianças de 3 a 5 anos, p. 91 e 96; Collins, Brown e Newman, 1989) e reversão pela expertise (Kalyuga et al., 2003, B08), todos **por analogia**;
 - **sem apoio empírico direto:** todos os estudos com prompts são de 1º ano (B04, B06).
 
 O 7º e o 8º período ficam fora. Dos planos, só o de DevOps (7º) foi lido; o Anexo A do PPC traz as ementas, sem RA nem indicadores (B01).
@@ -496,13 +496,12 @@ Esta seção registra escolhas de método feitas durante a pesquisa. **Não é p
 
 ## 9. O que ficou sem acesso
 
-Situação em 2026-12-15. O usuário entrou na CAPES pela CAFe nesse dia. SAGE, Springer, Elsevier e Wiley abriram; a Taylor & Francis mostrou a tela de compra para todos os DOI tentados.
+Situação em 2026-12-15. O usuário entrou na CAPES pela CAFe nesse dia. SAGE, Springer, Elsevier, Wiley e IEEE abriram; a Taylor & Francis mostrou a tela de compra para todos os DOI tentados.
 
 | Trabalho | Motivo | Peso para as conclusões | Confronto |
 |---|---|---|---|
 | Black e Wiliam (1998), extração ruim em quase todas as páginas; Boud (2000) | A T&F não liberou pela CAPES (2026-12-15) | Médio | C8 |
 | Fox, Ericsson e Best (2011) | CAPES | Baixo | C7 |
-| Parasuraman, Sheridan e Wickens (2000); Wood, Bruner e Ross (1976) | CAPES; só resumo | Baixo: uso por analogia | Seção 4 |
 | Kalyuga et al. (2003); Krathwohl (2002) | A T&F não liberou pela CAPES (2026-12-15) | Baixo | Seção 4; C4 |
 | Winne (2010) | A T&F não libera nem pela CAPES | Baixo | — |
 | Dreyfus e Dreyfus (1980); Sheridan e Verplank (1978) | DTIC em manutenção (2026-12-14 e 2026-12-15) | Baixo | Seção 4 |
