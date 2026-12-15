@@ -118,7 +118,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Três anos de IA em sala, arXiv 2603.22672. **Lido** na releitura (B06, seção 1.4).
 - *From prompts to propositions*, arXiv 2504.18691. **Lido** na releitura (B06, seção 1.5).
 - Trabalho em andamento da ASEE sobre padrões de interação: localizado pela busca (autoria e título vêm do resultado da busca, não conferidos: Junus, Purdue, ASEE 2026, *Work in progress: investigating novice end-user programmers' problem-solving through student-GenAI interaction patterns*), mas **sem acesso** na releitura: o PDF no ASEE PEER deu erro 503 duas vezes, a página deu 403, e o espelho em nemo.asee.org falhou na verificação do certificado. Tentar de novo depois, ou pedir ao usuário que baixe.
-- Estudos com desenvolvedores profissionais e ferramentas agênticas (2025–2026): **SWE-chat lido** (B06, seção 3), e o relatório da ACM Task Force (2026), citado por Geng et al. Localizados e não lidos: estudo da adoção de Claude Code e Copilot CLI na Microsoft (arXiv 2607.01418) e estudo de PRs feitos com Claude Code (arXiv 2509.14745).
+- Estudos com desenvolvedores profissionais e ferramentas agênticas (2025–2026): **SWE-chat lido** (B06, seção 3), e o relatório da ACM Task Force (2026), citado por Geng et al. Estudo da adoção de Claude Code e Copilot CLI na Microsoft (arXiv 2607.01418) e estudo de PRs feitos com Claude Code (arXiv 2509.14745): **lidos** em 2026-12-15 (B06, seção 3).
 - arXiv 2608.05898 (programas de disciplina) e arXiv 2604.17460 (currículo para Claude Code). **Lidos** em texto completo na releitura (B06, seção 3).
 
 ### B07: ética

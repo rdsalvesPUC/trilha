@@ -194,15 +194,15 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C19. Ferramentas agênticas
 
 - **O trilha hoje:** MVP com Claude Code e Codex ([escopo, seção 2](../escopo.md#mvp-010)).
-- **Os autores:** nenhum estudo lido tem alunos usando ferramentas agênticas (B06, seção 3). Com desenvolvedores, a contestação aparece nas mensagens da pessoa, e a coleta por hook é muito próxima da do trilha (B06, seção 3). Com um agente que decompõe a tarefa sozinho, o prompt mostra menos da decisão (B03, seção 2.3).
+- **Os autores:** nenhum estudo lido tem alunos usando ferramentas agênticas (B06, seção 3). Com desenvolvedores, a contestação aparece nas mensagens da pessoa, e a coleta por hook é muito próxima da do trilha (B06, seção 3). Com um agente que decompõe a tarefa sozinho, o prompt mostra menos da decisão (B03, seção 2.3). Num estudo de PRs feitos com o Claude Code, o PR não trazia a justificativa da implementação, e os autores pedem registrar o fluxo desde os prompts (Watanabe et al., B06, seção 3).
 - **Veredito:** **acrescenta**. O trilha grava o terreno que a literatura ainda não estudou. Na minha leitura, isso pesa a favor de testar a hipótese 6 (C2) justamente com ferramentas agênticas.
 - **Certeza:** lacuna.
-- **Leitura pendente:** os estudos com desenvolvedores localizados e não lidos (B06, seção 3).
+- **Leitura pendente:** o trabalho em andamento da ASEE sobre padrões de interação, sem acesso na releitura (plano da releitura, seção 4).
 
 ### C20. Alunos de todos os períodos
 
 - **O trilha hoje:** recorte inicial é Computação na PUCPR, sem limite de período ([escopo, seção 1](../escopo.md#público)).
-- **Os autores:** quase todos os estudos com prompts são de 1º ano (B04, B06). O estudo da UFPI, com disciplina avançada de engenharia de software, é o mais próximo, mas com evidência fraca e sem ferramenta agêntica (B05, seção 5). Quem chegou com mais base tende a refinar e não a delegar (Güner e Er, B08, seção 4).
+- **Os autores:** quase todos os estudos com prompts são de 1º ano (B04, B06). O estudo da UFPI, com disciplina avançada de engenharia de software, é o mais próximo, mas com evidência fraca e sem ferramenta agêntica (B05, seção 5). Quem chegou com mais base tende a refinar e não a delegar (Güner e Er, B08, seção 4). Engenheiros da Microsoft acham os agentes mais adequados a quem sabe decompor e revisar, e duvidam dos iniciantes; é opinião, não medida (Murphy-Hill et al., B06, seção 3).
 - **Veredito:** **acrescenta**. Na minha leitura, os padrões achados em iniciantes não transferem direto para o 6º período.
 - **Certeza:** lacuna.
 - **Leitura pendente:** nenhuma.
