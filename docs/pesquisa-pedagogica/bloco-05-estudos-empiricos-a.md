@@ -54,6 +54,11 @@
   2. **A entrega manual perdeu quase um terço dos dados** (92 de 305), e uma planilha montada pelo aluno pode ser editada antes de entregar; os autores não discutem isso. Na minha leitura, é argumento a favor da captura automática do escopo ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)), não uma prova: o trilha ainda não mediu quantos registros chegam completos.
   3. **"Colar o enunciado" × "com as próprias palavras" se lê só no texto do prompt**, como os pedidos copiados da tarefa em Kazemitabaar et al. (2023, Koli; seção 2.1). É candidato a sinal de nível 1 ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)), sem validação de que diga algo sobre aprendizagem.
   4. Mesma ressalva do Rahe e Maalej (seção 2.3): a tarefa foi escolhida para a IA errar, o que empurra para correções e continuações.
+- **Scholl, A. e Kiesler, N. (2024).** How novice programmers use and experience ChatGPT when solving programming exercises in an introductory course. *IEEE Frontiers in Education (FIE) 2024*. arXiv 2407.20792. **Revisado (A), texto completo** (releitura de 2026-12-14; lido na versão do arXiv). **Mesma disciplina e mesma lista de exercícios**, agora por questionário respondido por 298 alunos depois da entrega (seções III.C a III.E).
+  - **Autorrelato (seção IV.A):** 84% já tinham usado o ChatGPT em trabalhos; 52% dizem usar toda semana e 18% todo dia. Para que usaram nesta lista (várias respostas): entender o problema (223), entender conceitos (178), gerar código (176), depurar (134), documentação e testes (102 cada).
+  - **Limites (seção VI):** os do autorrelato (desejabilidade social, exagero, omissão) e o paradoxo do observador. Como trabalho futuro, os autores propõem **cruzar o questionário com os protocolos de conversa** para contornar o autorrelato (seção VII); os dois artigos não fazem esse cruzamento.
+- **Leitura para o trilha (os dois juntos):**
+  1. **Dá para pôr lado a lado, mas não comparar número com número.** No questionário, "entender o problema" é o uso mais marcado; nos protocolos, cerca de metade dos prompts pede a solução. As unidades diferem (alunos que marcaram um uso × parcela de prompts), e as amostras também (298 × 213). Na minha leitura, a diferença sugere que o autorrelato e o registro contam histórias diferentes, e os próprios autores tratam o registro como o que corrige o autorrelato.
 
 ### 2.3 Rahe e Maalej (2025): pedir a solução depois de tentar
 
@@ -202,6 +207,7 @@ Nenhum analisa registros de prompts de alunos universitários. **Lacuna confirma
 | Becker et al. (2023), SIGCSE | A | Texto completo (releitura) | Autoria difusa entre sugestão da IA e autocompletar; ler e avaliar código |
 | Denny et al. (2024), CACM | B | Texto completo (releitura) | Gerar com IA "não deixa rastro"; especificação como habilidade |
 | Prather et al. (2023), *The robots are here*, ITiCSE | B | Em parte (releitura) | Avaliar o processo sem registro de prompts; alunos julgam pelo "como" e "quanto" |
+| Scholl e Kiesler (2024), FIE | A | Texto completo (releitura) | Mesma turma do DELFI, por questionário; autorrelato a cruzar com os protocolos |
 | Rahe e Maalej (2025), FSE | A | Texto completo (releitura) | Pedir a solução veio depois de tentar, visto nas submissões; código converge para o gerado |
 | Prather et al. (2023), TOCHI | A | Texto completo (releitura) | Iniciantes com Copilot: pastorear e derivar, vistos só por observação |
 | Kazemitabaar et al. (2023), CHI | A | Texto completo (releitura) | Experimento: a IA não piorou o desempenho sem IA; efeito depende do conhecimento prévio |
