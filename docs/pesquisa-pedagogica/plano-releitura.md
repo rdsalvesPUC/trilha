@@ -33,16 +33,16 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Biggs (1996), *Higher Education* 32 (Springer). N
 - Biggs e Tang, *Teaching for quality learning at university* (livro). N
 - Wiggins e McTighe, *Understanding by design* (livro). N
-- Krathwohl (2002), *Theory Into Practice* 41(4) (T&F). R
+- Krathwohl (2002), *Theory Into Practice* 41(4) (T&F). R: **Sem acesso** (a T&F não liberou pela CAPES em 2026-12-15).
 - Figuras do PPC em imagem: mapa de competências, matriz por competência, contínuo da aprendizagem ativa, relação de eletivas (arquivo local): **Lido** (B01, seções 1.1, 1.3, 1.5 e 1.6; consulta sem cópia).
 - Planos do 7º e 8º período: não estão na pasta. **Pedir ao usuário.**
 
 ### B02: avaliação de processo e uso formativo
-- Hattie e Timperley (2007), *RER* 77(1) (SAGE). S
-- Sadler (1989), *Instructional Science* 18(2) (Springer). S
-- Black e Wiliam (1998): reler as páginas com extração ruim (T&F). P
-- Wiliam (2011), *Studies in Educational Evaluation* (Elsevier). N
-- Boud (2000), *Studies in Continuing Education* (T&F). N
+- Hattie e Timperley (2007), *RER* 77(1) (SAGE): **Lido** (B02, seção 1.2; PDF da SAGE pela CAPES).
+- Sadler (1989), *Instructional Science* 18(2) (Springer): **Lido** (B02, seção 1.2; PDF da Springer pela CAPES).
+- Black e Wiliam (1998): reler as páginas com extração ruim (T&F). P: **Sem acesso** (a T&F não liberou pela CAPES em 2026-12-15; a cópia de Glasgow tem extração ruim em quase todas as páginas).
+- Wiliam (2011), *Studies in Educational Evaluation* (Elsevier): **Lido** (B02, seção 1.2; ScienceDirect pela CAPES).
+- Boud (2000), *Studies in Continuing Education* (T&F). N: **Sem acesso** (a T&F não liberou pela CAPES em 2026-12-15).
 - Scriven (1967), capítulo de livro. N
 - Paulson, Paulson e Meyer (1991), *Educational Leadership*: **Lido** (B02, seção 2.1; aberto no site da ASCD).
 - Moon (2006); Perrenoud (1999); Hoffmann; Luckesi; Villas Boas (livros). N
@@ -67,7 +67,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Sheridan e Verplank (1978), relatório do MIT. N. **Sem acesso por ora:** DTIC em manutenção em 2026-12-14; tentar de novo.
 - Wood, Bruner e Ross (1976), *J Child Psychol Psychiatry* (Wiley). R
 - Collins, Brown e Newman (1989), aprendizagem cognitiva (capítulo; há relatório técnico): **Lido** o relatório técnico 403 (1987), no IDEALS (B03, seção 3).
-- Kalyuga et al. (2003), *Educational Psychologist* (T&F; tentar de novo). R
+- Kalyuga et al. (2003), *Educational Psychologist* (T&F; tentar de novo). R: **Sem acesso** (a T&F não liberou pela CAPES em 2026-12-15).
 - Dreyfus e Dreyfus (1980), relatório (aberto no DTIC). N. **Sem acesso por ora:** DTIC em manutenção em 2026-12-14; tentar de novo.
 - Framework APCP, arXiv 2508.14825: **Lido** (B03, seção 2.3; Yan, 2025).
 - Metamodelo de autonomia, arXiv 2609.06720: **Lido** (B03, seção 2.3; Hasan et al., 2026).

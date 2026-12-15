@@ -48,16 +48,43 @@
   - **Feedback no fim do semestre chega tarde:** sobra pouco espaço para o aluno usar o que recebeu (p. 6).
   - **Risco das ferramentas digitais:** mesmo com *learning analytics*, o feedback pode continuar sendo só "dizer ao aluno", sem agência e sem ação, se não houver um desenho para o aluno usar a informação (p. 4).
   - **Atividades que ajudam:** dar feedback a colegas e analisar exemplos de trabalhos, com orientação do professor (p. 9–11). Também propõem pedir que o aluno mostre, no trabalho seguinte, como usou os comentários anteriores (p. 13).
-- **Hattie e Timperley (2007) e Sadler (1989): ainda de segunda mão.** A sessão da CAPES tinha expirado na revisão de 2026-12-14, e as cópias abertas encontradas não são das editoras nem dos autores. O que se sabe deles vem dos dois textos acima:
-  - Hattie e Timperley descrevem quatro níveis de feedback (tarefa, processo, autorregulação e pessoa). Os de processo e autorregulação são os que mais levam o aluno a melhorar, e o elogio à pessoa é o que menos ajuda (Carless e Boud, p. 6).
-  - As três condições de Sadler estão acima (Nicol e Macfarlane-Dick, p. 6).
-- **Sementes não lidas neste bloco:** Scriven (1967), Wiliam (2011) e Boud (2000).
+- **Hattie, J. e Timperley, H. (2007).** The power of feedback. *Review of Educational Research*, 77(1), 81–112. <https://doi.org/10.3102/003465430298487>. **Texto completo**, lido em 2026-12-15 no PDF da SAGE pela CAPES (acesso CAFe). **Revisão (B):** síntese de metanálises e um modelo teórico.
+  - **O que é feedback:** informação de um agente (professor, colega, livro, o próprio aluno, a experiência) sobre o desempenho ou o entendimento (p. 81). Não tem efeito no vácuo: precisa de um contexto de aprendizagem e vem depois da instrução (p. 82). Funciona sobre interpretações erradas, não sobre falta total de entendimento; nesse caso, mais instrução ajuda mais que feedback (p. 82 e 104).
+  - **Tamanho do efeito, com cautela:** média de 0,79 em 12 metanálises (p. 83), com grande variação; em Kluger e DeNisi (1996), 32% dos efeitos foram negativos (p. 85). Wiliam (2011, p. 9) lembra que o efeito medido numa sala comum, ao longo de um ano, foi cerca de um terço das médias de Hattie e Timperley. **Empírico de segunda mão.** Na minha leitura, esses números não dizem quanto o trilha pode render.
+  - **Três perguntas e quatro níveis (p. 86–91):** para onde vou, como estou indo e o que fazer agora; feedback sobre a tarefa, o processo, a autorregulação e a pessoa. O feedback sobre a pessoa ("você é ótimo") é o menos eficaz; o de processo e o de autorregulação levam a aprendizagem mais profunda (p. 90–91). O de tarefa muitas vezes não passa para outras tarefas (p. 91). **Teórico.** Confirma o que o bloco tinha por Carless e Boud.
+  - **Comentário em vez de nota (p. 92):** comentários escritos funcionaram melhor que notas; no estudo de Butler (1988), comentário sozinho levou a ganho, e nota sozinha ou nota com comentário não. **Empírico de segunda mão** (Butler não foi lido).
+  - **Momento (p. 98):** depende do nível. Correção imediata ajuda a aprender a tarefa; algum atraso ajuda quando o item pede mais processamento.
+  - **Quem busca feedback (p. 94–95):** alunos menos eficazes dependem de fontes externas e raramente buscam feedback. Buscar tem custos, inclusive o de se expor aos outros. Gostar de receber feedback não é o mesmo que o feedback melhorar o desempenho.
+  - **Pedir ajuda (p. 96):** ajuda instrumental (pedir dicas) leva a feedback de autorregulação; ajuda executiva (pedir a resposta) fica no nível da tarefa. **Teórico de segunda mão** (retomam Nelson-Le Gall).
+  - **Recompensa controladora (p. 84):** recompensas externas e feedback dado de modo controlador reduzem a motivação intrínseca e trazem mais vigilância, avaliação e competição (Deci, Koestner e Ryan, 1999). **Empírico de segunda mão.**
+  - **O professor e a avaliação:** professores tendem a ler o resultado como algo sobre os alunos, não sobre o próprio ensino (p. 101). O que importa é a informação e a interpretação, não o número ou a nota (p. 104).
+- **Sadler, D. R. (1989).** Formative assessment and the design of instructional systems. *Instructional Science*, 18(2), 119–144. <https://doi.org/10.1007/BF00117714>. **Texto completo**, lido em 2026-12-15 no PDF da Springer pela CAPES (acesso CAFe). **Clássico (C)**, teórico.
+  - **As três condições (p. 121):** o aluno precisa ter um conceito do padrão almejado, comparar com ele o que está produzindo e agir para fechar a distância. As três valem ao mesmo tempo, durante a produção.
+  - **"Dados pendurados" (p. 121):** a informação só é feedback quando é usada para fechar a distância. Se é só registrada, passada a quem não sabe ou não pode mudar o resultado, ou codificada demais (uma nota-resumo), o ciclo não fecha.
+  - **De feedback a automonitoramento (p. 122):** a informação que vem de fora é feedback; a que o aluno gera é automonitoramento. O objetivo do ensino é passar de um ao outro.
+  - **O andaime desmontado (p. 125):** num trabalho que fica como artefato, desmontado o andaime, o produto pode não guardar sinal dos começos falsos nem dos caminhos que não deram em nada. Na minha leitura, é a razão de ser do trilha, dita em 1989.
+  - **Juízo qualitativo (p. 124–125):** em trabalho complexo, quem julga é uma pessoa competente, com vários critérios. Se há números, eles vêm depois do juízo; a decisão nunca sai de contar coisas.
+  - **Ranking não serve ao formativo (p. 127):** métodos que comparam alunos entre si são irrelevantes para fins formativos.
+  - **Padrão por descrição e por exemplos (p. 127–128):** um exemplo só não basta; são precisos vários, para o aluno ver que há jeitos diferentes de chegar à mesma qualidade.
+  - **Critérios manifestos e latentes (p. 133–134):** listas fixas de critérios ajudam, mas engessam. O professor aciona um critério latente quando algo foge do esperado, e isso não é injusto.
+  - **Experiência de avaliar (p. 135 e 140):** o aluno aprende a julgar qualidade julgando, inclusive o trabalho dos colegas, com orientação. Passa de consumidor a alguém "de dentro".
+  - **Limite para a automação (p. 139):** em tarefas com muitos critérios, seria difícil, se não impossível, automatizar o feedback formativo. **Teórico**, de 1989, antes dos modelos de linguagem.
+  - **Avaliação cumulativa não é formativa (p. 141–142):** se cada trabalho vale ponto e os pontos se somam, o aluno passa a achar que o que não conta não vale a pena fazer. Unidades curtas não dão tempo de refazer o trabalho (p. 142).
+- **Wiliam, D. (2011).** What is assessment for learning? *Studies in Educational Evaluation*, 37(1), 3–14. <https://doi.org/10.1016/j.stueduc.2011.03.001>. **Texto completo**, lido em 2026-12-15 no ScienceDirect pela CAPES (acesso CAFe). **Revisão (B).**
+  - **Regra para agir sobre os dados (p. 4–5):** na metanálise de Fuchs e Fuchs (1986), quando os professores seguiam regras definidas para revisar os dados e agir, o efeito médio foi 0,92; quando a ação ficava a critério de cada um, 0,42. Com gráfico do progresso de cada aluno, 0,70; sem, 0,26. Eram alunos da educação básica, a maioria com dificuldades de aprendizagem leves ou moderadas. **Empírico de segunda mão.**
+  - **Universitários (p. 6–7):** na revisão de Nyquist (2003), só a nota rendeu 0,14; nota com explicação e atividades específicas para melhorar, 0,56. **Empírico de segunda mão.**
+  - **Comparar o aluno consigo mesmo (p. 8):** alunos aprendem mais com professores que comparam o desempenho de cada um com o anterior dele, e não com a turma (Rheinberg, 1980). **Empírico de segunda mão.**
+  - **Definição (p. 10, retomando Black e Wiliam, 2009):** a prática é formativa na medida em que a evidência é obtida, interpretada e usada por professores, alunos ou colegas para decidir os próximos passos.
+  - **Duas condições (p. 11–12):** a evidência tem de indicar o que fazer, não só que há uma distância; e o aluno tem de agir. O melhor feedback é inútil se ninguém age sobre ele.
+- **Sementes não lidas neste bloco:** Scriven (1967), capítulo de livro; Boud (2000), na T&F, que não liberou o texto pela CAPES (2026-12-15).
 - **Leitura para o trilha: como devolver a trilha ao aluno.**
   1. **No meio do trabalho, não no fim.** A trilha só ajuda como feedback se voltar ao aluno enquanto ele ainda pode mudar o trabalho (Nicol e Macfarlane-Dick, p. 10 e 13; Carless e Boud, p. 6).
   2. **Devolver a trilha não basta.** A trilha é informação, e só vira feedback se o aluno agir sobre ela (Carless e Boud, p. 13). O uso formativo precisa de um passo em que o aluno lê a própria trilha e escreve o que vai fazer diferente, como os "pontos de ação" de Nicol e Macfarlane-Dick (p. 14). **Opinião**, apoiada nos dois textos.
   3. **Um relatório que só aponta defeitos é "dizer ao aluno".** Frases como "você colou o enunciado" repetem o risco que Carless e Boud apontam nas ferramentas digitais (p. 4). O relatório deveria ajudar o aluno a julgar a própria trilha, por exemplo com critérios ou com exemplos de trilhas boas. **Opinião.**
   4. **Sem nota.** Com nota, o aluno lê menos o comentário (Butler, 1988, por Nicol e Macfarlane-Dick, p. 12). Isso reforça manter a trilha separada da nota (B07, cuidado 2).
   5. **Quem mais precisa é quem menos se avalia bem.** Os alunos mais fracos julgam pior o próprio trabalho (Carless e Boud, p. 5). Ler a própria trilha sozinho pode ajudar menos justamente esses alunos. A leitura com o professor ou com colegas ajuda mais. **Interpretação.**
+  6. **Trilha gravada e não lida é "dado pendurado".** A informação que só é registrada não fecha o ciclo (Sadler, p. 121). **Interpretação.**
+  7. **Combinar antes quando ler e o que fazer.** O efeito foi maior quando havia regra para revisar os dados e agir (Fuchs e Fuchs, por Wiliam, p. 4–5). Na minha leitura, se o professor for ler a trilha, ajuda combinar antes quando e o que fazer com o que leu. **Interpretação**, com evidência de outro nível de ensino.
 
 ### 1.3 O que a PUCPR já pede (retomada do B01)
 
@@ -312,7 +339,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 3. **Contagem diz pouco.** Ihantola et al. (2015) avisam contra métricas simples e contra generalizar de uma turma. Blikstein (2011) usou contagens, mas só para achar onde ler o código.
 4. **O trilha cabe na lógica das escalas de uso permitido.** Ele faz sentido onde a IA é liberada e o aluno precisa avaliar e decidir (níveis 4 e 5 da AIAS). Onde a IA é proibida, vira prova de infração.
 5. **Painel para o aluno, sem comparação com colegas.** O uso formativo é promissor, mas a evidência sobre painéis é fraca e a comparação social tem efeito negativo para parte dos alunos.
-6. **Devolver a trilha só ajuda se o aluno agir sobre ela.** Tem de ser durante o trabalho, sem nota e com um passo em que o aluno decide o que mudar (Nicol e Macfarlane-Dick, 2006; Carless e Boud, 2018).
+6. **Devolver a trilha só ajuda se o aluno agir sobre ela.** Tem de ser durante o trabalho, sem nota e com um passo em que o aluno decide o que mudar (Nicol e Macfarlane-Dick, 2006; Carless e Boud, 2018). Registrada e não usada, é o "dado pendurado" de Sadler (1989).
 7. **O produto final esconde o processo, mas ler o processo pede conteúdo, não contagem.** Blikstein et al. (2014) viram alunos entregarem programas que funcionavam sem dominar o conteúdo; só a análise do conteúdo das versões separou trajetórias, e de forma modesta.
 8. **A norma nacional separa acompanhar de dar nota.** Pela Resolução CNE/CP nº 1/2026, acompanhamento sem efeito na nota é risco moderado. Se uma leitura por IA influir na nota, é alto risco, com validação humana individual e documentada. O enquadramento cabe à PUCPR.
 
@@ -322,7 +349,7 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 - Parecer CNE/CP nº 15/2026: lido nas seções 3, 4, 6 e 8 (seção 3.4).
 - Código Humanitas: texto integral atrás de cadastro e aceite de termo; não lido (seção 3.4).
 - Clássicos de portfólio e diário de bordo (Moon, autores brasileiros): livros, não lidos. Paulson et al. (1991) foi lido. A distinção entre trilha e portfólio (seção 2.1) não depende deles.
-- Hattie e Timperley (2007) e Sadler (1989) entram de segunda mão até a nova sessão da CAPES.
+- Hattie e Timperley (2007), Sadler (1989) e Wiliam (2011): lidos em 2026-12-15 pela CAPES (seção 1.2). Black e Wiliam (1998) segue com a extração ruim da cópia de Glasgow em quase todas as páginas, e Boud (2000) segue não lido: a T&F não liberou nenhum dos dois pela CAPES.
 - Nenhum estudo encontrado dá nota pelo **conteúdo** do registro de prompts. Dois dão um pouco de nota pela **entrega** do registro (Alves e Cipriano, 2025; Scholl et al., 2024), mas usam o registro para pesquisa.
 - Produção brasileira: a busca na SBC achou relatos sobre ensinar engenharia de prompt e um estudo do SBES sobre como alunos com e sem experiência escrevem prompts, mas nada sobre avaliar pelo registro de prompts.
 
@@ -331,15 +358,18 @@ O uso do registro **para dar nota pelo conteúdo**, e não pela entrega, segue s
 | Trabalho | Por que importa | Prioridade |
 |---|---|---|
 | Corbin, Dawson e Liu (2025), *Talk is cheap*, AEHE, <https://doi.org/10.1080/02602938.2025.2503964> | Argumento de que declarações e escalas não bastam; pesa na decisão sobre o que o trilha é | Média |
-| Hattie e Timperley (2007), Review of Educational Research, <https://doi.org/10.3102/003465430298487> | Os quatro níveis de feedback e o momento de devolver | Alta (aguarda nova sessão da CAPES) |
-| Sadler (1989), Instructional Science, <https://doi.org/10.1007/BF00117714> | As três condições para o feedback servir | Alta (aguarda nova sessão da CAPES) |
+| Black e Wiliam (1998), Assessment in Education, <https://doi.org/10.1080/0969595980050102> | Reler o texto inteiro, hoje com extração ruim | Média (a T&F não liberou pela CAPES em 2026-12-15) |
+| Boud (2000), Studies in Continuing Education, <https://doi.org/10.1080/713695728> | Avaliação sustentável | Média (a T&F não liberou pela CAPES em 2026-12-15) |
 | Teasley (2017), *Technology, Knowledge and Learning*, <https://doi.org/10.1007/s10758-017-9314-3> | Painéis personalizados e efeito da comparação com colegas | Média (aguarda nova sessão da CAPES) |
 
 ## Fontes lidas
 
 | Referência | Nível | Acesso | O que serviu |
 |---|---|---|---|
-| Black e Wiliam (1998), Assessment in Education | B | Texto completo (extração parcial) | Definição de avaliação formativa |
+| Black e Wiliam (1998), Assessment in Education | B | Texto completo, com extração ruim em quase todas as páginas | Definição de avaliação formativa |
+| Hattie e Timperley (2007), Review of Educational Research | B | Texto completo (SAGE, pela CAPES) | Três perguntas e quatro níveis; comentário em vez de nota; quem busca feedback; cautela com as médias |
+| Sadler (1989), Instructional Science | C | Texto completo (Springer, pela CAPES) | Três condições; "dados pendurados"; o andaime desmontado; ranking não serve ao formativo; limite para a automação; avaliação cumulativa |
+| Wiliam (2011), Studies in Educational Evaluation | B | Texto completo (ScienceDirect, pela CAPES) | Regra para agir sobre os dados; Nyquist com universitários; comparar o aluno consigo mesmo; duas condições |
 | Nicol e Macfarlane-Dick (2006), Studies in Higher Education | C | Texto completo (manuscrito aceito) | Sete princípios; momento de devolver; nota atrapalha o comentário |
 | Carless e Boud (2018), AEHE | C | Texto completo (manuscrito aceito) | Feedback só existe se o aluno agir; letramento em feedback |
 | Blikstein et al. (2014), *JLS* | A | Texto completo (cópia no site de um autor) | Produto final esconde quem não entende; contagem não se relacionou com nota; trajetória sim, modestamente; "big data não é big signal" |

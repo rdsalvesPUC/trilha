@@ -22,7 +22,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C1. Ler como o diálogo evoluiu, não contar
 
 - **O trilha hoje:** o nível 1 analisa "quantas sessões abriu, como o diálogo evoluiu, como o trabalho foi escopado [...], executado e revisado" ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)). O cabeçalho do relatório traz o número de sessões e de prompts ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)).
-- **Os autores:** a contagem diz pouco. Nos estudos, ela só serviu para achar onde olhar, e o sentido veio de ler o conteúdo (Blikstein, B02, seção 2.2). Quem fez mais prompts pediu menos soluções prontas (Scholl et al., B05, seção 2.2). Prompt longo não foi prompt melhor (estudo da UFPI, B05, seção 5). Biggs pede julgamento holístico contra rubrica (B01, seção 4). Alfageeh et al. (2025) mostram que dá para seguir a evolução entre prompts seguidos só pelo texto (B06, seção 1.5). Junus e Brophy (2026) distinguem os alunos pelos movimentos de avaliação escritos na conversa ("testei e ainda falha", "volta à versão anterior"), não pelo tamanho do prompt (B06, seção 1.6).
+- **Os autores:** a contagem diz pouco. Nos estudos, ela só serviu para achar onde olhar, e o sentido veio de ler o conteúdo (Blikstein, B02, seção 2.2). Quem fez mais prompts pediu menos soluções prontas (Scholl et al., B05, seção 2.2). Prompt longo não foi prompt melhor (estudo da UFPI, B05, seção 5). Biggs pede julgamento holístico contra rubrica (B01, seção 4). Alfageeh et al. (2025) mostram que dá para seguir a evolução entre prompts seguidos só pelo texto (B06, seção 1.5). Junus e Brophy (2026) distinguem os alunos pelos movimentos de avaliação escritos na conversa ("testei e ainda falha", "volta à versão anterior"), não pelo tamanho do prompt (B06, seção 1.6). Sadler (1989) diz que, em trabalho complexo, a decisão nunca sai de contar coisas; se há números, vêm depois do juízo (p. 124–125; B02, seção 1.2).
 - **Veredito:** **confirma** a leitura de como o diálogo evoluiu e **acrescenta** um limite para a contagem. Na minha leitura, números no cabeçalho servem para orientar a leitura, não como indício.
 - **Certeza:** fraca, mas consistente em vários estudos.
 - **Leitura pendente:** nenhuma que mude o ponto.
@@ -71,7 +71,8 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 - **Os autores:**
   - os estudos mais próximos separaram o registro da nota: o diário da HADT, Güner e Er, Shao et al. (B03, B06, B08);
   - a Resolução CNE/CP nº 1/2026 pede validação humana individual, leitura da produção inteira e canal de contestação, e veda ratificar em bloco (B02, seção 3.4);
-  - o *evidence-centered design* dá nome ao que falta entre a trilha e a nota (B02, seção 2.2).
+  - o *evidence-centered design* dá nome ao que falta entre a trilha e a nota (B02, seção 2.2);
+  - Sadler (1989, p. 139) já achava difícil, se não impossível, automatizar o feedback formativo em trabalho com muitos critérios; é teoria anterior aos modelos de linguagem (B02, seção 1.2).
 - **Veredito:** **confirma**. **Acrescenta** que a norma pede mais que "indícios": validação, contestação e rastreabilidade.
 - **Certeza:** norma e teoria.
 - **Leitura pendente:** nenhuma. O Parecer CNE/CP nº 15/2026, lido nas seções 3, 4, 6 e 8, acrescenta que o mesmo instrumento muda de risco conforme o uso: acompanhamento sem efeito na nota é risco moderado; se influir na nota, alto (B02, seção 3.4).
@@ -79,7 +80,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C6. O relatório não ranqueia nem dá pontuação
 
 - **O trilha hoje:** o relatório do MVP organiza, sem análise ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)). Na fase de avaliação, a análise consolidada é "nunca nota" ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)).
-- **Os autores:** o indicador vira medida, e o aluno passa a "agradar o indicador" (Selwyn, B07, seção 1). Um relatório que ordena ou classifica alunos se aproxima de "triagem e ranqueamento" na Resolução CNE/CP nº 1/2026 (B02, seção 3.4). A comparação com colegas prejudica sobretudo quem está abaixo da média (Jivet et al., B02, seção 3.3).
+- **Os autores:** o indicador vira medida, e o aluno passa a "agradar o indicador" (Selwyn, B07, seção 1). Um relatório que ordena ou classifica alunos se aproxima de "triagem e ranqueamento" na Resolução CNE/CP nº 1/2026 (B02, seção 3.4). A comparação com colegas prejudica sobretudo quem está abaixo da média (Jivet et al., B02, seção 3.3). Sadler (1989, p. 127) considera irrelevante para o formativo todo método que compara alunos entre si, e Wiliam (2011, p. 8) relata que alunos aprendem mais quando o professor compara cada um consigo mesmo (B02, seção 1.2).
 - **Veredito:** **confirma** para o MVP. Para a fase de avaliação, **escopo silente** sobre a forma de apresentar a análise. Na minha leitura, o risco está em semáforos, notas-resumo e ordenação (B07, cuidado 11).
 - **Certeza:** ensaio, norma e revisão.
 - **Leitura pendente:** Teasley (2017), sobre painéis e comparação social, pela CAPES.
@@ -99,15 +100,17 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
   - o feedback ajuda no meio do trabalho, não no fim, e só se o aluno agir sobre ele (Nicol e Macfarlane-Dick; Carless e Boud; B02, seção 1.2);
   - quem mais precisa é quem pior se avalia (Carless e Boud, B02, seção 1.2);
   - o efeito do TutorTrace apareceu quando o registro voltou ao tutor em tempo real (B06, seção 1.3);
-  - ensinar a pedir ajuda mudou os perfis (Güner e Er, B08, seção 4).
+  - ensinar a pedir ajuda mudou os perfis (Güner e Er, B08, seção 4);
+  - informação só registrada, ou passada a quem não pode agir, é "dado pendurado", não feedback (Sadler, p. 121; B02, seção 1.2);
+  - o feedback sobre processo e autorregulação é o que mais ajuda, e o feedback sobre a pessoa, o que menos (Hattie e Timperley, p. 90–91; B02, seção 1.2).
 - **Veredito:** **confirma** a direção e **acrescenta** duas condições: um passo em que o aluno escreve o que vai mudar, e leitura com o professor ou colegas para quem se avalia mal. Na minha leitura, o relatório a cada commit já permite ler no meio do trabalho; o escopo não diz se alguém leva o aluno a isso.
 - **Certeza:** teoria clássica e um quase-experimento.
-- **Leitura pendente:** Hattie e Timperley (2007), Sadler (1989), Black e Wiliam (1998, páginas com extração ruim), Wiliam (2011), Boud (2000), pela CAPES.
+- **Leitura pendente:** Black e Wiliam (1998, extração ruim) e Boud (2000): a T&F não liberou pela CAPES (2026-12-15). Hattie e Timperley, Sadler e Wiliam foram lidos.
 
 ### C9. Quando o professor lê a trilha
 
 - **O trilha hoje:** a trilha é entregue no PR ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). Como o pre-commit a commita a cada commit, quem tem acesso ao repositório pode lê-la durante o semestre ([arquitetura, seção 3](../arquitetura.md#3-como-a-trilha-entra-no-pr-hook-pre-commit-do-git)).
-- **Os autores:** saber cria o dever de agir (Prinsloo e Slade, 2017, B07, seção 1). Uma universidade deixou o dever de agir explícito, e outra disse que não há obrigação (Tsai e Gašević, B07, seção 1). Dar o dado não garante que alguém o leia: no piloto da OU, o engajamento semanal dos tutores ficou em até 25% (Prinsloo e Slade, 2017). O Parecer CNE/CP nº 15/2026 pede formação e tempo institucional para a revisão humana (seção 4.4; B02, seção 3.4).
+- **Os autores:** saber cria o dever de agir (Prinsloo e Slade, 2017, B07, seção 1). Uma universidade deixou o dever de agir explícito, e outra disse que não há obrigação (Tsai e Gašević, B07, seção 1). Dar o dado não garante que alguém o leia: no piloto da OU, o engajamento semanal dos tutores ficou em até 25% (Prinsloo e Slade, 2017). O Parecer CNE/CP nº 15/2026 pede formação e tempo institucional para a revisão humana (seção 4.4; B02, seção 3.4). Numa metanálise com alunos da educação básica, o efeito quase dobrou quando havia regra combinada para revisar os dados e agir (Fuchs e Fuchs, por Wiliam, 2011, p. 4–5; B02, seção 1.2). Professores tendem a ler a avaliação como algo sobre os alunos, não sobre o próprio ensino (Hattie e Timperley, p. 101).
 - **Veredito:** **escopo silente**. Na minha leitura, se o professor ler só na entrega, a questão não aparece; se ler durante o semestre e vir um aluno travado, aparece.
 - **Certeza:** estudo de caso e políticas.
 - **Leitura pendente:** Pardo e Siemens (2014), pela CAPES.
@@ -130,7 +133,9 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
   - a LGPD dá ao titular o direito de saber o que perde ao não consentir (art. 18, VIII; B07, seção 3.3);
   - se o professor exigir o trilha, é uso institucional, e os deveres passam à PUCPR (Resolução CNE/CP nº 1/2026, B02, seção 3.4);
   - com nota, pedir ajuda fica mais caro, e o aluno pode pedir menos (Nelson-Le Gall, B04, seção 2.1);
-  - dois estudos deram pontos pela **entrega** do registro, não pelo conteúdo (B02, seção 2.3; Scholl et al., B05).
+  - dois estudos deram pontos pela **entrega** do registro, não pelo conteúdo (B02, seção 2.3; Scholl et al., B05);
+  - quando cada trabalho vale ponto e os pontos se somam, o aluno passa a achar que o que não conta não vale a pena fazer, e a avaliação deixa de ser formativa (Sadler, p. 141–142; B02, seção 1.2);
+  - recompensa externa e feedback controlador reduzem a motivação intrínseca (Deci et al., por Hattie e Timperley, p. 84).
 - **Veredito:** **acrescenta**. O escopo já trata a ideia com cautela. Na minha leitura, se ela for levada aos professores, a pergunta é o que o aluno perde ao não usar, dito antes do semestre (B07, cuidado 10).
 - **Certeza:** políticas, lei e teoria.
 - **Leitura pendente:** Campbell (1979), pela CAPES.
@@ -489,18 +494,19 @@ Esta seção registra escolhas de método feitas durante a pesquisa. **Não é p
 
 ## 9. O que ficou sem acesso
 
-Situação em 2026-12-15. A CAPES estava sem login na última tentativa; os itens marcados com CAPES esperam o usuário entrar.
+Situação em 2026-12-15. O usuário entrou na CAPES pela CAFe nesse dia. SAGE, Springer e Elsevier abriram; a Taylor & Francis mostrou a tela de compra para todos os DOI tentados.
 
 | Trabalho | Motivo | Peso para as conclusões | Confronto |
 |---|---|---|---|
-| Hattie e Timperley (2007); Sadler (1989); Black e Wiliam (1998), páginas com extração ruim; Wiliam (2011); Boud (2000) | CAPES | Médio | C8 |
+| Black e Wiliam (1998), extração ruim em quase todas as páginas; Boud (2000) | A T&F não liberou pela CAPES (2026-12-15) | Médio | C8 |
 | Teasley (2017) | CAPES | Baixo | C6 |
 | Fox, Ericsson e Best (2011) | CAPES | Baixo | C7 |
 | Campbell (1979) | CAPES | Baixo: conhecido por fontes secundárias | C11 |
 | Pardo e Siemens (2014) | CAPES; sem cópia aberta | Baixo | C9 |
 | Kitto e Knight (2019) | Só resumo; o manuscrito na UTS devolveu 403 | Baixo | C15 |
-| Biggs (1996); Krathwohl (2002) | CAPES | Baixo | C4 |
-| Parasuraman, Sheridan e Wickens (2000); Wood, Bruner e Ross (1976); Kalyuga et al. (2003) | CAPES; só resumo | Baixo: uso por analogia | Seção 4 |
+| Biggs (1996) | CAPES | Baixo | C4 |
+| Parasuraman, Sheridan e Wickens (2000); Wood, Bruner e Ross (1976) | CAPES; só resumo | Baixo: uso por analogia | Seção 4 |
+| Kalyuga et al. (2003); Krathwohl (2002) | A T&F não liberou pela CAPES (2026-12-15) | Baixo | Seção 4; C4 |
 | Winne (2010) | A T&F não libera nem pela CAPES | Baixo | — |
 | Dreyfus e Dreyfus (1980); Sheridan e Verplank (1978) | DTIC em manutenção (2026-12-14 e 2026-12-15) | Baixo | Seção 4 |
 | Livros: Biggs e Tang; Wiggins e McTighe; Fink; Anderson e Krathwohl; Biggs e Collis; Moon; Perrenoud; Hoffmann; Luckesi; Villas Boas; Scriven (capítulo) | E-books da CAPES ou biblioteca da PUCPR, com login do usuário | Baixo a médio | C4, C21 |
