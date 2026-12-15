@@ -34,7 +34,7 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Biggs e Tang, *Teaching for quality learning at university* (livro). N
 - Wiggins e McTighe, *Understanding by design* (livro). N
 - Krathwohl (2002), *Theory Into Practice* 41(4) (T&F). R
-- Figuras do PPC em imagem: mapa de competências, matriz por competência, contínuo da aprendizagem ativa, relação de eletivas (arquivo local). N
+- Figuras do PPC em imagem: mapa de competências, matriz por competência, contínuo da aprendizagem ativa, relação de eletivas (arquivo local): **Lido** (B01, seções 1.1, 1.3, 1.5 e 1.6; consulta sem cópia).
 - Planos do 7º e 8º período: não estão na pasta. **Pedir ao usuário.**
 
 ### B02: avaliação de processo e uso formativo
