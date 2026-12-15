@@ -148,3 +148,5 @@ Antes de cada grupo que dependa da CAPES, o usuário confere o login. Cada grupo
 ## 6. Depois da leitura: o confronto
 
 Com tudo lido, a síntese (B09) é refeita, e a revisão com o usuário passa a ser uma lista de **confrontos**. Cada item diz o que o trilha propõe hoje ([escopo](../escopo.md), [decisões](../decisoes.md), [arquitetura](../arquitetura.md)) e o que os autores dizem: se confirmam, contradizem ou acrescentam. A tabela antiga de "decisões provisórias" do B09 vira um registro de método e sai da pauta.
+
+**Feito em 2026-12-15:** a síntese foi refeita com 24 confrontos ([B09, seção 1](bloco-09-sintese.md#1-confrontos-pauta-da-revisão-com-o-usuário)); a antiga lista de decisões provisórias virou o registro de método (B09, seção 8). Os textos que dependem da CAPES, da biblioteca ou do DTIC estão na seção 9 do B09, cada um ligado ao confronto que pode mudar.

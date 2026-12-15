@@ -1,7 +1,7 @@
 # Bloco 09: síntese
 
-- **Data:** 09/12/2026.
-- **Base:** só o que os blocos 01 a 08 registraram; nenhuma busca nova. Cada afirmação aponta o bloco onde está a fonte com referência e página.
+- **Data:** 09/12/2026; refeita em 15/12/2026, depois da releitura ([plano da releitura, seção 6](plano-releitura.md#6-depois-da-leitura-o-confronto)).
+- **Base:** só o que os blocos 01 a 08 registraram, incluindo a releitura; nenhuma busca nova. Cada afirmação aponta o bloco onde está a fonte com referência e página.
 - **Graus de certeza usados:**
   - **forte**: evidência empírica consistente, em mais de um estudo revisado por pares;
   - **fraca**: evidência empírica preliminar, de um estudo, de preprint ou com amostra pequena;
@@ -9,14 +9,243 @@
   - **opinião**: posição de autores ou instituições, ou inferência desta pesquisa.
 - **Lembrete do que o trilha grava** ([plano, seção 1](plano.md#o-que-o-trilha-consegue-observar)): o texto do prompt, hora, sessão, autor, branch, modo e arquivos anexados. **A resposta da IA não é gravada.**
 
-## 1. Respostas
+## 1. Confrontos (pauta da revisão com o usuário)
+
+Cada confronto trata de **um** ponto. Diz o que o trilha propõe hoje, com a âncora no [escopo](../escopo.md), nas [decisões](../decisoes.md) ou na [arquitetura](../arquitetura.md), e o que os autores dizem. O veredito usa quatro rótulos:
+- **confirma**: os autores sustentam o que o trilha propõe;
+- **contradiz**: os autores apontam no sentido oposto;
+- **acrescenta**: os autores tratam de algo que o trilha propõe, mas pedem mais do que ele prevê;
+- **escopo silente**: os autores tratam de algo que o trilha ainda não decidiu.
+
+O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item também diz o que ainda está por ler e poderia mudá-lo.
+
+### C1. Ler como o diálogo evoluiu, não contar
+
+- **O trilha hoje:** o nível 1 analisa "quantas sessões abriu, como o diálogo evoluiu, como o trabalho foi escopado [...], executado e revisado" ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)). O cabeçalho do relatório traz o número de sessões e de prompts ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)).
+- **Os autores:** a contagem diz pouco. Nos estudos, ela só serviu para achar onde olhar, e o sentido veio de ler o conteúdo (Blikstein, B02, seção 2.2). Quem fez mais prompts pediu menos soluções prontas (Scholl et al., B05, seção 2.2). Prompt longo não foi prompt melhor (estudo da UFPI, B05, seção 5). Biggs pede julgamento holístico contra rubrica (B01, seção 4). Alfageeh et al. (2025) mostram que dá para seguir a evolução entre prompts seguidos só pelo texto (B06, seção 1.5).
+- **Veredito:** **confirma** a leitura de como o diálogo evoluiu e **acrescenta** um limite para a contagem. Na minha leitura, números no cabeçalho servem para orientar a leitura, não como indício.
+- **Certeza:** fraca, mas consistente em vários estudos.
+- **Leitura pendente:** nenhuma que mude o ponto.
+
+### C2. Só os prompts bastam?
+
+- **O trilha hoje:** grava só as mensagens da pessoa. "Só prompts bastam" é a hipótese 6, a testar ([escopo, seção 3](../escopo.md#3-expectativas-e-critérios-de-sucesso); [seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)).
+- **Os autores:** sem as respostas da IA, perde-se:
+  - se o aluno copiou o que recebeu;
+  - o papel que a IA assumiu e as explicações que o aluno recebeu, que em Rinja et al. foram o preditor positivo mais forte;
+  - o contexto de prompts curtos como "tenta de novo" (B06, seção 2).
+
+  A boa intenção do prompt nem sempre se cumpre depois (Hak et al., B05, seção 2.7). O erro copiado da IA só apareceu porque o registro tinha a resposta (Akçapınar e Sidan, B05, seção 2.10). A escolha entre opções ficou fora dos prompts num estudo, enquanto a contestação apareceu neles (B02, seção 2.3).
+- **Veredito:** **acrescenta**. A hipótese continua aberta, e a literatura diz onde ela tende a falhar: na escolha e no que o aluno fez com a resposta. Na minha leitura, os prompts mostram o debate quando ele acontece na conversa.
+- **Certeza:** fraca; nenhum estudo testou só prompts contra prompt e resposta.
+- **Leitura pendente:** nenhuma; o teste é do próprio projeto.
+
+### C3. O "mensageiro" é reconhecível no registro
+
+- **O trilha hoje:** o antipadrão é o aluno que só repassa o pedido à IA ([escopo, seção 1](../escopo.md#o-problema-que-o-trilha-ataca)). O exemplo do escopo é jogar o PDF do enunciado e escrever "faz aí".
+- **Os autores:** a delegação total aparece em todos os estudos lidos, com nomes diferentes (B05, seção 3.2; HADT T0, B03; Shao et al., B06). Colar o enunciado é o sinal mais repetido:
+  - prevê nota menor em Rinja et al. (B06, seção 1.2);
+  - foi 52% dos prompts em Kazemitabaar et al. (B05, seção 2.1);
+  - foi o uso mais comum na UFSM, mesmo com orientação contrária (B05, seção 5).
+  - não teve associação com o pós-teste em Kazemitabaar et al. (B05, seção 2.1).
+
+  Mas o mesmo gesto aparece em alunos que depois entenderam o problema (Prather et al., B04). E "o agente escreveu tudo" não quer dizer que a pessoa não fez nada: em sessões com mais de 99% do código feito pelo agente, a pessoa ainda contestava em quase metade dos turnos (B06, seção 3).
+- **Veredito:** **confirma** que o antipadrão é visível. **Acrescenta** que ele se lê na sequência, não num prompt isolado.
+- **Certeza:** forte para a frequência; fraca a moderada para a ligação com a nota.
+- **Leitura pendente:** nenhuma.
+
+### C4. Critérios do nível 1 a partir das práticas do mantenedor
+
+- **O trilha hoje:** os critérios do nível 1 precisam ser construídos e testados, partindo das práticas do mantenedor: repositório antes de tudo, escopo, arquitetura, pirâmide de testes, dar à IA o material do professor ([escopo, seção 3](../escopo.md#critérios-de-avaliação-por-nível)).
+- **Os autores:**
+  - o planejamento acontece em boa parte fora da ferramenta: só 1,6% dos prompts foram reflexivos em Ma et al. (B04);
+  - o alinhamento construtivo pede que o critério seja um verbo que já está num RA da disciplina (Biggs; B01, seção 4);
+  - "trazer o material do professor" não aparece na literatura (seção 3 deste bloco, indício 7).
+- **Veredito:** **acrescenta**. O escopo não fala de alinhamento com os RA. Na minha leitura, as práticas do mantenedor viram indício **positivo** quando aparecem, e nunca falta quando não aparecem, salvo onde um RA da disciplina pede aquilo.
+- **Certeza:** teoria (Biggs) e fraca (Ma et al., preprint).
+- **Leitura pendente:** Biggs (1996) e Biggs e Tang (livro), pela CAPES ou pela biblioteca.
+
+### C5. Indícios, nunca nota
+
+- **O trilha hoje:** a análise gera indícios, e a nota é sempre do professor ([escopo, seção 2](../escopo.md#depois-do-mvp)).
+- **Os autores:**
+  - os estudos mais próximos separaram o registro da nota: o diário da HADT, Güner e Er, Shao et al. (B03, B06, B08);
+  - a Resolução CNE/CP nº 1/2026 pede validação humana individual, leitura da produção inteira e canal de contestação, e veda ratificar em bloco (B02, seção 3.4);
+  - o *evidence-centered design* dá nome ao que falta entre a trilha e a nota (B02, seção 2.2).
+- **Veredito:** **confirma**. **Acrescenta** que a norma pede mais que "indícios": validação, contestação e rastreabilidade.
+- **Certeza:** norma e teoria.
+- **Leitura pendente:** Parecer CNE/CP nº 15/2026, que fundamenta a resolução.
+
+### C6. O relatório não ranqueia nem dá pontuação
+
+- **O trilha hoje:** o relatório do MVP organiza, sem análise ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)). Na fase de avaliação, a análise consolidada é "nunca nota" ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)).
+- **Os autores:** o indicador vira medida, e o aluno passa a "agradar o indicador" (Selwyn, B07, seção 1). Um relatório que ordena ou classifica alunos se aproxima de "triagem e ranqueamento" na Resolução CNE/CP nº 1/2026 (B02, seção 3.4). A comparação com colegas prejudica sobretudo quem está abaixo da média (Jivet et al., B02, seção 3.3).
+- **Veredito:** **confirma** para o MVP. Para a fase de avaliação, **escopo silente** sobre a forma de apresentar a análise. Na minha leitura, o risco está em semáforos, notas-resumo e ordenação (B07, cuidado 11).
+- **Certeza:** ensaio, norma e revisão.
+- **Leitura pendente:** Teasley (2017), sobre painéis e comparação social, pela CAPES.
+
+### C7. "Liso e invisível"
+
+- **O trilha hoje:** "O aluno não deveria nem sentir que está sendo avaliado" ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)).
+- **Os autores:** os princípios de transparência e agência pedem que o aluno saiba que há registro (Slade e Prinsloo, B08, seção 6.1; B07, seção 1). Todos os estudos de prompts lidos avisaram os alunos. O efeito de ser observado existe, mas é pequeno e de curto prazo, e a evidência vem quase toda da saúde (McCambridge et al., B07, seção 2.1). Na UFSM, uma ferramenta que mudava o uso de propósito mediu outra coisa (B05, seção 5).
+- **Veredito:** **confirma** "sem atrito" e **contradiz** "sem saber". Na minha leitura, o próprio escopo já pede que o aluno veja tudo antes de entregar ([escopo, seção 5](../escopo.md#setup-inicial-o-mínimo)), então a frase fala de atrito, não de segredo.
+- **Certeza:** consenso teórico; empírico indireto.
+- **Leitura pendente:** Fox, Ericsson e Best (2011), meta-análise sobre registrar sem pedir explicação, pela CAPES.
+
+### C8. A trilha volta ao aluno
+
+- **O trilha hoje:** "O trilha é para você se avaliar": o aluno lê o relatório antes de entregar ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)). O pre-commit gera o relatório a cada commit ([arquitetura, seção 3](../arquitetura.md#3-como-a-trilha-entra-no-pr-hook-pre-commit-do-git)).
+- **Os autores:**
+  - o feedback ajuda no meio do trabalho, não no fim, e só se o aluno agir sobre ele (Nicol e Macfarlane-Dick; Carless e Boud; B02, seção 1.2);
+  - quem mais precisa é quem pior se avalia (Carless e Boud, B02, seção 1.2);
+  - o efeito do TutorTrace apareceu quando o registro voltou ao tutor em tempo real (B06, seção 1.3);
+  - ensinar a pedir ajuda mudou os perfis (Güner e Er, B08, seção 4).
+- **Veredito:** **confirma** a direção e **acrescenta** duas condições: um passo em que o aluno escreve o que vai mudar, e leitura com o professor ou colegas para quem se avalia mal. Na minha leitura, o relatório a cada commit já permite ler no meio do trabalho; o escopo não diz se alguém leva o aluno a isso.
+- **Certeza:** teoria clássica e um quase-experimento.
+- **Leitura pendente:** Hattie e Timperley (2007), Sadler (1989), Black e Wiliam (1998, páginas com extração ruim), Wiliam (2011), Boud (2000), pela CAPES.
+
+### C9. Quando o professor lê a trilha
+
+- **O trilha hoje:** a trilha é entregue no PR ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). Como o pre-commit a commita a cada commit, quem tem acesso ao repositório pode lê-la durante o semestre ([arquitetura, seção 3](../arquitetura.md#3-como-a-trilha-entra-no-pr-hook-pre-commit-do-git)).
+- **Os autores:** saber cria o dever de agir (Prinsloo e Slade, 2017, B07, seção 1). Uma universidade deixou o dever de agir explícito, e outra disse que não há obrigação (Tsai e Gašević, B07, seção 1). Dar o dado não garante que alguém o leia: no piloto da OU, o engajamento semanal dos tutores ficou em até 25% (Prinsloo e Slade, 2017).
+- **Veredito:** **escopo silente**. Na minha leitura, se o professor ler só na entrega, a questão não aparece; se ler durante o semestre e vir um aluno travado, aparece.
+- **Certeza:** estudo de caso e políticas.
+- **Leitura pendente:** Pardo e Siemens (2014), pela CAPES.
+
+### C10. Gravação por projeto e pausa
+
+- **O trilha hoje:** a gravação é ligada por projeto, por comando do aluno ([escopo, seção 5](../escopo.md#gravação-por-projeto-decidido)). O `desligar` para a gravação só para quem o rodou; o que já foi gravado fica ([arquitetura, seção 7](../arquitetura.md#7-comandos); [decisões, sessão 6](../decisoes.md#2026-12-08--sessão-6-adaptadores-e-empacotamento)).
+- **Os autores:** Selwyn pede adesão ativa e direito de pausar (B07, seção 1). A Resolução CNE/CP nº 1/2026 veda o monitoramento permanente, e gravar só onde o aluno ligou pesa a favor (B02, seção 3.4). Seis de oito políticas institucionais permitem sair da coleta (Tsai e Gašević, B07, seção 1).
+- **Veredito:** **confirma**. Fica aberto se desligar tem consequência na avaliação (ver C11).
+- **Certeza:** ensaio, norma e políticas.
+- **Leitura pendente:** nenhuma.
+
+### C11. Nota atrelada ao uso
+
+- **O trilha hoje:** atrelar parte da nota ao uso é ideia registrada, fora do escopo de desenvolvimento, no máximo 30%, decisão dos professores ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)).
+- **Os autores:**
+  - DELICATE pede que se possa sair sem consequências (Drachsler e Greller, B07, seção 1);
+  - o Jisc aceita consequência, desde que dita antes (Tsai e Gašević, B07, seção 1);
+  - a LGPD dá ao titular o direito de saber o que perde ao não consentir (art. 18, VIII; B07, seção 3.3);
+  - se o professor exigir o trilha, é uso institucional, e os deveres passam à PUCPR (Resolução CNE/CP nº 1/2026, B02, seção 3.4);
+  - com nota, pedir ajuda fica mais caro, e o aluno pode pedir menos (Nelson-Le Gall, B04, seção 2.1);
+  - dois estudos deram pontos pela **entrega** do registro, não pelo conteúdo (B02, seção 2.3; Scholl et al., B05).
+- **Veredito:** **acrescenta**. O escopo já trata a ideia com cautela. Na minha leitura, se ela for levada aos professores, a pergunta é o que o aluno perde ao não usar, dito antes do semestre (B07, cuidado 10).
+- **Certeza:** políticas, lei e teoria.
+- **Leitura pendente:** Campbell (1979), pela CAPES.
+
+### C12. Transparência na instalação
+
+- **O trilha hoje:** sugestão a avaliar: mostrar no setup o que é gravado e o que não é, e que o aluno vê tudo antes de entregar ([escopo, seção 5](../escopo.md#setup-inicial-o-mínimo)).
+- **Os autores:** o aluno deve saber que dados, para que fim, por quanto tempo e quem tem acesso (DELICATE, *Explain*, B07, seção 1; Slade e Prinsloo, B08, seção 6.1). A LGPD pede finalidade, forma, duração, controlador e compartilhamento (art. 9º, B07, seção 3.3). Consentir não é prever o que se fará com os dados (Prinsloo e Slade, 2016, B07, seção 1).
+- **Veredito:** **confirma** a sugestão e **acrescenta** o que ela não diz: que a trilha fica sem prazo, até o aluno apagar (decidido, B08, seção 6.1), quem lê e quem é o controlador.
+- **Certeza:** consenso teórico e lei.
+- **Leitura pendente:** nenhuma.
+
+### C13. Quem lê a trilha no repositório
+
+- **O trilha hoje:** a trilha sobe no repositório do trabalho ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). Os colegas do grupo podem ver como o aluno trabalha, e o escopo usa isso como argumento ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)).
+- **Os autores:** o aluno deve saber quem tem acesso (Slade e Prinsloo, B08, seção 6.1). A integridade contextual: ler para avaliar está no contexto declarado; usar em outra disciplina, em pesquisa ou depois que o aluno sai não está (Prinsloo e Slade, 2016, B07, seção 1).
+- **Veredito:** **escopo silente** sobre repositório público de aluno. O escopo pensa nisso para o repositório do próprio trilha.
+- **Certeza:** consenso teórico.
+- **Leitura pendente:** nenhuma.
+
+### C14. "Dado sensível": escopo e lei
+
+- **O trilha hoje:** dados sensíveis são detectados e ocultados com marcação visível ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). A detecção é por expressões regulares; nomes e endereços em texto livre ficam de fora, com ocultação manual registrada ([arquitetura, seção 5](../arquitetura.md#5-dados-sensíveis-detecção-programática)).
+- **Os autores:** na LGPD, "dado pessoal sensível" é uma categoria jurídica (saúde, religião, opinião política, entre outros), mais estreita que os "dados pessoais" e diferente dos segredos que o escopo oculta (B07, seção 3.3).
+- **Veredito:** **acrescenta**. Na minha leitura, um aluno que conta à IA um problema de saúde escreve dado pessoal sensível em texto livre, que expressões regulares dificilmente pegam. O aluno ver tudo antes de entregar cobre parte do risco.
+- **Certeza:** lei; sem parecer jurídico.
+- **Leitura pendente:** nenhuma.
+
+### C15. Integridade e voz do aluno
+
+- **O trilha hoje:** alteração do log precisa ser detectável ([escopo, seção 2](../escopo.md#mvp-010)). O aluno só pode ocultar um trecho, e a ocultação fica registrada ([arquitetura, seção 5](../arquitetura.md#5-dados-sensíveis-detecção-programática)).
+- **Os autores:** em Scholl et al., a entrega manual por planilha perdeu quase um terço dos dados, e a planilha podia ser editada antes de entregar (B05, seção 2.2). Selwyn pede curadoria pelo aluno do que o sistema diz sobre ele (B07, seção 1). Prinsloo e Slade (2016) querem que o aluno possa acrescentar contexto ao que se lê dele (B07, seção 1). Biggs sugere que o aluno aponte a própria evidência (B01, seção 4). Quase nenhum painel perguntou ao aluno se concordava com a leitura (B02, seção 3.3).
+- **Veredito:** **confirma** a integridade. **Escopo silente** sobre a voz do aluno. Na minha leitura, a pergunta é se o aluno pode comentar ao lado da trilha sem editar o registro.
+- **Certeza:** empírico fraco e ensaios.
+- **Leitura pendente:** Kitto e Knight (2019), sem acesso.
+
+### C16. Autoria no grupo
+
+- **O trilha hoje:** cada aluno escreve na própria pasta, e o autor sai da conta do GitHub ([arquitetura, seção 4](../arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda)). O relatório final traz a contribuição de cada aluno ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)).
+- **Os autores:** o log único do grupo não diz quem fez o quê (B02, seção 2.3).
+- **Veredito:** **confirma**.
+- **Certeza:** um estudo.
+- **Leitura pendente:** nenhuma.
+
+### C17. "Não é detector de uso de IA"
+
+- **O trilha hoje:** parte do princípio de que a IA foi usada; não é detector nem vigilância ([escopo, seção 1](../escopo.md#o-que-o-trilha-não-é)).
+- **Os autores:** na PUCPR, o professor libera, limita ou proíbe a IA por disciplina, e várias disciplinas proíbem (B01, seção 3.3). O uso indevido é passível de sanção disciplinar (Resolução CONSUN 274/2024; B07, seção 3.4). Nessas disciplinas, a trilha vira prova de infração, e o aluno tem todo incentivo a desligar a gravação (B07, seção 5).
+- **Veredito:** **escopo silente** sobre disciplinas que proíbem a IA. Na minha leitura, a premissa do escopo vale onde a IA é permitida; onde é proibida, o uso da trilha é outro, e cabe dizer qual antes do semestre (B07, cuidado 5).
+- **Certeza:** documento institucional.
+- **Leitura pendente:** Código Humanitas da PUCPR.
+
+### C18. A declaração de uso
+
+- **O trilha hoje:** o escopo não menciona a declaração de uso.
+- **Os autores:** a Resolução CONSUN 274/2024 pede ao aluno que declare ferramenta, motivo e revisão (B01, seção 3.3). Os alunos descreveram o próprio uso de um jeito que a observação desmentiu (Prather et al., B04). Na King's Business School, "até 74%" deixaram a declaração em branco; é número de contexto, sem denominador (Gonsalves, B08, seção 6.4).
+- **Veredito:** **escopo silente**. Na minha leitura, a trilha registra automaticamente parte do que a declaração pede à mão. Se a trilha poderia acompanhar a declaração é pergunta ao pedagogo.
+- **Certeza:** documento institucional e empírico fraco.
+- **Leitura pendente:** nenhuma.
+
+### C19. Ferramentas agênticas
+
+- **O trilha hoje:** MVP com Claude Code e Codex ([escopo, seção 2](../escopo.md#mvp-010)).
+- **Os autores:** nenhum estudo lido tem alunos usando ferramentas agênticas (B06, seção 3). Com desenvolvedores, a contestação aparece nas mensagens da pessoa, e a coleta por hook é muito próxima da do trilha (B06, seção 3). Com um agente que decompõe a tarefa sozinho, o prompt mostra menos da decisão (B03, seção 2.3).
+- **Veredito:** **acrescenta**. O trilha grava o terreno que a literatura ainda não estudou. Na minha leitura, isso pesa a favor de testar a hipótese 6 (C2) justamente com ferramentas agênticas.
+- **Certeza:** lacuna.
+- **Leitura pendente:** os estudos com desenvolvedores localizados e não lidos (B06, seção 3).
+
+### C20. Alunos de todos os períodos
+
+- **O trilha hoje:** recorte inicial é Computação na PUCPR, sem limite de período ([escopo, seção 1](../escopo.md#público)).
+- **Os autores:** quase todos os estudos com prompts são de 1º ano (B04, B06). O estudo da UFPI, com disciplina avançada de engenharia de software, é o mais próximo, mas com evidência fraca e sem ferramenta agêntica (B05, seção 5). Quem chegou com mais base tende a refinar e não a delegar (Güner e Er, B08, seção 4).
+- **Veredito:** **acrescenta**. Na minha leitura, os padrões achados em iniciantes não transferem direto para o 6º período.
+- **Certeza:** lacuna.
+- **Leitura pendente:** nenhuma.
+
+### C21. Nível 2: patamar por período
+
+- **O trilha hoje:** o curso é uma escada; um trabalho do período N tem um patamar mínimo, a soma do que foi ensinado do 1º ao N−1 ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)).
+- **Os autores:** a progressão existe por disciplina, não por período, e não é contínua: disciplinas do mesmo período variam muito (B01, seção 3.1). Os autores da SOLO recusam usar os níveis como sequência (B03, seção 1.1). O nível 2 precisaria saber quanto do código é do aluno (B06, seção 3).
+- **Veredito:** **contradiz em parte**. Na minha leitura, a escada vale para conteúdos, como lógica booleana no 1º, e não para a autonomia esperada, que depende do RA de cada disciplina. Esta pesquisa não estudou o nível 2 a fundo.
+- **Certeza:** documento institucional.
+- **Leitura pendente:** planos do 7º e 8º período (pedir ao usuário); Biggs e Collis (1982).
+
+### C22. Pontos de virada
+
+- **O trilha hoje:** marcar onde houve correção de rumo; a discutir em sessão dedicada ([escopo, seção 2](../escopo.md#a-discutir-em-sessão-dedicada)).
+- **Os autores:** em Alfageeh et al. (2025), "mudança brusca de estratégia = dificuldade" não tem sustentação (B06, seção 1.5). A agência muda com a fase do projeto (HADT, B03, seção 2.2).
+- **Veredito:** **acrescenta**. Na minha leitura, um ponto de virada precisa de outra evidência além da mudança no prompt.
+- **Certeza:** fraca.
+- **Leitura pendente:** nenhuma.
+
+### C23. O intervalo entre prompts
+
+- **O trilha hoje:** cada linha guarda a hora do prompt, e o relatório mostra o intervalo desde o anterior, para ver se o aluno parou para ler ou disparou em sequência ([arquitetura, seção 4](../arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda)).
+- **Os autores:** o silêncio entre prompts não é ausência de trabalho (B02, seção 2.2). O sinal mais forte do TutorTrace é o que o aluno fez entre a resposta e o próximo pedido, e vem do editor e do terminal, que o trilha não grava (B06, seção 1.3).
+- **Veredito:** **acrescenta**. Na minha leitura, o intervalo é indício fraco; numa ferramenta agêntica, quem edita e roda os testes é o agente.
+- **Certeza:** fraca.
+- **Leitura pendente:** nenhuma.
+
+### C24. Pesquisa com as trilhas
+
+- **O trilha hoje:** o escopo não trata de pesquisa com as trilhas.
+- **Os autores:** reusar a trilha em pesquisa muda de fim e pede novo consentimento (Drachsler e Greller, B07, seção 1; B07, cuidado 8). Pela ANPD, pesquisa tem regras próprias, e o comitê de ética pode exigir consentimento mesmo onde a LGPD não exige (B07, seção 3.3).
+- **Veredito:** **escopo silente**.
+- **Certeza:** lei e guia oficial.
+- **Leitura pendente:** nenhuma.
+
+## 2. Respostas
 
 ### P1. Formas de avaliar o processo e onde a trilha se encaixa
 
 - **A trilha é dado de processo, não portfólio.** O portfólio reúne trabalhos do aluno; a trilha registra os prompts com que um trabalho foi feito, e um prompt não é um trabalho. A trilha pode alimentar um portfólio se o aluno escolher trechos e comentar (B02, seção 2). **Teoria.**
 - **Avaliar o processo é uma resposta "estrutural" à IA generativa**, mas só quando o processo é verificado de verdade, por exemplo numa conversa ou defesa (Corbin, Dawson e Liu, 2025; B08, seção 2). Usar a trilha para fiscalizar uma regra é "discursivo": o uso fora da ferramenta não aparece. **Opinião de autores de referência.**
 - **Contagens dizem pouco.** A tradição de dados de processo em programação avisa contra métricas simples e contra generalizar de uma turma (Blikstein, 2011; Ihantola et al., 2015; B02). Nos dados de Scholl et al. (2024), quem fez mais prompts pediu **menos** soluções prontas (B05, seção 2.2). **Fraca, mas consistente.**
-- **Nenhum estudo achado usa o registro de prompts como instrumento de avaliação com nota.** Todos usam o registro para pesquisa, quase sempre protegido da nota (B02, B07). **Lacuna.**
+- **Nenhum estudo achado avalia o conteúdo do registro de prompts com nota.** Em dois, a entrega do registro valeu pontos, para pesquisa (B02, seção 2.3; B05, seção 2.2). No CodeHelp, o professor leu os pedidos dos alunos para ajustar as aulas, não para dar nota (B05, seção 2.5). **Lacuna.**
 
 ### P2. Taxonomia para "quem decide, aluno ou IA"
 
@@ -59,18 +288,22 @@
   **Fraca.**
 - **O padrão é resposta ao desenho da atividade, não traço do aluno.** Os perfis mudam com treino e roteiro (Güner e Er), e a agência muda com a fase (HADT). **Fraca, mas consistente em dois estudos.**
 - **O perfil se liga ao conhecimento prévio:** quem chegou com mais base tende a refinar e não a delegar (Güner e Er, 2025, seção 4.3). **Fraca.**
-- **Não há estudo com ferramentas agênticas** (Claude Code, Codex) **nem com alunos de períodos avançados** (B06, seção 3). **Lacuna**, e é a maior para o trilha.
+- **Não há estudo com alunos usando ferramentas agênticas** (Claude Code, Codex), e quase nenhum com alunos de períodos avançados (B05, seção 5; B06, seção 3). **Lacuna**, e é a maior para o trilha.
 
 ### P5. Cuidados éticos
 
-Sete cuidados, cada um com a fonte e o grau de certeza (B07, tabela final):
-1. O aluno sabe o que é registrado e quem lê.
+Onze cuidados, cada um com a fonte e o grau de certeza (B07, tabela final):
+1. O aluno sabe o que é registrado, para quê e quem lê.
 2. O indício não vira meta.
 3. Ausência de prompt não é ausência de raciocínio.
 4. "Invisível" quer dizer sem atrito, nunca sem conhecimento.
 5. O uso é declarado antes do semestre: formativo, avaliativo ou prova de infração.
 6. Os grupos possivelmente prejudicados são perguntados ao pedagogo.
-7. A base legal fica com a instituição.
+7. A base legal fica com a instituição; usar a trilha na nota não cai na exceção acadêmica da LGPD.
+8. A trilha serve ao fim declarado; outro uso pede novo consentimento.
+9. O aluno sabe que a trilha fica no repositório sem prazo, até ele a apagar, e quem a lê.
+10. Se não usar o trilha tiver consequência, ela é dita antes do semestre.
+11. O relatório apresenta indício como indício, sem pontuação-resumo nem ordenação.
 
 Slade e Prinsloo (2013) pedem acesso do aluno aos próprios dados e prazo de guarda. O projeto já responde aos dois: o aluno vê a trilha no diff antes de qualquer entrega, e a trilha fica no repositório dele enquanto ele não a apagar (B08, seção 6.1). Ifenthaler e Schumacher (2016) mostram que os alunos recusam compartilhar o rastro de navegação dentro do sistema de aprendizagem. O estudo não trata de IA, e os textos que o aluno escreve, o item mais próximo de uma trilha de prompts, dividiram os alunos ao meio (B08, seção 6.5). **Teoria** e **fraca**, respectivamente.
 
@@ -88,11 +321,11 @@ Os dois achados com mais peso:
 ### Ponto B. Uso formativo
 
 - **Formativo é uso, não registro** (Black e Wiliam, 1998; B02). A trilha só é formativa se a leitura voltar ao aluno ou ao professor durante o semestre e mudar algo. **Teoria clássica.**
-- **Painéis voltados ao aluno têm evidência fraca de efeito**, e a comparação com colegas prejudica parte dos alunos (Bodily e Verbert, 2017, texto completo: só 15 de 93 estudos mediram efeito no comportamento, com resultados mistos, e cerca de 30% dos alunos usavam os painéis; Jivet et al., 2018, só resumo; B02, B08). **Fraca.**
+- **Painéis voltados ao aluno têm evidência fraca de efeito**, e a comparação com colegas prejudica parte dos alunos (Bodily e Verbert, 2017, texto completo: só 15 de 93 estudos mediram efeito no comportamento, com resultados mistos, e cerca de 30% dos alunos usavam os painéis; Jivet et al., 2018; B02, B08). **Fraca.**
 - **Ensinar a pedir ajuda muda o padrão:** 20 minutos de treino e um roteiro com prompts de exemplo mudaram os perfis de forma significativa (Güner e Er, 2025; B08). É o uso formativo com melhor apoio empírico achado, e não depende do trilha: o trilha só mostra o efeito. **Fraca:** um estudo, quase-experimento sem grupo controle, e cada intervenção veio com tarefa diferente e semana mais tarde, então a mudança pode vir da tarefa ou do tempo.
 - **O uso formativo muda a ética, sim** (B07, seção 5). Um registro só formativo permite dados honestos; um registro que vale nota convida a escrever para o leitor. **Teoria e prática de pesquisa.**
 
-## 2. Proposta de critérios do nível 1
+## 3. Proposta de critérios do nível 1
 
 Cada critério é um **indício** observável no registro do trilha, não uma prova. A coluna "não prova" vai junto para o relatório do professor.
 
@@ -118,9 +351,9 @@ Cada critério é um **indício** observável no registro do trilha, não uma pr
 
 Planejar antes do código pode entrar como indício **positivo** quando aparece, mas nunca como falta quando não aparece. **Opinião desta pesquisa.**
 
-**Decisão provisória (a confirmar com o usuário):** "profundidade do debate" foi operacionalizada como refinar, corrigir, verificar e pedir explicação sobre a mesma subtarefa, lido pelo conteúdo e nunca pela contagem de turnos.
+"Profundidade do debate" foi operacionalizada como refinar, corrigir, verificar e pedir explicação sobre a mesma subtarefa, lido pelo conteúdo e nunca pela contagem de turnos (registro de método, seção 8, item 21).
 
-## 3. Proposta de régua por período (rascunho a validar, nunca regra)
+## 4. Proposta de régua por período (rascunho a validar, nunca regra)
 
 Do B03 (seção 4), amarrada aos RA do B01. A régua sai **dos RA de cada disciplina**, não do número do período. Os períodos abaixo só agrupam os RA típicos.
 
@@ -139,9 +372,9 @@ Do B03 (seção 4), amarrada aos RA do B01. A régua sai **dos RA de cada discip
 - **teoria:** andaime e *fading* (Wood, Bruner e Ross, 1976; Collins, Brown e Newman, 1989) e reversão pela expertise (Kalyuga et al., 2003, B08), todos **por analogia**;
 - **sem apoio empírico direto:** todos os estudos com prompts são de 1º ano (B04, B06).
 
-O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
+O 7º e o 8º período ficam fora. Dos planos, só o de DevOps (7º) foi lido; o Anexo A do PPC traz as ementas, sem RA nem indicadores (B01).
 
-## 4. Uso formativo: recomendação
+## 5. Uso formativo: recomendação
 
 **Recomendação:** o trilha deve servir **primeiro** ao meio do semestre e **primeiro** ao aluno, com estes cuidados.
 1. **Declarar o uso antes do semestre.** Dizer qual dos três vale na disciplina: formativo, parte da avaliação ou prova de uso proibido. Não misturar (B07, cuidado 5).
@@ -153,15 +386,15 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 
 **Grau de certeza:** teoria e prática de pesquisa; nenhum estudo testou o uso formativo de uma trilha de prompts.
 
-## 5. Roteiro de conversa com o pedagogo
+## 6. Roteiro de conversa com o pedagogo
 
-### 5.1 O que mostrar (cerca de 10 minutos)
+### 6.1 O que mostrar (cerca de 10 minutos)
 
 1. Um relatório de exemplo do trilha, com os indícios 1 a 8 marcados e a coluna "não prova".
-2. A régua da seção 3, como rascunho.
+2. A régua da seção 4, como rascunho.
 3. Os três usos possíveis (formativo, avaliativo, prova de infração) e por que a pesquisa recomenda o primeiro.
 
-### 5.2 O que perguntar (todas as perguntas dos blocos, agrupadas)
+### 6.2 O que perguntar (todas as perguntas dos blocos, agrupadas)
 
 **Currículo e alinhamento**
 - O mapa de competências mostra onde cada elemento é internalizado e onde é só mobilizado? Ele existe fora da imagem do PPC? (B01, 5 e 8)
@@ -198,7 +431,7 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 - A trilha deveria voltar ao aluno no meio do semestre, antes de qualquer uso pelo professor? Ler a própria trilha com a rubrica seria aceitável? (B02, 2; B01, 4)
 - Há treino de "como pedir ajuda à IA" em alguma disciplina? (B08, 1)
 
-### 5.3 Onde a literatura discorda ou não decide
+### 6.3 Onde a literatura discorda ou não decide
 
 | Ponto | Lado A | Lado B |
 |---|---|---|
@@ -206,73 +439,72 @@ O 7º e o 8º período ficam fora: os planos não foram lidos (B01).
 | Declarar o uso de IA funciona? | É a base das políticas (AIAS; política da PUCPR) | "Até 74%" dos alunos deixaram a declaração em branco na King's Business School, número de contexto, sem denominador. O medo de punição esteve entre os principais motivos, mesmo com a política prometendo não punir (Gonsalves, 2024; B08, seção 6.4). "Ilusão de fiscalização" (Corbin et al.) |
 | Avaliar o processo resolve a validade? | Saída estrutural (Corbin et al.) | Os mesmos autores dizem que isso avalia outros resultados de aprendizagem |
 
-### 5.4 O que só a prática da PUCPR responde
+### 6.4 O que só a prática da PUCPR responde
 
 - Se a trilha pode virar evidência formal de avaliação, e quem decide.
 - Como a política de IA de cada disciplina convive com o trilha.
 - Os nomes e os limites dos níveis da régua para o BSI.
 - Os critérios de prática local, como "trazer o material do professor", que a literatura não cobre (escopo).
 
-## 6. Lacunas que a pesquisa não fechou
+## 7. Lacunas que a pesquisa não fechou
 
-1. **Nenhum estudo com ferramentas agênticas** em sala, nem com alunos de períodos avançados. É a maior lacuna (B05, B06).
-2. **Nenhum estudo usa a trilha de prompts como instrumento de avaliação com nota**, nem estuda a percepção dos alunos de terem os prompts registrados (B02, B07).
-3. **Produção brasileira:** só trechos de busca, nada lido (B05).
+1. **Nenhum estudo com alunos usando ferramentas agênticas**, e quase nenhum com alunos de períodos avançados. É a maior lacuna (B05, B06; C19 e C20).
+2. **Nenhum estudo avalia o conteúdo do registro de prompts com nota.** Em dois, a **entrega** do registro valeu pontos, para pesquisa (B02, seção 2.3; B05, seção 2.2). Nenhum estuda a percepção dos alunos de terem os prompts registrados por uma ferramenta (B07).
+3. **Produção brasileira:** quatro estudos lidos (B05, seção 5), nenhum com registro automático nem com nota.
 4. **Documentos institucionais não lidos:**
-   - Código Humanitas;
-   - Resolução CNE/CP nº 1/2026;
-   - guia da ANPD;
-   - LGPD.
+   - Código Humanitas da PUCPR;
+   - Parecer CNE/CP nº 15/2026, que fundamenta a Resolução CNE/CP nº 1/2026.
 
-   (B01, B02, B07.)
-5. **Planos do 7º e 8º período** e o mapa de competências em imagem (B01).
-6. **Equidade:** nenhum estudo sobre quem a leitura de prompts prejudica (B07).
-7. **Clássicos não lidos:**
-   - Nelson-Le Gall (1981), p. 231–246 (as definições e o modelo foram lidos);
-   - Kalyuga et al. (2003), que a T&F não libera nem pela CAPES;
-   - TEQSA;
-   - portfólio;
-   - feedback: Hattie e Timperley (2007) e Sadler (1989), que aguardam a CAPES;
-   - Fink.
+   (B01, B02.)
+5. **Planos do 7º e 8º período**, salvo DevOps, e o mapa de competências em imagem (B01).
+6. **Equidade:** nenhum estudo sobre quem a leitura de prompts prejudica (B07, seção 3.2).
+7. **Textos não lidos que dependem da CAPES ou da biblioteca** (seção 9).
 
-   (B02, B03, B04, B07, B08.)
+## 8. Registro de método
 
-## 7. Decisões provisórias de todos os blocos (a confirmar com o usuário)
+Esta seção registra escolhas de método feitas durante a pesquisa. **Não é pauta de revisão:** a pauta são os confrontos da seção 1. A tabela vem da antiga lista de "decisões provisórias". Os itens 1 a 3 foram revistos com o usuário antes da releitura, e o resultado fica registrado.
 
-A revisão é feita uma decisão por vez, em conversa com o usuário. Cada uma termina **confirmada**, **alterada** ou **descartada**, e o resultado fica na última coluna. Antes da revisão eram 21 decisões. A segunda repescagem acrescentou duas, ambas do B08, e o total passou a 23.
-
-| # | Bloco | Decisão | Resultado da revisão |
+| # | Bloco | Escolha de método | Situação |
 |---|---|---|---|
-| 1 | B01 | Os planos de DevOps, Governança de Cibersegurança e Forense estão marcados como de outro curso no índice e não servem de evidência do BSI (instrução da sessão principal; nada apagado). | **Alterada** (revisão de 2026-12-09). Os três planos são evidência do BSI. DevOps é obrigatória do 7º período, cursada adiantada numa turma de Ciência da Computação. Governança de Cibersegurança e Forense não estão na grade obrigatória (portal do aluno) e foram cursadas como eletivas do BSI. A ressalva é que os três planos foram escritos para turmas de outros cursos. |
-| 2 | B02 | Os clássicos de portfólio e diário de bordo não foram lidos; a distinção trilha × portfólio se apoia no traço comum da literatura e em Biggs (2014). | **Alterada** (revisão de 2026-12-14). A trilha não é portfólio porque o portfólio reúne trabalhos, e a trilha registra o processo de um trabalho: um prompt não é um trabalho. Com isso, a distinção não depende dos clássicos, que seguem não lidos. |
-| 3 | B02 | Os clássicos de feedback (Sadler, Hattie e Timperley, Carless e Boud) ficaram fora por orçamento. | **Descartada** (revisão de 2026-12-14). Não era decisão sobre o trilha, era leitura por fazer. Nicol e Macfarlane-Dick e Carless e Boud foram lidos inteiros. Hattie e Timperley e Sadler aguardam a CAPES. |
-| 4 | B03 | A HADT é a base do eixo de agência, apesar de ser um preprint com uma turma. | Pendente |
-| 5 | B03 | Fink, Dreyfus e Sheridan e Verplank não foram lidos; Bloom e Fink entram só como vocabulário do PPC. | Pendente |
-| 6 | B04 | A distinção instrumental × executiva é o enquadramento do nível 1, apoiada em Rinja et al. (2026) e Karabenick e Berger (2013). *Atualização:* conferida em Nelson-Le Gall (1981), p. 227 (B08, seção 6.3). | Pendente |
-| 7 | B04 | O esquema de Ma et al. (2026) entra como vocabulário candidato ao lado da HADT, embora seja preprint. | Pendente |
-| 8 | B05 | Os estudos brasileiros entram só como sinal de lacuna. | Pendente |
-| 9 | B05 | Prather et al. (2023), Becker et al. (2023), Denny et al. (2024), CodeHelp e CodeAid não foram lidos. | Pendente |
-| 10 | B06 | Shao et al. e Rinja et al. (2026) entram como base mesmo sendo preprints. | Pendente |
-| 11 | B06 | As sementes TutorTrace, *Three years with classroom AI* e *From prompts to propositions* não foram lidas. | Pendente |
-| 12 | B07 | Os grupos possivelmente prejudicados entram como hipótese, sem fonte. | Pendente |
-| 13 | B07 | A seção de LGPD não interpreta a lei. | Pendente |
-| 14 | B07 | "Registrar prompts é pouco reativo" é analogia com a meta-análise de *think-aloud*. | Pendente |
-| 15 | B08 | Não tentei entrar pela CAFe; a sessão institucional da CAPES não estava ativa. *Atualização:* o usuário entrou, e a segunda rodada leu o que faltava (B08, seção 6). | Pendente |
-| 16 | B08 | Não resolvo CAPTCHA. *Atualização:* na segunda rodada não houve CAPTCHA. | Pendente |
-| 17 | B08 | O η² de Güner e Er foi recalculado (≈ 0,08–0,09) em vez do publicado (0,81–0,87). | Pendente |
-| 18 | B08 | Gonsalves (2024) entrava como achado de segunda mão, via Corbin et al. *Atualização:* lido; os "até 74%" são número de contexto, sem denominador (B08, seção 6.4). | Pendente |
-| 19 | B08 | Nelson-Le Gall (1981) foi lido só nas p. 224–231 (definições e modelo); as p. 231–246 ficaram fora. | Pendente |
-| 20 | B08 | Bastani et al. (2025) foi lido no PubMed Central, porque a PNAS pediu verificação contra robôs. | Pendente |
-| 21 | B09 | "Profundidade do debate" foi operacionalizada como refinar, corrigir, verificar e pedir explicação, lido pelo conteúdo, nunca pela contagem de turnos. | Pendente |
-| 22 | B09 | Planejar antes do código entra como indício positivo quando aparece, nunca como falta quando não aparece. | Pendente |
-| 23 | B09 | A recomendação é que o primeiro uso seja formativo e voltado ao aluno, e que a avaliação use a trilha como roteiro de conversa. | Pendente |
+| 1 | B01 | Os planos de DevOps, Governança de Cibersegurança e Forense estavam marcados como de outro curso. | **Alterada** (revisão de 2026-12-09). Os três planos são evidência do BSI. DevOps é obrigatória do 7º período, cursada adiantada numa turma de Ciência da Computação. Governança de Cibersegurança e Forense não estão na grade obrigatória (portal do aluno) e foram cursadas como eletivas do BSI. A ressalva é que os três planos foram escritos para turmas de outros cursos. |
+| 2 | B02 | A distinção trilha × portfólio se apoiava no traço comum da literatura e em Biggs (2014). | **Alterada** (revisão de 2026-12-14): a trilha registra o processo de um trabalho, e um prompt não é um trabalho. Paulson, Paulson e Meyer (1991), lidos depois, confirmam (B02, seção 2.1). |
+| 3 | B02 | Os clássicos de feedback ficaram fora por orçamento. | **Descartada** (revisão de 2026-12-14): era leitura por fazer. Nicol e Macfarlane-Dick e Carless e Boud foram lidos inteiros; Hattie e Timperley e Sadler aguardam a CAPES. |
+| 4 | B03 | A HADT é a base do eixo de agência, apesar de ser um preprint com uma turma. | Mantida; é a única escala achada que classifica prompts sem a resposta da IA. |
+| 5 | B03 | Bloom e Fink entram só como vocabulário do PPC. | Mantida. Fink foi lido por fontes secundárias; Dreyfus e Sheridan e Verplank seguem sem acesso (DTIC em manutenção em 2026-12-14 e 2026-12-15). |
+| 6 | B04 | A distinção instrumental × executiva enquadra o nível 1. | Mantida; conferida no original (Nelson-Le Gall, 1981, p. 227). |
+| 7 | B04 | O esquema de Ma et al. (2026) entra como vocabulário candidato ao lado da HADT, embora seja preprint. | Mantida. |
+| 8 | B05 | Os estudos brasileiros entravam só como sinal de lacuna. | Superada: quatro foram lidos inteiros na releitura (B05, seção 5). |
+| 9 | B05 | Prather et al. (2023), Becker et al. (2023), Denny et al. (2024), CodeHelp e CodeAid não tinham sido lidos. | Superada: lidos na releitura; Prather et al. (2023, ITiCSE) em parte (B05, seções 2.5 e 2.8). |
+| 10 | B06 | Shao et al. e Rinja et al. (2026) entram como base mesmo sendo preprints. | Mantida, com o nível D marcado. |
+| 11 | B06 | As sementes TutorTrace, *Three years with classroom AI* e *From prompts to propositions* não tinham sido lidas. | Superada: as três foram lidas na releitura (B06, seções 1.3 a 1.5). |
+| 12 | B07 | Os grupos possivelmente prejudicados entram como hipótese, sem fonte. | Mantida (B07, cuidado 6). |
+| 13 | B07 | A seção de LGPD não interpretava a lei. | Superada: a LGPD e o guia da ANPD foram lidos; a seção confronta a lei com o escopo, sem ser parecer jurídico (B07, seção 3.3). |
+| 14 | B07 | "Registrar prompts é pouco reativo" era analogia com a meta-análise de *think-aloud*. | Em parte superada: McCambridge et al. (2014) foi lido (B07, seção 2.1). Fox et al. (2011) aguarda a CAPES. |
+| 15 | B08 | Não houve tentativa de entrar pela CAFe. | Mantida: quem entra é o usuário. |
+| 16 | B08 | CAPTCHA não é resolvido. | Mantida. |
+| 17 | B08 | O η² de Güner e Er foi recalculado (≈ 0,08–0,09) em vez do publicado (0,81–0,87). | Mantida. |
+| 18 | B08 | Gonsalves (2024) entrava como achado de segunda mão. | Superada: lido; os "até 74%" são número de contexto, sem denominador (B08, seção 6.4). |
+| 19 | B08 | Nelson-Le Gall (1981) foi lido só nas p. 224–231. | Superada: p. 231–242 lidas na releitura; o resto são referências (B04). |
+| 20 | B08 | Bastani et al. (2025) foi lido no PubMed Central, porque a PNAS pediu verificação contra robôs. | Mantida. |
+| 21 | B09 | "Profundidade do debate" é lida pelo conteúdo, nunca pela contagem de turnos (seção 3, indício 2). | Mantida (C1). |
+| 22 | B09 | Planejar antes do código é indício positivo quando aparece, nunca falta quando não aparece. | Mantida (C4). |
+| 23 | B09 | A recomendação é que o primeiro uso seja formativo e voltado ao aluno, e que a avaliação use a trilha como roteiro de conversa (seção 5). | Recomendação desta pesquisa, não decisão do projeto (C8). |
 
-## 8. O que ficou sem acesso
+## 9. O que ficou sem acesso
 
-| Trabalho | Motivo | Peso para as conclusões |
-|---|---|---|
-| Nelson-Le Gall (1981), p. 231–246 | Não lidas; as definições e o modelo (p. 224–231) foram | Baixo |
-| Kalyuga et al. (2003), <https://doi.org/10.1207/S15326985EP3801_4> | A T&F não libera nem pela CAPES | Baixo: uso por analogia |
-| Winne (2010) | A T&F não libera nem pela CAPES | Baixo |
-| Hattie e Timperley (2007), Sadler (1989) | A sessão da CAPES expirou; as cópias abertas não são das editoras nem dos autores | Médio |
-| TEQSA (Lodge et al., 2023) | Site não respondeu (aberto) | Baixo |
+Situação em 2026-12-15. A CAPES estava sem login na última tentativa; os itens marcados com CAPES esperam o usuário entrar.
+
+| Trabalho | Motivo | Peso para as conclusões | Confronto |
+|---|---|---|---|
+| Hattie e Timperley (2007); Sadler (1989); Black e Wiliam (1998), páginas com extração ruim; Wiliam (2011); Boud (2000) | CAPES | Médio | C8 |
+| Teasley (2017) | CAPES | Baixo | C6 |
+| Fox, Ericsson e Best (2011) | CAPES | Baixo | C7 |
+| Campbell (1979) | CAPES | Baixo: conhecido por fontes secundárias | C11 |
+| Pardo e Siemens (2014) | CAPES; sem cópia aberta | Baixo | C9 |
+| Kitto e Knight (2019) | Só resumo; o manuscrito na UTS devolveu 403 | Baixo | C15 |
+| Biggs (1996); Krathwohl (2002) | CAPES | Baixo | C4 |
+| Parasuraman, Sheridan e Wickens (2000); Wood, Bruner e Ross (1976); Kalyuga et al. (2003) | CAPES; só resumo | Baixo: uso por analogia | Seção 4 |
+| Winne (2010) | A T&F não libera nem pela CAPES | Baixo | — |
+| Dreyfus e Dreyfus (1980); Sheridan e Verplank (1978) | DTIC em manutenção (2026-12-14 e 2026-12-15) | Baixo | Seção 4 |
+| Livros: Biggs e Tang; Wiggins e McTighe; Fink; Anderson e Krathwohl; Biggs e Collis; Moon; Perrenoud; Hoffmann; Luckesi; Villas Boas; Scriven (capítulo) | E-books da CAPES ou biblioteca da PUCPR, com login do usuário | Baixo a médio | C4, C21 |
+| Nelson-Le Gall (1985); Karabenick (2004); Veenman (2005); estudo de Utrecht (2025); Ghimire e Edwards (2024) | Sem acesso legítimo (B04, B05) | Baixo | — |
