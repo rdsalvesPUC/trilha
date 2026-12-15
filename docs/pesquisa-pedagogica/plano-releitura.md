@@ -64,11 +64,11 @@ Status: **R** só resumo ou registro; **P** leitura parcial; **N** nunca aberto;
 - Biggs e Collis (1982), SOLO (livro). R
 - Lister et al. (2006), novatos e SOLO (ACM). N
 - Parasuraman, Sheridan e Wickens (2000), *IEEE SMC-A* (IEEE). R
-- Sheridan e Verplank (1978), relatório do MIT. N
+- Sheridan e Verplank (1978), relatório do MIT. N. **Sem acesso por ora:** DTIC em manutenção em 2026-12-14; tentar de novo.
 - Wood, Bruner e Ross (1976), *J Child Psychol Psychiatry* (Wiley). R
-- Collins, Brown e Newman (1989), aprendizagem cognitiva (capítulo; há relatório técnico). S
+- Collins, Brown e Newman (1989), aprendizagem cognitiva (capítulo; há relatório técnico): **Lido** o relatório técnico 403 (1987), no IDEALS (B03, seção 3).
 - Kalyuga et al. (2003), *Educational Psychologist* (T&F; tentar de novo). R
-- Dreyfus e Dreyfus (1980), relatório (aberto no DTIC). N
+- Dreyfus e Dreyfus (1980), relatório (aberto no DTIC). N. **Sem acesso por ora:** DTIC em manutenção em 2026-12-14; tentar de novo.
 - Framework APCP, arXiv 2508.14825: **Lido** (B03, seção 2.3; Yan, 2025).
 - Metamodelo de autonomia, arXiv 2609.06720: **Lido** (B03, seção 2.3; Hasan et al., 2026).
 

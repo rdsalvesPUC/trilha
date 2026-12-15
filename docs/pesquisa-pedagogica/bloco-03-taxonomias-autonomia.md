@@ -32,7 +32,7 @@
 - **Parasuraman, R., Sheridan, T. B. e Wickens, C. D. (2000).** A model for types and levels of human interaction with automation. *IEEE Transactions on Systems, Man, and Cybernetics, Part A*, 30(3), 286–297. <https://doi.org/10.1109/3468.844354>. **Só resumo.**
   - Dividem o que pode ser automatizado em quatro funções: **aquisição** de informação, **análise** de informação, **seleção de decisão e de ação**, e **implementação** da ação. Cada função pode ser automatizada num nível diferente, do manual ao automático. **Teórico.**
   - **Leitura para o trilha:** o modelo separa o que o usuário mistura quando diz "a IA fez". Um aluno do 6º período pode deixar a IA **implementar** (escrever o código) e manter consigo a **seleção da decisão** (qual arquitetura, qual padrão). O eixo "quem decide" é a terceira função do modelo, não as outras. Assim, "a IA escreveu todo o código" não implica, por si, falta de autonomia.
-- Sheridan e Verplank (1978), a escala original de dez níveis, não foi lida; há uma descrição dela de segunda mão no metamodelo da seção 2.3.
+- Sheridan e Verplank (1978), a escala original de dez níveis, não foi lida: o DTIC (ADA057655) estava em manutenção na releitura. Há uma descrição dela de segunda mão no metamodelo da seção 2.3.
 
 ### 2.2 Uma taxonomia de agência no prompt
 
@@ -78,13 +78,27 @@ Duas sementes do plano, lidas inteiras na releitura (2026-12-14). As duas descre
 ## 3. Ajuda que diminui com a experiência (checkpoint 3)
 
 - **Andaime.** Wood, D., Bruner, J. S. e Ross, G. (1976). The role of tutoring in problem solving. *Journal of Child Psychology and Psychiatry*, 17(2), 89–100. <https://doi.org/10.1111/j.1469-7610.1976.tb00381.x>. **Registro.** Introduz o andaime: a ajuda do tutor que permite ao novato atingir um objetivo que não atingiria sozinho. **Teórico com observação** (tutoria de crianças num quebra-cabeça).
-- **Aprendizagem cognitiva.** Collins, A., Brown, J. S. e Newman, S. E. (1989). Cognitive apprenticeship: teaching the crafts of reading, writing, and mathematics. Em L. B. Resnick (Org.), *Knowing, learning, and instruction* (p. 453–494). Erlbaum. **Só fontes secundárias.** Seis métodos: modelagem, *coaching*, andaime **com retirada gradual** (*fading*), articulação, reflexão e exploração. A retirada passa ao aprendiz cada vez mais responsabilidade; articulação e reflexão servem para **tornar o pensamento visível**. **Teórico.**
+- **Aprendizagem cognitiva.** Collins, A., Brown, J. S. e Newman, S. E. (1987). *Cognitive apprenticeship: teaching the craft of reading, writing, and mathematics* (Technical Report n. 403). Center for the Study of Reading, University of Illinois. <https://www.ideals.illinois.edu/items/18043>. **Texto completo na releitura** (versão de relatório do capítulo publicado depois em Resnick, Org., 1989, *Knowing, learning, and instruction*, Erlbaum; as páginas abaixo são as do relatório). **Teórico**, construído a partir de três casos de ensino (ensino recíproco de leitura, facilitação da escrita, resolução de problemas de Schoenfeld).
+  - **Tornar visível o que é interno (p. 4):** nas habilidades cognitivas, o professor "não tem acesso" aos processos do aluno, e o aluno não vê os do especialista; o método existe para trazer esses processos tácitos para fora.
+  - **Seis métodos (p. 16–18):** modelagem, *coaching* e andaime são o núcleo; articulação e reflexão dão ao aluno acesso consciente às próprias estratégias; exploração visa a autonomia também em **formular os problemas**. O andaime é o professor **executar as partes da tarefa que o aluno ainda não dá conta**, com a intenção de que o aluno assuma o máximo possível o quanto antes; exige **diagnóstico preciso** do nível atual. A retirada (*fading*) remove o apoio aos poucos.
+  - **Exploração como fim da retirada (p. 18):** não basta retirar a ajuda na solução; retira-se também na **definição do problema**.
+  - **Reflexão por "replay" (p. 4 e 17):** comparar o próprio processo com o de um especialista, revendo o desempenho gravado em áudio, vídeo ou computador; muitas vezes um *replay* resumido, que destaca o que decidiu o resultado.
+  - **Sequência (p. 18–19):** complexidade e diversidade crescentes, e **o global antes do local**: o aluno pode ser poupado do trabalho de baixo nível em que ainda não tem habilidade para se concentrar no raciocínio de alto nível, desde que construa o modelo do todo.
+  - **Competição (p. 22):** para a comparação servir, compara-se **o processo, não o produto**, "e isso raramente é o caso".
+  - **Leitura para o trilha:**
+    1. **É a justificativa clássica mais direta para ler o processo** em vez do produto ([escopo, seção 1](../escopo.md#objetivo)): o professor não vê o processo cognitivo, e o método depende de vê-lo. O texto fala de ensinar, não de dar nota.
+    2. **A IA ocupa o lugar do andaime, sem retirada nem diagnóstico.** Na definição de Collins et al., andaime é alguém executar a parte que o aluno ainda não faz, com diagnóstico e retirada planejada. Na minha leitura, a IA faz a primeira parte e não faz as outras duas por conta própria; o registro do trilha poderia ser a matéria do diagnóstico, se o professor o usar assim. É hipótese, não achado.
+    3. **"Exploração" sustenta a ponta alta da régua** (seção 4): no fim da retirada, o aluno também formula o problema. Fica próximo do T5 da HADT e da autoridade de "decompor e iniciar" do metamodelo (seção 2.3). Continua sem IA no texto.
+    4. **"O global antes do local"** sustenta, por analogia, deixar a IA executar o baixo nível se o aluno guarda o modelo do todo, como a separação decidir × implementar (seção 2.1). Mas, para os autores, é uma etapa da sequência, não o ponto de chegada.
+    5. **O "replay" é um uso do registro voltado ao aluno**, não ao professor. O escopo põe o relatório nas mãos do professor ([escopo, seção 1](../escopo.md#o-que-o-professor-recebe)); se um dia a trajetória voltar ao aluno para comparação, Collins et al. dão o nome e a razão. O escopo hoje não trata disso.
 - **Efeito de reversão da expertise.** Kalyuga, S., Ayres, P., Chandler, P. e Sweller, J. (2003). The expertise reversal effect. *Educational Psychologist*, 38(1), 23–31. <https://doi.org/10.1207/S15326985EP3801_4>. **Só resumo.** Técnicas de ensino muito eficazes para iniciantes podem perder a eficácia e até **prejudicar** alunos mais experientes. **Empírico de segunda mão** (artigo de síntese dos autores sobre seus experimentos de carga cognitiva).
-- **Dreyfus** (modelo novato–especialista): não lido.
+- **Dreyfus** (modelo novato–especialista): não lido. Na releitura (2026-12-14), o relatório no DTIC (ADA084551) estava em manutenção, e o leitor automático recebeu 403; tentar de novo.
 
 **Teste da inversão da régua.** A literatura sustenta, **por analogia**, a ideia do usuário de que perguntar muito é bom no 1º período e estranho no 6º:
 - andaime e retirada gradual dizem que a ajuda deve diminuir conforme o aluno avança;
 - a reversão da expertise diz que a ajuda que serve ao iniciante pode atrapalhar quem já sabe.
+
+Collins et al. (1987), lido inteiro na releitura, dão a forma mais completa: a retirada termina na exploração, em que o aluno também define o problema.
 
 **Cuidado:** nenhum desses trabalhos estudou IA nem pedidos de ajuda feitos pelo aluno. Eles falam de ajuda **dada pelo professor ou pelo material**. A transferência para "pedidos à IA" é uma interpretação deste bloco, não um achado.
 
@@ -134,7 +148,7 @@ Três regras de leitura que saem do bloco:
 | Fink (2003) | C | Fontes secundárias | Dimensão "aprender a aprender" |
 | Parasuraman, Sheridan e Wickens (2000) | C | Só resumo | Quatro funções; decidir × implementar |
 | Wood, Bruner e Ross (1976) | C | Registro | Andaime |
-| Collins, Brown e Newman (1989) | C | Fontes secundárias | Retirada gradual da ajuda |
+| Collins, Brown e Newman (1987), relatório técnico 403 | C | Texto completo (releitura) | Tornar visível o processo; andaime exige diagnóstico e retirada; exploração inclui formular o problema; comparar processos |
 | Kalyuga et al. (2003) | B | Só resumo | Reversão da expertise |
 | Yan (2025), arXiv 2508.14825 | D | Texto completo (releitura) | APCP: quatro níveis de agência da IA; controle na IA agêntica é compartilhado |
 | Hasan et al. (2026), arXiv 2609.06720 | D | Texto completo (releitura) | Autonomia = executar, decompor, iniciar, reconfigurar; depende da situação |
