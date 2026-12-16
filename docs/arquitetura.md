@@ -10,9 +10,10 @@ flowchart LR
     IA -- UserPromptSubmit --> AD["Adaptador<br/>hooks.json"]
     AD --> N["Núcleo Python<br/>oculta · encadeia hash"]
     N --> R[("trilha/&lt;aluno&gt;/*.jsonl")]
-    G["git commit"] -- pre-commit --> REL["Relatórios .md + .html"]
-    R --> REL
-    REL --> PR(["PR no GitHub<br/>professor lê"])
+    G["git commit"] -- "pre-commit: git add trilha" --> PR(["PR no GitHub"])
+    R --> G
+    PR --> PG["trilha/relatorio.html<br/>lê os registros no navegador"]
+    PG --> P(["Professor"])
 ```
 
 ## Índice
@@ -65,9 +66,9 @@ Python dá um núcleo só, robusto, sem dependências externas.
 
 **Limite das plataformas.** Nem o Claude Code nem o Codex disparam algo quando um PR é aberto, e um PR aberto pelo site do GitHub não roda nada na máquina do aluno.
 
-**Decisão.** O trilha pega carona no **commit**, que sempre acontece antes de o código chegar ao GitHub. O comando que liga a gravação no projeto instala um hook `pre-commit` do Git naquele repositório; a cada commit, o hook atualiza os relatórios na pasta `trilha/` e a inclui no commit.
+**Decisão.** O trilha pega carona no **commit**, que sempre acontece antes de o código chegar ao GitHub. O comando que liga a gravação no projeto instala um hook `pre-commit` do Git naquele repositório; a cada commit, o hook inclui a pasta `trilha/` no commit.
 
-**Como o pre-commit acha o trilha.** Ele roda fora da plataforma, e a pasta do plugin muda a cada versão. O hook de captura grava dentro do próprio pre-commit o Python que o rodou, o caminho do `cli.py` e o autor, e o reescreve quando mudam. Se o código não estiver lá, o pre-commit só inclui a pasta; falha no relatório vai para `trilha-errors.log` na pasta do Git. O commit nunca é barrado.
+**O pre-commit só faz `git add -- trilha`.** Não roda Python nem gera nada, então não depende de onde o plugin está e não tem como barrar o commit. Quem escreve a página do relatório e a lista de integrantes é o hook de captura (seção 8).
 
 **Por quê.**
 
@@ -223,50 +224,49 @@ O aluno não precisa decorar nada: pode pedir em linguagem natural ("liga o tril
 | `/trilha:desligar` | `disable` | Para de gravar **só para quem rodou**, neste projeto: grava um arquivo na pasta do Git do clone, que nunca é commitado; o marcador e os colegas não são afetados. O que já foi gravado fica. Ajuda a "não dar medo". |
 | `/trilha:ocultar` | `redact` | Ocultação manual de um trecho, registrada (seção 5). |
 | `/trilha:buscar` | `search` | Acha prompts passados por palavra e mostra data, sessão e texto. A IA lê só o resultado: poucos tokens, só quando o aluno pede. |
-| `/trilha:relatorio` | `report` | Gera o relatório agora e abre, para o aluno ver antes de commitar (o pre-commit também gera). |
+| `/trilha:relatorio` | `report` | Abre o relatório do projeto, com os registros já carregados, numa cópia fora do projeto. |
 | `/trilha:verificar` | `verify` | Confere a cadeia de hashes e diz se algo foi alterado. |
 
 O formato do atalho no Codex (menção da skill) segue a convenção da plataforma.
 
 **Fora do MVP:** um comando de status (o `ligar` já informa) e exportação para outros formatos (o navegador imprime em PDF).
 
-**Nenhum comando depende do modelo.** Todos são código Python determinístico; o atalho só faz a IA rodar o script no lugar da pessoa. O relatório que vai no PR é gerado pelo pre-commit, sem IA.
+**Nenhum comando depende do modelo.** Todos são código Python determinístico; o atalho só faz a IA rodar o script no lugar da pessoa. O relatório é uma página fixa que lê os registros, sem IA.
 
 ## 8. Relatório por PR e camada de leitura
 
-### Dois formatos, os dois commitados pelo pre-commit
+### Uma página fixa, que lê os registros
 
-| Formato | Para quê | Como se abre |
-|---|---|---|
-| **Markdown** (`.md`) | Relatório oficial da entrega | O professor clica no arquivo dentro do PR; o GitHub mostra formatado. |
-| **HTML** (`.html`), arquivo único com estilo e filtros embutidos | Relatório completo, na linha dos relatórios de cobertura | Baixar ou clonar o repositório e dar dois cliques; abre offline, sem IA, sem Python, sem instalar nada. |
+O relatório é `trilha/relatorio.html`: um arquivo único, com estilo e código embutidos, que **não guarda dados**. O professor baixa ou clona o projeto (ele já precisa fazer isso para executá-lo), abre a página com dois cliques e escolhe a pasta `trilha`. A página lê os registros no próprio navegador, sem enviar nada, e funciona offline, sem IA, sem Python e sem instalar nada.
 
-**Por quê.** O GitHub não renderiza HTML: clicar num `.html` no PR mostra o código-fonte. O padrão de mercado dos relatórios de cobertura é o mesmo: resumo em Markdown no PR e HTML completo fora dele (o ReportGenerator tem uma saída em Markdown para o GitHub; Codecov e Coveralls comentam um resumo em Markdown com link). O HTML é commitado para que **ler o relatório nunca dependa de abrir uma IA nem de rodar o trilha**: nem o professor nem ninguém.
+**Por quê.** Um relatório do projeto inteiro precisa dos registros de todos os alunos. Se fosse gerado a cada commit, cada aluno o reescreveria na sua branch, com os dados que tem, e quase todo merge daria conflito. A página é o mesmo arquivo para todo mundo: o Git não vê diferença, venha de qual aluno vier. O hook de captura a escreve e nunca a troca por uma versão mais antiga. O custo é que o GitHub não mostra o relatório no site: clicar num `.html` mostra o código-fonte.
 
-**Custo aceito:** os relatórios são regenerados a cada commit e o histórico do Git cresce um pouco (dezenas a centenas de KB por relatório num trabalho de faculdade).
-
-### Branch no lugar do PR
-
-Na hora do commit o PR muitas vezes nem existe, e descobrir o número exigiria consultar o GitHub. Pela regra "uma tarefa = uma branch = um PR", **a branch faz o papel do PR**: um relatório por aluno e por branch.
+**Quem participa.** O hook de captura grava em `trilha/integrantes.json` os colaboradores do repositório no GitHub. Ele faz isso ao ligar e, depois, no máximo uma vez por dia. Assim o relatório mostra também quem nunca mandou um prompt. O professor pode ocultar quem não é aluno.
 
 ```
 trilha/
 ├── config.json                        ← marcador: o trilha está ligado neste projeto
+├── relatorio.html                     ← o relatório (igual para todos, sem dados)
+├── integrantes.json                   ← colaboradores do repositório no GitHub
 └── aluno123/
-    ├── 2026-12-04_a1b2.jsonl          ← registro de uma sessão
-    ├── feat-login.md                  ← relatório da branch (lido no GitHub)
-    └── feat-login.html                ← relatório completo da branch
+    └── 2026-12-04_a1b2.jsonl          ← registro de uma sessão
 ```
-
-- Segue o fallback do escopo sozinho: quem usa branch tem um relatório por branch (= por PR); quem trabalha direto na `main` tem um relatório só, fatiado por dia, e o próprio relatório mostra ao professor que não houve branch.
-- Em grupo, cada aluno gera só os próprios arquivos: sem conflito de merge num relatório compartilhado.
-- O nome da branch vira nome de arquivo trocando `/` (e outros caracteres especiais) por `-`.
-- O corte usa o campo `branch` de cada linha. Cada commit regenera todos os relatórios do autor, para que sempre correspondam ao registro do mesmo commit; sem prompt novo, o arquivo não muda.
 
 ### O que o relatório mostra (MVP: organização, sem análise)
 
-1. **Cabeçalho:** aluno, branch, período (primeiro ao último prompt), número de sessões e de prompts, plataformas, arquivos enviados à IA, ocultações (automáticas e manuais) e o resultado da verificação de integridade (íntegro / alterado).
-2. **Linha do tempo:** sessão por sessão; cada prompt com hora, intervalo desde o anterior, modo (ex.: *plan*), arquivos enviados e texto. Prompts longos ficam recolhidos e abrem com um clique.
+O trilha apoia o acompanhamento formativo e nunca dá nem tira ponto por número. Os números servem para o professor achar onde ler. Não há meta, semáforo nem ranking.
+
+1. **Projeto:**
+   - Período e integridade (a página confere a cadeia de hashes).
+   - Pessoas, prompts, sessões, dias com atividade, branches, prompts com arquivos e ocultações (automáticas e manuais).
+   - Participação: uma linha por pessoa, com prompts, sessões, dias ativos, primeiro e último dia.
+   - Atividade no tempo: uma faixa de dias por pessoa.
+   - Busca em todos os prompts.
+2. **Pessoa:** quebra por branch, atividade no tempo por branch e lista de sessões (início, duração, prompts, branch e plataforma).
+3. **Branch:** quebra por dia. **Dia:** as sessões daquele dia.
+4. **Sessão:** os prompts, com hora, intervalo desde o anterior, arquivos enviados e texto. Os longos ficam recolhidos.
+
+Toda tabela se ordena clicando no cabeçalho.
 
 ### Camada de leitura no MVP
 
@@ -274,7 +274,7 @@ trilha/
 |---|---|
 | Busca | Comando `/trilha:buscar` |
 | Linha do tempo | O próprio relatório |
-| Exportação | O relatório: Markdown no PR, HTML commitado, PDF pela impressão do navegador |
+| Exportação | PDF pela impressão do navegador (abre os prompts recolhidos) |
 | Pontos de virada | Sessão dedicada (como no escopo) |
 
 ### GitHub Pages: descartado
@@ -285,7 +285,7 @@ Publicar o HTML no Pages por CI (GitHub Actions) daria um link direto no PR, mas
 - **Permissão:** no GitHub Classroom o repositório é da organização da faculdade; o aluno não é administrador e não consegue ligar o Pages.
 - **Exclusividade:** cada repositório tem um único site Pages. O trilha tomaria do aluno uma funcionalidade do GitHub que ele pode querer usar para outra coisa.
 
-Guardar o HTML como anexo da execução do CI é privado, mas obriga a baixar e descompactar um `.zip`: não é melhor que o HTML commitado.
+Guardar o HTML como anexo da execução do CI é privado, mas obriga a baixar e descompactar um `.zip`: não é melhor que a página commitada.
 
 ## 9. Empacotamento e caminho até o `0.1.0`
 
@@ -315,6 +315,6 @@ trilha/  (este repositório)
 1. **Protótipo de captura (descartável)** — feito em 2026-12-07. As cinco perguntas estão respondidas em [distribuicao.md](distribuicao.md#o-que-o-protótipo-mostrou), com payloads em [anexo-payloads.md](anexo-payloads.md).
 2. **Núcleo:** registro, ocultação (gitleaks + lista brasileira), hash encadeado, com testes.
 3. **Adaptadores e empacotamento:** manifestos, `hooks.json`, `ligar`/`desligar`, pre-commit.
-4. **Leitura:** relatórios Markdown e HTML, `buscar`, `verificar`, `ocultar` — feito em 2026-12-08.
+4. **Leitura:** a página do relatório, a lista de integrantes, `buscar`, `verificar` e `ocultar` (Sessão 7).
 5. **Uso real:** o mantenedor usa o trilha no próprio repositório como benchmark; testa a hipótese "só os prompts bastam".
 6. **Lançamento do `0.1.0`:** `CHANGELOG`, tag e instruções de instalação.

@@ -51,7 +51,7 @@ Two layers, built in this order: first for personal use (the author as benchmark
 
 ## How it will work
 
-> Planned design. Recording, reports and search already work on Claude Code and Codex; turning points do not yet.
+> Planned design. Recording, the report and search already work on Claude Code and Codex; turning points do not yet.
 
 ```mermaid
 flowchart LR
@@ -127,7 +127,7 @@ codex plugin add trilha@trilha
 Inside the project (a Git repository), ask "liga o trilha neste projeto" ("turn trilha on in this project") or use the shortcut: `/trilha:ligar` on Claude Code, `$` → **ligar** on Codex.
 
 - From then on, each prompt becomes a line in `trilha/<your-username>/`, with sensitive data already redacted.
-- Every commit takes the `trilha/` folder with it, reports updated. You see everything in the diff before handing in.
+- Every commit takes the `trilha/` folder with it. You see everything in the diff before handing in.
 - To stop: "desliga o trilha" (`/trilha:desligar`). It applies only to you: your teammates keep recording, and what was already recorded stays in the project.
 - A teammate who clones a project with trilha enabled, and has trilha installed, records too, in their own folder.
 
@@ -137,12 +137,12 @@ Ask in plain language or use the shortcut (on Codex, `$` → the name):
 
 | Shortcut | What for |
 |---|---|
-| `/trilha:relatorio` (report) | Generates the report now, opens it in the browser and shows the last recorded prompt. |
+| `/trilha:relatorio` (report) | Opens the project report in the browser and shows your last recorded prompt. |
 | `/trilha:buscar` (search) | Finds past prompts by word. |
 | `/trilha:verificar` (verify) | Tells whether the record was altered. |
 | `/trilha:ocultar` (redact) | Hides an excerpt the automatic redaction missed. The record shows that something was redacted, not what. What was already committed stays in the Git history. |
 
-There is one report per student and per branch in `trilha/<your-username>/`: the `.md` opens on GitHub itself; the `.html`, with search and filters, opens with a double click once the repository is downloaded. Reports are in Portuguese.
+The project report is `trilha/relatorio.html`. Once the repository is downloaded, open it with a double click and choose the `trilha` folder. The page shows who took part, activity over time and each session down to the prompt text. The logs are read only by the browser and nothing is sent anywhere. It also lists the repository's collaborators on GitHub, including anyone who never sent a prompt. The numbers help you find where to read; they are not a grade. The report is in Portuguese.
 
 ---
 
@@ -171,7 +171,7 @@ The survey of how each platform installs and distributes is in [docs/distribuica
 
 ## Status and next steps
 
-**In development.** Recording (with sensitive data redaction and a hash chain) and reading (reports, search, verification) already work on Claude Code and Codex ([install](#install)); real use is still missing before the release. The first released version will be `0.1.0`.
+**In development.** Recording (with sensitive data redaction and a hash chain) and reading (report, search, verification) already work on Claude Code and Codex ([install](#install)); real use is still missing before the release. The first released version will be `0.1.0`.
 
 Next steps (full list in [docs/decisoes.md](docs/decisoes.md#em-aberto), Portuguese):
 

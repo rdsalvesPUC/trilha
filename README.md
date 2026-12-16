@@ -51,7 +51,7 @@ Duas camadas, construídas nesta ordem: primeiro para uso próprio (o autor como
 
 ## Como vai funcionar
 
-> Desenho planejado. A gravação, os relatórios e a busca já funcionam no Claude Code e no Codex; os pontos de virada ainda não.
+> Desenho planejado. A gravação, o relatório e a busca já funcionam no Claude Code e no Codex; os pontos de virada ainda não.
 
 ```mermaid
 flowchart LR
@@ -127,7 +127,7 @@ codex plugin add trilha@trilha
 Dentro do projeto (um repositório Git), peça "liga o trilha neste projeto" ou use o atalho: `/trilha:ligar` no Claude Code, `$` → **ligar** no Codex.
 
 - A partir daí, cada prompt vira uma linha em `trilha/<seu-usuário>/`, já com os dados sensíveis ocultados.
-- Cada commit leva a pasta `trilha/` junto, com os relatórios atualizados. Você vê tudo no diff antes de entregar.
+- Cada commit leva a pasta `trilha/` junto. Você vê tudo no diff antes de entregar.
 - Para parar: "desliga o trilha" (`/trilha:desligar`). Vale só para você: os colegas do grupo continuam gravando, e o que já foi gravado continua no projeto.
 - Colega que clona um projeto com o trilha ligado, e tem o trilha instalado, também grava, na própria pasta.
 
@@ -137,12 +137,12 @@ Peça em linguagem natural ou use o atalho (no Codex, `$` → o nome):
 
 | Atalho | Para quê |
 |---|---|
-| `/trilha:relatorio` | Gera o relatório agora, abre no navegador e mostra o último prompt gravado. |
+| `/trilha:relatorio` | Abre no navegador o relatório do projeto e mostra o seu último prompt gravado. |
 | `/trilha:buscar` | Acha prompts passados por palavra. |
 | `/trilha:verificar` | Diz se o registro foi alterado. |
 | `/trilha:ocultar` | Esconde um trecho que escapou da ocultação automática. Fica registrado que houve ocultação, não o quê. O que já foi commitado continua no histórico do Git. |
 
-Há um relatório por aluno e por branch em `trilha/<seu-usuário>/`: o `.md` abre no próprio GitHub; o `.html`, com busca e filtros, abre com dois cliques depois de baixar o repositório.
+O relatório do projeto fica em `trilha/relatorio.html`. Depois de baixar o repositório, abra com dois cliques e escolha a pasta `trilha`. A página mostra quem participou, a atividade no tempo e cada sessão até o texto dos prompts. Os registros são lidos só pelo navegador, sem enviar nada. Ela também lista os colaboradores do repositório no GitHub, inclusive quem nunca mandou um prompt. Os números servem para achar onde ler, não para dar nota.
 
 ---
 
@@ -171,7 +171,7 @@ O levantamento de como cada plataforma instala e distribui está em [docs/distri
 
 ## Estado e próximos passos
 
-**Em construção.** A gravação (com ocultação de dados sensíveis e hash encadeado) e a leitura (relatórios, busca, verificação) já funcionam no Claude Code e no Codex ([instalação](#instalação)); falta o uso real antes do lançamento. A primeira versão lançada será a `0.1.0`.
+**Em construção.** A gravação (com ocultação de dados sensíveis e hash encadeado) e a leitura (relatório, busca, verificação) já funcionam no Claude Code e no Codex ([instalação](#instalação)); falta o uso real antes do lançamento. A primeira versão lançada será a `0.1.0`.
 
 Próximos passos (lista completa em [docs/decisoes.md](docs/decisoes.md#em-aberto)):
 
