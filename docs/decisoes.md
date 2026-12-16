@@ -4,6 +4,20 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 
 ---
 
+## 2026-12-16 — Revisão do C1: contagens só orientam
+
+**Como chegamos aqui.** Primeira revisão dos confrontos da [pesquisa pedagógica](pesquisa-pedagogica/bloco-09-sintese.md#c1-ler-como-o-diálogo-evoluiu-não-contar): o C1 pergunta se contar prompts e sessões mostra se o aluno debateu o projeto com a IA.
+
+**O que a literatura mostra.** Não há conclusão. O mesmo número aponta para lados opostos: num estudo, quem mandou mais prompts corrigia mais a IA; em outro, quem mandou mais prompts era quem tinha menos experiência. Isolado, o número não diz nada; o que distingue os alunos está no conteúdo.
+
+**Decisão (mantenedor).**
+
+- O trilha apoia o acompanhamento formativo: é o professor olhando o andamento do aluno e dando retorno. Nunca dá nem tira ponto por nada objetivo, como a quantidade de prompts.
+- As contagens de prompts e de sessões ficam no relatório **só como orientação** para o professor, nunca como indício.
+- A página de apresentação explica isso ao aluno: os números não são indício, e manipulá-los não traz vantagem. A página também usa a pesquisa e a bibliografia para mostrar por que o trilha funciona como funciona ([escopo, seção 5](escopo.md#adoção-apresentação-e-incentivo)).
+
+---
+
 ## 2026-12-08 — Sessão 6: adaptadores e empacotamento
 
 **Como chegamos aqui.** Etapa 3 do caminho até o `0.1.0`: o adaptador ([`src/hook.py`](../src/hook.py)), os manifestos, `ligar`/`desligar` ([`src/cli.py`](../src/cli.py)) e o pre-commit. Testado de verdade nos apps do Claude e do Codex, instalando a partir da branch no GitHub ([resultado](distribuicao.md#o-que-o-teste-do-plugin-mostrou)).

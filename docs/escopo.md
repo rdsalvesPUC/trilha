@@ -219,6 +219,9 @@ Dois públicos, duas conquistas:
 - **Alunos:** conquistados garantindo que o trilha **não dê medo**. "Vamos instalar algo que registra tudo o que você digita para a IA" deixa qualquer um desconfiado. Argumentos iniciais:
   - **O trilha é para você se avaliar**, não só para o professor te avaliar. Não é monitoramento que leva a crítica: você lê o relatório antes de entregar e vê se está trabalhando mal. Vale para a faculdade, o estágio, projetos pessoais.
   - **O trilha passa o seu modelo mental adiante.** Se você constrói bem com a IA e os colegas do grupo não, eles podem ver como você cria contexto, instrui, questiona e faz o setup antes de pedir.
+  - **Os números não dizem nada sozinhos.** O relatório mostra quantos prompts e sessões houve, mas isso só orienta o professor sobre onde olhar. Muitos prompts podem ser debate ou inexperiência, e a pesquisa não conclui nada sobre a contagem. Inflar ou enxugar os números não traz vantagem ([decisões, revisão do C1](decisoes.md#2026-12-16--revisão-do-c1-contagens-só-orientam)).
+
+A página também mostra **por que** o trilha funciona como funciona, com a [pesquisa pedagógica](pesquisa-pedagogica/bloco-09-sintese.md) e a bibliografia que a fundamentam.
 
 **Incentivo pela nota: ideia registrada, fora do escopo de desenvolvimento.** Conversando com alunos (não com professores), surgiu a ideia de atrelar parte da nota de cada avaliação ao uso do trilha. O mantenedor reconhece que é agressiva e não sabe se é boa. Limites já claros:
 
