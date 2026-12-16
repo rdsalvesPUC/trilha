@@ -35,6 +35,8 @@ details summary{cursor:pointer;color:var(--acc)}
 input[type=search]{padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);width:280px}
 mark{background:var(--mark);color:inherit}
 .pick{border:2px dashed var(--line);border-radius:8px;padding:32px;text-align:center;margin-top:24px}
+.pick button{font:inherit;font-size:16px;padding:10px 20px;border:0;border-radius:6px;background:var(--acc);color:#fff;cursor:pointer}
+.pick code{overflow-wrap:anywhere}
 @media print{.crumbs a,input,button{display:none}}
 </style>
 </head>
@@ -88,13 +90,20 @@ async function load(files){
 }
 
 function pick(){
-  $('#app').innerHTML=`<h1>Trilha do projeto</h1><div class="pick"><p>Para ver a trilha, escolha a pasta <b>trilha</b> deste projeto.</p>
-  <input type="file" id="dir" webkitdirectory multiple><p class="mute">Os arquivos são lidos só por este navegador, neste computador. Nada é enviado.</p></div>`;
+  // This page lives inside the trilha folder: point at it, with the path the browser knows.
+  const here=decodeURIComponent(location.pathname).replace(/^\/(\w:)/,'$1').split('/').slice(0,-1);
+  const folder=location.protocol==='file:'?here.join(here[0]?.endsWith(':')?'\\':'/'):'';
+  $('#app').innerHTML=`<h1>Trilha do projeto</h1><div class="pick">
+  <p>Escolha a pasta <b>trilha</b>: é a pasta onde está este arquivo${folder?`:<br><code>${esc(folder)}</code>`:''}.</p>
+  <p>Também serve escolher a pasta do projeto inteiro, que tem a pasta trilha dentro.</p>
+  <p><button id="choose">Escolher a pasta</button><input type="file" id="dir" webkitdirectory multiple hidden></p>
+  <p class="mute">O navegador vai pedir confirmação para "fazer upload": os arquivos são lidos só por esta página, neste computador. Nada é enviado.</p></div>`;
+  $('#choose').onclick=()=>$('#dir').click();
   $('#dir').onchange=async e=>{const files={};
     for(const f of e.target.files){const parts=f.webkitRelativePath.split('/');
-      if(f.name==='integrantes.json'||(f.name.endsWith('.jsonl')&&parts.length>=3))files[parts.slice(-2).join('/')]=await f.text();}
-    if(!Object.keys(files).some(n=>n.endsWith('.jsonl'))){alert('Nenhum registro encontrado. Escolha a pasta trilha que fica na raiz do projeto.');return}
-    files['integrantes.json']=files['integrantes.json']||files[Object.keys(files).find(n=>n.endsWith('/integrantes.json'))];
+      if(f.name.endsWith('.jsonl')&&parts.at(-3)==='trilha')files[parts.slice(-2).join('/')]=await f.text();
+      else if(f.name==='integrantes.json'&&parts.at(-2)==='trilha')files['integrantes.json']=await f.text();}
+    if(!Object.keys(files).some(n=>n.endsWith('.jsonl'))){alert('Nenhum registro do trilha nesta pasta. Escolha a pasta trilha, onde está este arquivo.');return}
     load(files)};
 }
 
