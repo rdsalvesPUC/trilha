@@ -58,7 +58,9 @@ def capture(payload, platform, data_dir):
            author=author, prompt=prompt, files=files,
            branch=project.run("git", "branch", "--show-current", cwd=root) or None,
            mode=payload.get("permission_mode"))
-    project.install_pre_commit(root, author)
+    project.install_pre_commit(root)
+    project.install_page(root)
+    project.refresh_members(root)
 
 
 def main():

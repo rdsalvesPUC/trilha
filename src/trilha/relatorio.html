@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="trilha-page" content="1">
+<title>Trilha do projeto</title>
+<!-- Written by trilha. This page holds no data: it reads the logs of the trilha
+     folder when opened, so it is the same file for every student. -->
+<style>
+:root{--bg:#fff;--fg:#1f2328;--mute:#59636e;--line:#d1d9e0;--soft:#f6f8fa;--acc:#0969da;--bad:#cf222e;--ok:#1a7f37;--mark:#fff8c5;--h0:#ebedf0;--h1:#9be9a8;--h2:#40c463;--h3:#30a14e;--h4:#216e39}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--mute:#9198a1;--line:#3d444d;--soft:#151b23;--acc:#4493f8;--bad:#f85149;--ok:#3fb950;--mark:#4d3800;--h0:#161b22;--h1:#0e4429;--h2:#006d32;--h3:#26a641;--h4:#39d353}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1200px;margin:0 auto;padding:24px}
+h1{font-size:22px;margin:0 0 4px}h2{font-size:16px;margin:28px 0 8px}
+.mute{color:var(--mute)}.ok{color:var(--ok)}.bad{color:var(--bad)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:16px 0}
+.card{border:1px solid var(--line);border-radius:6px;padding:10px 12px;background:var(--soft)}
+.card b{display:block;font-size:22px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+th{cursor:pointer;user-select:none;color:var(--mute);font-weight:600;background:var(--soft)}
+th.sorted::after{content:" ▾"}th.sorted.up::after{content:" ▴"}
+tbody tr.go{cursor:pointer}tbody tr.go:hover{background:var(--soft)}
+td.text{white-space:normal;text-align:left}
+button.link{background:none;border:0;padding:0;color:var(--acc);cursor:pointer;font:inherit}
+.crumbs{margin:0 0 16px;font-size:15px}.crumbs a{color:var(--acc);cursor:pointer}
+.heat{display:grid;gap:2px;align-items:center;overflow-x:auto;padding-bottom:4px}
+.heat i{width:12px;height:12px;border-radius:2px;background:var(--h0);display:block}
+.heat .who{font-size:12px;padding-right:8px;white-space:nowrap}
+.p{border-bottom:1px solid var(--line);padding:8px 0;display:grid;grid-template-columns:110px 1fr;gap:12px}
+.p .when{color:var(--mute);font-size:12px;overflow-wrap:anywhere}.p pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:0;font:inherit}
+details summary{cursor:pointer;color:var(--acc)}
+input[type=search]{padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);width:280px}
+mark{background:var(--mark);color:inherit}
+.pick{border:2px dashed var(--line);border-radius:8px;padding:32px;text-align:center;margin-top:24px}
+@media print{.crumbs a,input,button{display:none}}
+</style>
+</head>
+<body><main><div id="app"></div></main>
+<script>
+// Filled in only when the `relatorio` command opens a copy: {"author/file.jsonl": text}.
+const FILES=/*FILES*/null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]);
+const uniq=a=>[...new Set(a)];
+const fold=s=>s.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+const fmtDay=d=>d.slice(8,10)+'/'+d.slice(5,7)+'/'+d.slice(0,4);
+const num=n=>n.toLocaleString('pt-BR');
+const dur=s=>{s=Math.round(s/60);return s<60?s+' min':Math.floor(s/60)+' h '+String(s%60).padStart(2,'0')};
+const MARKER=/\*dado ocultado: [^*\n]*\*/g;
+const marked=s=>esc(s).replace(/\*dado ocultado: [^*\n]*\*/g,m=>`<mark>${m}</mark>`);
+const LONG=600;
+
+// The same canonical JSON as record.entry_hash: sorted keys, no spaces, no ASCII escaping.
+const canon=v=>Array.isArray(v)?'['+v.map(canon).join(',')+']':
+  v&&typeof v==='object'?'{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canon(v[k])).join(',')+'}':JSON.stringify(v);
+async function sha256(text){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(text));
+  return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}
+
+let P=[],people=[],listed=null,broken=[],checked=true,path=[];
+const hidden=new Set(JSON.parse((()=>{try{return localStorage.getItem('trilha-ocultos')}catch{return null}})()||'[]'));
+const saveHidden=()=>{try{localStorage.setItem('trilha-ocultos',JSON.stringify([...hidden]))}catch{}};
+
+async function load(files){
+  checked=!!(window.crypto&&crypto.subtle);
+  for(const name of Object.keys(files).filter(n=>n.endsWith('.jsonl')).sort()){
+    const author=name.split('/').at(-2),lines=files[name].split('\n').filter(x=>x.trim());
+    let prev='',bad=0,last=null;
+    for(const [i,line] of lines.entries()){
+      let e;try{e=JSON.parse(line)}catch{bad=bad||i+1;continue}
+      if(checked&&!bad){const{hash,...body}=e;if(e.prev!==prev||hash!==await sha256(canon(body)))bad=i+1;prev=hash}
+      if(typeof e.ts!=='string'||typeof e.prompt!=='string')continue;
+      const when=new Date(e.ts);
+      P.push({a:author,file:name,t:e.ts,day:e.ts.slice(0,10),hm:e.ts.slice(11,16),
+        g:last?(when-last)/1000:null,b:e.branch||'sem branch',p:e.platform==='codex'?'Codex':e.platform==='claude-code'?'Claude Code':String(e.platform),
+        x:e.prompt,f:(e.files||[]).map(f=>String(f.path||f.name)),auto:(e.prompt.match(MARKER)||[]).length,manual:(e.manual_redactions||[]).length});
+      last=when;
+    }
+    if(bad)broken.push(`${name}, linha ${bad}`);
+  }
+  P.sort((x,y)=>new Date(x.t)-new Date(y.t));
+  try{listed=JSON.parse(files['integrantes.json']).collaborators}catch{}
+  people=uniq([...P.map(p=>p.a),...(listed||[])]).sort();
+  render();
+}
+
+function pick(){
+  $('#app').innerHTML=`<h1>Trilha do projeto</h1><div class="pick"><p>Para ver a trilha, escolha a pasta <b>trilha</b> deste projeto.</p>
+  <input type="file" id="dir" webkitdirectory multiple><p class="mute">Os arquivos são lidos só por este navegador, neste computador. Nada é enviado.</p></div>`;
+  $('#dir').onchange=async e=>{const files={};
+    for(const f of e.target.files){const parts=f.webkitRelativePath.split('/');
+      if(f.name==='integrantes.json'||(f.name.endsWith('.jsonl')&&parts.length>=3))files[parts.slice(-2).join('/')]=await f.text();}
+    if(!Object.keys(files).some(n=>n.endsWith('.jsonl'))){alert('Nenhum registro encontrado. Escolha a pasta trilha que fica na raiz do projeto.');return}
+    files['integrantes.json']=files['integrantes.json']||files[Object.keys(files).find(n=>n.endsWith('/integrantes.json'))];
+    load(files)};
+}
+
+function stats(ps){const d=uniq(ps.map(p=>p.day)).sort();
+  return{n:ps.length,s:uniq(ps.map(p=>p.file)).length,d:d.length,from:d[0],to:d.at(-1)}}
+const sess=file=>{const ps=P.filter(p=>p.file===file);return{file,ps,start:ps[0].t,secs:(new Date(ps.at(-1).t)-new Date(ps[0].t))/1000}};
+const sessLabel=x=>fmtDay(x.start.slice(0,10))+' '+x.start.slice(11,16);
+
+// Sortable table. cols: [title, value for sorting, html (optional)].
+function table(cols,items,onclick){
+  const id='t'+Math.random().toString(36).slice(2);let key=null,up=false;
+  setTimeout(draw,0);
+  function draw(){const t=document.getElementById(id);if(!t)return;
+    const rows=items.map((r,i)=>[r,i]);
+    if(key!==null)rows.sort(([a],[b])=>{const x=cols[key][1](a),y=cols[key][1](b);return(x>y?1:x<y?-1:0)*(up?1:-1)});
+    t.innerHTML='<thead><tr>'+cols.map((c,i)=>`<th data-i="${i}" class="${i===key?'sorted'+(up?' up':''):''}">${c[0]}</th>`).join('')+'</tr></thead><tbody>'+
+      rows.map(([r,i])=>`<tr data-i="${i}" class="${onclick?'go':''}">`+cols.map(c=>`<td${c[3]?' class="text"':''}>${c[2]?c[2](r):esc(c[1](r)??'—')}</td>`).join('')+'</tr>').join('')+'</tbody>';
+    t.querySelectorAll('th').forEach(th=>th.onclick=()=>{const i=+th.dataset.i;up=key===i?!up:false;key=i;draw()});
+    if(onclick)t.querySelectorAll('tbody tr').forEach(tr=>tr.onclick=e=>{if(e.target.tagName!=='BUTTON')onclick(items[+tr.dataset.i])});}
+  return `<table id="${id}"></table>`}
+
+function heat(ps,rows,keyf){
+  const all=P.map(p=>p.day).sort(),days=[];if(!all.length)return '';
+  for(let d=new Date(all[0]+'T12:00Z');d<=new Date(all.at(-1)+'T12:00Z');d.setUTCDate(d.getUTCDate()+1))days.push(d.toISOString().slice(0,10));
+  let h=`<div class="heat" style="grid-template-columns:auto repeat(${days.length},12px)">`;
+  for(const r of rows){const c={};for(const p of ps)if(keyf(p)===r)c[p.day]=(c[p.day]||0)+1;
+    h+=`<span class="who">${esc(r)}</span>`+days.map(d=>{const n=c[d]||0,l=!n?0:n<10?1:n<40?2:n<100?3:4;return `<i title="${fmtDay(d)}: ${n} prompts" style="background:var(--h${l})"></i>`}).join('')}
+  return h+`</div><div class="mute" style="font-size:12px">${fmtDay(days[0])} a ${fmtDay(days.at(-1))}. Cada quadrado é um dia; passe o mouse para ver quantos prompts.</div>`}
+
+const sessCols=[['Sessão',x=>x.start,sessLabel],['Duração',x=>x.secs,x=>dur(x.secs)],['Prompts',x=>x.ps.length],
+  ['Branch',x=>uniq(x.ps.map(p=>p.b)).join(', ')],['Plataforma',x=>uniq(x.ps.map(p=>p.p)).join(', ')]];
+const toSession=x=>go([...path.filter(s=>s[0]!=='s'),['s',sessLabel(x),p=>p.file===x.file]]);
+function go(p){path=p;render();scrollTo(0,0)}
+function crumbs(){const parts=[['Projeto'],...path];
+  return '<div class="crumbs">'+parts.map((x,i)=>i<parts.length-1?`<a data-i="${i}">${esc(x[0]==='Projeto'?'Projeto':x[1])}</a>`:`<b>${esc(i?x[1]:'Projeto')}</b>`).join(' › ')+'</div>'}
+
+function overview(){
+  const st=stats(P),shown=people.filter(a=>!hidden.has(a)),of=a=>stats(P.filter(p=>p.a===a));
+  const integrity=!checked?'<span class="bad">não conferida neste navegador (use o comando verificar)</span>':
+    broken.length?'<span class="bad">ALTERADA: '+esc(broken.join('; '))+'</span>':'<span class="ok">íntegra</span>';
+  return `<h1>Trilha do projeto</h1><div class="mute">${st.n?fmtDay(st.from)+' a '+fmtDay(st.to)+' · ':''}Integridade: ${integrity}</div>
+  <div class="cards"><div class="card"><b>${shown.length}</b>pessoas</div><div class="card"><b>${num(st.n)}</b>prompts</div><div class="card"><b>${st.s}</b>sessões</div>
+  <div class="card"><b>${st.d}</b>dias com atividade</div><div class="card"><b>${uniq(P.map(p=>p.b)).length}</b>branches</div><div class="card"><b>${P.filter(p=>p.f.length).length}</b>prompts com arquivos</div>
+  <div class="card"><b>${P.reduce((n,p)=>n+p.auto,0)}</b>ocultações automáticas</div><div class="card"><b>${P.reduce((n,p)=>n+p.manual,0)}</b>ocultações manuais</div></div>
+  <p class="mute">Os números servem para achar onde ler, não para dar nota.</p>
+  <h2>Participação</h2>`+table([
+    ['Pessoa',a=>a,a=>esc(a)+(of(a).n?'':' <span class="mute">(nenhum prompt gravado)</span>')],
+    ['Prompts',a=>of(a).n],['Sessões',a=>of(a).s],['Dias ativos',a=>of(a).d],
+    ['Primeiro dia',a=>of(a).from||'',a=>of(a).from?fmtDay(of(a).from):'—'],
+    ['Último dia',a=>of(a).to||'',a=>of(a).to?fmtDay(of(a).to):'—'],
+    ['',()=>0,a=>`<button class="link" data-hide="${esc(a)}" title="Para quem não é aluno, como o professor">ocultar</button>`]],
+    shown,a=>of(a).n&&go([['a',a,p=>p.a===a]]))+
+  (hidden.size?`<p class="mute">Ocultos: ${esc([...hidden].join(', '))}. <button class="link" id="unhide">Mostrar todos</button></p>`:'')+
+  `<p class="mute">${listed?'A lista inclui os colaboradores do repositório no GitHub, mesmo sem prompts gravados.':'Lista de colaboradores do GitHub não encontrada: aparece só quem tem prompts gravados.'}</p>`+
+  `<h2>Atividade no tempo</h2>`+heat(P,shown,p=>p.a)+
+  `<h2>Buscar nos prompts</h2><input type="search" id="q" placeholder="palavra ou trecho"><div id="hits"></div>`}
+
+function render(){
+  const app=$('#app'),f=path.at(-1)?.[2]||(()=>true),ps=P.filter(f),kind=path.at(-1)?.[0];let h=crumbs();
+  if(!path.length)h+=overview();
+  else if(kind==='a'){const a=path[0][1],branches=uniq(ps.map(p=>p.b)).sort(),of=b=>stats(ps.filter(p=>p.b===b));
+    h+=`<h1>${esc(a)}</h1><h2>Por branch</h2>`+table([['Branch',b=>b],['Prompts',b=>of(b).n],['Sessões',b=>of(b).s],['Dias ativos',b=>of(b).d],
+        ['Período',b=>of(b).from,b=>fmtDay(of(b).from)+' a '+fmtDay(of(b).to)]],branches,b=>go([...path,['b',b,p=>p.a===a&&p.b===b]]))+
+      `<h2>Atividade no tempo</h2>`+heat(ps,branches,p=>p.b)+
+      `<h2>Sessões</h2>`+table(sessCols,uniq(ps.map(p=>p.file)).map(sess),toSession);}
+  else if(kind==='b'){const of=d=>stats(ps.filter(p=>p.day===d));
+    h+=`<h1>${esc(path[0][1])} · ${esc(path[1][1])}</h1><h2>Por dia</h2>`+table([['Dia',d=>d,fmtDay],['Prompts',d=>of(d).n],['Sessões',d=>of(d).s]],
+      uniq(ps.map(p=>p.day)).sort(),d=>go([...path,['d',fmtDay(d),p=>f(p)&&p.day===d]]));}
+  else if(kind==='d'){
+    h+=`<h1>${esc(path[0][1])} · ${esc(path[1][1])} · ${esc(path[2][1])}</h1><h2>Sessões do dia</h2>`+table(sessCols,uniq(ps.map(p=>p.file)).map(sess),toSession);}
+  else{const x=sess(ps[0].file);
+    h+=`<h1>Sessão de ${esc(path.at(-1)[1])}</h1><div class="mute">${esc(x.ps[0].a)} · ${x.ps.length} prompts · ${dur(x.secs)} · ${esc(uniq(x.ps.map(p=>p.p)).join(', '))} · branch ${esc(uniq(x.ps.map(p=>p.b)).join(', '))}</div>
+      <p><button class="link" id="openall">Abrir ou fechar os prompts longos</button></p>`+
+      x.ps.map(p=>`<div class="p"><div class="when">${p.hm}${p.g==null?'':'<br>+'+dur(p.g)}${p.f.map(n=>'<br>📎 '+esc(n)).join('')}</div>`+
+      (p.x.length>LONG||p.x.split('\n').length>10?`<details><summary>${num(p.x.length)} caracteres: ${esc(p.x.slice(0,140))}…</summary><pre>${marked(p.x)}</pre></details>`:`<pre>${marked(p.x)}</pre>`)+'</div>').join('');}
+  app.innerHTML=h;
+  app.querySelectorAll('.crumbs a').forEach(a=>a.onclick=()=>go(path.slice(0,+a.dataset.i)));
+  app.querySelectorAll('[data-hide]').forEach(b=>b.onclick=()=>{hidden.add(b.dataset.hide);saveHidden();render()});
+  if($('#unhide'))$('#unhide').onclick=()=>{hidden.clear();saveHidden();render()};
+  if($('#openall'))$('#openall').onclick=()=>{const all=[...document.querySelectorAll('details')],open=all.some(d=>!d.open);all.forEach(d=>d.open=open)};
+  const q=$('#q');if(q)q.oninput=()=>{const w=fold(q.value.trim());if(w.length<3){$('#hits').innerHTML='';return}
+    const hits=P.filter(p=>fold(p.x).includes(w)).reverse();
+    $('#hits').innerHTML=`<p class="mute">${hits.length} prompts${hits.length>200?' (mostrando os 200 mais recentes)':''}</p>`+table([
+      ['Quando',p=>p.t,p=>fmtDay(p.day)+' '+p.hm],['Pessoa',p=>p.a],['Branch',p=>p.b],
+      ['Trecho',p=>p.x,p=>{const i=Math.max(0,fold(p.x).indexOf(w));return esc(p.x.slice(Math.max(0,i-40),i))+'<mark>'+esc(p.x.slice(i,i+w.length))+'</mark>'+esc(p.x.slice(i+w.length,i+w.length+80))},true]],
+      hits.slice(0,200),p=>{path=[['a',p.a,q=>q.a===p.a]];toSession(sess(p.file))})};
+}
+addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+FILES?load(FILES):pick();
+</script>
+</body>
+</html>

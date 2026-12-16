@@ -21,8 +21,8 @@ def main():
     parser.add_argument("text", nargs="*", help="search words, or the excerpt to redact")
     parser.add_argument("--project", default=".", help="any folder inside the repository")
     parser.add_argument("--data-dir", help="plugin data folder, when the platform tells it")
-    parser.add_argument("--author", help="whose reports to write (default: the gh login)")
-    parser.add_argument("--quiet", action="store_true", help="for the pre-commit")
+    parser.add_argument("--author", help="whose logs (default: the gh login)")
+    parser.add_argument("--quiet", action="store_true", help="print nothing")
     parser.add_argument("--no-open", action="store_true", help="do not open the browser")
     parser.add_argument("--limit", type=int, default=10, help="search results to show")
     parser.add_argument("--full", action="store_true", help="show whole prompts")
@@ -53,31 +53,35 @@ def _author(args):
 
 
 def report(root, args):
-    from trilha import project
-    from trilha.report import slug, write_reports
+    """Opens a copy of the page with the logs inside, outside the project."""
+    import json
+    import tempfile
 
-    author = _author(args)
-    written = write_reports(root, author)
-    if args.quiet:
-        return True, []
-    when = project.last_prompt(root, author)
-    if not written:
-        return True, [f"Nenhum prompt gravado de {author} neste projeto."]
-    branch = slug(project.run("git", "branch", "--show-current", cwd=root))
-    current = written.get(branch)
-    messages = [f"Relatórios de {author} gerados (cada um em .html e .md):"]
-    messages += [f"- {path}" for path in written.values()]
-    messages.append(f"Último prompt gravado: {when:%d/%m/%Y %H:%M}")
-    if current is None:
-        messages.append("Ainda não há prompt gravado na branch atual.")
-    shown = current or list(written.values())[-1]
+    from trilha import project
+    from trilha.record import LOG_DIR
+
+    project.install_page(root)
+    folder = root / LOG_DIR
+    files = {path.relative_to(folder).as_posix(): path.read_text(encoding="utf-8", errors="replace")
+             for path in sorted(folder.glob("*/*.jsonl"))}
+    if (folder / project.MEMBERS).is_file():
+        files[project.MEMBERS] = (folder / project.MEMBERS).read_text(encoding="utf-8",
+                                                                      errors="replace")
+    data = json.dumps(files, ensure_ascii=False).replace("</", "<\\/")
+    copy = Path(tempfile.gettempdir()) / f"trilha-{root.name}.html"
+    copy.write_text(project.PAGE.read_text(encoding="utf-8").replace("/*FILES*/null", data, 1),
+                    encoding="utf-8")
+    messages = [f"Relatório do projeto: {copy}",
+                f"No repositório fica {(folder / project.PAGE.name).relative_to(root).as_posix()}: "
+                "o professor abre com dois cliques e escolhe a pasta trilha."]
+    when = project.last_prompt(root, _author(args))
+    messages.append(f"Seu último prompt gravado: {when:%d/%m/%Y %H:%M}" if when
+                    else "Nenhum prompt seu gravado neste projeto ainda.")
     if not args.no_open:
         import webbrowser
 
-        if webbrowser.open(shown.as_uri()):
-            messages.append(f"Abrindo no navegador: {shown}")
-        else:
-            messages.append(f"Abra com dois cliques: {shown}")
+        if not webbrowser.open(copy.as_uri()):
+            messages.append("Abra o arquivo acima com dois cliques.")
     return True, messages
 
 
@@ -123,7 +127,6 @@ def check(root, args):
 
 def redact(root, args):
     from trilha.record import LOG_DIR, _file_name_part, redact_log
-    from trilha.report import write_reports
 
     text = " ".join(args.text).strip()
     if len(text) < 3 or "dado ocultado" in text:
@@ -137,9 +140,7 @@ def redact(root, args):
                 changed += redact_log(path, text)
             except ValueError:
                 broken.append(path.relative_to(root).as_posix())
-        if (root / LOG_DIR / folder).is_dir():
-            write_reports(root, folder)
-    messages = [f"Trecho ocultado em {changed} prompt(s). Os relatórios foram refeitos."
+    messages = [f"Trecho ocultado em {changed} prompt(s)."
                 if changed else "Trecho não encontrado nos seus registros desta pasta."]
     if broken:
         messages.append("Não mexi em arquivos com o registro já alterado (rode `verificar`): "
