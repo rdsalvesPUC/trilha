@@ -64,7 +64,8 @@ const hidden=new Set(JSON.parse((()=>{try{return localStorage.getItem('trilha-oc
 const saveHidden=()=>{try{localStorage.setItem('trilha-ocultos',JSON.stringify([...hidden]))}catch{}};
 
 async function load(files){
-  checked=!!(window.crypto&&crypto.subtle);
+  $('#app').innerHTML='<p class="mute">Lendo e conferindo os registros…</p>';
+  checked=!!globalThis.crypto?.subtle;
   for(const name of Object.keys(files).filter(n=>n.endsWith('.jsonl')).sort()){
     const author=name.split('/').at(-2),lines=files[name].split('\n').filter(x=>x.trim());
     let prev='',bad=0,last=null;
