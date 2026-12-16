@@ -18,6 +18,18 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 
 **O relatório é uma página fixa.** `trilha/relatorio.html` não guarda dados. Ao abrir, o professor escolhe a pasta `trilha` e a página lê os registros no próprio navegador, sem enviar nada. Ela é o mesmo arquivo para todo mundo, então o Git não vê conflito, venha de qual aluno vier. Um relatório do projeto inteiro gerado no commit seria reescrito por cada aluno na sua branch e daria conflito em quase todo merge. O professor já precisa baixar o projeto para executá-lo, e abre a página ali. Perdemos o relatório legível direto no site do GitHub.
 
+**Como o professor abre o relatório: provisório, a debater com os professores** (mantenedor, 2026-12-16). Fica a opção 1 por enquanto. As três opções:
+
+1. **Página no repositório, escolhendo a pasta (a atual).** O professor baixa o projeto, abre `trilha/relatorio.html` com dois cliques e escolhe a pasta `trilha`. A página não carrega sozinha porque o navegador proíbe uma página aberta do disco de ler outros arquivos, mesmo os da própria pasta. O navegador também pede para confirmar um "upload", embora nada seja enviado. Não precisa de IA, de Python nem de instalar nada.
+   - Variação discutida: gravar os registros também em arquivos `.js`, que a página pode carregar sozinha. Isso dobra o tamanho dos dados e exige uma lista das sessões por aluno (com junção de linhas no `.gitattributes` para evitar conflito).
+2. **GitHub Actions gera o relatório e o professor baixa um `.zip`.** Como num relatório de cobertura, o relatório é gerado a cada merge a partir dos registros já juntados, sem IA. O professor abre o PR, vai até a execução, baixa o `.zip`, descompacta e abre. Os pontos contra:
+   - o GitHub apaga o artefato em até 90 dias (dá para gerar de novo);
+   - precisa de um workflow no repositório do aluno;
+   - o Actions precisa estar ligado na organização da faculdade.
+3. **O professor gera o relatório com o próprio trilha.** Pode ser por uma skill, que gasta tokens do professor, ou por um script, que não gasta. O caminho preferido é o script. Contra a skill pesa a regra de que gerar o relatório nunca pode depender de um modelo.
+
+Em qualquer opção, o relatório é derivado dos registros, como o relatório de cobertura é derivado do código: os `.jsonl` são a fonte e sempre vão no commit.
+
 **Quem participa.** O trilha só sabe de quem gravou prompt. Para aparecer também quem nunca usou, o trilha do aluno busca os colaboradores do repositório no GitHub (`gh api repos/{owner}/{repo}/collaborators`) e grava `trilha/integrantes.json`. Isso acontece ao ligar e, depois, no máximo uma vez por dia, durante um prompt. Como todos gravam a mesma lista, o Git não vê conflito. O login bate com o nome da pasta de cada aluno. O professor pode ocultar na página quem não é aluno (ele mesmo, um monitor). A escolha fica guardada só no navegador dele.
 
 **O pre-commit só faz `git add -- trilha`.** Ele não roda Python, então não há caminho do plugin a gravar dentro dele nem erro que possa aparecer no commit. O hook de captura escreve a página (nunca por cima de uma versão mais nova) e a lista de integrantes. O pre-commit sobe as duas junto com os registros.
@@ -232,6 +244,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [ ] Pensar como incorporar o ciclo abrir/assentar/reabrir de threads (como dado opcional; a unidade é o PR).
 - [ ] Testar a hipótese de que só os prompts bastam para entender a trajetória, sem as respostas da IA.
 - [x] Desenhar o relatório por PR (legível por humanos, na linha dos relatórios de cobertura de testes) → página fixa em `trilha/relatorio.html`, que lê os registros quando o professor abre (Sessão 7).
+- [ ] Debater com os professores como eles abrem o relatório: página que pede a pasta, `.zip` do GitHub Actions ou script do trilha (as três opções estão na Sessão 7).
 - [ ] Construir os critérios de avaliação do nível 1 (trajetória), partindo das práticas do mantenedor.
   - [ ] Pesquisa pedagógica: como a pedagogia estrutura e avalia o aprendizado, e o que um pedagogo tiraria da trilha. Pesquisar frameworks populares de skills de IA foi descartado (mantenedor, 2026-12-09): popularidade não tem validade pedagógica e esses frameworks envelhecem rápido.
   - [ ] Classificar os prompts por quem toma a decisão (o aluno decide ou entrega a decisão à IA), com o nível esperado por período. Seria uma leitura assistida, que o professor pede à IA dele, e não código do trilha (que continua offline e só com a biblioteca padrão). As categorias dependem da pesquisa acima.

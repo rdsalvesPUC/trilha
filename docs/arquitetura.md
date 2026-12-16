@@ -239,6 +239,8 @@ O formato do atalho no Codex (menção da skill) segue a convenção da platafor
 
 O relatório é `trilha/relatorio.html`: um arquivo único, com estilo e código embutidos, que **não guarda dados**. O professor baixa ou clona o projeto (ele já precisa fazer isso para executá-lo), abre a página com dois cliques e escolhe a pasta `trilha`. A página lê os registros no próprio navegador, sem enviar nada, e funciona offline, sem IA, sem Python e sem instalar nada.
 
+**Provisório.** Como o professor abre o relatório ainda vai ser debatido com os professores. As outras opções são o `.zip` do GitHub Actions e um script do trilha ([decisões](decisoes.md), Sessão 7).
+
 **Por quê.** Um relatório do projeto inteiro precisa dos registros de todos os alunos. Se fosse gerado a cada commit, cada aluno o reescreveria na sua branch, com os dados que tem, e quase todo merge daria conflito. A página é o mesmo arquivo para todo mundo: o Git não vê diferença, venha de qual aluno vier. O hook de captura a escreve e nunca a troca por uma versão mais antiga. O custo é que o GitHub não mostra o relatório no site: clicar num `.html` mostra o código-fonte.
 
 **Quem participa.** O hook de captura grava em `trilha/integrantes.json` os colaboradores do repositório no GitHub. Ele faz isso ao ligar e, depois, no máximo uma vez por dia. Assim o relatório mostra também quem nunca mandou um prompt. O professor pode ocultar quem não é aluno.
