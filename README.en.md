@@ -51,7 +51,7 @@ Two layers, built in this order: first for personal use (the author as benchmark
 
 ## How it will work
 
-> Planned design. Recording already works on Claude Code and Codex; reading (reports, search) does not yet.
+> Planned design. Recording, reports and search already work on Claude Code and Codex; turning points do not yet.
 
 ```mermaid
 flowchart LR
@@ -83,7 +83,7 @@ Reopening a thread is data too: returning to a problem that seemed solved signal
 
 ## Install
 
-> Development version (`0.0.1`): **it only records**. Reports arrive before `0.1.0`. Tested on Windows 11; not yet on Mac or Linux.
+> Development version (`0.0.2`), ahead of the `0.1.0` release. Tested on Windows 11; not yet on Mac or Linux.
 
 **First:** install [Git](https://git-scm.com/downloads), [Python](https://www.python.org/downloads/) **3.11 or newer** and the [GitHub CLI](https://cli.github.com/) (`gh`), then sign in with `gh auth login`.
 
@@ -127,9 +127,22 @@ codex plugin add trilha@trilha
 Inside the project (a Git repository), ask "liga o trilha neste projeto" ("turn trilha on in this project") or use the shortcut: `/trilha:ligar` on Claude Code, `$` → **ligar** on Codex.
 
 - From then on, each prompt becomes a line in `trilha/<your-username>/`, with sensitive data already redacted.
-- Every commit takes the `trilha/` folder with it. You see everything in the diff before handing in.
+- Every commit takes the `trilha/` folder with it, reports updated. You see everything in the diff before handing in.
 - To stop: "desliga o trilha" (`/trilha:desligar`). It applies only to you: your teammates keep recording, and what was already recorded stays in the project.
 - A teammate who clones a project with trilha enabled, and has trilha installed, records too, in their own folder.
+
+### Read the trail
+
+Ask in plain language or use the shortcut (on Codex, `$` → the name):
+
+| Shortcut | What for |
+|---|---|
+| `/trilha:relatorio` (report) | Generates the report now, opens it in the browser and shows the last recorded prompt. |
+| `/trilha:buscar` (search) | Finds past prompts by word. |
+| `/trilha:verificar` (verify) | Tells whether the record was altered. |
+| `/trilha:ocultar` (redact) | Hides an excerpt the automatic redaction missed. The record shows that something was redacted, not what. What was already committed stays in the Git history. |
+
+There is one report per student and per branch in `trilha/<your-username>/`: the `.md` opens on GitHub itself; the `.html`, with search and filters, opens with a double click once the repository is downloaded. Reports are in Portuguese.
 
 ---
 
@@ -158,7 +171,7 @@ The survey of how each platform installs and distributes is in [docs/distribuica
 
 ## Status and next steps
 
-**In development.** Recording (with sensitive data redaction and a hash chain) already works on Claude Code and Codex ([install](#install)); reports and reading commands are still missing. The first released version will be `0.1.0`.
+**In development.** Recording (with sensitive data redaction and a hash chain) and reading (reports, search, verification) already work on Claude Code and Codex ([install](#install)); real use is still missing before the release. The first released version will be `0.1.0`.
 
 Next steps (full list in [docs/decisoes.md](docs/decisoes.md#em-aberto), Portuguese):
 
@@ -167,7 +180,8 @@ Next steps (full list in [docs/decisoes.md](docs/decisoes.md#em-aberto), Portugu
 - [x] Capture prototype on Claude Code and Codex.
 - [x] Core: record, redaction and hash chain ([src/trilha/](src/trilha/)).
 - [x] Adapters, plugin on both platforms, enable/disable and the Git pre-commit.
-- [ ] Reports and reading commands, up to `0.1.0`.
+- [x] Reports and reading commands.
+- [ ] Real use and the `0.1.0` release.
 - [ ] Open, settle and reopen thread cycle.
 
 ---
@@ -188,7 +202,7 @@ trilha/
 ├── .codex-plugin/           # Codex plugin
 ├── .agents/plugins/         # Codex marketplace
 ├── hooks/hooks.json         # Capture trigger, the same on both platforms
-├── skills/                  # Shortcuts: ligar (enable) and desligar (disable)
+├── skills/                  # Shortcuts: ligar, desligar, relatorio, buscar, verificar, ocultar
 ├── src/hook.py              # Adapter: what the hook runs
 ├── src/cli.py               # What the shortcuts run
 ├── src/trilha/              # Python core (3.11+, standard library only)

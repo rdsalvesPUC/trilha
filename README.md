@@ -51,7 +51,7 @@ Duas camadas, construídas nesta ordem: primeiro para uso próprio (o autor como
 
 ## Como vai funcionar
 
-> Desenho planejado. A gravação no Claude Code e no Codex já funciona; a leitura (relatórios, busca) ainda não.
+> Desenho planejado. A gravação, os relatórios e a busca já funcionam no Claude Code e no Codex; os pontos de virada ainda não.
 
 ```mermaid
 flowchart LR
@@ -83,7 +83,7 @@ Reabrir uma thread também é dado: voltar a um problema que parecia resolvido �
 
 ## Instalação
 
-> Versão de desenvolvimento (`0.0.1`): **só grava**. Os relatórios chegam antes do `0.1.0`. Testada no Windows 11; Mac e Linux ainda não.
+> Versão de desenvolvimento (`0.0.2`), antes do lançamento `0.1.0`. Testada no Windows 11; Mac e Linux ainda não.
 
 **Antes:** instale o [Git](https://git-scm.com/downloads), o [Python](https://www.python.org/downloads/) **3.11 ou mais novo** e o [GitHub CLI](https://cli.github.com/) (`gh`), e entre na sua conta com `gh auth login`.
 
@@ -127,9 +127,22 @@ codex plugin add trilha@trilha
 Dentro do projeto (um repositório Git), peça "liga o trilha neste projeto" ou use o atalho: `/trilha:ligar` no Claude Code, `$` → **ligar** no Codex.
 
 - A partir daí, cada prompt vira uma linha em `trilha/<seu-usuário>/`, já com os dados sensíveis ocultados.
-- Cada commit leva a pasta `trilha/` junto. Você vê tudo no diff antes de entregar.
+- Cada commit leva a pasta `trilha/` junto, com os relatórios atualizados. Você vê tudo no diff antes de entregar.
 - Para parar: "desliga o trilha" (`/trilha:desligar`). Vale só para você: os colegas do grupo continuam gravando, e o que já foi gravado continua no projeto.
 - Colega que clona um projeto com o trilha ligado, e tem o trilha instalado, também grava, na própria pasta.
+
+### Ler a trilha
+
+Peça em linguagem natural ou use o atalho (no Codex, `$` → o nome):
+
+| Atalho | Para quê |
+|---|---|
+| `/trilha:relatorio` | Gera o relatório agora, abre no navegador e mostra o último prompt gravado. |
+| `/trilha:buscar` | Acha prompts passados por palavra. |
+| `/trilha:verificar` | Diz se o registro foi alterado. |
+| `/trilha:ocultar` | Esconde um trecho que escapou da ocultação automática. Fica registrado que houve ocultação, não o quê. O que já foi commitado continua no histórico do Git. |
+
+Há um relatório por aluno e por branch em `trilha/<seu-usuário>/`: o `.md` abre no próprio GitHub; o `.html`, com busca e filtros, abre com dois cliques depois de baixar o repositório.
 
 ---
 
@@ -158,7 +171,7 @@ O levantamento de como cada plataforma instala e distribui está em [docs/distri
 
 ## Estado e próximos passos
 
-**Em construção.** A gravação (com ocultação de dados sensíveis e hash encadeado) já funciona no Claude Code e no Codex ([instalação](#instalação)); faltam os relatórios e os comandos de leitura. A primeira versão lançada será a `0.1.0`.
+**Em construção.** A gravação (com ocultação de dados sensíveis e hash encadeado) e a leitura (relatórios, busca, verificação) já funcionam no Claude Code e no Codex ([instalação](#instalação)); falta o uso real antes do lançamento. A primeira versão lançada será a `0.1.0`.
 
 Próximos passos (lista completa em [docs/decisoes.md](docs/decisoes.md#em-aberto)):
 
@@ -167,7 +180,8 @@ Próximos passos (lista completa em [docs/decisoes.md](docs/decisoes.md#em-abert
 - [x] Protótipo de captura no Claude Code e no Codex.
 - [x] Núcleo: registro, ocultação e hash encadeado ([src/trilha/](src/trilha/)).
 - [x] Adaptadores, plugin nas duas plataformas, `ligar`/`desligar` e pre-commit do Git.
-- [ ] Relatórios e comandos de leitura, até o `0.1.0`.
+- [x] Relatórios e comandos de leitura.
+- [ ] Uso real e lançamento do `0.1.0`.
 - [ ] Ciclo abrir, assentar e reabrir de threads.
 
 ---
@@ -188,7 +202,7 @@ trilha/
 ├── .codex-plugin/           # Plugin do Codex
 ├── .agents/plugins/         # Marketplace do Codex
 ├── hooks/hooks.json         # Gatilho de captura, o mesmo nas duas plataformas
-├── skills/                  # Atalhos: ligar e desligar
+├── skills/                  # Atalhos: ligar, desligar, relatorio, buscar, verificar, ocultar
 ├── src/hook.py              # Adaptador: o que o hook roda
 ├── src/cli.py               # O que os atalhos rodam
 ├── src/trilha/              # Núcleo em Python (3.11+, só biblioteca padrão)

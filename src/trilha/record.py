@@ -6,7 +6,7 @@ import re
 from datetime import datetime
 from pathlib import Path
 
-from .redact import describe_file, redact, strip_paths
+from .redact import MARKER, describe_file, redact, strip_paths
 
 FORMAT_VERSION = 1
 LOG_DIR = "trilha"
@@ -81,8 +81,56 @@ def record(project_dir, *, platform, session, author, prompt,
     folder.mkdir(parents=True, exist_ok=True)
     # ponytail: no lock; a platform sends one prompt at a time per session.
     with open(path, "a", encoding="utf-8", newline="\n") as f:
-        f.write(newline + json.dumps(entry, ensure_ascii=False, separators=(",", ":")) + "\n")
+        f.write(newline + _line(entry))
     return path
+
+
+def _line(entry):
+    return json.dumps(entry, ensure_ascii=False, separators=(",", ":")) + "\n"
+
+
+def redact_log(path, text, now=None):
+    """Manual redaction: hides `text` in one session file and rebuilds its chain.
+
+    Each changed entry gets the time in `manual_redactions`, so the reader knows
+    something was hidden, not what. Returns how many entries changed. A broken
+    chain is refused: rebuilding it would make a tampered file look intact.
+    """
+    path = Path(path)
+    if verify(path) is not None:
+        raise ValueError("broken chain")
+    stamp = (now or datetime.now().astimezone()).isoformat(timespec="seconds")
+    marker = MARKER.format("manual")
+    hits = 0
+
+    def hide(value):
+        nonlocal hits
+        # Existing markers are left alone: "chave" must not break "chave de API".
+        parts = re.split(r"(\*dado ocultado: [^*\n]*\*)", value)
+        hits += sum(part.count(text) for part in parts[::2])
+        parts[::2] = [part.replace(text, marker) for part in parts[::2]]
+        return "".join(parts)
+
+    entries, previous, changed = [json.loads(line) for line in _lines(path)], "", 0
+    for entry in entries:
+        before = hits
+        entry["prompt"] = hide(entry["prompt"])
+        for file in entry["files"]:
+            for key in ("name", "path"):
+                if key in file:
+                    file[key] = hide(file[key])
+        if hits > before:
+            changed += 1
+            entry["manual_redactions"] = [*entry.get("manual_redactions", []), stamp]
+        entry["prev"] = previous
+        entry["hash"] = previous = entry_hash(entry)
+
+    if changed:
+        # ponytail: no lock, like record(); replaced in one step, never half-written.
+        temporary = path.with_suffix(".tmp")
+        temporary.write_text("".join(map(_line, entries)), encoding="utf-8", newline="\n")
+        temporary.replace(path)
+    return changed
 
 
 def verify(path):

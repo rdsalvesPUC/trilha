@@ -2,6 +2,7 @@
 
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -164,6 +165,60 @@ class Repository(unittest.TestCase):
         self.data = self.data / "dados"
         self.send("oi", codex=True)
         self.assertEqual([e["author"] for e in self.entries()], ["aluno123"])
+
+    def committed(self):
+        return self.git("show", "--name-only", "--format=", "HEAD").split()
+
+    def commit(self, message="x"):
+        self.git("add", "-A")
+        self.git("commit", "-q", "--allow-empty", "-m", message)
+
+    def test_pre_commit_adds_the_log_and_the_page_to_the_commit(self):
+        self.cli("enable")
+        self.git("checkout", "-q", "-b", "feat/login")
+        self.send("implemente o login")
+        self.commit()
+        self.assertIn("trilha/relatorio.html", self.committed())
+        self.assertTrue(any(name.endswith(".jsonl") for name in self.committed()))
+        self.assertEqual(self.git("status", "--porcelain"), "")
+        # The pre-commit only adds files: no Python, nothing that can fail.
+        self.assertNotIn("python", self.pre_commit().read_text(encoding="utf-8").lower())
+
+    def test_report_and_redact_commands(self):
+        self.cli("enable")
+        self.send("moro na Rua das Flores")
+        code, out = self.cli("report", "--no-open")
+        self.assertEqual(code, 0, out)
+        self.assertRegex(out, r"Seu último prompt gravado: \d\d/")
+        copy = Path(re.search(r"Relatório do projeto: (.+)", out).group(1).strip())
+        self.addCleanup(copy.unlink, missing_ok=True)
+        self.assertFalse(copy.is_relative_to(self.repo))
+        self.assertIn("Rua das Flores", copy.read_text(encoding="utf-8"))
+        self.assertNotIn("Flores", (self.repo / "trilha" / "relatorio.html").read_text("utf-8"))
+        self.assertIn("Rua das Flores", self.cli("search", "flores")[1])
+        code, out = self.cli("redact", "Rua das Flores")
+        self.assertEqual(code, 0, out)
+        self.assertIn("1 prompt", out)
+        self.assertIn("histórico do Git", out)
+        for path in (self.repo / "trilha" / "aluno123").iterdir():
+            self.assertNotIn("Flores", path.read_text(encoding="utf-8"), path.name)
+        code, out = self.cli("verify")
+        self.assertEqual(code, 0, out)
+        self.assertIn("Íntegro", out)
+        self.assertIn("Ocultações manuais registradas: 1", out)
+        [log] = (self.repo / "trilha" / "aluno123").glob("*.jsonl")
+        log.write_text(log.read_text(encoding="utf-8").replace("moro", "vivo"), encoding="utf-8")
+        code, out = self.cli("verify")
+        self.assertEqual(code, 1, out)
+        self.assertIn("ALTERADO", out)
+
+    def test_outdated_pre_commit_is_rewritten_by_the_next_prompt(self):
+        self.cli("enable")
+        current = self.pre_commit().read_text(encoding="utf-8")
+        self.pre_commit().write_text(
+            f"#!/bin/sh\n{project.SIGNATURE}\ngit add -- trilha\n", encoding="utf-8")
+        self.send("oi")
+        self.assertEqual(self.pre_commit().read_text(encoding="utf-8"), current)
 
     def test_partial_commit_leaves_the_log_for_the_next_one(self):
         self.cli("enable")
