@@ -6,7 +6,7 @@ Fase 1 da pesquisa pedagógica do trilha: o plano. As fases seguintes são os bl
 
 A pesquisa quer saber **como a pedagogia estrutura e avalia o aprendizado, e o que um pedagogo tiraria de uma trilha de prompts de um aluno**. O resultado orienta:
 
-- os critérios do **nível 1** (trajetória de prompts), que hoje partem só das práticas do mantenedor ([escopo.md](../escopo.md#critérios-de-avaliação-por-nível));
+- os critérios do **nível 1** (trajetória de prompts), que hoje partem só das práticas do mantenedor ([escopo.md](../escopo.md#critérios-de-acompanhamento-por-nível));
 - a **régua por período**: o que se espera do aluno do 1º ao 6º período no eixo "quem decide, o aluno ou a IA";
 - uma **conversa com um pedagogo de verdade** (por exemplo, da PUCPR). A pesquisa prepara essa conversa; não a substitui.
 

@@ -4,16 +4,16 @@ Definição de escopo feita em conversa com o mantenedor a partir de 2026-11-30 
 
 Este documento diz **o quê** o trilha precisa ser e fazer. **Como** fazer (formatos, armazenamento, mecanismos) é solução e fica para as sessões de desenvolvimento; ideias de solução que aparecerem vão para [Notas para a fase de solução](#notas-para-a-fase-de-solução).
 
-> **Norte.** Avaliar a trajetória (como a pessoa formulou, corrigiu e refinou), e não só o resultado.
+> **Norte.** Acompanhar a trajetória (como a pessoa formulou, corrigiu e refinou), e não só o resultado.
 
 ## Índice
 
 1. [O que o trilha é e o que não é](#1-o-que-o-trilha-é-e-o-que-não-é) — objetivo, público, limites
 2. [Features](#2-features) — MVP vs. depois
 3. [Expectativas e critérios de sucesso](#3-expectativas-e-critérios-de-sucesso)
-4. [Uso no dia a dia](#4-uso-no-dia-a-dia) — aluno, professor/avaliador, quem audita
+4. [Uso no dia a dia](#4-uso-no-dia-a-dia) — aluno, professor, quem audita
 5. [Setup na máquina de outras pessoas](#5-setup-na-máquina-de-outras-pessoas) — instalação por plataforma, pré-requisitos
-6. [Entrega dos dados para avaliação](#6-entrega-dos-dados-para-avaliação) — o que é entregue, a quem, privacidade
+6. [Entrega dos dados para acompanhamento](#6-entrega-dos-dados-para-acompanhamento) — o que é entregue, a quem, privacidade
 7. [Fontes que o trilha consome](#7-fontes-que-o-trilha-consome) — PPC, planos de ensino, docs oficiais das plataformas
 8. [Notas para a fase de solução](#notas-para-a-fase-de-solução)
 
@@ -23,7 +23,7 @@ Este documento diz **o quê** o trilha precisa ser e fazer. **Como** fazer (form
 
 ### Objetivo
 
-O trilha é uma forma de **o professor avaliar como o aluno usa IA**: se ele está construindo processo e aplicando método ao usar a ferramenta, ou se está só **repassando mensagens** entre quem pede e a IA.
+O trilha é uma forma de **o professor acompanhar como o aluno usa IA**: se ele está construindo processo e aplicando método ao usar a ferramenta, ou se está só **repassando mensagens** entre quem pede e a IA.
 
 ### Premissa: abraçar a IA, não lutar contra ela
 
@@ -59,7 +59,7 @@ Uma **visão de como o aluno desenvolveu o trabalho pedido**: o fluxo de trabalh
 
 Em todos os casos a IA entrega *algo* que atende ao pedido. A diferença está no processo. Num trabalho pequeno, sem deploy, sem produção e sem criticidade de segurança, o processo ruim até funciona; numa empresa séria, onde uma falha pode custar milhões por hora, ele não pode existir.
 
-### Dois níveis de avaliação
+### Dois níveis de acompanhamento
 
 **Nível 1 — Trajetória de prompts.** Analisar os prompts que o aluno deu ao modelo ao longo das sessões do projeto: quantas sessões abriu, como o diálogo evoluiu, como o trabalho foi escopado desde o início, executado e revisado, e o quão organizado o aluno foi.
 
@@ -77,11 +77,11 @@ Em todos os casos a IA entrega *algo* que atende ao pedido. A diferença está n
 - **Detector de uso de IA nem ferramenta de vigilância (proctoring).** Parte do princípio de que a IA foi usada; o que interessa é *como*.
 - **Substituto do transcript das plataformas.** Não copia a conversa inteira; guarda a trajetória de prompts e o contexto mínimo para entendê-la.
 
-"Não analisa o código" ficou **deliberadamente fora** desta lista: analisar o código é o [nível 2 de avaliação](#dois-níveis-de-avaliação). "Não dá nota" também ficou fora; o que está decidido é que a análise gera indícios e a nota é do professor (ver [Features](#2-features)).
+"Não analisa o código" ficou **deliberadamente fora** desta lista: analisar o código é o [nível 2 de acompanhamento](#dois-níveis-de-acompanhamento). "Não dá nota" também ficou fora; o que está decidido é que a análise gera indícios e a nota é do professor (ver [Features](#2-features)).
 
 ### Público
 
-- **Público principal: o professor**, que avalia como os alunos usam IA.
+- **Público principal: o professor**, que acompanha como os alunos usam IA.
 - **Alunos:** produzem a trajetória; também podem usá-la para auditar e compartilhar o próprio processo.
 - **Recorte inicial:** Computação na PUCPR, onde o problema foi observado. Generalização para outros cursos e profissões depois.
 
@@ -95,9 +95,9 @@ Em todos os casos a IA entrega *algo* que atende ao pedido. A diferença está n
 |---|---|
 | Plataformas | **Claude Code + Codex.** Dois adaptadores desde o início, para provar que o núcleo é mesmo portátil. |
 | Gravação por projeto | Ligada uma vez por projeto; vale para todas as sessões dele (ver [Setup](#gravação-por-projeto-decidido)). |
-| Captura | Vai haver um log da trajetória, gravado automaticamente a cada prompt, sem intervenção manual. Registra **só as mensagens da pessoa**, não as respostas da IA (hipótese a testar, ver [Entrega](#6-entrega-dos-dados-para-avaliação)). |
+| Captura | Vai haver um log da trajetória, gravado automaticamente a cada prompt, sem intervenção manual. Registra **só as mensagens da pessoa**, não as respostas da IA (hipótese a testar, ver [Entrega](#6-entrega-dos-dados-para-acompanhamento)). |
 | Fluidez | Roda em segundo plano e não atrapalha o fluxo de trabalho (ver [Uso no dia a dia](#4-uso-no-dia-a-dia)). |
-| Entrega no PR | A trajetória vai embarcada no PR, numa pasta `trilha/`: o registro e um relatório legível por humanos (ver [Entrega](#6-entrega-dos-dados-para-avaliação)). |
+| Entrega no PR | A trajetória vai embarcada no PR, numa pasta `trilha/`: o registro e um relatório legível por humanos (ver [Entrega](#6-entrega-dos-dados-para-acompanhamento)). |
 | Dados sensíveis | Detectados e ocultados com marcação visível antes de irem para o repositório. Necessário já no MVP: o próprio repositório do trilha é público e o mantenedor embarca a sua trajetória nele. |
 | Integridade | Alteração do log precisa ser detectável. |
 | Busca | Achar um prompt passado sem rolar a conversa. |
@@ -131,7 +131,7 @@ O mantenedor considera todos estes válidos, mas quer decidir **se e quando** en
 
 - Adaptadores para Gemini, Cursor e Antigravity.
 - **Página de apresentação** para professores e alunos, com as instruções de instalação (sessão dedicada; ver [Setup](#adoção-apresentação-e-incentivo)).
-- **Fase de avaliação:** análise assistida por IA que gera **indícios, nunca nota**. A nota é sempre do professor.
+- **Fase de acompanhamento:** análise assistida por IA que gera **indícios, nunca nota**. A nota é sempre do professor.
   - Nível 1, trajetória: pontos de virada, padrões, recorrências (por exemplo, um comando manual repetido que deveria virar skill).
   - Nível 2, código: confrontar o código entregue com o patamar esperado para o período do aluno, a partir da matriz curricular e das ementas do curso.
   - **Relatório final de consolidação** (todos os PRs, contribuição de cada aluno, análise consolidada). No MVP não há grupo nem análise, então o MVP entrega só o relatório por PR.
@@ -148,9 +148,9 @@ O mantenedor considera todos estes válidos, mas quer decidir **se e quando** en
 5. **Fluidez:** depois de instalar, a pessoa não precisa fazer nada no dia a dia.
 6. **Só prompts bastam:** lendo só as mensagens da pessoa, sem as respostas da IA, dá para entender o processo. É uma hipótese; se o teste mostrar que não dá, revisitar.
 
-**Por que integridade já no MVP.** O log fica sob controle de quem o produz. Para a trilha servir de evidência na avaliação, adulteração precisa ser detectável desde o começo, mesmo que garantias mais fortes fiquem para a fase de avaliação.
+**Por que integridade já no MVP.** O log fica sob controle de quem o produz. Para a trilha servir de evidência no acompanhamento, adulteração precisa ser detectável desde o começo, mesmo que garantias mais fortes fiquem para a fase de acompanhamento.
 
-### Critérios de avaliação por nível
+### Critérios de acompanhamento por nível
 
 **Nível 2 (código) tem base documental:** o Projeto Pedagógico do Curso (PPC) e os planos de ensino (ver [Fontes](#7-fontes-que-o-trilha-consome)) definem o que o aluno já deveria saber em cada período.
 
@@ -166,15 +166,15 @@ O mantenedor considera todos estes válidos, mas quer decidir **se e quando** en
 
 ## 4. Uso no dia a dia
 
-**Requisito central: liso e invisível.** Já vai ser difícil convencer o aluno a instalar a skill/plugin; se ela ainda atrapalhar o fluxo de trabalho, o projeto está fadado ao fracasso. O aluno não deveria nem sentir que está sendo avaliado.
+**Requisito central: liso e invisível.** Já vai ser difícil convencer o aluno a instalar a skill/plugin; se ela ainda atrapalhar o fluxo de trabalho, o projeto está fadado ao fracasso. O aluno não deveria nem sentir que está sendo acompanhado.
 
 **Aluno**
 
 1. Instala uma vez.
 2. Trabalha normalmente com a IA. O trilha roda **em segundo plano**, coletando a cada prompt, como outros plugins que agem a cada mensagem sem a pessoa perceber.
-3. Ao fechar o trabalho (abrir o PR), a trajetória **vai junto automaticamente**, numa pasta `trilha/` no repositório (ver [Entrega](#6-entrega-dos-dados-para-avaliação)).
+3. Ao fechar o trabalho (abrir o PR), a trajetória **vai junto automaticamente**, numa pasta `trilha/` no repositório (ver [Entrega](#6-entrega-dos-dados-para-acompanhamento)).
 
-**Professor:** recebe a trajetória no próprio repositório do trabalho, junto com o código. No MVP, lê o relatório de cada PR. Na fase de avaliação, poderá partir do **relatório final de consolidação**, que reúne todos os PRs e a contribuição de cada aluno do grupo (ver [Entrega](#6-entrega-dos-dados-para-avaliação)).
+**Professor:** recebe a trajetória no próprio repositório do trabalho, junto com o código. No MVP, lê o relatório de cada PR. Na fase de acompanhamento, poderá partir do **relatório final de consolidação**, que reúne todos os PRs e a contribuição de cada aluno do grupo (ver [Entrega](#6-entrega-dos-dados-para-acompanhamento)).
 
 **Quem audita a própria trajetória** (o aluno, o mantenedor): busca e lê o próprio log quando precisar.
 
@@ -217,7 +217,7 @@ Dois públicos, duas conquistas:
 
 - **Professores:** conquistados pelo **valor** do que recebem.
 - **Alunos:** conquistados garantindo que o trilha **não dê medo**. "Vamos instalar algo que registra tudo o que você digita para a IA" deixa qualquer um desconfiado. Argumentos iniciais:
-  - **O trilha é para você se avaliar**, não só para o professor te avaliar. Não é monitoramento que leva a crítica: você lê o relatório antes de entregar e vê se está trabalhando mal. Vale para a faculdade, o estágio, projetos pessoais.
+  - **O trilha é para você se avaliar**, não só para o professor te acompanhar. Não é monitoramento que leva a crítica: você lê o relatório antes de entregar e vê se está trabalhando mal. Vale para a faculdade, o estágio, projetos pessoais.
   - **O trilha passa o seu modelo mental adiante.** Se você constrói bem com a IA e os colegas do grupo não, eles podem ver como você cria contexto, instrui, questiona e faz o setup antes de pedir.
   - **Os números não dizem nada sozinhos.** O relatório mostra quantos prompts e sessões houve, mas isso só orienta o professor sobre onde olhar. Muitos prompts podem ser debate ou inexperiência, e a pesquisa não conclui nada sobre a contagem. Inflar ou enxugar os números não traz vantagem ([decisões, revisão do C1](decisoes.md#2026-12-16--revisão-do-c1-contagens-só-orientam)).
 
@@ -229,7 +229,7 @@ A página também mostra **por que** o trilha funciona como funciona, com a [pes
 - por isso, o trilha nunca poderia valer mais que 30% da nota (se a média é 7, no máximo 3 pontos);
 - quanto valeria, e se deve valer algo, é decisão dos professores.
 
-## 6. Entrega dos dados para avaliação
+## 6. Entrega dos dados para acompanhamento
 
 **Onde a trilha é entregue: embarcada no PR**, numa pasta `trilha/` no repositório do trabalho, com os relatórios do processo de desenvolvimento. É o caminho mais liso: o aluno não faz nada além de entregar o trabalho como já entregaria.
 
@@ -270,7 +270,7 @@ O objetivo é resolver os dados sensíveis **sem abrir mão** da entrega embarca
 - O nível 2 vai usar um **resumo estruturado** por período, escrito pelo projeto (a fazer).
 - Uso: derivar que conhecimento o aluno tem a cada período e, daí, o patamar mínimo esperado num trabalho de cada período.
 
-**Para o nível 1 (trajetória):** ainda não há documento de referência. Ponto de partida: as práticas do mantenedor (ver [Critérios](#critérios-de-avaliação-por-nível)).
+**Para o nível 1 (trajetória):** ainda não há documento de referência. Ponto de partida: as práticas do mantenedor (ver [Critérios](#critérios-de-acompanhamento-por-nível)).
 
 **Para a captura em cada plataforma:** documentação oficial de cada ferramenta (hooks e instalação de plugins/skills). Levantamento inicial em [distribuicao.md](distribuicao.md), a confirmar nas fontes oficiais.
 

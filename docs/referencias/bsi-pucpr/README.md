@@ -1,6 +1,6 @@
 # Referências: BSI na PUCPR
 
-Índice do material de base para a **análise de nível 2** (código lido contra o que o aluno já deveria saber em cada período; ver [escopo](../../escopo.md#dois-níveis-de-avaliação)).
+Índice do material de base para a **análise de nível 2** (código lido contra o que o aluno já deveria saber em cada período; ver [escopo](../../escopo.md#dois-níveis-de-acompanhamento)).
 
 ## Os originais não estão neste repositório
 
