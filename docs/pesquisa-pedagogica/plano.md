@@ -278,7 +278,7 @@ Só **2023+**. É a maior pergunta; por isso tem dois blocos: **4a** (revisões,
 4. **Ausência de rastro ≠ ausência de raciocínio:** o que os dados de rastro não capturam (pensar sem escrever, conversar com o grupo, outra ferramenta, papel)? Quem é prejudicado pela leitura do rastro (quem escreve pouco, quem não é nativo, neurodivergentes)?
 5. Percepção dos estudantes sobre serem analisados: o que pesquisas com alunos mostram?
 6. LGPD e dados educacionais: o que a lei exige para dados de estudantes maiores de idade? Qual o papel da instituição?
-7. Tensão com o escopo: o requisito "o aluno não deveria nem sentir que está sendo avaliado" ([escopo.md](../escopo.md#4-uso-no-dia-a-dia)) convive com transparência e consentimento? O que a literatura diz sobre isso?
+7. Tensão com o escopo: o requisito "o aluno não deveria nem sentir que está sendo acompanhado" ([escopo.md](../escopo.md#4-uso-no-dia-a-dia)) convive com transparência e consentimento? O que a literatura diz sobre isso?
 
 **Termos de busca**
 

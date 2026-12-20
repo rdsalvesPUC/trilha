@@ -87,15 +87,15 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 
 ### C6. O relatório não ranqueia nem dá pontuação
 
-- **O trilha hoje:** o relatório do MVP organiza, sem análise ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)). Na fase de avaliação, a análise consolidada é "nunca nota" ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-acompanhamento)).
+- **O trilha hoje:** o relatório do MVP organiza, sem análise ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)). Na fase de acompanhamento, a análise consolidada é "nunca nota" ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-acompanhamento)).
 - **Os autores:** o indicador vira medida, e o aluno passa a "agradar o indicador" (Selwyn, B07, seção 1). Um relatório que ordena ou classifica alunos se aproxima de "triagem e ranqueamento" na Resolução CNE/CP nº 1/2026 (B02, seção 3.4). A comparação com colegas prejudica sobretudo quem está abaixo da média (Jivet et al., B02, seção 3.3). Teasley (2017, p. 382) propõe mostrar a quem está abaixo do esperado como melhorar, em vez de compará-lo com quem está acima. Sadler (1989, p. 127) considera irrelevante para o formativo todo método que compara alunos entre si, e Wiliam (2011, p. 8) relata que alunos aprendem mais quando o professor compara cada um consigo mesmo (B02, seção 1.2).
-- **Veredito:** **confirma** para o MVP. Para a fase de avaliação, **escopo silente** sobre a forma de apresentar a análise. Na minha leitura, o risco está em semáforos, notas-resumo e ordenação (B07, cuidado 11).
+- **Veredito:** **confirma** para o MVP. Para a fase de acompanhamento, **escopo silente** sobre a forma de apresentar a análise. Na minha leitura, o risco está em semáforos, notas-resumo e ordenação (B07, cuidado 11).
 - **Certeza:** ensaio, norma e revisão.
 - **Leitura pendente:** nenhuma. Teasley (2017) foi lido.
 
 ### C7. "Liso e invisível"
 
-- **O trilha hoje:** "O aluno não deveria nem sentir que está sendo avaliado" ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)).
+- **O trilha hoje:** "O aluno não deveria nem sentir que está sendo acompanhado" ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)).
 - **Os autores:** os princípios de transparência e agência pedem que o aluno saiba que há registro (Slade e Prinsloo, B08, seção 6.1; B07, seção 1). Todos os estudos de prompts lidos avisaram os alunos. O efeito de ser observado existe, mas é pequeno e de curto prazo, e a evidência vem quase toda da saúde (McCambridge et al., B07, seção 2.1). Na UFSM, uma ferramenta que mudava o uso de propósito mediu outra coisa (B05, seção 5).
 - **Veredito:** **confirma** "sem atrito" e **contradiz** "sem saber". Na minha leitura, a arquitetura já deixa o aluno ver a trilha no diff antes de cada commit ([arquitetura, seção 4](../arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda)), então a frase fala de atrito, não de segredo. Mostrar isso no setup ainda é sugestão a avaliar (C12).
 - **Certeza:** consenso teórico; empírico indireto.
@@ -160,7 +160,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C13. Quem lê a trilha no repositório
 
 - **O trilha hoje:** a trilha sobe no repositório do trabalho ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-acompanhamento)). Os colegas do grupo podem ver como o aluno trabalha, e o escopo usa isso como argumento ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)).
-- **Os autores:** o aluno deve saber quem tem acesso (Slade e Prinsloo, B08, seção 6.1). A integridade contextual: ler para avaliar está no contexto declarado; usar em outra disciplina, em pesquisa ou depois que o aluno sai não está (Prinsloo e Slade, 2016, B07, seção 1).
+- **Os autores:** o aluno deve saber quem tem acesso (Slade e Prinsloo, B08, seção 6.1). A integridade contextual: ler para acompanhar está no contexto declarado; usar em outra disciplina, em pesquisa ou depois que o aluno sai não está (Prinsloo e Slade, 2016, B07, seção 1).
 - **Veredito:** **escopo silente** sobre repositório público de aluno. O escopo pensa nisso para o repositório do próprio trilha.
 - **Certeza:** consenso teórico.
 - **Leitura pendente:** nenhuma.
