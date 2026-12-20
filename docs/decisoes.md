@@ -4,6 +4,10 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 
 ---
 
+## 2026-12-20 — "Acompanhamento" em vez de "avaliação"
+
+"Acompanhamento" substitui "avaliação" para descrever o papel do trilha, porque o trilha não dá nota; os conceitos pedagógicos (formativa, somativa, diagnóstica) mantêm o nome.
+
 ## 2026-12-16 — Revisão do C1: contagens só orientam
 
 **Como chegamos aqui.** Primeira revisão dos confrontos da [pesquisa pedagógica](pesquisa-pedagogica/bloco-09-sintese.md#c1-ler-como-o-diálogo-evoluiu-não-contar): o C1 pergunta se contar prompts e sessões mostra se o aluno debateu o projeto com a IA.
