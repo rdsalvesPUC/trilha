@@ -124,10 +124,10 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 
 | Decisão | Escolha | Por quê |
 |---|---|---|
-| Objetivo | Ferramenta para o **professor** avaliar *como* o aluno usa IA: com processo e método, ou só repassando mensagens | A faculdade não pode formar "mensageiros" que só repassam pedidos à IA sem ler. |
+| Objetivo | Ferramenta para o **professor** acompanhar *como* o aluno usa IA: com processo e método, ou só repassando mensagens | A faculdade não pode formar "mensageiros" que só repassam pedidos à IA sem ler. |
 | Público principal | Professor; recorte inicial Computação/BSI na PUCPR | O autor como benchmark é ordem de construção, não público. |
 | Não é | Detector de IA, vigilância, nem substituto do transcript | Parte do princípio de que a IA foi usada. |
-| Avaliação | Dois níveis: (1) trajetória de prompts; (2) código lido contra o que o aluno já deveria saber no seu período. Indícios, **nunca nota** | O código ainda revela a aprendizagem, se confrontado com a matriz do curso. |
+| Acompanhamento | Dois níveis: (1) trajetória de prompts; (2) código lido contra o que o aluno já deveria saber no seu período. Indícios, **nunca nota** | O código ainda revela a aprendizagem, se confrontado com a matriz do curso. |
 | Plataformas do MVP | Claude Code + Codex | Provar desde o início que o núcleo é portátil. |
 | O que é gravado | Só as mensagens da pessoa, não as respostas da IA (hipótese a testar) | Os dois lados viram uma conversa grande demais para o professor. |
 | Gravação | Ligada **por projeto**, vale para todas as sessões dele; roda em segundo plano | Não gravar tudo o que o aluno faz; não atrapalhar o fluxo. |
@@ -135,7 +135,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 | Unidade de trabalho | O PR; fallback: push, depois entrega final. A gravação é contínua e a unidade é só um corte no relatório | A maioria não assenta sessões e muitos alunos não usam PR. |
 | Dados sensíveis | Detectados e ocultados com marcação visível, já no MVP | O repositório é público; a entrega embarcada depende disso. |
 | Integridade | Alteração do log detectável, já no MVP | O log fica sob controle do aluno. |
-| Relatório final de consolidação | Fase de avaliação (todos os PRs, contribuição por aluno, análise) | No MVP não há grupo nem análise. |
+| Relatório final de consolidação | Fase de acompanhamento (todos os PRs, contribuição por aluno, análise) | No MVP não há grupo nem análise. |
 | Nível 2 (código) | Depois do MVP | Depende de estudar o PPC e os planos de ensino. |
 | Setup | Instalação de um comando; pré-requisito: GitHub configurado (também identifica o aluno); período inferido do trabalho | Adoção depende do aluno; tem que ser trivial. |
 | Página de apresentação | Depois do MVP, em sessão dedicada | Conquistar professores pelo valor e alunos tirando o medo. |
@@ -200,7 +200,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [ ] Pensar como incorporar o ciclo abrir/assentar/reabrir de threads (como dado opcional; a unidade é o PR).
 - [ ] Testar a hipótese de que só os prompts bastam para entender a trajetória, sem as respostas da IA.
 - [x] Desenhar o relatório por PR (legível por humanos, na linha dos relatórios de cobertura de testes) → Markdown + HTML commitados.
-- [ ] Construir os critérios de avaliação do nível 1 (trajetória), partindo das práticas do mantenedor.
+- [ ] Construir os critérios de acompanhamento do nível 1 (trajetória), partindo das práticas do mantenedor.
 - [ ] Estudar o PPC e os planos de ensino e derivar o patamar de conhecimento por período (nível 2). Conseguir os planos do 7º e 8º período.
 - [ ] Criar o resumo estruturado por período (texto do próprio projeto) que o nível 2 vai usar.
 - [ ] Sessão dedicada: pontos de virada e ciclo de threads.
