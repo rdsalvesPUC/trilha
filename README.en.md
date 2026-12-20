@@ -5,7 +5,7 @@
 # 👣 Trilha (trail)
 
 **The `git log` of your reasoning with AI.**
-Records, prompt by prompt, how you formulated, corrected and refined a project built with AI, so the trajectory can be audited, shared and assessed, not just the result.
+Records, prompt by prompt, how you formulated, corrected and refined a project built with AI, so the trajectory can be audited, shared and followed, not just the result.
 
 ![version](https://img.shields.io/badge/version-unreleased-c02c24)
 ![status](https://img.shields.io/badge/status-in%20development-f2c08c)
@@ -30,9 +30,9 @@ But that strategy vanishes. A long session piles up hundreds of prompts, and the
 | 🧾 **Audit** | Review your own trajectory: where you went off course, where you corrected, what worked. |
 | 💬 **Answer** | "How did you do that? Which prompts did you use?" |
 | 🤝 **Share** | Hand the path to someone else to replicate, analyze or learn from. |
-| 🎓 **Assess** | In college, AI-written code has lost value as evidence. What reveals the student is **how they steered the AI**. |
+| 🎓 **Follow** | In college, AI-written code has lost value as evidence. What reveals the student is **how they steered the AI**. |
 
-> **North star.** Evaluate the trajectory (how the person formulated, corrected and refined), not just the result.
+> **North star.** Follow the trajectory (how the person formulated, corrected and refined), not just the result.
 
 Where the idea came from: [docs/handoff-inicial.md](docs/handoff-inicial.md) (Portuguese).
 
@@ -40,7 +40,7 @@ Where the idea came from: [docs/handoff-inicial.md](docs/handoff-inicial.md) (Po
 
 ## What trilha does
 
-Two layers, built in this order: first for personal use (the author as benchmark), then as a tool for teachers to assess students.
+Two layers, built in this order: first for personal use (the author as benchmark), then as a tool for teachers to follow students.
 
 | Layer | What it does |
 |---|---|
@@ -77,7 +77,7 @@ stateDiagram-v2
     Settled --> [*]
 ```
 
-Reopening a thread is data too: returning to a problem that seemed solved signals a course correction. The project's trajectory becomes the sum of **solved problem units**, and a teacher assesses each one instead of a weeks-long conversation.
+Reopening a thread is data too: returning to a problem that seemed solved signals a course correction. The project's trajectory becomes the sum of **solved problem units**, and a teacher follows each one instead of a weeks-long conversation.
 
 ---
 
