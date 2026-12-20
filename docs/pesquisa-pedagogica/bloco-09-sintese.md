@@ -32,7 +32,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 - **Veredito:** **acrescenta**. Confirma a leitura de como o diálogo evoluiu. Sobre contar, a literatura não conclui: muitos prompts podem ser debate ou inexperiência. Isolado, o número não diz nada; o que distingue os alunos está no conteúdo. O "quantas sessões abriu" do escopo e os números do cabeçalho só servem para orientar a leitura, nunca como indício.
 - **Certeza:** fraca para o empírico (uma turma por estudo, um preprint, um piloto); teoria para Biggs e Sadler, usados por analogia; opinião para o limite no relatório.
 - **Leitura pendente:** Blikstein (2011), Junus e Brophy (2026) e Sadler (1989) não foram conferidos no original nesta revisão; nenhum muda o ponto.
-- **Revisão com o usuário (2026-12-16):** vira decisão de projeto. O trilha apoia o acompanhamento formativo e nunca dá nem tira ponto por nada objetivo, como a quantidade de prompts. As contagens de prompts e de sessões ficam no relatório só como orientação para o professor. A página de apresentação explica isso ao aluno e usa esta pesquisa como fundamento ([decisões](../decisoes.md#2026-12-16--revisão-do-c1-contagens-só-orientam)).
+- **Revisão com o usuário (2026-12-16):** vira decisão de projeto. O trilha apoia o acompanhamento formativo e nunca dá nem tira ponto pelos números do relatório, como a quantidade de prompts ou de sessões. A ideia de atrelar parte da nota ao uso do trilha segue em aberto (C11). As contagens de prompts e de sessões ficam no relatório só como orientação para o professor. A página de apresentação explica isso ao aluno e usa esta pesquisa como fundamento ([decisões](../decisoes.md#2026-12-16--revisão-do-c1-contagens-só-orientam)).
 
 ### C2. Só os prompts bastam?
 

@@ -12,7 +12,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 
 **Decisão (mantenedor).**
 
-- O trilha apoia o acompanhamento formativo: é o professor olhando o andamento do aluno e dando retorno. Nunca dá nem tira ponto por nada objetivo, como a quantidade de prompts.
+- O trilha apoia o acompanhamento formativo: é o professor olhando o andamento do aluno e dando retorno. Nunca dá nem tira ponto pelos números do relatório, como a quantidade de prompts ou de sessões. A ideia de atrelar parte da nota ao uso do trilha ([escopo, seção 5](escopo.md#adoção-apresentação-e-incentivo)) segue em aberto e é tratada no [C11](pesquisa-pedagogica/bloco-09-sintese.md#c11-nota-atrelada-ao-uso).
 - As contagens de prompts e de sessões ficam no relatório **só como orientação** para o professor, nunca como indício.
 - A página de apresentação explica isso ao aluno: os números não são indício, e manipulá-los não traz vantagem. A página também usa a pesquisa e a bibliografia para mostrar por que o trilha funciona como funciona ([escopo, seção 5](escopo.md#adoção-apresentação-e-incentivo)).
 
