@@ -29,7 +29,7 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 ### Modificado
 
-- O papel do trilha passa a ser descrito como **acompanhamento**, e não avaliação (README, escopo, decisões e pesquisa); os conceitos pedagógicos e as citações mantêm o termo original.
+- O papel do trilha passa a ser descrito como **acompanhamento**, e não avaliação (README, `CLAUDE.md`, handoff, escopo, decisões e pesquisa); os conceitos pedagógicos e as citações mantêm o termo original.
 
 - Confronto C1 da pesquisa pedagógica revisto com o usuário: o veredito passa a dizer que a literatura não conclui nada sobre contar prompts; Scholl et al., o estudo da UFPI, Alfageeh et al. e Biggs (2014) foram conferidos no original.
 - `docs/referencias/bsi-pucpr/README.md`: DevOps é do 7º período do BSI (cursada adiantada numa turma de Ciência da Computação); Governança de Cibersegurança e Computação Forense são eletivas do BSI; a eletiva de Python com IA está na pasta do 6º período por engano; os planos do 7º e do 8º período só estarão acessíveis a partir de março de 2027.
