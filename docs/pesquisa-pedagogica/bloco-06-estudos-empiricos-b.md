@@ -114,7 +114,7 @@
 
 **O que se perde sem as respostas:**
 1. **Se o aluno copiou o que recebeu.** Shao et al. só mediram reaproveitamento comparando a resposta com o código entregue. O trilha não grava a resposta; o código está no repositório, mas a ligação entre os dois se perde.
-2. **O papel que a IA assumiu** (tutora ou executora) e as **explicações que o aluno recebeu**, que em Rinja et al. foram o preditor positivo mais forte.
+2. **O papel que a IA assumiu** (tutora ou executora) e as **explicações que o aluno recebeu**, que em Rinja et al. foram o único preditor positivo significativo da nota (conferido no original em 2026-12-21).
 3. **O contexto dos prompts curtos.** "Tenta de novo" só se entende com a resposta anterior. A HADT resolve isso dando nível baixo ao pedido sem evidência (B03).
 
 **O que se mantém só com os prompts:**
@@ -207,7 +207,6 @@
 ## Lacunas
 
 - Nenhum estudo empírico com ferramentas agênticas em sala de aula (com desenvolvedores, só o SWE-chat).
-- O trabalho em andamento da ASEE (Junus, 2026) foi localizado, mas o site estava fora do ar na releitura.
 - Nenhum estudo testou se a contestação ao agente, ou a evolução entre prompts, se reconhece pelo prompt sozinho, sem a resposta.
 - Nenhum estudo com alunos de períodos avançados; a régua do 4º ao 6º período não tem apoio empírico direto.
 - Como ler prompts curtos de ferramentas agênticas que apontam para arquivos de plano escritos pelo aluno (o trilha grava os anexos, mas não o conteúdo do repositório).
