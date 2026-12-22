@@ -2,7 +2,7 @@
 
 Contexto da ideia, construído numa conversa no Claude (chat) entre 14 e 15 de novembro de 2026, para continuar o trabalho numa sessão do Claude Code.
 
-> **Frase norte:** avaliar a trajetória — como o aluno formulou, corrigiu e refinou —, e não só o resultado.
+> **Frase norte:** acompanhar a trajetória — como o aluno formulou, corrigiu e refinou —, e não só o resultado.
 
 ---
 
@@ -24,7 +24,7 @@ Contexto da ideia, construído numa conversa no Claude (chat) entre 14 e 15 de n
 - Exemplo real (ChatGPT): depois de usar a skill *Grill Me*, do Matt Pocock, respondi "monolito" a uma pergunta de arquitetura (microsserviços vs. monolito). A IA extrapolou ao absurdo e jogou o sistema inteiro num único arquivo Python de ~2.000 linhas, sem MVC, MVVM, Clean Architecture, nada — pior que um *Fat Model*.
 - Conclusão: quando a orientação é falha, até o código expõe a falta de desenvolvimento do aluno.
 
-## 4. O que a faculdade deveria avaliar
+## 4. O que a faculdade deveria acompanhar
 
 - **Pensamento crítico** e **visão holística** como foco central.
 - A IA afeta várias profissões, não só TI; mesmo as relutantes vão ter que aprender a lidar com ela.
@@ -35,9 +35,9 @@ Contexto da ideia, construído numa conversa no Claude (chat) entre 14 e 15 de n
 
 ## 5. A pergunta central e a ideia
 
-- **Como avaliar os alunos em relação a tudo isso?**
+- **Como acompanhar os alunos em relação a tudo isso?**
 - Proposta: um mecanismo dentro da ferramenta de IA que faça **log do processo de pensamento do aluno**, prompt a prompt (prompt A, B, C, D…).
-- O que se avalia é a trajetória, não só o resultado final.
+- O que se acompanha é a trajetória, não só o resultado final.
 
 ## 6. O problema que a ferramenta resolve
 
@@ -93,7 +93,7 @@ Contexto da ideia, construído numa conversa no Claude (chat) entre 14 e 15 de n
 
 - O momento do *settle* é o gatilho natural para **consolidar a trajetória** da thread.
 - O histórico deixa de ser um scroll infinito e vira um conjunto de threads concluídas, cada uma com sua trajetória fechada; a trajetória do projeto é a soma delas.
-- Para o professor, isso permite avaliar **unidades de problema resolvido**, em vez de uma conversa de semanas.
+- Para o professor, isso permite acompanhar **unidades de problema resolvido**, em vez de uma conversa de semanas.
 - **Reabrir** uma thread assentada também é dado: voltar a um problema que parecia resolvido é sinal de correção de rumo, e o log precisa registrar esses retornos.
 - Quero pensar depois em como incorporar o conceito de thread que se abre e se fecha.
 

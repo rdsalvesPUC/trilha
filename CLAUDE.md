@@ -4,7 +4,7 @@ Regras de trabalho para qualquer sessão do Claude neste repositório.
 
 ## O projeto
 
-Trilha registra a trajetória de prompts de um projeto feito com IA — como a pessoa formulou, corrigiu e refinou —, para auditar, analisar e, no futuro, avaliar alunos. Contexto completo em [docs/handoff-inicial.md](docs/handoff-inicial.md); decisões em [docs/decisoes.md](docs/decisoes.md).
+Trilha registra a trajetória de prompts de um projeto feito com IA — como a pessoa formulou, corrigiu e refinou —, para auditar, analisar e, no futuro, acompanhar alunos. Contexto completo em [docs/handoff-inicial.md](docs/handoff-inicial.md); decisões em [docs/decisoes.md](docs/decisoes.md).
 
 ## Idiomas
 

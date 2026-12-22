@@ -22,7 +22,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 
 ### C1. Ler como o diálogo evoluiu, não contar
 
-- **O trilha hoje:** o nível 1 analisa "quantas sessões abriu, como o diálogo evoluiu, como o trabalho foi escopado [...], executado e revisado" ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)). O cabeçalho do relatório traz o número de sessões e de prompts ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)).
+- **O trilha hoje:** o nível 1 analisa "quantas sessões abriu, como o diálogo evoluiu, como o trabalho foi escopado [...], executado e revisado" ([escopo, seção 1](../escopo.md#dois-níveis-de-acompanhamento)). O cabeçalho do relatório traz o número de sessões e de prompts ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)).
 - **Os autores:** nenhum chega a uma conclusão sobre contar, e o mesmo número aponta para lados opostos conforme o estudo.
   - **Contagem como mapa:** Blikstein (2011) usou contagens de caracteres, compilações e erros para achar onde olhar, e depois voltou ao código. Em Blikstein et al. (2014), o tamanho das mudanças entre versões não se relacionou com a nota; o conteúdo das versões separou os grupos (B02, seção 2.2).
   - **Muitos prompts, mais correções:** em Scholl et al., no grupo com mais prompts, os pedidos de solução foram 41% dos prompts, contra 81% no grupo com menos, e as correções à IA subiram de 3% para 22%. Em número absoluto, porém, o grupo com mais prompts fez quase três vezes mais pedidos de solução (603 contra 213). A segunda tarefa foi escolhida porque o ChatGPT nunca a resolvia, o que força mais prompts. "Parceira de aprendizagem" é leitura dos autores, sem medida de aprendizagem (B05, seção 2.2; conferido no original em 2026-12-16).
@@ -36,7 +36,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 
 ### C2. Só os prompts bastam?
 
-- **O trilha hoje:** grava só as mensagens da pessoa. "Só prompts bastam" é a hipótese 6, a testar ([escopo, seção 3](../escopo.md#3-expectativas-e-critérios-de-sucesso); [seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)).
+- **O trilha hoje:** grava só as mensagens da pessoa. "Só prompts bastam" é a hipótese 6, a testar ([escopo, seção 3](../escopo.md#3-expectativas-e-critérios-de-sucesso); [seção 6](../escopo.md#6-entrega-dos-dados-para-acompanhamento)).
 - **Os autores:** sem as respostas da IA, perde-se:
   - se o aluno copiou o que recebeu;
   - o papel que a IA assumiu e as explicações que o aluno recebeu, que em Rinja et al. foram o preditor positivo mais forte;
@@ -63,7 +63,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 
 ### C4. Critérios do nível 1 a partir das práticas do mantenedor
 
-- **O trilha hoje:** os critérios do nível 1 precisam ser construídos e testados, partindo das práticas do mantenedor: repositório antes de tudo, escopo, arquitetura, pirâmide de testes, dar à IA o material do professor ([escopo, seção 3](../escopo.md#critérios-de-avaliação-por-nível)).
+- **O trilha hoje:** os critérios do nível 1 precisam ser construídos e testados, partindo das práticas do mantenedor: repositório antes de tudo, escopo, arquitetura, pirâmide de testes, dar à IA o material do professor ([escopo, seção 3](../escopo.md#critérios-de-acompanhamento-por-nível)).
 - **Os autores:**
   - o planejamento acontece em boa parte fora da ferramenta: só 1,6% dos prompts foram reflexivos em Ma et al. (B04);
   - o alinhamento construtivo pede que o critério seja um verbo que já está num RA da disciplina (Biggs; B01, seção 4);
@@ -87,15 +87,15 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 
 ### C6. O relatório não ranqueia nem dá pontuação
 
-- **O trilha hoje:** o relatório do MVP organiza, sem análise ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)). Na fase de avaliação, a análise consolidada é "nunca nota" ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)).
+- **O trilha hoje:** o relatório do MVP organiza, sem análise ([arquitetura, seção 8](../arquitetura.md#8-relatório-por-pr-e-camada-de-leitura)). Na fase de acompanhamento, a análise consolidada é "nunca nota" ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-acompanhamento)).
 - **Os autores:** o indicador vira medida, e o aluno passa a "agradar o indicador" (Selwyn, B07, seção 1). Um relatório que ordena ou classifica alunos se aproxima de "triagem e ranqueamento" na Resolução CNE/CP nº 1/2026 (B02, seção 3.4). A comparação com colegas prejudica sobretudo quem está abaixo da média (Jivet et al., B02, seção 3.3). Teasley (2017, p. 382) propõe mostrar a quem está abaixo do esperado como melhorar, em vez de compará-lo com quem está acima. Sadler (1989, p. 127) considera irrelevante para o formativo todo método que compara alunos entre si, e Wiliam (2011, p. 8) relata que alunos aprendem mais quando o professor compara cada um consigo mesmo (B02, seção 1.2).
-- **Veredito:** **confirma** para o MVP. Para a fase de avaliação, **escopo silente** sobre a forma de apresentar a análise. Na minha leitura, o risco está em semáforos, notas-resumo e ordenação (B07, cuidado 11).
+- **Veredito:** **confirma** para o MVP. Para a fase de acompanhamento, **escopo silente** sobre a forma de apresentar a análise. Na minha leitura, o risco está em semáforos, notas-resumo e ordenação (B07, cuidado 11).
 - **Certeza:** ensaio, norma e revisão.
 - **Leitura pendente:** nenhuma. Teasley (2017) foi lido.
 
 ### C7. "Liso e invisível"
 
-- **O trilha hoje:** "O aluno não deveria nem sentir que está sendo avaliado" ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)).
+- **O trilha hoje:** "O aluno não deveria nem sentir que está sendo acompanhado" ([escopo, seção 4](../escopo.md#4-uso-no-dia-a-dia)).
 - **Os autores:** os princípios de transparência e agência pedem que o aluno saiba que há registro (Slade e Prinsloo, B08, seção 6.1; B07, seção 1). Todos os estudos de prompts lidos avisaram os alunos. O efeito de ser observado existe, mas é pequeno e de curto prazo, e a evidência vem quase toda da saúde (McCambridge et al., B07, seção 2.1). Na UFSM, uma ferramenta que mudava o uso de propósito mediu outra coisa (B05, seção 5).
 - **Veredito:** **confirma** "sem atrito" e **contradiz** "sem saber". Na minha leitura, a arquitetura já deixa o aluno ver a trilha no diff antes de cada commit ([arquitetura, seção 4](../arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda)), então a frase fala de atrito, não de segredo. Mostrar isso no setup ainda é sugestão a avaliar (C12).
 - **Certeza:** consenso teórico; empírico indireto.
@@ -117,7 +117,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 
 ### C9. Quando o professor lê a trilha
 
-- **O trilha hoje:** a trilha é entregue no PR ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). Como o pre-commit a commita a cada commit, quem tem acesso ao repositório pode lê-la durante o semestre ([arquitetura, seção 3](../arquitetura.md#3-como-a-trilha-entra-no-pr-hook-pre-commit-do-git)).
+- **O trilha hoje:** a trilha é entregue no PR ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-acompanhamento)). Como o pre-commit a commita a cada commit, quem tem acesso ao repositório pode lê-la durante o semestre ([arquitetura, seção 3](../arquitetura.md#3-como-a-trilha-entra-no-pr-hook-pre-commit-do-git)).
 - **Os autores:** saber cria o dever de agir (Prinsloo e Slade, 2017, B07, seção 1). Uma universidade deixou o dever de agir explícito, e outra disse que não há obrigação (Tsai e Gašević, B07, seção 1). Dar o dado não garante que alguém o leia: no piloto da OU, o engajamento semanal dos tutores ficou em até 25% (Prinsloo e Slade, 2017). O Parecer CNE/CP nº 15/2026 pede formação e tempo institucional para a revisão humana (seção 4.4; B02, seção 3.4). Numa metanálise com alunos da educação básica, o efeito quase dobrou quando havia regra combinada para revisar os dados e agir (Fuchs e Fuchs, por Wiliam, 2011, p. 4–5; B02, seção 1.2). Professores tendem a ler a avaliação como algo sobre os alunos, não sobre o próprio ensino (Hattie e Timperley, p. 101). Pardo e Siemens (2014, p. 447) pedem que os relatórios para tutores sejam confidenciais, mas não tratam de quando ler (B07, seção 1).
 - **Veredito:** **escopo silente**. Na minha leitura, se o professor ler só na entrega, a questão não aparece; se ler durante o semestre e vir um aluno travado, aparece.
 - **Certeza:** estudo de caso e políticas.
@@ -159,15 +159,15 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 
 ### C13. Quem lê a trilha no repositório
 
-- **O trilha hoje:** a trilha sobe no repositório do trabalho ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). Os colegas do grupo podem ver como o aluno trabalha, e o escopo usa isso como argumento ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)).
-- **Os autores:** o aluno deve saber quem tem acesso (Slade e Prinsloo, B08, seção 6.1). A integridade contextual: ler para avaliar está no contexto declarado; usar em outra disciplina, em pesquisa ou depois que o aluno sai não está (Prinsloo e Slade, 2016, B07, seção 1).
+- **O trilha hoje:** a trilha sobe no repositório do trabalho ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-acompanhamento)). Os colegas do grupo podem ver como o aluno trabalha, e o escopo usa isso como argumento ([escopo, seção 5](../escopo.md#adoção-apresentação-e-incentivo)).
+- **Os autores:** o aluno deve saber quem tem acesso (Slade e Prinsloo, B08, seção 6.1). A integridade contextual: ler para acompanhar está no contexto declarado; usar em outra disciplina, em pesquisa ou depois que o aluno sai não está (Prinsloo e Slade, 2016, B07, seção 1).
 - **Veredito:** **escopo silente** sobre repositório público de aluno. O escopo pensa nisso para o repositório do próprio trilha.
 - **Certeza:** consenso teórico.
 - **Leitura pendente:** nenhuma.
 
 ### C14. "Dado sensível": escopo e lei
 
-- **O trilha hoje:** dados sensíveis são detectados e ocultados com marcação visível ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)). A detecção é por expressões regulares; nomes e endereços em texto livre ficam de fora, com ocultação manual registrada ([arquitetura, seção 5](../arquitetura.md#5-dados-sensíveis-detecção-programática)).
+- **O trilha hoje:** dados sensíveis são detectados e ocultados com marcação visível ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-acompanhamento)). A detecção é por expressões regulares; nomes e endereços em texto livre ficam de fora, com ocultação manual registrada ([arquitetura, seção 5](../arquitetura.md#5-dados-sensíveis-detecção-programática)).
 - **Os autores:** na LGPD, "dado pessoal sensível" é uma categoria jurídica (saúde, religião, opinião política, entre outros), mais estreita que os "dados pessoais" e diferente dos segredos que o escopo oculta (B07, seção 3.3).
 - **Veredito:** **acrescenta**. Na minha leitura, um aluno que conta à IA um problema de saúde escreve dado pessoal sensível em texto livre, que expressões regulares dificilmente pegam. O aluno ver tudo antes de entregar cobre parte do risco.
 - **Certeza:** lei; sem parecer jurídico.
@@ -183,7 +183,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 
 ### C16. Autoria no grupo
 
-- **O trilha hoje:** cada aluno escreve na própria pasta, e o autor sai da conta do GitHub ([arquitetura, seção 4](../arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda)). O relatório final traz a contribuição de cada aluno ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-avaliação)).
+- **O trilha hoje:** cada aluno escreve na própria pasta, e o autor sai da conta do GitHub ([arquitetura, seção 4](../arquitetura.md#4-o-registro-onde-fica-e-o-que-guarda)). O relatório final traz a contribuição de cada aluno ([escopo, seção 6](../escopo.md#6-entrega-dos-dados-para-acompanhamento)).
 - **Os autores:** o log único do grupo não diz quem fez o quê (B02, seção 2.3). Kitto e Knight (2019, p. 2864) descrevem o conflito de um aluno que quer os registros da interação com o grupo e outro que pede para apagá-los. Na leitura deles, a lei europeia daria prioridade ao apagamento, mas os juízes devem decidir caso a caso (B07, seção 1). Na PUCPR, o TCC já tem prova de autoria feita individualmente com cada membro da equipe (PPC, seção 1.11; B01, seção 1.8).
 - **Veredito:** **confirma** a gravação por aluno e **acrescenta** um caso que o escopo não trata: um colega pedir que se apague o que aparece na trilha de outro. Na minha leitura, a gravação por pasta evita boa parte do conflito, mas a conversa de um aluno com a IA pode citar o colega. Também na minha leitura, a gravação por aluno daria evidência à prova de autoria do TCC, que hoje se apoia na defesa.
 - **Certeza:** um estudo, um ensaio e documento institucional.
@@ -223,7 +223,7 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 
 ### C21. Nível 2: patamar por período
 
-- **O trilha hoje:** o curso é uma escada; um trabalho do período N tem um patamar mínimo, a soma do que foi ensinado do 1º ao N−1 ([escopo, seção 1](../escopo.md#dois-níveis-de-avaliação)).
+- **O trilha hoje:** o curso é uma escada; um trabalho do período N tem um patamar mínimo, a soma do que foi ensinado do 1º ao N−1 ([escopo, seção 1](../escopo.md#dois-níveis-de-acompanhamento)).
 - **Os autores:** a progressão existe por disciplina, não por período, e não é contínua: disciplinas do mesmo período variam muito (B01, seção 3.1). Os autores da SOLO recusam usar os níveis como sequência (B03, seção 1.1). O nível 2 precisaria saber quanto do código é do aluno (B06, seção 3).
 - **Veredito:** **contradiz em parte**. Na minha leitura, a escada vale para conteúdos, como lógica booleana no 1º, e não para a autonomia esperada, que depende do RA de cada disciplina. Esta pesquisa não estudou o nível 2 a fundo.
 - **Certeza:** documento institucional.
@@ -352,7 +352,7 @@ Cada critério é um **indício** observável no registro do trilha, não uma pr
 | 4 | **Diagnosticou com evidência do próprio sistema** (T4) | Prompt com mensagem de erro, saída de teste ou trecho do próprio código e uma hipótese | HADT T4 (B03); depuração em Ma et al. 2026 (B04); "depurar o próprio código" em Güner e Er | Que a hipótese era do aluno. Colar o erro sem hipótese é T2, não T4. | Baixo. |
 | 5 | **Pediu explicação ou conceito** (ajuda instrumental) | Prompt que pergunta "por que", "o que é", ou pede que a IA explique o código recebido | Rinja et al. 2026: explicações recebidas preveem nota maior (B06); conceitual em Ma et al.; T1 na HADT | Que a explicação foi lida ou entendida. O efeito positivo em Rinja et al. foi medido na **resposta**, que o trilha não grava. | Baixo. É o comportamento que o uso formativo quer estimular. |
 | 6 | **Enquadrou alternativas e guardou a decisão** (T5) | Prompt que pede prós e contras de opções, seguido de um prompt que anuncia a escolha do aluno | HADT T5 (B03); Parasuraman et al. 2000; RA de Design Patterns, 6º (B01) | Que a decisão foi boa | Cobrar isso cedo demais, onde o RA não pede (fere o alinhamento). |
-| 7 | **Trouxe o material da disciplina para a IA** | Arquivos anexados (PDF do Canvas, enunciado, especificação) | **Nenhuma na literatura**: prática do mantenedor ([escopo](../escopo.md#critérios-de-avaliação-por-nível)) | Que o material foi usado | Baixo. Marcar como critério de prática local, a validar. |
+| 7 | **Trouxe o material da disciplina para a IA** | Arquivos anexados (PDF do Canvas, enunciado, especificação) | **Nenhuma na literatura**: prática do mantenedor ([escopo](../escopo.md#critérios-de-acompanhamento-por-nível)) | Que o material foi usado | Baixo. Marcar como critério de prática local, a validar. |
 | 8 | **Mudança de padrão ao longo do projeto** | Distribuição dos indícios 1 a 6 por fase ou por semana | HADT: a agência muda com a fase (B03); Güner e Er: os perfis mudam com a intervenção | Aprendizagem. A mudança pode vir da tarefa, não do aluno. | Ler como traço do aluno o que é efeito da fase ou do desenho da aula. |
 
 **O que não usar como critério:**

@@ -6,7 +6,7 @@ Fase 1 da pesquisa pedagógica do trilha: o plano. As fases seguintes são os bl
 
 A pesquisa quer saber **como a pedagogia estrutura e avalia o aprendizado, e o que um pedagogo tiraria de uma trilha de prompts de um aluno**. O resultado orienta:
 
-- os critérios do **nível 1** (trajetória de prompts), que hoje partem só das práticas do mantenedor ([escopo.md](../escopo.md#critérios-de-avaliação-por-nível));
+- os critérios do **nível 1** (trajetória de prompts), que hoje partem só das práticas do mantenedor ([escopo.md](../escopo.md#critérios-de-acompanhamento-por-nível));
 - a **régua por período**: o que se espera do aluno do 1º ao 6º período no eixo "quem decide, o aluno ou a IA";
 - uma **conversa com um pedagogo de verdade** (por exemplo, da PUCPR). A pesquisa prepara essa conversa; não a substitui.
 
@@ -278,7 +278,7 @@ Só **2023+**. É a maior pergunta; por isso tem dois blocos: **4a** (revisões,
 4. **Ausência de rastro ≠ ausência de raciocínio:** o que os dados de rastro não capturam (pensar sem escrever, conversar com o grupo, outra ferramenta, papel)? Quem é prejudicado pela leitura do rastro (quem escreve pouco, quem não é nativo, neurodivergentes)?
 5. Percepção dos estudantes sobre serem analisados: o que pesquisas com alunos mostram?
 6. LGPD e dados educacionais: o que a lei exige para dados de estudantes maiores de idade? Qual o papel da instituição?
-7. Tensão com o escopo: o requisito "o aluno não deveria nem sentir que está sendo avaliado" ([escopo.md](../escopo.md#4-uso-no-dia-a-dia)) convive com transparência e consentimento? O que a literatura diz sobre isso?
+7. Tensão com o escopo: o requisito "o aluno não deveria nem sentir que está sendo acompanhado" ([escopo.md](../escopo.md#4-uso-no-dia-a-dia)) convive com transparência e consentimento? O que a literatura diz sobre isso?
 
 **Termos de busca**
 

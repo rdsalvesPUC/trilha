@@ -5,7 +5,7 @@
 # 👣 trilha
 
 **O `git log` do seu raciocínio com IA.**
-Registra, prompt a prompt, como você formulou, corrigiu e refinou um projeto feito com IA, para auditar, compartilhar e avaliar a trajetória, e não só o resultado.
+Registra, prompt a prompt, como você formulou, corrigiu e refinou um projeto feito com IA, para auditar, compartilhar e acompanhar a trajetória, e não só o resultado.
 
 ![versão](https://img.shields.io/badge/versão-não%20lançado-c02c24)
 ![estado](https://img.shields.io/badge/estado-em%20construção-f2c08c)
@@ -30,9 +30,9 @@ Só que essa estratégia some. Uma sessão longa acumula centenas de prompts, e 
 | 🧾 **Auditar** | Rever a própria trajetória: onde errei o rumo, onde corrigi, o que funcionou. |
 | 💬 **Responder** | "Como você fez isso? Quais prompts usou?" |
 | 🤝 **Compartilhar** | Passar o caminho para alguém replicar, analisar ou aprender. |
-| 🎓 **Avaliar** | Na faculdade, o código feito com IA perdeu valor como evidência. O que revela o aluno é **como ele orientou a IA**. |
+| 🎓 **Acompanhar** | Na faculdade, o código feito com IA perdeu valor como evidência. O que revela o aluno é **como ele orientou a IA**. |
 
-> **Norte do projeto.** Avaliar a trajetória (como a pessoa formulou, corrigiu e refinou), e não só o resultado.
+> **Norte do projeto.** Acompanhar a trajetória (como a pessoa formulou, corrigiu e refinou), e não só o resultado.
 
 A origem da ideia está em [docs/handoff-inicial.md](docs/handoff-inicial.md).
 
@@ -40,7 +40,7 @@ A origem da ideia está em [docs/handoff-inicial.md](docs/handoff-inicial.md).
 
 ## O que o trilha faz
 
-Duas camadas, construídas nesta ordem: primeiro para uso próprio (o autor como benchmark), depois como ferramenta para professores avaliarem alunos.
+Duas camadas, construídas nesta ordem: primeiro para uso próprio (o autor como benchmark), depois como ferramenta para professores acompanharem alunos.
 
 | Camada | O que faz |
 |---|---|
@@ -77,7 +77,7 @@ stateDiagram-v2
     Assentada --> [*]
 ```
 
-Reabrir uma thread também é dado: voltar a um problema que parecia resolvido é sinal de correção de rumo. Assim, a trajetória do projeto vira a soma de **unidades de problema resolvido**, e o professor avalia cada uma em vez de uma conversa de semanas.
+Reabrir uma thread também é dado: voltar a um problema que parecia resolvido é sinal de correção de rumo. Assim, a trajetória do projeto vira a soma de **unidades de problema resolvido**, e o professor acompanha cada uma em vez de uma conversa de semanas.
 
 ---
 
