@@ -312,5 +312,5 @@ trilha/  (este repositório)
 2. **Núcleo:** registro, ocultação (gitleaks + lista brasileira), hash encadeado, com testes.
 3. **Adaptadores e empacotamento:** manifestos, `hooks.json`, `ligar`/`desligar`, pre-commit.
 4. **Leitura:** relatórios Markdown e HTML, `buscar`, `verificar`, `ocultar`.
-5. **Uso real:** o mantenedor usa o trilha no próprio repositório como benchmark; testa a hipótese "só os prompts bastam".
+5. **Uso real:** o mantenedor usa o trilha no próprio repositório como benchmark; testa a hipótese "só os prompts bastam", comparando a leitura com e sem as respostas da IA.
 6. **Lançamento do `0.1.0`:** `CHANGELOG`, tag e instruções de instalação.

@@ -146,7 +146,7 @@ O mantenedor considera todos estes válidos, mas quer decidir **se e quando** en
 3. **Relatório:** cada PR traz um relatório legível que outra pessoa consegue seguir.
 4. **Integridade básica:** alterar o log é detectável.
 5. **Fluidez:** depois de instalar, a pessoa não precisa fazer nada no dia a dia.
-6. **Só prompts bastam:** lendo só as mensagens da pessoa, sem as respostas da IA, dá para entender o processo. É uma hipótese; se o teste mostrar que não dá, revisitar.
+6. **Só prompts bastam:** lendo só as mensagens da pessoa, sem as respostas da IA, dá para entender o processo. É uma hipótese, a testar comparando a leitura com e sem as respostas; se o teste mostrar que não dá, revisitar.
 
 **Por que integridade já no MVP.** O log fica sob controle de quem o produz. Para a trilha servir de evidência no acompanhamento, adulteração precisa ser detectável desde o começo, mesmo que garantias mais fortes fiquem para a fase de acompanhamento.
 

@@ -37,15 +37,17 @@ O veredito é a leitura desta pesquisa, não decisão de projeto. Cada item tamb
 ### C2. Só os prompts bastam?
 
 - **O trilha hoje:** grava só as mensagens da pessoa. "Só prompts bastam" é a hipótese 6, a testar ([escopo, seção 3](../escopo.md#3-expectativas-e-critérios-de-sucesso); [seção 6](../escopo.md#6-entrega-dos-dados-para-acompanhamento)).
-- **Os autores:** sem as respostas da IA, perde-se:
-  - se o aluno copiou o que recebeu;
-  - o papel que a IA assumiu e as explicações que o aluno recebeu, que em Rinja et al. foram o preditor positivo mais forte;
-  - o contexto de prompts curtos como "tenta de novo" (B06, seção 2).
-
-  A boa intenção do prompt nem sempre se cumpre depois (Hak et al., B05, seção 2.7). O erro copiado da IA só apareceu porque o registro tinha a resposta (Akçapınar e Sidan, B05, seção 2.10). A escolha entre opções ficou fora dos prompts num estudo, enquanto a contestação apareceu neles (B02, seção 2.3). Junus e Brophy (2026) codificaram pelo texto do prompt, mas precisaram olhar os turnos vizinhos, que incluem a resposta da IA, quando o prompt era ambíguo (B06, seção 1.6).
-- **Veredito:** **acrescenta**. A hipótese continua aberta, e a literatura diz onde ela tende a falhar: na escolha e no que o aluno fez com a resposta. Na minha leitura, os prompts mostram o debate quando ele acontece na conversa.
-- **Certeza:** fraca; nenhum estudo testou só prompts contra prompt e resposta.
-- **Leitura pendente:** nenhuma; o teste é do próprio projeto.
+- **Os autores:** nenhum estudo lido comparou a leitura só dos prompts com a leitura de prompts e respostas. O que há mostra o que cada lado permite ver.
+  - **O que os prompts bastam para mostrar:** quanto o aluno decide no pedido (Shakiba e Chaffey, B03, seção 2.2) e que tipo de ajuda ele pede (Ma et al., 2026, B04, seção 2.2). Os dois estudos codificaram só os prompts. Colar o enunciado também se vê no próprio prompt, e previu nota menor em Rinja et al. (B06, seção 1.2).
+  - **O que se perde sem a resposta da IA:** o papel que a IA assumiu, as explicações que o aluno recebeu e o contexto de prompts curtos como "tenta de novo" (B06, seção 2). Receber explicações foi o único preditor positivo significativo da nota em Rinja et al. A IA também pode entregar mais do que foi pedido: em Ma et al. (2025), 66,5% das respostas a pedidos de verificação trouxeram o código pronto (B04, seção 2.2).
+  - **O que nem a resposta da IA mostra sozinha:** o que o aluno fez com ela. Em Hak et al., um aluno pediu para aprender sem receber a solução, recebeu o código completo e passou a só tentar entendê-lo; isso foi visto na gravação da tela e no pensar em voz alta (B05, seção 2.7). A cópia, em Akçapınar e Sidan (B05, seção 2.10) e em Shao et al. (B06, seção 2), apareceu ao comparar a resposta com o que o aluno entregou. A escolha entre opções ficou na conclusão escrita pelo grupo, fora dos prompts, enquanto a contestação apareceu neles (Alves e Cipriano, B02, seção 2.3).
+  - **Casos ambíguos:** Junus e Brophy (2026) codificaram pelo texto do prompt, mas olharam os turnos vizinhos quando ele era ambíguo (B06, seção 1.6).
+  - **Privacidade:** gravar só as mensagens da pessoa é coletar menos dados, o que pesa a favor da escolha atual (leitura desta pesquisa, B07, seção 1).
+- **Veredito:** **acrescenta**. A hipótese continua **sem resposta**: a literatura não a confirma nem a derruba. Ela indica que os prompts servem para ver o que o aluno pediu e quanto decidiu no pedido, e que não bastam para dizer se ele usou ou entendeu o que recebeu.
+- **Certeza:** fraca; nenhum estudo lido testou só prompts contra prompt e resposta.
+- **Leitura pendente:** Alves e Cipriano (só o resumo), Junus e Brophy (2026) e Ma et al. (2025) não foram conferidos no original nesta revisão; os demais foram, em 2026-12-21. Nenhuma leitura substitui o teste.
+- **Cuidado para o teste (leitura desta pesquisa, a decidir na etapa de uso real):** o mantenedor, ao ler a própria trilha, preenche de memória o que falta. O cenário só com prompts pode parecer mais claro para ele do que seria para um professor.
+- **Revisão com o usuário (2026-12-22):** o C2 fecha sem resposta, porque ela ainda não existe na literatura. O trilha segue gravando só os prompts, e a hipótese será testada comparando os dois cenários: só os prompts, e prompts com as respostas da IA ([decisões](../decisoes.md#2026-12-22--revisão-do-c2-hipótese-sem-resposta-até-o-teste)).
 
 ### C3. O "mensageiro" é reconhecível no registro
 
