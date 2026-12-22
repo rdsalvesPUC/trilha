@@ -34,7 +34,7 @@ O trilha é uma forma de **o professor acompanhar como o aluno usa IA**: se ele 
 
 ### O problema que o trilha ataca
 
-1. **O que avaliar, se o código agora é feito pela IA?** Olhar só o resultado perdeu valor como evidência.
+1. **O que acompanhar, se o código agora é feito pela IA?** Olhar só o resultado perdeu valor como evidência.
 2. **Como a faculdade continua formando pessoas que pensam a própria profissão**, e não pessoas que pegam um pedido (do professor, do chefe), mandam para a IA e entregam de volta o que ela devolveu, sem ler.
 
 **O antipadrão: o "mensageiro".** Já acontece no trabalho: o chefe pede à IA o planejamento, o escopo e os testes e repassa ao funcionário. O funcionário não lê, manda para a IA, não lê o que ela produziu e devolve ao chefe. O chefe também não confere: pede à IA dele que confira. Ninguém fez nada de fato; todo mundo virou intermediário ("flanelinha", "garoto de correio"), e intermediário que só repassa mensagem é dispensável. **A faculdade não pode formar mensageiros.**

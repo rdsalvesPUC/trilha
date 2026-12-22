@@ -24,7 +24,7 @@ Contexto da ideia, construído numa conversa no Claude (chat) entre 14 e 15 de n
 - Exemplo real (ChatGPT): depois de usar a skill *Grill Me*, do Matt Pocock, respondi "monolito" a uma pergunta de arquitetura (microsserviços vs. monolito). A IA extrapolou ao absurdo e jogou o sistema inteiro num único arquivo Python de ~2.000 linhas, sem MVC, MVVM, Clean Architecture, nada — pior que um *Fat Model*.
 - Conclusão: quando a orientação é falha, até o código expõe a falta de desenvolvimento do aluno.
 
-## 4. O que a faculdade deveria avaliar
+## 4. O que a faculdade deveria acompanhar
 
 - **Pensamento crítico** e **visão holística** como foco central.
 - A IA afeta várias profissões, não só TI; mesmo as relutantes vão ter que aprender a lidar com ela.
@@ -35,7 +35,7 @@ Contexto da ideia, construído numa conversa no Claude (chat) entre 14 e 15 de n
 
 ## 5. A pergunta central e a ideia
 
-- **Como avaliar os alunos em relação a tudo isso?**
+- **Como acompanhar os alunos em relação a tudo isso?**
 - Proposta: um mecanismo dentro da ferramenta de IA que faça **log do processo de pensamento do aluno**, prompt a prompt (prompt A, B, C, D…).
 - O que se acompanha é a trajetória, não só o resultado final.
 
