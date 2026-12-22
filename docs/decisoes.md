@@ -10,7 +10,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 
 **O que a literatura mostra.** Não há resposta: nenhum estudo lido comparou as duas formas de ler.
 
-**Decisão (mantenedor).** O trilha segue gravando só os prompts. A hipótese será testada comparando dois cenários: só os prompts, e prompts com as respostas da IA. Como obter as respostas para o teste, que o trilha não grava, fica para a etapa de uso real.
+**Decisão (mantenedor).** O trilha segue gravando só os prompts. A hipótese será testada comparando dois cenários: só os prompts, e prompts com as respostas da IA.
 
 ## 2026-12-20 — "Acompanhamento" em vez de "avaliação"
 
@@ -210,7 +210,7 @@ Como o trilha foi criado, para que, e o que foi decidido em cada sessão. Entrad
 - [x] Definir o formato de empacotamento comum e o primeiro lançamento (`0.1.0`) → [arquitetura.md](arquitetura.md#9-empacotamento-e-caminho-até-o-010).
 - [x] Desenhar a camada de leitura: busca, linha do tempo, exportação → [arquitetura.md](arquitetura.md#8-relatório-por-pr-e-camada-de-leitura). Pontos de virada ficam para a sessão dedicada.
 - [ ] Pensar como incorporar o ciclo abrir/assentar/reabrir de threads (como dado opcional; a unidade é o PR).
-- [ ] Testar a hipótese de que só os prompts bastam para entender a trajetória, comparando dois cenários: só os prompts, e prompts com as respostas da IA.
+- [ ] Testar a hipótese de que só os prompts bastam para entender a trajetória, comparando dois cenários: só os prompts, e prompts com as respostas da IA. Falta definir de onde vêm as respostas, que o trilha não grava.
 - [x] Desenhar o relatório por PR (legível por humanos, na linha dos relatórios de cobertura de testes) → Markdown + HTML commitados.
 - [ ] Construir os critérios de acompanhamento do nível 1 (trajetória), partindo das práticas do mantenedor.
 - [ ] Estudar o PPC e os planos de ensino e derivar o patamar de conhecimento por período (nível 2). Conseguir os planos do 7º e 8º período.
